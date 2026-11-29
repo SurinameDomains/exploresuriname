@@ -218,27 +218,21 @@
    "link": "https://gov.sr/bekendmaking/herinvoering-visumplicht-voor-reizigers-van-mexico-en-bolivia/",
    "date": "2026-09-30",
    "tender": false
-  },
-  {
-   "title": "Bekendmaking",
-   "link": "https://gov.sr/bekendmaking/bekendmaking-63/",
-   "date": "2026-09-29",
-   "tender": false
   }
  ],
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-11-28T20:45-03:00",
+   "ok": "2026-11-29T04:39-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-11-28T20:45-03:00",
+   "ok": "2026-11-29T04:39-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-11-28T20:45-03:00"
+ "updated": "2026-11-29T04:39-03:00"
 }
