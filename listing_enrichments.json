@@ -5803,6 +5803,13 @@
     "lat": 5.8290964,
     "lon": -55.1495549
   },
+  "cosy-home-suriname": {
+    "slug": "cosy-home-suriname",
+    "found": true,
+    "osm_name": "Cosy",
+    "lat": 5.831494,
+    "lon": -55.161317
+  },
   "guesthouse-la-ressource": {
     "slug": "guesthouse-la-ressource",
     "found": true,
@@ -5814,6 +5821,14 @@
     "address": "18, Labradorietstraat, Houttuin",
     "lat": 5.7185481,
     "lon": -55.1247826
+  },
+  "keekestudio": {
+    "slug": "keekestudio",
+    "found": true,
+    "osm_name": "DIO",
+    "address": "Unit 16, Hermitage Mall, Paramaribo",
+    "lat": 5.8184913,
+    "lon": -55.2051071
   },
   "progo-mobile-carwash": {
     "slug": "progo-mobile-carwash",
@@ -5836,6 +5851,24 @@
     "address": "Commissaris Thurkowweg, Meerzorg",
     "lat": 5.8024589,
     "lon": -55.1212621
+  },
+  "stichting-boekoe": {
+    "slug": "stichting-boekoe",
+    "found": true,
+    "osm_name": "Kibrimi",
+    "phone": "+597 8 551449",
+    "email": "info@kibrimi.sr",
+    "website": "https://kibrimi.sr/kom-je-langs/",
+    "address": "Pikien Santi",
+    "lat": 5.7874319,
+    "lon": -54.3732351
+  },
+  "stolio-web-solutions": {
+    "slug": "stolio-web-solutions",
+    "found": true,
+    "osm_name": "Sol",
+    "lat": 5.8130387,
+    "lon": -55.2051013
   },
   "van-axel-dongen-revalidatie-service": {
     "slug": "van-axel-dongen-revalidatie-service",
