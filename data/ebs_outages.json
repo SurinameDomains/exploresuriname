@@ -1,60 +1,6 @@
 {
-  "outages": [
-    {
-      "title": "GEPLAND ONDERHOUD ZONDAG 29 DECEMBER 2026",
-      "date": "29 December 2026",
-      "date_iso": "2026-11-29",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1670/gepland-onderhoud-zondag-29-december-2026",
-      "time": "07:30 – 16:30",
-      "area": "GEDEELTE SLANGENHOUTSTRAAT TUSSEN CALCUTTASTRAAT EN KOFFIEDAM, GEDEELTE CALCUTTASTRAAT TUSSEN IJZERHARTSTRAAT EN SLANGENHOUTSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN DIT GEBIED",
-      "streets": [
-        "SLANGENHOUTSTRAAT",
-        "CALCUTTASTRAAT"
-      ],
-      "cross": [
-        "CALCUTTASTRAAT",
-        "KOFFIEDAM",
-        "IJZERHARTSTRAAT"
-      ],
-      "district": "Paramaribo",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.80215,
-          -55.17338
-        ],
-        [
-          5.80902,
-          -55.17529
-        ]
-      ]
-    },
-    {
-      "title": "GEPLAND ONDERHOUD ZONDAG 29 NOVEMBER 2026",
-      "date": "29 November 2026",
-      "date_iso": "2026-11-29",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1666/gepland-onderhoud-zondag-29-november-2026",
-      "time": "09:00 – 16:00",
-      "area": "BOWLINGSTRAAT, WEG NAAR OGANE, WEG NAAR SHELL EMPLACEMENT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "BOWLINGSTRAAT",
-        "WEG NAAR OGANE",
-        "WEG NAAR SHELL EMPLACEMENT"
-      ],
-      "district": "Paramaribo",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.79589,
-          -55.1647
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=af7d53e78cc9416db7c1b3a6656652ce"
-    }
-  ],
-  "last_updated": "2026-11-29T23:07:26.388314+00:00",
+  "outages": [],
+  "last_updated": "2026-11-30T03:07:25.732790+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
