@@ -16285,6 +16285,28 @@ def _easter_sunday(year):
 # Hand-written in every language (zh/fr/pt are never machine-filled). Used by
 # build_events_page() for /events-<month>. {my} = "december 2026" in sentence
 # case per language, {n} = number of dated events, {y} = year.
+# Events hub dividers + intro (1 Dec 2026). {m} = month in sentence case,
+# {M} = capitalised, {n} = month number (zh), {de} = "de "/"d’" (fr).
+_EVB_TX = {
+    "intro": {"en": "Parties, concerts, festivals and every public holiday in one calendar. Listing your own event is free.",
+              "nl": "Feesten, concerten, festivals en alle feestdagen in één kalender. Je eigen evenement plaatsen is gratis.",
+              "es": "Fiestas, conciertos, festivales y todos los feriados en un solo calendario. Publicar tu propio evento es gratis.",
+              "zh": "派对、音乐会、节庆和所有公共假日，尽在一张日历中。免费发布您自己的活动。",
+              "fr": "Soirées, concerts, festivals et tous les jours fériés dans un seul calendrier. Ajouter votre propre événement est gratuit.",
+              "pt": "Festas, shows, festivais e todos os feriados em um só calendário. Divulgar seu próprio evento é gratuito."},
+    "today": {"en": "Today", "nl": "Vandaag", "es": "Hoy", "zh": "今天", "fr": "Aujourd’hui", "pt": "Hoje"},
+    "week": {"en": "This week", "nl": "Deze week", "es": "Esta semana", "zh": "本周", "fr": "Cette semaine", "pt": "Esta semana"},
+    "wknd": {"en": "This weekend", "nl": "Dit weekend", "es": "Este fin de semana", "zh": "本周末", "fr": "Ce week-end",
+             "pt": "Este fim de semana"},
+    "next": {"en": "Next week", "nl": "Volgende week", "es": "La próxima semana", "zh": "下周", "fr": "La semaine prochaine",
+             "pt": "Próxima semana"},
+    "later": {"en": "Later in {M}", "nl": "Later in {m}", "es": "Más adelante en {m}", "zh": "{n}月稍后",
+              "fr": "Plus tard en {m}", "pt": "Mais adiante em {m}"},
+    "guide": {"en": "{M} guide →", "nl": "Overzicht {m} →", "es": "Guía de {m} →", "zh": "{n}月活动指南 →",
+              "fr": "Guide {de}{m} →", "pt": "Guia de {m} →"},
+    "ahead": {"en": "Holidays and festivals ahead", "nl": "Komende feestdagen en festivals", "es": "Próximos feriados y festivales",
+              "zh": "即将到来的节假日和节庆", "fr": "Jours fériés et festivals à venir", "pt": "Próximos feriados e festivais"},
+}
 _EVM_SLUG = ["january", "february", "march", "april", "may", "june", "july",
              "august", "september", "october", "november", "december"]
 _EVM_LANGS = ("nl", "es", "zh", "fr", "pt")
@@ -17075,6 +17097,9 @@ def build_events_page():
             '<button type="button" class="ev-seeall" data-go-when="' + _rail_when + '">See all &#8594;</button></div></div>'
             '\n    <div class="ev-rail-s" tabindex="0" aria-label="' + _rail_title + ' events, scroll sideways">' + _cards + '</div>'
             '\n  </section>')
+    # Dropped 1 Dec 2026 (AB): the weekend sat on the hub four times (hero link,
+    # filter chip, this rail, the agenda). The agenda's dividers carry it now.
+    rail_html = ""
 
     # ── Event pages + "this weekend" page (Oct 2026, SEO) ───────────────────
     # events.html is one URL holding every event, so it can only rank for the
@@ -17903,29 +17928,81 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
 
     # ── Agenda: month sections, each a poster grid ───────────────────────────
     months_html, _cur, _open = "", None, False
+    # Time dividers (1 Dec 2026, AB, like eventsinsuriname.com): the poster
+    # sections are split into Today / This week / This weekend / Next week and
+    # "Later in <month>". Each card sits once, under the first day it is on
+    # from today. The page rebuilds every ~15 min, so the bands follow the date.
+    _bd_wd = today.weekday()
+    _bd_sun = today + _td(days=6 - _bd_wd)
+    _bd = [("today", today, today)]
+    if _bd_wd <= 2:
+        _bd.append(("week", today + _td(days=1), today + _td(days=3 - _bd_wd)))
+    if _bd_wd <= 5:
+        _bd.append(("wknd", max(today + _td(days=4 - _bd_wd), today + _td(days=1)), _bd_sun))
+    _bd.append(("next", _bd_sun + _td(days=1), _bd_sun + _td(days=7)))
+    _bd_last = _bd_sun + _td(days=7)
+    _bd_cur, _bd_any, _bd_in, _grid_pending, _grid_cls = None, False, False, False, "ev-grid"
+    _cpt_prev, _cpt_runs = False, 0
+
+    def _evb_lbl(key, y, m):
+        d = _EVB_TX[key]
+        def one(lg):
+            if lg == "zh":
+                return d["zh"].format(n=m)
+            mn = _EVM_MON[lg][m - 1]
+            de = ("d\u2019" if mn[:1] in "aeiouéâ" else "de ") if lg == "fr" else ""
+            return d[lg].format(m=mn, M=mn[:1].upper() + mn[1:], de=de)
+        return ('translate="no" data-l10n="' + _esc(_json.dumps({lg: one(lg) for lg in _EVM_LANGS}, ensure_ascii=False))
+                + '">' + _esc(one("en")))
+
+    def _evb_close():
+        h = "" if _grid_pending else "</div>"
+        if _bd_in:
+            h += "</div>"
+        return h + "</section>"
+
     _img_months = {(r[0].year, r[0].month) for r in resolved if r[5].get("image")}
     for _sd, _confd, _lbl, _st, _en, _ev in resolved:
-        _mk = (_sd.year, _sd.month)
+        # An event already running sits in the current month (its first day
+        # may be last month); everything else by its own date. max() keeps the
+        # order of `resolved`, so months stay contiguous.
+        _mk_d = max(_sd, today)
+        _mk = (_mk_d.year, _mk_d.month)
         _b = _bk[id(_ev)]
         if _mk != _cur:
             if _open:
-                months_html += '</div></section>'
+                months_html += _evb_close()
             _cur, _open = _mk, True
             # Months more than about two months out hold mostly holidays and
             # "date to be confirmed" festivals. Full posters there doubled the
             # page length for little value, so those months use compact rows.
             # A month that carries real flyers (a big December concert, say)
             # keeps the poster grid however far out it is.
-            _compact = ((_date(_sd.year, _sd.month, 1) - today).days > 60
+            _compact = ((_date(_mk[0], _mk[1], 1) - today).days > 60
                         and _mk not in _img_months)
-            months_html += ('\n  <section class="ev-month"><h2 id="m-' + str(_sd.year) + '-' + str(_sd.month)
-                            + '" class="serif ev-mh">'
-                            + ((('<a class="ev-mhl" href="' + _evm_ok[_mk] + '">')
-                                if (_mk in _evm_ok and _EVENT_PAGE_FILES) else '')
-                               + _date(_sd.year, _sd.month, 1).strftime("%B %Y")
-                               + ('</a>' if (_mk in _evm_ok and _EVENT_PAGE_FILES) else ''))
-                            + '</h2><div class="'
-                            + ('ev-list' if _compact else 'ev-grid') + '">')
+            # Months that only hold holiday rows go into one compact two-column
+            # block ("Holidays and festivals ahead") with small month headings.
+            if _compact and not _cpt_prev:
+                months_html += ('\n  <section class="evx-later">'
+                                + (('<h2 class="serif ev-mh" ' + _evb_lbl("ahead", *_mk) + '</h2>') if not _cpt_runs else '')
+                                + '<div class="evx-cols">')
+                _cpt_runs += 1
+            elif _cpt_prev and not _compact:
+                months_html += '</div></section>'
+            _cpt_prev = _compact
+            _mlinked = _mk in _evm_ok and bool(_EVENT_PAGE_FILES)
+            _htag = 'h3' if _compact else 'h2'
+            _mh = ('<' + _htag + ' id="m-' + str(_mk[0]) + '-' + str(_mk[1]) + '" class="serif '
+                   + ('evx-mh' if _compact else 'ev-mh') + '">'
+                   + (('<a class="ev-mhl" href="' + _evm_ok[_mk] + '">') if _mlinked else '')
+                   + _date(_mk[0], _mk[1], 1).strftime("%B %Y")
+                   + ('</a>' if _mlinked else '') + '</' + _htag + '>')
+            if _mlinked:
+                _mh = ('<div class="evx-hd">' + _mh + '<a class="evx-more" href="' + _evm_ok[_mk] + '" '
+                       + _evb_lbl("guide", *_mk) + '</a></div>')
+            months_html += ('\n  <section class="ev-month' + (' evx-m' if _compact else '') + '">' + _mh)
+            _grid_cls = 'ev-list' if _compact else 'ev-grid'
+            _bd_cur, _bd_any, _bd_in, _grid_pending = None, False, False, True
         _eid = _esc(_ev.get("id", ""))
         _name = _esc(_ev.get("name", ""))
         _is_rec = _ev.get("kind") in ("weekly", "monthly")
@@ -18001,6 +18078,32 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
                            + ((', <span translate="no">' + _esc(_cph["license"]) + '</span>') if _cph.get("license") else '')
                            + '</p>')
 
+        _band = None
+        if not _compact:
+            if _confd:
+                _eff = max(_st, today)
+                if _eff <= _bd_last:
+                    _band = next((k for k, b0, b1 in _bd if b0 <= _eff <= b1), None)
+                elif _bd_any:
+                    _band = "later"
+            else:
+                _band = _bd_cur   # date not confirmed yet: stays in the group it sorts into
+        if _band and _band != _bd_cur:
+            if not _grid_pending:
+                months_html += '</div>' + ('</div>' if _bd_in else '')
+            if _band == "later":
+                _b0 = max(_bd_last + _td(days=1), _date(_mk[0], _mk[1], 1))
+                _b1 = _date(_mk[0] + (_mk[1] == 12), _mk[1] % 12 + 1, 1) - _td(days=1)
+            else:
+                _b0, _b1 = next((b0, b1) for k, b0, b1 in _bd if k == _band)
+            months_html += ('\n  <div class="evx-band"><div class="evx-dv"><h3 class="evx-dl'
+                            + (' evx-now' if _band == "today" else '') + '" ' + _evb_lbl(_band, *_mk) + '</h3>'
+                            '<span class="evx-dd">' + _esc(_when_short(_b0, _b1)) + '</span></div>'
+                            '<div class="' + _grid_cls + '">')
+            _bd_cur, _bd_any, _bd_in, _grid_pending = _band, True, True, False
+        elif _grid_pending:
+            months_html += '<div class="' + _grid_cls + '">'
+            _grid_pending = False
         months_html += (
             '\n  <article id="ev-' + _eid + '" class="ev-card' + (' ev-row' if _compact else '') + '"'
             ' data-s="' + (_st.isoformat() if _confd else '') + '"'
@@ -18029,6 +18132,8 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
             '</article>'
         )
     if _open:
+        months_html += _evb_close()
+    if _cpt_prev:
         months_html += '</div></section>'
 
     # ── Public holidays table ────────────────────────────────────────────────
@@ -18270,6 +18375,24 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         # grid + cards
         '.ev-mh{font-size:1.5rem;font-weight:700;color:#111827;margin:2.2rem 0 1rem;scroll-margin-top:130px}'
         '.ev-mhl{color:inherit;text-decoration:none}.ev-mhl:hover{text-decoration:underline;text-underline-offset:4px}'
+        '.ev-hero{padding-top:2.5rem;padding-bottom:2.5rem}@media(min-width:640px){.ev-hero{padding-top:3rem;padding-bottom:3rem}}'
+        '.evx-hd{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem 1rem;flex-wrap:wrap}'
+        '.evx-hd .ev-mh{margin-bottom:.4rem}'
+        '.evx-more{font-size:.85rem;font-weight:600;color:var(--forest2);text-decoration:none;white-space:nowrap}'
+        '.evx-more:hover{text-decoration:underline;text-underline-offset:3px}'
+        '.evx-band{margin-top:1.1rem}'
+        '.evx-dv{display:flex;align-items:center;gap:.6rem;margin:0 0 .85rem}'
+        '.evx-dv:after{content:"";flex:1;height:1px;background:var(--line)}'
+        '.evx-dl{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--forest);'
+        'display:flex;align-items:center;gap:.45rem;white-space:nowrap}'
+        '.evx-now:before{content:"";width:7px;height:7px;border-radius:50%;background:#e76f51;box-shadow:0 0 0 3px rgba(231,111,81,.18)}'
+        '.evx-dd{font-size:.8rem;color:#8a8170;white-space:nowrap}'
+        '.evx-later{margin-top:1rem}.evx-later>.ev-mh{margin-bottom:1rem}'
+        '.evx-cols{column-gap:2rem}@media(min-width:768px){.evx-cols{column-count:2}}'
+        '.evx-m{break-inside:avoid;margin:0 0 1.25rem}'
+        '.evx-m .ev-list{grid-template-columns:minmax(0,1fr)}'
+        '.evx-mh{font-size:1.05rem;font-weight:700;color:#111827;margin:0 0 .6rem;scroll-margin-top:130px}'
+        '.evx-m .evx-hd .evx-mh{margin-bottom:.6rem}.evx-m .evx-more{font-size:.78rem}'
         '.ev-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}'
         '@media(min-width:768px){.ev-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}}'
         '@media(min-width:1100px){.ev-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}'
@@ -18438,7 +18561,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         'cards.forEach(function(c){var ok=hit(c,st.when)&&(!st.cat||c.getAttribute("data-c")===st.cat)'
         '&&(!st.free||c.getAttribute("data-f")==="1")&&(!st.saved||saved.indexOf(c.id.slice(3))>-1);'
         'c.classList.toggle("ev-hide",!ok);if(ok)n++});'
-        '[].forEach.call(D.querySelectorAll(".ev-month"),function(m){'
+        '[].forEach.call(D.querySelectorAll(".ev-month,.evx-band,.evx-later"),function(m){'
         'm.classList.toggle("ev-hide",!m.querySelector(".ev-card:not(.ev-hide)"))});'
         'var busy=st.when!=="all"||st.cat||st.free||st.saved,b=D.getElementById("ev-browse");'
         'if(b)b.classList.toggle("ev-hide",!!busy);'
@@ -18538,28 +18661,12 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         '</script>')
     _yr = str(today.year)
     _upd = _fmt(today)
-    # "Coming up" links in the hero (1 Dec 2026): the weekend page and every
-    # indexable month page, with live counts. Crawlable links from the hub to
-    # the pages that answer "this weekend" and "<month>" searches.
-    _hub_soon = ""
-    try:
-        _hs = []
-        _wkn = len([r for r in _conf if r[3] <= _wk_end and r[4] >= _wk_start])
-        if _EVENT_PAGE_FILES and _wkn:
-            _hs.append('<a href="events-this-weekend" style="color:#fff;text-decoration:underline;text-underline-offset:3px">'
-                       '<span>This weekend</span></a> <span translate="no">(' + str(_wkn) + ')</span>')
-        for _M in _evm_all:
-            if _M["index"] and (_M["file"] + ".html") in _EVENT_PAGE_FILES:
-                _hs.append('<a href="' + _M["file"] + '" style="color:#fff;text-decoration:underline;text-underline-offset:3px"'
-                           ' translate="no" data-l10n="' + _evm_l10n(lambda lg, M=_M: _evm_my(lg, M["y"], M["m"], True)) + '">'
-                           + _esc(_evm_my("en", _M["y"], _M["m"], True)) + '</a> <span translate="no">('
-                           + str(len(_M["dated"])) + ')</span>')
-        if _hs:
-            _hub_soon = ('\n    <p class="text-white/70 text-sm mt-4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 1rem">'
-                         '<span>Coming up:</span> ' + ' '.join('<span>' + x + '</span>' for x in _hs) + '</p>')
-    except Exception as _hse:
-        print(f"  Warning: events hero links skipped — {_hse}")
-        _hub_soon = ""
+    # Hero intro (1 Dec 2026): short, every language baked in with data-l10n.
+    # The old "Coming up" link line was dropped: it repeated the filter bar and
+    # its month counts left out weekly events (27 vs 32 on the page).
+    _hub_intro = ('<p class="text-white/70 text-base max-w-2xl mx-auto" style="text-wrap:balance" translate="no" data-l10n="'
+                  + _esc(_json.dumps(_EVB_TX["intro"], ensure_ascii=False)) + '">'
+                  + _esc(_EVB_TX["intro"]["en"]) + '</p>')
     return f"""{PAGE_HEAD}
   <title>Events in Suriname {_yr}: What's On in Paramaribo This Week</title>
   <meta name="description" content="What's on in Suriname this week: parties, concerts, markets and festivals in Paramaribo and beyond, plus every public holiday in {_yr}. Listing your event is free.">
@@ -18590,15 +18697,15 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
 </head>
 <body class="bg-gray-50 overflow-x-hidden">
 {nav_html("events")}
-<div class="pg-hero relative text-white py-16 text-center overflow-hidden" style="background:var(--forest)">
+<div class="pg-hero ev-hero relative text-white text-center overflow-hidden" style="background:var(--forest)">
   <div class="absolute inset-0" style="background-image:linear-gradient(rgba(252,247,236,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(252,247,236,.055) 1px,transparent 1px);background-size:74px 74px;background-position:center" aria-hidden="true"></div>
   <div class="absolute inset-0" style="background:radial-gradient(64% 116% at 14% 2%,rgba(231,174,77,.34),transparent 62%),radial-gradient(58% 112% at 90% 100%,rgba(231,111,81,.30),transparent 64%)" aria-hidden="true"></div>
   <div class="absolute inset-0" style="background:linear-gradient(to bottom,rgba(13,30,22,.26),rgba(13,30,22,.62))" aria-hidden="true"></div>
   <div class="relative max-w-3xl mx-auto px-4">
-    <a href="./" class="inline-flex items-center gap-1 text-white/60 text-sm hover:text-white mb-8 transition">&#8592; Back to Home</a>
+    <a href="./" class="inline-flex items-center gap-1 text-white/60 text-sm hover:text-white mb-5 transition">&#8592; Back to Home</a>
     <p class="text-white/50 text-xs font-bold uppercase tracking-widest mb-3">What&#8217;s on in Suriname</p>
     <h1 class="serif text-4xl sm:text-5xl font-bold mb-3">Events in Suriname</h1>
-    <p class="text-white/70 text-base max-w-2xl mx-auto">Parties, concerts and one-off events, the big cultural festivals, and every public holiday &#8212; the whole Surinamese year in one calendar. Listing your own event is free.</p>{_hub_soon}
+    {_hub_intro}
     <a href="submit-event.html" class="cat-cta mt-7"><span aria-hidden="true">+</span> Submit your event</a>
   </div>
 </div>
