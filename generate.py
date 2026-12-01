@@ -435,6 +435,8 @@ def _event_venue_slug(loc):
 # homepage can use them without resolving events twice.
 _HOME_EVENTS: dict = {}
 _EVENT_PAGE_SLUGS: list = []
+# Month pages (30 Nov 2026): indexable /events-<month> stems for the sitemap.
+_EVENT_MONTH_PAGES: list = []
 try:
     _ev_rows, _ev_live = _feed_get(_EV_SUB_URL, "events_approved")
     for _e in (_ev_rows if isinstance(_ev_rows, list) else []):
@@ -16279,6 +16281,204 @@ def _easter_sunday(year):
     return _d(year, n // 31, n % 31 + 1)
 
 
+# ── Event month pages: words (30 Nov 2026) ───────────────────────────────────
+# Hand-written in every language (zh/fr/pt are never machine-filled). Used by
+# build_events_page() for /events-<month>. {my} = "december 2026" in sentence
+# case per language, {n} = number of dated events, {y} = year.
+_EVM_SLUG = ["january", "february", "march", "april", "may", "june", "july",
+             "august", "september", "october", "november", "december"]
+_EVM_LANGS = ("nl", "es", "zh", "fr", "pt")
+_EVM_MON = {
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August",
+           "September", "October", "November", "December"],
+    "nl": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus",
+           "september", "oktober", "november", "december"],
+    "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+           "septiembre", "octubre", "noviembre", "diciembre"],
+    "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+           "septembre", "octobre", "novembre", "décembre"],
+    "pt": ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+           "setembro", "outubro", "novembro", "dezembro"],
+}
+_EVM_WD = {
+    "en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "nl": ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"],
+    "es": ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"],
+    "zh": ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"],
+    "fr": ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"],
+    "pt": ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"],
+}
+_EVM_TX = {
+    "title": {
+        "en": "Events in Suriname in {my}: What's On",
+        "nl": "Evenementen in Suriname in {my}: de complete agenda",
+        "es": "Eventos en Surinam en {my}: agenda completa",
+        "zh": "{my}苏里南活动：完整日程",
+        "fr": "Événements au Suriname en {my} : l’agenda complet",
+        "pt": "Eventos no Suriname em {my}: agenda completa"},
+    "title_dec": {
+        "en": "December {y} in Suriname: Owru Yari, Christmas & Events",
+        "nl": "December {y} in Suriname: Owru Yari, kerst en evenementen",
+        "es": "Diciembre de {y} en Surinam: Owru Yari, Navidad y eventos",
+        "zh": "{y}年12月苏里南：Owru Yari、圣诞节与活动",
+        "fr": "Décembre {y} au Suriname : Owru Yari, Noël et événements",
+        "pt": "Dezembro de {y} no Suriname: Owru Yari, Natal e eventos"},
+    "meta": {
+        "en": "{n} events in Suriname in {my}: parties, concerts, markets, festivals and public holidays in Paramaribo and beyond, with dates, venues and flyers.",
+        "nl": "{n} evenementen in Suriname in {my}: feesten, concerten, markten, festivals en feestdagen in Paramaribo en daarbuiten, met data, locaties en flyers.",
+        "es": "{n} eventos en Surinam en {my}: fiestas, conciertos, mercados, festivales y feriados en Paramaribo y alrededores, con fechas, lugares y flyers.",
+        "zh": "{my}苏里南共 {n} 场活动：帕拉马里博及各地的派对、音乐会、集市、节庆和法定假日，附日期、地点和海报。",
+        "fr": "{n} événements au Suriname en {my} : soirées, concerts, marchés, festivals et jours fériés à Paramaribo et ailleurs, avec dates, lieux et affiches.",
+        "pt": "{n} eventos no Suriname em {my}: festas, shows, feiras, festivais e feriados em Paramaribo e arredores, com datas, locais e flyers."},
+    "meta_dec": {
+        "en": "{n} events in Suriname in December {y}: Owru Yari and the pagara estafette, Christmas, tap yari parties and concerts, with dates, venues and flyers.",
+        "nl": "{n} evenementen in Suriname in december {y}: Owru Yari en de pagara-estafette, kerst, tap yari-feesten en concerten, met data, locaties en flyers.",
+        "es": "{n} eventos en Surinam en diciembre de {y}: Owru Yari y la pagara estafette, Navidad, fiestas tap yari y conciertos, con fechas, lugares y flyers.",
+        "zh": "{y}年12月苏里南共 {n} 场活动：Owru Yari 与 pagara 接力、圣诞节、tap yari 派对和音乐会，附日期、地点和海报。",
+        "fr": "{n} événements au Suriname en décembre {y} : Owru Yari et la pagara estafette, Noël, fêtes tap yari et concerts, avec dates, lieux et affiches.",
+        "pt": "{n} eventos no Suriname em dezembro de {y}: Owru Yari e a pagara estafette, Natal, festas tap yari e shows, com datas, locais e flyers."},
+    "meta_few": {
+        "en": "Events in Suriname in {my}: parties, concerts, markets, festivals and public holidays, with dates, venues and flyers. New events are added every day.",
+        "nl": "Evenementen in Suriname in {my}: feesten, concerten, markten, festivals en feestdagen, met data, locaties en flyers. Er komen elke dag nieuwe evenementen bij.",
+        "es": "Eventos en Surinam en {my}: fiestas, conciertos, mercados, festivales y feriados, con fechas, lugares y flyers. Cada día se suman eventos nuevos.",
+        "zh": "{my}苏里南活动：派对、音乐会、集市、节庆和法定假日，附日期、地点和海报。每天都有新活动加入。",
+        "fr": "Événements au Suriname en {my} : soirées, concerts, marchés, festivals et jours fériés, avec dates, lieux et affiches. De nouveaux événements s’ajoutent chaque jour.",
+        "pt": "Eventos no Suriname em {my}: festas, shows, feiras, festivais e feriados, com datas, locais e flyers. Novos eventos entram todos os dias."},
+    "intro": {
+        "en": "{n} events are listed for {my}, sorted by date: parties, concerts, markets, festivals and public holidays in Paramaribo and beyond. Tap an event for the time, the venue and the flyer.",
+        "nl": "Voor {my} staan {n} evenementen op de agenda, op datum gesorteerd: feesten, concerten, markten, festivals en feestdagen in Paramaribo en daarbuiten. Tik op een evenement voor de tijd, de locatie en de flyer.",
+        "es": "Hay {n} eventos programados para {my}, ordenados por fecha: fiestas, conciertos, mercados, festivales y feriados en Paramaribo y alrededores. Toca un evento para ver la hora, el lugar y el flyer.",
+        "zh": "{my}共有 {n} 场活动，按日期排列：帕拉马里博及各地的派对、音乐会、集市、节庆和法定假日。点击活动即可查看时间、地点和海报。",
+        "fr": "{n} événements sont prévus en {my}, classés par date : soirées, concerts, marchés, festivals et jours fériés à Paramaribo et ailleurs. Touchez un événement pour voir l’heure, le lieu et l’affiche.",
+        "pt": "Há {n} eventos programados para {my}, em ordem de data: festas, shows, feiras, festivais e feriados em Paramaribo e arredores. Toque em um evento para ver o horário, o local e o flyer."},
+    "intro_few": {
+        "en": "Only a few events are listed for {my} so far. Organisers add new events all the time, so check back closer to the date.",
+        "nl": "Voor {my} staan nog maar een paar evenementen op de agenda. Organisatoren voegen voortdurend nieuwe evenementen toe, dus kijk dichter bij de datum nog eens.",
+        "es": "Por ahora hay pocos eventos programados para {my}. Los organizadores añaden eventos nuevos todo el tiempo, así que vuelve a mirar cuando se acerque la fecha.",
+        "zh": "{my}目前登记的活动还不多。主办方会不断添加新活动，临近日期时请再来看看。",
+        "fr": "Peu d’événements sont encore prévus en {my}. Les organisateurs en ajoutent sans cesse : revenez à l’approche de la date.",
+        "pt": "Por enquanto há poucos eventos programados para {my}. Os organizadores adicionam novos eventos o tempo todo, então volte mais perto da data."},
+    "empty": {
+        "en": "Nothing is listed for {my} yet.",
+        "nl": "Voor {my} staat nog niets op de agenda.",
+        "es": "Todavía no hay nada programado para {my}.",
+        "zh": "{my}暂无活动。",
+        "fr": "Rien n’est encore prévu en {my}.",
+        "pt": "Ainda não há nada programado para {my}."},
+    "crumb": {lg: "{My}" for lg in ("en", "nl", "es", "zh", "fr", "pt")},
+    "kick": {
+        "en": "What’s on in Suriname", "nl": "Wat te doen in Suriname", "es": "Qué hacer en Surinam",
+        "zh": "苏里南活动", "fr": "Que faire au Suriname", "pt": "O que fazer no Suriname"},
+    "h1": {
+        "en": "Events in Suriname in {my}", "nl": "Evenementen in Suriname in {my}",
+        "es": "Eventos en Surinam en {my}", "zh": "{my}苏里南活动",
+        "fr": "Événements au Suriname en {my}", "pt": "Eventos no Suriname em {my}"},
+    "rec_h": {
+        "en": "Every week and every month", "nl": "Elke week en elke maand", "es": "Cada semana y cada mes",
+        "zh": "每周及每月活动", "fr": "Chaque semaine et chaque mois", "pt": "Toda semana e todo mês"},
+    "other": {
+        "en": "Other months:", "nl": "Andere maanden:", "es": "Otros meses:",
+        "zh": "其他月份：", "fr": "Autres mois :", "pt": "Outros meses:"},
+    "all_in": {
+        "en": "All events in {my} →", "nl": "Alle evenementen in {my} →", "es": "Todos los eventos de {my} →",
+        "zh": "{my}全部活动 →", "fr": "Tous les événements de {my} →", "pt": "Todos os eventos de {my} →"},
+    "faq_h": {
+        "en": "Frequently asked questions", "nl": "Veelgestelde vragen", "es": "Preguntas frecuentes",
+        "zh": "常见问题", "fr": "Questions fréquentes", "pt": "Perguntas frequentes"},
+}
+# Facts: Owru Yari Fest on 31 Dec in central Paramaribo draws 50,000-60,000
+# people and the Owru Yari period covers most of December (Times of Suriname,
+# Nov 2026); 25, 26 Dec and 1 Jan from data/holidays.json; pagara estafette text
+# as on /event-owru-yari. No fireworks rules: no current official source found.
+_EVM_GUIDE = {12: {
+    "en": ('<h2 class="serif">December in Suriname</h2>'
+           '<p>December is the busiest month on the Surinamese calendar. The Owru Yari season builds all month with tap yari parties, '
+           'Christmas concerts and end-of-year events, and peaks on 31 December, when <a href="event-owru-yari">Owru Yari Fest</a> '
+           'brings tens of thousands of people to the heart of Paramaribo.</p>'
+           '<p>On Owru Yari the pagara estafette runs through the shopping streets from late morning: businesses set off long ribbons '
+           'of red firecrackers, one after another. Go early, wear closed shoes and expect the city centre to be closed to traffic.</p>'
+           '<p><a href="event-christmas">Christmas Day (25 December) and Second Christmas Day (26 December)</a> are public holidays, '
+           'and so is New Year’s Day (1 January). Banks and government offices are closed on those days, so check opening times before you go.</p>'),
+    "nl": ('<h2 class="serif">December in Suriname</h2>'
+           '<p>December is de drukste maand van de Surinaamse kalender. Het Owru Yari-seizoen bouwt de hele maand op met tap yari-feesten, '
+           'kerstconcerten en eindejaarsevenementen, en bereikt op 31 december zijn hoogtepunt, wanneer <a href="event-owru-yari">Owru Yari Fest</a> '
+           'tienduizenden mensen naar het hart van Paramaribo trekt.</p>'
+           '<p>Op Owru Yari trekt de pagara-estafette vanaf de late ochtend door de winkelstraten: zaken laten lange slierten rode pagara '
+           'na elkaar afgaan. Ga op tijd, draag dichte schoenen en reken erop dat het centrum is afgesloten voor verkeer.</p>'
+           '<p><a href="event-christmas">Eerste kerstdag (25 december) en tweede kerstdag (26 december)</a> zijn nationale feestdagen, '
+           'net als nieuwjaarsdag (1 januari). Banken en overheidskantoren zijn dan dicht, dus check de openingstijden voordat je gaat.</p>'),
+    "es": ('<h2 class="serif">Diciembre en Surinam</h2>'
+           '<p>Diciembre es el mes más movido del calendario surinamés. La temporada de Owru Yari crece durante todo el mes con fiestas tap yari, '
+           'conciertos navideños y eventos de fin de año, y alcanza su punto máximo el 31 de diciembre, cuando el <a href="event-owru-yari">Owru Yari Fest</a> '
+           'reúne a decenas de miles de personas en el corazón de Paramaribo.</p>'
+           '<p>En Owru Yari, la pagara estafette recorre las calles comerciales desde media mañana: los negocios encienden, uno tras otro, '
+           'largas tiras de petardos rojos. Ve temprano, usa zapatos cerrados y cuenta con que el centro estará cerrado al tráfico.</p>'
+           '<p><a href="event-christmas">Navidad (25 de diciembre) y el segundo día de Navidad (26 de diciembre)</a> son feriados, '
+           'igual que Año Nuevo (1 de enero). Los bancos y las oficinas públicas cierran esos días, así que consulta los horarios antes de ir.</p>'),
+    "zh": ('<h2 class="serif">苏里南的十二月</h2>'
+           '<p>十二月是苏里南全年最热闹的月份。Owru Yari（旧年）季节贯穿整个月，tap yari 派对、圣诞音乐会和年终活动接连不断，'
+           '并在12月31日达到高潮：<a href="event-owru-yari">Owru Yari Fest</a> 届时会把数万人带到帕拉马里博市中心。</p>'
+           '<p>Owru Yari 当天，pagara 接力（pagara estafette）从上午晚些时候开始在购物街展开：商家一家接一家地点燃长长的红色鞭炮。'
+           '请尽早前往，穿包头鞋，并做好市中心禁止车辆通行的准备。</p>'
+           '<p><a href="event-christmas">圣诞节（12月25日）和圣诞节第二天（12月26日）</a>都是法定假日，元旦（1月1日）也是。'
+           '这些日子银行和政府机关不办公，出行前请先确认营业时间。</p>'),
+    "fr": ('<h2 class="serif">Décembre au Suriname</h2>'
+           '<p>Décembre est le mois le plus animé du calendrier surinamais. La saison d’Owru Yari monte en puissance tout au long du mois avec '
+           'les fêtes tap yari, les concerts de Noël et les événements de fin d’année, et culmine le 31 décembre, lorsque '
+           'l’<a href="event-owru-yari">Owru Yari Fest</a> réunit des dizaines de milliers de personnes au cœur de Paramaribo.</p>'
+           '<p>Le jour d’Owru Yari, la pagara estafette parcourt les rues commerçantes dès la fin de la matinée : les commerces font éclater, '
+           'l’un après l’autre, de longs rubans de pétards rouges. Venez tôt, portez des chaussures fermées et attendez-vous à ce que '
+           'le centre-ville soit fermé à la circulation.</p>'
+           '<p><a href="event-christmas">Noël (25 décembre) et le deuxième jour de Noël (26 décembre)</a> sont fériés, tout comme le jour de l’An '
+           '(1er janvier). Les banques et les administrations sont fermées ces jours-là ; vérifiez donc les horaires avant de vous déplacer.</p>'),
+    "pt": ('<h2 class="serif">Dezembro no Suriname</h2>'
+           '<p>Dezembro é o mês mais agitado do calendário surinamês. A temporada de Owru Yari cresce o mês inteiro com festas tap yari, '
+           'shows de Natal e eventos de fim de ano, e chega ao auge em 31 de dezembro, quando o <a href="event-owru-yari">Owru Yari Fest</a> '
+           'reúne dezenas de milhares de pessoas no coração de Paramaribo.</p>'
+           '<p>No dia de Owru Yari, a pagara estafette percorre as ruas comerciais a partir do fim da manhã: as lojas estouram, uma após a outra, '
+           'longas fitas de bombinhas vermelhas. Chegue cedo, use sapatos fechados e conte com o centro fechado para o trânsito.</p>'
+           '<p><a href="event-christmas">O Natal (25 de dezembro) e o segundo dia de Natal (26 de dezembro)</a> são feriados, assim como o Ano-Novo '
+           '(1º de janeiro). Bancos e repartições públicas fecham nesses dias, então confira os horários antes de sair.</p>'),
+}}
+_EVM_FAQ = {12: [
+    ({"en": "When is Owru Yari {y}?", "nl": "Wanneer is Owru Yari {y}?", "es": "¿Cuándo es Owru Yari {y}?",
+      "zh": "{y}年 Owru Yari 是哪一天？", "fr": "Quand a lieu Owru Yari {y} ?", "pt": "Quando é o Owru Yari {y}?"},
+     {"en": "Owru Yari is on {wd31} 31 December {y}. The street party in central Paramaribo starts in the late morning with the pagara estafette and goes on until the early evening; the fireworks follow at midnight.",
+      "nl": "Owru Yari valt op {wd31} 31 december {y}. Het straatfeest in het centrum van Paramaribo begint in de late ochtend met de pagara-estafette en gaat door tot de vroege avond; om middernacht volgt het vuurwerk.",
+      "es": "Owru Yari es el {wd31} 31 de diciembre de {y}. La fiesta callejera en el centro de Paramaribo empieza a media mañana con la pagara estafette y sigue hasta el comienzo de la noche; a medianoche llegan los fuegos artificiales.",
+      "zh": "Owru Yari 在{y}年12月31日（{wd31}）。帕拉马里博市中心的街头派对从上午晚些时候的 pagara 接力开始，一直持续到傍晚；午夜时分燃放烟花。",
+      "fr": "Owru Yari tombe le {wd31} 31 décembre {y}. La fête de rue du centre de Paramaribo commence en fin de matinée avec la pagara estafette et se poursuit jusqu’en début de soirée ; les feux d’artifice suivent à minuit.",
+      "pt": "O Owru Yari cai em 31 de dezembro de {y} ({wd31}). A festa de rua no centro de Paramaribo começa no fim da manhã com a pagara estafette e vai até o início da noite; os fogos vêm à meia-noite."}),
+    ({"en": "Are 25 and 26 December public holidays in Suriname?", "nl": "Zijn 25 en 26 december feestdagen in Suriname?",
+      "es": "¿El 25 y el 26 de diciembre son feriados en Surinam?", "zh": "12月25日和26日是苏里南的法定假日吗？",
+      "fr": "Les 25 et 26 décembre sont-ils fériés au Suriname ?", "pt": "25 e 26 de dezembro são feriados no Suriname?"},
+     {"en": "Yes. Christmas Day (25 December) and Second Christmas Day (26 December) are both public holidays in Suriname, and so is New Year’s Day on 1 January. Banks and government offices are closed on those days.",
+      "nl": "Ja. Eerste kerstdag (25 december) en tweede kerstdag (26 december) zijn allebei nationale feestdagen in Suriname, net als nieuwjaarsdag op 1 januari. Banken en overheidskantoren zijn op die dagen dicht.",
+      "es": "Sí. Navidad (25 de diciembre) y el segundo día de Navidad (26 de diciembre) son feriados en Surinam, igual que Año Nuevo el 1 de enero. Los bancos y las oficinas públicas cierran esos días.",
+      "zh": "是的。圣诞节（12月25日）和圣诞节第二天（12月26日）都是苏里南的法定假日，1月1日元旦也是。这些日子银行和政府机关不办公。",
+      "fr": "Oui. Noël (25 décembre) et le deuxième jour de Noël (26 décembre) sont fériés au Suriname, tout comme le jour de l’An, le 1er janvier. Les banques et les administrations sont fermées ces jours-là.",
+      "pt": "Sim. O Natal (25 de dezembro) e o segundo dia de Natal (26 de dezembro) são feriados no Suriname, assim como o Ano-Novo, em 1º de janeiro. Bancos e repartições públicas fecham nesses dias."}),
+    ({"en": "Where can I find New Year’s Eve parties in Paramaribo?", "nl": "Waar vind ik oudejaarsfeesten in Paramaribo?",
+      "es": "¿Dónde encuentro fiestas de Nochevieja en Paramaribo?", "zh": "在帕拉马里博哪里可以找到跨年派对？",
+      "fr": "Où trouver des soirées du Nouvel An à Paramaribo ?", "pt": "Onde encontro festas de Réveillon em Paramaribo?"},
+     {"en": "Every Owru Yari party, tap yari night and New Year’s Eve event listed with us is on this page, in date order. Organisers keep adding events through December, so check back closer to the date.",
+      "nl": "Elk Owru Yari-feest, elke tap yari-avond en elk oudejaarsevenement dat bij ons is aangemeld, staat op deze pagina, op datum gesorteerd. Organisatoren voegen de hele maand december nieuwe evenementen toe, dus kijk dichter bij de datum nog eens.",
+      "es": "Todas las fiestas de Owru Yari, noches tap yari y eventos de Nochevieja publicados con nosotros están en esta página, por fecha. Los organizadores siguen añadiendo eventos durante diciembre, así que vuelve a mirar cuando se acerque la fecha.",
+      "zh": "在我们这里登记的所有 Owru Yari 派对、tap yari 之夜和跨年活动都按日期列在本页。主办方整个十二月都会继续添加活动，临近日期时请再来看看。",
+      "fr": "Toutes les fêtes d’Owru Yari, soirées tap yari et soirées du réveillon inscrites chez nous figurent sur cette page, par date. Les organisateurs en ajoutent tout au long de décembre : revenez à l’approche de la date.",
+      "pt": "Todas as festas de Owru Yari, noites tap yari e eventos de Réveillon divulgados conosco estão nesta página, em ordem de data. Os organizadores continuam adicionando eventos ao longo de dezembro, então volte mais perto da data."}),
+    ({"en": "Can I add my event to this calendar?", "nl": "Kan ik mijn evenement toevoegen?",
+      "es": "¿Puedo añadir mi evento a este calendario?", "zh": "我可以把自己的活动加入日历吗？",
+      "fr": "Puis-je ajouter mon événement à ce calendrier ?", "pt": "Posso adicionar meu evento a esta agenda?"},
+     {"en": "Yes, and it is free. Send it through the Submit your event form; we check every event before it goes live.",
+      "nl": "Ja, en dat is gratis. Meld het aan via het formulier om je evenement aan te melden; we controleren elk evenement voordat het online komt.",
+      "es": "Sí, y es gratis. Envíalo con el formulario para publicar tu evento; revisamos cada evento antes de publicarlo.",
+      "zh": "可以，而且免费。请通过活动提交表单发送；每个活动在上线前都会经过我们审核。",
+      "fr": "Oui, et c’est gratuit. Envoyez-le via le formulaire de proposition d’événement ; nous vérifions chaque événement avant sa mise en ligne.",
+      "pt": "Sim, e é grátis. Envie pelo formulário de divulgação de eventos; verificamos cada evento antes de publicá-lo."}),
+]}
+
+
 def build_events_page():
     """Events & Festivals — Suriname's cultural calendar + official public holidays.
 
@@ -16888,6 +17088,8 @@ def build_events_page():
     _EVENT_PAGE_FILES.clear()
     _VENUE_EVENTS.clear()
     del _EVENT_PAGE_SLUGS[:]
+    del _EVENT_MONTH_PAGES[:]
+    _evm_ok = {}
     _evp_built = set()
 
     def _evp_slug(ev):
@@ -16999,14 +17201,14 @@ def build_events_page():
         '.ev-cr{font-size:.7rem;color:#9ca3af;margin:.9rem 0 0}.ev-cr a{color:inherit;text-decoration:underline}'
         '</style>')
 
-    def _evp_card(r):
+    def _evp_card(r, when=None):
         """Compact link card to an event page (weekend page, 'more events')."""
         _sd, _c, _lbl, _st, _en, _ev = r
         _tm = _short_time(_ev)
         _ven = (_ev.get("location", "") or "").split(",")[0].strip()
         return ('<a class="evp-card" href="event-' + _evp_slug(_ev) + '">'
                 '<div class="ev-pos b-' + _bk[id(_ev)] + '">' + _poster(_ev, _bk[id(_ev)], True, _st, _sd, _lbl) + '</div>'
-                '<div class="evp-cm"><p class="ev-when">' + _esc(_when_short(_st, _en))
+                '<div class="evp-cm"><p class="ev-when">' + _esc(when or _when_short(_st, _en))
                 + ((' &middot; ' + _esc(_tm)) if _tm else '') + '</p>'
                 '<p class="ev-t">' + _esc(_ev.get("name", "")) + '</p>'
                 + (('<p class="ev-where">' + _esc(_ven) + '</p>') if _ven else '')
@@ -17123,11 +17325,32 @@ def build_events_page():
             badges += _pill("Community event", "#fdece7", "#a4462c")
         _kick = _ev.get("category", "") or "Event"
 
-        more = [x for x in _evp_upcoming if x[5] is not _ev][:6]
+        # Events around the same dates first (Owru Yari -> the tap yari parties
+        # that week, Christmas -> the X-mas parties): topical links between pages
+        # that are searched together. Too few nearby: the next upcoming events.
+        _near = []
+        if _confd:
+            _near = sorted((x for x in _evp_upcoming if x[5] is not _ev
+                            and x[5].get("kind") not in ("weekly", "monthly")
+                            and abs((x[3] - _st).days) <= 4),
+                           key=lambda x: (abs((x[3] - _st).days), x[3]))[:6]
+        if len(_near) >= 3:
+            more = sorted(_near, key=lambda x: (x[3], x[5].get("name", "")))
+            _more_h = "More events around this date"
+        else:
+            more = [x for x in _evp_upcoming if x[5] is not _ev][:6]
+            _more_h = "More events in Suriname"
+        _mlink = ""
+        if _confd and (_st.year, _st.month) in _evm_ok:
+            _mlink = ('<p class="evm-more"><a href="' + _evm_ok[(_st.year, _st.month)] + '" translate="no" data-l10n="'
+                      + _evm_l10n(lambda lg: _EVM_TX["all_in"][lg].format(my=_evm_my(lg, _st.year, _st.month)))
+                      + '">' + _esc(_EVM_TX["all_in"]["en"].format(my=_evm_my("en", _st.year, _st.month))) + '</a></p>')
         more_html = ""
-        if more:
-            more_html = ('\n  <section class="evp-sec"><h2 class="serif">More events in Suriname</h2>'
-                         '<div class="evp-grid">' + "".join(_evp_card(x) for x in more) + '</div></section>')
+        if more or _mlink:
+            more_html = ('\n  <section class="evp-sec">'
+                         + (('<h2 class="serif">' + _more_h + '</h2>'
+                             '<div class="evp-grid">' + "".join(_evp_card(x) for x in more) + '</div>') if more else '')
+                         + _mlink + '</section>')
 
         # ── structured data ──
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -17285,6 +17508,214 @@ def build_events_page():
 </body>
 </html>"""
 
+
+    # ── Month pages (30 Nov 2026, SEO) ──────────────────────────────────────
+    # /events-<month> (events-december, events-january, ...): every event of the
+    # next occurrence of that month on one crawlable page, for searches like
+    # "events december 2026", "evenementen suriname december", "activiteiten
+    # december". Twelve evergreen URLs that roll forward by themselves. A month
+    # with fewer than 3 dated events is noindex and left out of the sitemap and
+    # links. Weekly/monthly series sit in their own block (their next date
+    # would otherwise only ever show in the current month). December carries a
+    # short guide + FAQ (_EVM_GUIDE / _EVM_FAQ). Every word is baked per language
+    # with data-l10n, nothing goes through translations.json or MT.
+    def _evm_my(lg, y, m, cap=False):
+        if lg == "zh":
+            return "%d年%d月" % (y, m)
+        n = _EVM_MON[lg][m - 1]
+        if cap:
+            n = n[:1].upper() + n[1:]
+        return n + (" de " if lg in ("es", "pt") else " ") + str(y)
+
+    def _evm_l10n(fn):
+        return _esc(_json.dumps({lg: fn(lg) for lg in _EVM_LANGS}, ensure_ascii=False))
+
+    def _evm_rng(lg, a, b):
+        if lg == "zh":
+            return ("%d月%d日" % (a.month, a.day)) + ((" – %d日" % b.day) if b != a else "")
+        mon = _EVM_MON[lg][a.month - 1]
+        de = " de " if lg in ("es", "pt") else " "
+        d1 = "1er" if (lg == "fr" and a.day == 1) else str(a.day)
+        if b == a:
+            return d1 + de + mon
+        return d1 + " – " + str(b.day) + de + mon
+
+    def _evm_t(el, key, fmt, attrs=""):
+        """<el translate="no" data-l10n=...>English</el> from an _EVM_TX template."""
+        return ('<' + el + attrs + ' translate="no" data-l10n="'
+                + _evm_l10n(lambda lg: _EVM_TX[key][lg].format(**fmt(lg))) + '">'
+                + _esc(_EVM_TX[key]["en"].format(**fmt("en"))) + '</' + el.split(" ")[0] + '>')
+
+    def _evm_rec_active(ev, ms, me):
+        try:
+            _u = _p(ev["until"]) if ev.get("until") else None
+        except Exception:
+            _u = None
+        try:
+            _s = _p(ev["since"]) if ev.get("since") else None
+        except Exception:
+            _s = None
+        return (_u is None or _u >= ms) and (_s is None or _s <= me)
+
+    def _evm_months():
+        out = []
+        for k in range(12):
+            y = today.year + (today.month - 1 + k) // 12
+            m = (today.month - 1 + k) % 12 + 1
+            ms = _date(y, m, 1)
+            me = _date(y + (1 if m == 12 else 0), m % 12 + 1, 1) - _td(days=1)
+            lo = max(ms, today)
+            dated = sorted((r for r in _conf if r[5].get("kind") not in ("weekly", "monthly")
+                            and r[3] <= me and r[4] >= lo),
+                           key=lambda r: (max(r[3], lo), r[5].get("name", "")))
+            rec = [r for r in _conf if r[5].get("kind") in ("weekly", "monthly")
+                   and _evm_rec_active(r[5], ms, me)]
+            out.append({"y": y, "m": m, "ms": ms, "me": me, "lo": lo, "dated": dated, "rec": rec,
+                        "file": "events-" + _EVM_SLUG[m - 1], "index": len(dated) >= 3})
+        return out
+
+    def _evm_page(M, allm):
+        y, m, ms, me, lo = M["y"], M["m"], M["ms"], M["me"], M["lo"]
+        url = SITE_URL + "/" + M["file"]
+        n = len(M["dated"])
+        my = lambda lg, cap=False: _evm_my(lg, y, m, cap)
+        few = n < 3
+        dec = m == 12
+        tkey = "title_dec" if dec else "title"
+        mkey = ("meta_few" if few else ("meta_dec" if dec else "meta"))
+        ikey = "intro_few" if few else "intro"
+        fmt = lambda lg: {"my": my(lg), "My": my(lg, True), "n": n, "y": y}
+        title_en = _EVM_TX[tkey]["en"].format(**fmt("en"))
+        meta_en = _EVM_TX[mkey]["en"].format(**fmt("en"))
+        t_l = _evm_l10n(lambda lg: _EVM_TX[tkey][lg].format(**fmt(lg)))
+        m_l = _evm_l10n(lambda lg: _EVM_TX[mkey][lg].format(**fmt(lg)))
+
+        # week blocks (Monday-Sunday, clipped to the month and to today)
+        weeks, cur = [], None
+        for r in M["dated"]:
+            d = max(r[3], lo)
+            wk = d - _td(days=d.weekday())
+            if cur is None or cur[0] != wk:
+                cur = [wk, []]
+                weeks.append(cur)
+            cur[1].append(r)
+        body = ""
+        for wk, rows in weeks:
+            a, b = max(wk, lo), min(wk + _td(days=6), me)
+            body += ('\n  <section class="evp-sec evm-wk"><h2 class="serif" translate="no" data-l10n="'
+                     + _evm_l10n(lambda lg: _evm_rng(lg, a, b)) + '">' + _esc(_evm_rng("en", a, b)) + '</h2>'
+                     '<div class="evp-grid">' + "".join(_evp_card(x) for x in rows) + '</div></section>')
+        if not weeks:
+            body = '\n  ' + _evm_t('p class="evp-empty"', "empty", fmt)
+        rec_html = ""
+        if M["rec"]:
+            rec_html = ('\n  <section class="evp-sec evm-wk">' + _evm_t('h2 class="serif"', "rec_h", fmt)
+                        + '<div class="evp-grid">'
+                        + "".join(_evp_card(x, when=_recur_label(x[5].get("kind"), x[5])) for x in M["rec"])
+                        + '</div></section>')
+
+        others = [o for o in allm if o["index"] and o is not M][:6]
+        nav_html_ = ""
+        if others:
+            nav_html_ = ('\n  <nav class="evm-nav" aria-label="Events by month">' + _evm_t("span", "other", fmt) + ' '
+                         + " ".join('<a href="' + o["file"] + '" translate="no" data-l10n="'
+                                    + _evm_l10n(lambda lg, o=o: _evm_my(lg, o["y"], o["m"], True)) + '">'
+                                    + _esc(_evm_my("en", o["y"], o["m"], True)) + '</a>' for o in others)
+                         + '</nav>')
+
+        guide = ""
+        if m in _EVM_GUIDE:
+            _wd = _date(y, 12, 31).weekday() if dec else 0
+            gf = lambda lg: {"y": y, "wd31": _EVM_WD[lg][_wd]}
+            guide = ('\n  <section class="evp-sec evm-guide" data-l10n-group>'
+                     + "".join('<div data-l10n-lang="' + lg + '"' + ('' if lg == "en" else ' hidden') + '>'
+                               + _EVM_GUIDE[m][lg].format(**gf(lg)) + '</div>' for lg in ("en",) + _EVM_LANGS)
+                     + '</section>')
+            if m in _EVM_FAQ:
+                def _faq(lg):
+                    qa = "".join(
+                        '<div class="evm-q" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">'
+                        '<h3 itemprop="name">' + _esc(q[lg].format(**gf(lg))) + '</h3>'
+                        '<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">'
+                        '<p itemprop="text">' + _esc(a[lg].format(**gf(lg))) + '</p></div></div>'
+                        for q, a in _EVM_FAQ[m])
+                    return ('<div data-l10n-lang="' + lg + '"' + ('' if lg == "en" else ' hidden')
+                            + ' itemscope itemtype="https://schema.org/FAQPage"><h2 class="serif">'
+                            + _esc(_EVM_TX["faq_h"][lg]) + '</h2>' + qa + '</div>')
+                guide += ('\n  <section class="evp-sec evm-faq" data-l10n-group>'
+                          + "".join(_faq(lg) for lg in ("en",) + _EVM_LANGS) + '</section>')
+
+        items = [{"@type": "ListItem", "position": i + 1, "url": SITE_URL + "/event-" + _evp_slug(x[5]),
+                  "name": x[5].get("name", "")} for i, x in enumerate(M["dated"])]
+        ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Events & Festivals", "item": SITE_URL + "/events.html"},
+            {"@type": "ListItem", "position": 3, "name": _evm_my("en", y, m), "item": url}]},
+            {"@context": "https://schema.org", "@type": "CollectionPage", "name": title_en, "url": url,
+             "description": meta_en, "dateModified": today.isoformat(),
+             "isPartOf": {"@type": "WebSite", "name": "Explore Suriname", "url": SITE_URL + "/"}}]
+        if items:
+            ld.append({"@context": "https://schema.org", "@type": "ItemList",
+                       "name": "Events in Suriname in " + _evm_my("en", y, m), "itemListElement": items})
+        ld_tags = "".join('\n  <script type="application/ld+json">\n  ' + _ld_safe(_json.dumps(x, ensure_ascii=False))
+                          + '\n  </script>' for x in ld)
+        robots = '' if M["index"] else '\n  <meta name="robots" content="noindex,follow">'
+        evm_css = ('<style id="evm-css">'
+                   '.evm-nav{display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:baseline;font-size:.85rem;color:#6b7280;margin:.9rem 0 0;max-width:44rem}'
+                   '.evm-nav a{color:var(--forest2);font-weight:600;text-decoration:underline;text-underline-offset:2px}'
+                   '.evm-wk h2{font-size:1.2rem!important;margin-bottom:.7rem!important}'
+                   '.evm-guide,.evm-faq{max-width:44rem}'
+                   '.evm-guide p,.evm-faq p{font-size:.95rem;line-height:1.65;color:#374151;margin:0 0 .8rem}'
+                   '.evm-guide a{color:var(--forest2);font-weight:600;text-decoration:underline;text-underline-offset:2px}'
+                   '.evm-q{border-top:1px solid var(--line);padding:.9rem 0 .2rem}'
+                   '.evm-q h3{font-size:1rem;font-weight:700;color:#111827;margin:0 0 .35rem}'
+                   '</style>')
+        return f"""{PAGE_HEAD}
+  <title translate="no" data-l10n="{t_l}">{_esc(title_en)}</title>
+  <meta name="description" content="{_esc(meta_en)}" data-l10n-content="{m_l}">{robots}
+  <link rel="canonical" href="{url}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Explore Suriname">
+  <meta property="og:url" content="{url}">
+  <meta property="og:title" content="{_esc(title_en)}" data-l10n-content="{t_l}">
+  <meta property="og:description" content="{_esc(meta_en)}" data-l10n-content="{m_l}">
+  <meta property="og:image" content="{SITE_URL}/images/events-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{_esc(title_en)}" data-l10n-content="{t_l}">
+  <meta name="twitter:description" content="{_esc(meta_en)}" data-l10n-content="{m_l}">
+  <meta name="twitter:image" content="{SITE_URL}/images/events-og.jpg">{ld_tags}
+</head>
+<body class="bg-gray-50 overflow-x-hidden">
+{nav_html("events")}
+<main class="pb-24">
+{_evp_css}{evm_css}
+<div class="evp">
+  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events &amp; Festivals</a><span aria-hidden="true">&#8250;</span>{_evm_t("span", "crumb", fmt)}</nav>
+  {_evm_t('p class="evp-kick"', "kick", fmt)}
+  {_evm_t('h1 class="serif evp-h1"', "h1", fmt)}
+  {_evm_t('p class="evp-loc" style="max-width:44rem"', ikey, fmt)}{nav_html_}
+{body}{rec_html}{guide}
+  <div class="evp-cta">
+    <a href="events.html" class="ev-btn ev-btn-p">See the full events calendar</a>
+    <a href="events-this-weekend" class="ev-btn ev-btn-o">What&#8217;s on in Suriname this weekend</a>
+    <a href="submit-event.html" class="ev-btn ev-btn-o">Submit your event</a>
+  </div>
+</div>
+</main>
+{footer_html()}
+</body>
+</html>"""
+
+    try:
+        _evm_all = _evm_months()
+        for _M in _evm_all:
+            if _M["index"]:
+                _evm_ok[(_M["y"], _M["m"])] = _M["file"]
+    except Exception as _evm_err:
+        print(f"  Warning: month pages skipped — {_evm_err}")
+        _evm_all = []
+        _evm_ok.clear()
+
     try:
         for _r in resolved:
             _s = _evp_slug(_r[5])
@@ -17297,6 +17728,16 @@ def build_events_page():
                 print(f"  Warning: event page for '{_s}' skipped — {_pe}")
         _EVENT_PAGE_FILES["events-this-weekend.html"] = _evp_weekend()
         _EVENT_PAGE_SLUGS.extend(sorted(_evp_built))
+        for _M in _evm_all:
+            try:
+                _EVENT_PAGE_FILES[_M["file"] + ".html"] = _evm_page(_M, _evm_all)
+                if _M["index"]:
+                    _EVENT_MONTH_PAGES.append(_M["file"])
+            except Exception as _me:
+                print(f"  Warning: month page {_M['file']} skipped — {_me}")
+                _evm_ok.pop((_M["y"], _M["m"]), None)
+        if _evm_all:
+            print(f"  OK  {len(_evm_all)} month pages ({len(_EVENT_MONTH_PAGES)} indexable)")
         # Events that are over (or were withdrawn): the old page becomes a small
         # noindex redirect to the calendar, so shared links never 404. Only when
         # the approved-events feed answered; otherwise a feed outage would turn
@@ -17331,6 +17772,8 @@ def build_events_page():
         _EVENT_PAGE_FILES.clear()
         _VENUE_EVENTS.clear()
         del _EVENT_PAGE_SLUGS[:]
+        del _EVENT_MONTH_PAGES[:]
+        _evm_ok.clear()
         _evp_built = set()
 
     # ── Homepage feed (Phase 1): upcoming events, weekend window, spotlight ──
@@ -17477,7 +17920,11 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
                         and _mk not in _img_months)
             months_html += ('\n  <section class="ev-month"><h2 id="m-' + str(_sd.year) + '-' + str(_sd.month)
                             + '" class="serif ev-mh">'
-                            + _date(_sd.year, _sd.month, 1).strftime("%B %Y") + '</h2><div class="'
+                            + ((('<a class="ev-mhl" href="' + _evm_ok[_mk] + '">')
+                                if (_mk in _evm_ok and _EVENT_PAGE_FILES) else '')
+                               + _date(_sd.year, _sd.month, 1).strftime("%B %Y")
+                               + ('</a>' if (_mk in _evm_ok and _EVENT_PAGE_FILES) else ''))
+                            + '</h2><div class="'
                             + ('ev-list' if _compact else 'ev-grid') + '">')
         _eid = _esc(_ev.get("id", ""))
         _name = _esc(_ev.get("name", ""))
@@ -17822,6 +18269,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         '.ev-empty p{color:#4b5563;margin:0 0 1rem}'
         # grid + cards
         '.ev-mh{font-size:1.5rem;font-weight:700;color:#111827;margin:2.2rem 0 1rem;scroll-margin-top:130px}'
+        '.ev-mhl{color:inherit;text-decoration:none}.ev-mhl:hover{text-decoration:underline;text-underline-offset:4px}'
         '.ev-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}'
         '@media(min-width:768px){.ev-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}}'
         '@media(min-width:1100px){.ev-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}'
@@ -32083,6 +32531,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs, market_slugs=None):
         ("submit-event.html",    "0.6", "monthly"),
     ] + [("doing-business-in-suriname", "0.7", "monthly")] + list(_ff_sitemap_entries()) \
       + [("event-" + _s, "0.7", "weekly") for _s in _EVENT_PAGE_SLUGS] \
+      + [(_s, "0.8", "daily") for _s in _EVENT_MONTH_PAGES] \
       + [(_s, "0.6", "daily") for _s in sorted(_flight_page_slugs())] \
       + [("recipes.html", "0.7", "monthly")] + [("recipe-" + _s, "0.6", "monthly") for _s, _t, _d in _RECIPE_INDEX]
 
