@@ -162,6 +162,18 @@ _EVENT_PAGE_I18N = {
         "zh": "本周苏里南有什么活动：帕拉马里博及各地的派对、音乐会、集市和节庆，以及 {#} 年全部法定假日。免费发布您的活动。",
         "fr": "Que faire au Suriname cette semaine\u00a0: soirées, concerts, marchés et festivals à Paramaribo et ailleurs, ainsi que tous les jours fériés de {#}. Inscrire votre événement est gratuit.",
         "pt": "O que fazer no Suriname esta semana: festas, shows, feiras e festivais em Paramaribo e arredores, além de todos os feriados de {#}. Divulgar seu evento é grátis."},
+    # 1 Dec 2026: English title names Paramaribo; other languages keep their
+    # current (ranking) titles word for word.
+    "Events in Suriname {#}: What's On in Paramaribo This Week": {
+        "nl": "Evenementen in Suriname {#}: agenda en wat te doen deze week",
+        "es": "Eventos en Surinam {#}: qué hacer esta semana | Explore Suriname",
+        "zh": "{#} 年苏里南活动：本周看点 | Explore Suriname",
+        "fr": "Événements au Suriname en {#}\u00a0: que faire cette semaine | Explore Suriname",
+        "pt": "Eventos no Suriname em {#}: o que fazer esta semana | Explore Suriname"},
+    "Events in Suriname": {"nl": "Evenementen in Suriname", "es": "Eventos en Surinam", "zh": "苏里南活动",
+                           "fr": "Événements au Suriname", "pt": "Eventos no Suriname"},
+    "Coming up:": {"nl": "Op de agenda:", "es": "Próximamente:", "zh": "即将举行：",
+                   "fr": "À venir\u00a0:", "pt": "Em breve:"},
     "Event page": {"nl": "Evenementpagina", "es": "Página del evento", "zh": "活动页面",
                    "fr": "Page de l\u2019événement", "pt": "Página do evento"},
     "Event": {"nl": "Evenement", "es": "Evento", "zh": "活动", "fr": "Événement", "pt": "Evento"},

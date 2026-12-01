@@ -17355,7 +17355,7 @@ def build_events_page():
         # ── structured data ──
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Events & Festivals", "item": SITE_URL + "/events.html"},
+            {"@type": "ListItem", "position": 2, "name": "Events in Suriname", "item": SITE_URL + "/events.html"},
             {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
             {"@context": "https://schema.org", "@type": "WebPage", "name": name, "url": url,
              "description": meta, "dateModified": today.isoformat(),
@@ -17414,7 +17414,7 @@ def build_events_page():
 <main class="pb-24">
 {_evp_css}
 <div class="evp">
-  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events &amp; Festivals</a><span aria-hidden="true">&#8250;</span><span>{nm}</span></nav>
+  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events in Suriname</a><span aria-hidden="true">&#8250;</span><span>{nm}</span></nav>
   <div class="evp-top">
     <div class="evp-media">{media}</div>
     <div>
@@ -17461,7 +17461,7 @@ def build_events_page():
                   "name": x[5].get("name", "")} for i, x in enumerate(wk)]
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Events & Festivals", "item": SITE_URL + "/events.html"},
+            {"@type": "ListItem", "position": 2, "name": "Events in Suriname", "item": SITE_URL + "/events.html"},
             {"@type": "ListItem", "position": 3, "name": "This weekend", "item": url}]},
             {"@context": "https://schema.org", "@type": "WebPage", "name": "This weekend in Suriname",
              "url": url, "description": meta, "dateModified": today.isoformat(),
@@ -17491,7 +17491,7 @@ def build_events_page():
 <main class="pb-24">
 {_evp_css}
 <div class="evp">
-  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events &amp; Festivals</a><span aria-hidden="true">&#8250;</span><span>This weekend</span></nav>
+  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events in Suriname</a><span aria-hidden="true">&#8250;</span><span>This weekend</span></nav>
   <p class="evp-kick">What&#8217;s on in Suriname</p>
   <h1 class="serif evp-h1">This weekend in Suriname</h1>
   <p class="evp-dl">{_esc(_when_short(_wk_start, _wk_end))}</p>
@@ -17649,7 +17649,7 @@ def build_events_page():
                   "name": x[5].get("name", "")} for i, x in enumerate(M["dated"])]
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Events & Festivals", "item": SITE_URL + "/events.html"},
+            {"@type": "ListItem", "position": 2, "name": "Events in Suriname", "item": SITE_URL + "/events.html"},
             {"@type": "ListItem", "position": 3, "name": _evm_my("en", y, m), "item": url}]},
             {"@context": "https://schema.org", "@type": "CollectionPage", "name": title_en, "url": url,
              "description": meta_en, "dateModified": today.isoformat(),
@@ -17690,7 +17690,7 @@ def build_events_page():
 <main class="pb-24">
 {_evp_css}{evm_css}
 <div class="evp">
-  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events &amp; Festivals</a><span aria-hidden="true">&#8250;</span>{_evm_t("span", "crumb", fmt)}</nav>
+  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events in Suriname</a><span aria-hidden="true">&#8250;</span>{_evm_t("span", "crumb", fmt)}</nav>
   {_evm_t('p class="evp-kick"', "kick", fmt)}
   {_evm_t('h1 class="serif evp-h1"', "h1", fmt)}
   {_evm_t('p class="evp-loc" style="max-width:44rem"', ikey, fmt)}{nav_html_}
@@ -18140,7 +18140,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
     ]}, ensure_ascii=False))
     ld_page = _ld_safe(_json.dumps({
         "@context": "https://schema.org", "@type": "CollectionPage",
-        "name": "Events & Festivals in Suriname",
+        "name": "Events in Suriname",
         "url": SITE_URL + "/events.html",
         "inLanguage": "en",
         "description": "What's on in Suriname this week: parties, concerts, markets and festivals in "
@@ -18152,7 +18152,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
     }, ensure_ascii=False))
     ld_crumbs = _ld_safe(_json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Events & Festivals", "item": SITE_URL + "/events.html"},
+        {"@type": "ListItem", "position": 2, "name": "Events in Suriname", "item": SITE_URL + "/events.html"},
     ]}, ensure_ascii=False))
 
     # The form itself lives on submit-event.html so it can carry Turnstile,
@@ -18538,21 +18538,43 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         '</script>')
     _yr = str(today.year)
     _upd = _fmt(today)
+    # "Coming up" links in the hero (1 Dec 2026): the weekend page and every
+    # indexable month page, with live counts. Crawlable links from the hub to
+    # the pages that answer "this weekend" and "<month>" searches.
+    _hub_soon = ""
+    try:
+        _hs = []
+        _wkn = len([r for r in _conf if r[3] <= _wk_end and r[4] >= _wk_start])
+        if _EVENT_PAGE_FILES and _wkn:
+            _hs.append('<a href="events-this-weekend" style="color:#fff;text-decoration:underline;text-underline-offset:3px">'
+                       '<span>This weekend</span></a> <span translate="no">(' + str(_wkn) + ')</span>')
+        for _M in _evm_all:
+            if _M["index"] and (_M["file"] + ".html") in _EVENT_PAGE_FILES:
+                _hs.append('<a href="' + _M["file"] + '" style="color:#fff;text-decoration:underline;text-underline-offset:3px"'
+                           ' translate="no" data-l10n="' + _evm_l10n(lambda lg, M=_M: _evm_my(lg, M["y"], M["m"], True)) + '">'
+                           + _esc(_evm_my("en", _M["y"], _M["m"], True)) + '</a> <span translate="no">('
+                           + str(len(_M["dated"])) + ')</span>')
+        if _hs:
+            _hub_soon = ('\n    <p class="text-white/70 text-sm mt-4" style="display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 1rem">'
+                         '<span>Coming up:</span> ' + ' '.join('<span>' + x + '</span>' for x in _hs) + '</p>')
+    except Exception as _hse:
+        print(f"  Warning: events hero links skipped — {_hse}")
+        _hub_soon = ""
     return f"""{PAGE_HEAD}
-  <title>Events in Suriname {_yr}: What's On This Week | Explore Suriname</title>
+  <title>Events in Suriname {_yr}: What's On in Paramaribo This Week</title>
   <meta name="description" content="What's on in Suriname this week: parties, concerts, markets and festivals in Paramaribo and beyond, plus every public holiday in {_yr}. Listing your event is free.">
   <link rel="canonical" href="{SITE_URL}/events.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Explore Suriname">
   <meta property="og:url" content="{SITE_URL}/events.html">
-  <meta property="og:title" content="Events in Suriname {_yr}: What's On This Week | Explore Suriname">
+  <meta property="og:title" content="Events in Suriname {_yr}: What's On in Paramaribo This Week">
   <meta property="og:description" content="Parties, concerts, festivals and every public holiday \u2014 the whole Surinamese year in one calendar. Free to list your own event.">
   <meta property="og:image" content="{SITE_URL}/images/events-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="A calendar of Surinamese events and festivals from Explore Suriname">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Events in Suriname {_yr}: What's On This Week | Explore Suriname">
+  <meta name="twitter:title" content="Events in Suriname {_yr}: What's On in Paramaribo This Week">
   <meta name="twitter:description" content="Parties, concerts, festivals and every public holiday \u2014 the whole Surinamese year in one calendar.">
   <meta name="twitter:image" content="{SITE_URL}/images/events-og.jpg">
   <script type="application/ld+json">
@@ -18575,8 +18597,8 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
   <div class="relative max-w-3xl mx-auto px-4">
     <a href="./" class="inline-flex items-center gap-1 text-white/60 text-sm hover:text-white mb-8 transition">&#8592; Back to Home</a>
     <p class="text-white/50 text-xs font-bold uppercase tracking-widest mb-3">What&#8217;s on in Suriname</p>
-    <h1 class="serif text-4xl sm:text-5xl font-bold mb-3">Events &amp; Festivals in Suriname</h1>
-    <p class="text-white/70 text-base max-w-2xl mx-auto">Parties, concerts and one-off events, the big cultural festivals, and every public holiday &#8212; the whole Surinamese year in one calendar. Listing your own event is free.</p>
+    <h1 class="serif text-4xl sm:text-5xl font-bold mb-3">Events in Suriname</h1>
+    <p class="text-white/70 text-base max-w-2xl mx-auto">Parties, concerts and one-off events, the big cultural festivals, and every public holiday &#8212; the whole Surinamese year in one calendar. Listing your own event is free.</p>{_hub_soon}
     <a href="submit-event.html" class="cat-cta mt-7"><span aria-hidden="true">+</span> Submit your event</a>
   </div>
 </div>
