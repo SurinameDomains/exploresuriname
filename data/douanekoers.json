@@ -1,5 +1,177 @@
 {
  "current": {
+  "valid_from": "2026-12-01",
+  "lang": "nl",
+  "url": "https://www.cbvs.sr/images/content/publicaties/Douanekoersen/2026/UWKOVZ-01122026.pdf",
+  "fetched_at": "2026-12-01 00:01",
+  "rates": [
+   {
+    "code": "USD",
+    "name": "US Dollar",
+    "unit": 1,
+    "rate": 37.52
+   },
+   {
+    "code": "EUR",
+    "name": "Euro",
+    "unit": 1,
+    "rate": 41.14
+   },
+   {
+    "code": "GBP",
+    "name": "British Pound",
+    "unit": 1,
+    "rate": 49.2
+   },
+   {
+    "code": "XCG",
+    "name": "Caribbean Guilder",
+    "unit": 1,
+    "rate": 20.72
+   },
+   {
+    "code": "CHF",
+    "name": "Swiss Franc",
+    "unit": 1,
+    "rate": 44.88
+   },
+   {
+    "code": "AWG",
+    "name": "Aruban Florin",
+    "unit": 1,
+    "rate": 20.95
+   },
+   {
+    "code": "SEK",
+    "name": "Swedish Krona",
+    "unit": 1,
+    "rate": 3.66
+   },
+   {
+    "code": "DKK",
+    "name": "Danish Krone",
+    "unit": 1,
+    "rate": 5.5
+   },
+   {
+    "code": "NOK",
+    "name": "Norwegian Krone",
+    "unit": 1,
+    "rate": 3.83
+   },
+   {
+    "code": "CAD",
+    "name": "Canadian Dollar",
+    "unit": 1,
+    "rate": 26.41
+   },
+   {
+    "code": "AUD",
+    "name": "Australian Dollar",
+    "unit": 1,
+    "rate": 24.93
+   },
+   {
+    "code": "JPY",
+    "name": "Japanese Yen",
+    "unit": 10000,
+    "rate": 2361.91
+   },
+   {
+    "code": "HKD",
+    "name": "Hong Kong Dollar",
+    "unit": 1,
+    "rate": 4.81
+   },
+   {
+    "code": "BBD",
+    "name": "Barbados Dollar",
+    "unit": 1,
+    "rate": 18.59
+   },
+   {
+    "code": "BSD",
+    "name": "Bahamian Dollar",
+    "unit": 1,
+    "rate": 37.71
+   },
+   {
+    "code": "BZD",
+    "name": "Belize Dollar",
+    "unit": 1,
+    "rate": 18.85
+   },
+   {
+    "code": "XCD",
+    "name": "East Caribbean Dollar",
+    "unit": 1,
+    "rate": 13.97
+   },
+   {
+    "code": "TTD",
+    "name": "Trinidad & Tobago Dollar",
+    "unit": 1,
+    "rate": 5.58
+   },
+   {
+    "code": "GYD",
+    "name": "Guyana Dollar",
+    "unit": 100,
+    "rate": 17.92
+   },
+   {
+    "code": "INR",
+    "name": "Indian Rupee",
+    "unit": 100,
+    "rate": 40.85
+   },
+   {
+    "code": "BRL",
+    "name": "Brazilian Real",
+    "unit": 1,
+    "rate": 6.78
+   },
+   {
+    "code": "CNY",
+    "name": "Chinese Yuan",
+    "unit": 1,
+    "rate": 5.67
+   }
+  ]
+ },
+ "history": [
+  {
+   "valid_from": "2026-09-08",
+   "USD": 37.95,
+   "EUR": 44.12
+  },
+  {
+   "valid_from": "2026-09-22",
+   "USD": 37.8,
+   "EUR": 43.87
+  },
+  {
+   "valid_from": "2026-10-06",
+   "USD": 37.85,
+   "EUR": 42.8
+  },
+  {
+   "valid_from": "2026-10-20",
+   "USD": 37.85,
+   "EUR": 42.77
+  },
+  {
+   "valid_from": "2026-11-03",
+   "USD": 37.73,
+   "EUR": 42.46
+  },
+  {
+   "valid_from": "2026-11-17",
+   "USD": 37.58,
+   "EUR": 41.87
+  }
+ ],
+ "previous": {
   "valid_from": "2026-11-17",
   "lang": "nl",
   "url": "https://www.cbvs.sr/images/content/publicaties/Douanekoersen/2026/UWKOVZ-17112026.pdf",
@@ -136,173 +308,6 @@
     "name": "Chinese Yuan",
     "unit": 1,
     "rate": 5.7
-   }
-  ]
- },
- "history": [
-  {
-   "valid_from": "2026-09-08",
-   "USD": 37.95,
-   "EUR": 44.12
-  },
-  {
-   "valid_from": "2026-09-22",
-   "USD": 37.8,
-   "EUR": 43.87
-  },
-  {
-   "valid_from": "2026-10-06",
-   "USD": 37.85,
-   "EUR": 42.8
-  },
-  {
-   "valid_from": "2026-10-20",
-   "USD": 37.85,
-   "EUR": 42.77
-  },
-  {
-   "valid_from": "2026-11-03",
-   "USD": 37.73,
-   "EUR": 42.46
-  }
- ],
- "previous": {
-  "valid_from": "2026-11-03",
-  "lang": "nl",
-  "url": "https://www.cbvs.sr/images/content/publicaties/Douanekoersen/2026/UWKOVZ-03112026.pdf",
-  "fetched_at": "2026-11-03 08:31",
-  "rates": [
-   {
-    "code": "USD",
-    "name": "US Dollar",
-    "unit": 1,
-    "rate": 37.73
-   },
-   {
-    "code": "EUR",
-    "name": "Euro",
-    "unit": 1,
-    "rate": 42.46
-   },
-   {
-    "code": "GBP",
-    "name": "British Pound",
-    "unit": 1,
-    "rate": 51.08
-   },
-   {
-    "code": "XCG",
-    "name": "Caribbean Guilder",
-    "unit": 1,
-    "rate": 20.91
-   },
-   {
-    "code": "CHF",
-    "name": "Swiss Franc",
-    "unit": 1,
-    "rate": 46.44
-   },
-   {
-    "code": "AWG",
-    "name": "Aruban Florin",
-    "unit": 1,
-    "rate": 21.15
-   },
-   {
-    "code": "SEK",
-    "name": "Swedish Krona",
-    "unit": 1,
-    "rate": 3.9
-   },
-   {
-    "code": "DKK",
-    "name": "Danish Krone",
-    "unit": 1,
-    "rate": 5.71
-   },
-   {
-    "code": "NOK",
-    "name": "Norwegian Krone",
-    "unit": 1,
-    "rate": 4.11
-   },
-   {
-    "code": "CAD",
-    "name": "Canadian Dollar",
-    "unit": 1,
-    "rate": 27.24
-   },
-   {
-    "code": "AUD",
-    "name": "Australian Dollar",
-    "unit": 1,
-    "rate": 26.68
-   },
-   {
-    "code": "JPY",
-    "name": "Japanese Yen",
-    "unit": 10000,
-    "rate": 2410.58
-   },
-   {
-    "code": "HKD",
-    "name": "Hong Kong Dollar",
-    "unit": 1,
-    "rate": 4.85
-   },
-   {
-    "code": "BBD",
-    "name": "Barbados Dollar",
-    "unit": 1,
-    "rate": 18.76
-   },
-   {
-    "code": "BSD",
-    "name": "Bahamian Dollar",
-    "unit": 1,
-    "rate": 38.06
-   },
-   {
-    "code": "BZD",
-    "name": "Belize Dollar",
-    "unit": 1,
-    "rate": 19.03
-   },
-   {
-    "code": "XCD",
-    "name": "East Caribbean Dollar",
-    "unit": 1,
-    "rate": 14.1
-   },
-   {
-    "code": "TTD",
-    "name": "Trinidad & Tobago Dollar",
-    "unit": 1,
-    "rate": 5.63
-   },
-   {
-    "code": "GYD",
-    "name": "Guyana Dollar",
-    "unit": 100,
-    "rate": 18.09
-   },
-   {
-    "code": "INR",
-    "name": "Indian Rupee",
-    "unit": 100,
-    "rate": 40.1
-   },
-   {
-    "code": "BRL",
-    "name": "Brazilian Real",
-    "unit": 1,
-    "rate": 7.0
-   },
-   {
-    "code": "CNY",
-    "name": "Chinese Yuan",
-    "unit": 1,
-    "rate": 5.73
    }
   ]
  }
