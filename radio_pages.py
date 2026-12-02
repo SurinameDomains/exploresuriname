@@ -402,6 +402,7 @@ PAGE_CSS = r"""
 .rd-st{position:relative;background:var(--card);border:1px solid var(--bd-card);border-radius:var(--r-card);
   box-shadow:var(--sh-card);display:flex;flex-direction:column;min-width:0;transition:box-shadow .2s,transform .2s,border-color .2s}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.rd-st:hover{transform:translateY(-2px);box-shadow:var(--sh-lift)}}
+.rd-st[hidden]{display:none}
 .rd-st.on{border-color:var(--forest2);box-shadow:0 0 0 2px var(--forest2),var(--sh-card)}
 .rd-hit{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:3px;padding:14px 14px 8px;cursor:pointer;
   flex:1 1 auto;min-width:0;border-radius:var(--r-card) var(--r-card) 0 0}
