@@ -2223,7 +2223,7 @@ _OG_PAGE_CARDS = {
     "index.html": "home", "currency.html": "currency", "flights.html": "flights", "atms.html": "atms",
     "gas-cylinders.html": "gas-cylinders", "markets-in-suriname.html": "markets-in-suriname",
     "conditions.html": "conditions", "daily-notices.html": "daily-notices",
-    "matches.html": "matches", "news.html": "news", "suriname-time.html": "suriname-time",
+    "matches.html": "matches", "news.html": "news",
     "visitor-guide.html": "visitor-guide", "suriname-entry-requirements.html": "suriname-entry-requirements",
     "suriname-customs.html": "suriname-customs", "suriname-health.html": "suriname-health",
     "getting-around-suriname.html": "getting-around-suriname",
@@ -5222,7 +5222,6 @@ _SI_LIST = [
     {"n": "Events and Festivals Calendar", "u": "events.html", "c": "Guides", "a": "Suriname"},
     {"n": "Market Rates: SRD Exchange", "u": "currency.html", "c": "Guides", "a": "Suriname"},
     {"n": "Live Scores: Natio, SML, Football, NBA, Cricket in Suriname Time", "u": "matches.html", "c": "Guides", "a": "Suriname"},
-    {"n": "Suriname Time and World Clock Converter", "u": "suriname-time.html", "c": "Guides", "a": "Suriname"},
     {"n": "Sranan Tongo Dictionary and Phrasebook", "u": "sranan-tongo-dictionary.html", "c": "Guides", "a": "Suriname"},
     {"n": "About Suriname: Facts, Geography, People and Culture", "u": "about-suriname", "c": "Guides", "a": "Suriname"},
     {"n": "History of Suriname: Interactive Timeline", "u": "suriname-history.html", "c": "Guides", "a": "Suriname"},
@@ -5320,7 +5319,6 @@ _GUIDE_KW = {
                             "voetbal wedstrijden oranje brazil cricket india west indies f1 "
                             "stand standen tabel league table eerste divisie tweede divisie svb jeugd u17 u20 "
                             "vrouwen dames women youth marathon hardlopen loop robinhood broki transvaal leo victor",
- "suriname-time.html":      "time clock timezone converter tijd tijdzone tijdverschil klok",
  "sranan-tongo-dictionary.html": "sranan tongo dictionary phrasebook translate language woordenboek taal vertalen",
  "about-suriname":          "about suriname facts country population language religion climate geography capital districts flag anthem economy over suriname feiten land bevolking taal",
  "suriname-history.html":   "history timeline slavery colonial independence geschiedenis tijdlijn",
@@ -8227,7 +8225,7 @@ def nav_html(active="home", prefix=""):
     _EXPLORE = (_EXPL | _EAT) - {"events"}
     _PLAN  = {"visitor", "itinerary", "safety", "roads", "entry", "customs", "health", "getaround", "besttime"}
     # Flights moved Plan -> Live on 20 Oct 2026 (live board, flights.py)
-    _LIVE  = {"currency", "flights", "forecast", "daily-notices", "atms", "gas", "matches", "radio", "surtime"}
+    _LIVE  = {"currency", "flights", "forecast", "daily-notices", "atms", "gas", "matches", "radio"}
     _GAMES = {"troefcall", "crossword", "quiz", "mapgame", "korjaal", "anaconda", "muskieto", "busjam"}
     _OILG  = {"oilgas", "oilblocks", "granmorgu", "oiltimeline", "oilcontracts",
               "oilgov", "oiljobs"}
@@ -8345,7 +8343,6 @@ def nav_html(active="home", prefix=""):
         f'<a href="{prefix}gas-cylinders.html"  {_link_cls("gas")}           >Gas Cylinders</a>'
         f'<a href="{prefix}matches.html"        {_link_cls("matches")}       >Live Scores</a>'
         f'<a href="{prefix}radio.html"          {_link_cls("radio")} translate="no" data-l10n=\'{{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}}\'>Radio</a>'
-        f'<a href="{prefix}suriname-time.html"  {_link_cls("surtime")}       >Time &amp; Converter</a>'
     )
 
     # Business menu removed 18 Oct 2026: the tools moved to surinamebusiness.com.
@@ -8447,8 +8444,7 @@ def nav_html(active="home", prefix=""):
         _mob_link(f"{prefix}gas-cylinders.html", "Gas Cylinders",    "gas")           +
         _mob_link(f"{prefix}matches.html",       "Live Scores",      "matches")       +
         _mob_link(f"{prefix}radio.html",         "Radio",            "radio").replace(
-            "<a ", '<a translate="no" data-l10n=\'{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}\' ', 1) +
-        _mob_link(f"{prefix}suriname-time.html", "Time & Converter", "surtime")
+            "<a ", '<a translate="no" data-l10n=\'{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}\' ', 1)
     )
     mob_games_items = (
         _mob_link(f"{prefix}troefcall.html", "Troefcall",            "troefcall") +
@@ -8718,7 +8714,6 @@ def footer_html(prefix=""):
         <a class="ftr-lnk" href="{prefix}gas-cylinders.html">Gas Cylinders</a>
         <a class="ftr-lnk" href="{prefix}matches.html">Live Scores</a>
         <a class="ftr-lnk" href="{prefix}radio.html" translate="no" data-l10n='{{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}}'>Radio</a>
-        <a class="ftr-lnk" href="{prefix}suriname-time.html">Time &amp; Converter</a>
         <a class="ftr-lnk" href="{prefix}news.html">News</a>
       </div>
       <div class="ftr-h" style="margin-top:26px">Learn</div>
@@ -19956,8 +19951,7 @@ def build_doing_business_page():
          "<span>Dutch is the language of law, contracts and government. English is widely understood in "
          "trade.</span>"),
         ("Time zone",
-         "<span>UTC-3 all year, no daylight saving.</span>"
-         '<span class="db-more">' + _ilink("suriname-time.html", "Time &amp; Converter") + "</span>"),
+         "<span>UTC-3 all year, no daylight saving.</span>"),
         ("Registering a company",
          "<span>With the Chamber of Commerce and Industry (KKF) in Paramaribo, followed by a tax number from "
          "the Belastingdienst.</span>"
@@ -20001,7 +19995,6 @@ def build_doing_business_page():
         return f'<a href="{href}" class="db-lk">' + _card(t, d) + '</a>'
     explore = ('<div class="db-grid">'
                + _ex("currency.html", "Market Rates", "Cambio and central bank rates for USD and EUR")
-               + _ex("suriname-time.html", "Time &amp; Converter", "Suriname time, time zones and a call planner")
                + _ex("atms.html", "ATM Finder", "Which ATMs work and which cards they take")
                + _ex("flights.html", "Flights", "Arrivals and departures at PBM and EAX")
                + _ex("daily-notices.html", "Daily Notices", "Power and water outages, on-call pharmacies")
@@ -30013,8 +30006,7 @@ def build_about_suriname_page():
         + '<p class="text-gray-700 text-sm leading-relaxed mt-3"><span class="font-semibold text-gray-900">Plan</span>: '
         + _ilink("visitor-guide.html", "The Basics") + ' &#183; '
         + _ilink("is-suriname-safe.html", "Is Suriname Safe?") + ' &#183; '
-        + _ilink("suriname-itinerary.html", "Trip Itineraries") + ' &#183; '
-        + _ilink("suriname-time.html", "Time &amp; Converter") + '</p>')
+        + _ilink("suriname-itinerary.html", "Trip Itineraries") + '</p>')
 
     # ── Fun facts ───────────────────────────────────────────────────────────
     facts = [
@@ -31981,332 +31973,6 @@ def build_dictionary_page():
     return head + hero + main + js + "\n" + footer_html() + "\n</body>\n</html>"
 
 
-_TM2_CSS = """  <style>
-    .tm2 .serif{font-family:Newsreader,Georgia,serif}
-    .tm-k{font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:0;opacity:.8}
-    .tm-clock{display:flex;justify-content:space-between;gap:1rem;align-items:flex-end;flex-wrap:wrap;background:linear-gradient(135deg,#123526,#1B4332 60%,#2D6A4F);color:#fff;border-radius:var(--r-card);padding:1.1rem 1.2rem;box-shadow:var(--sh-card);margin-bottom:1rem}
-    .tm-clock .tm-k{color:var(--gold);opacity:1}
-    .tc-time{display:block;font-family:Newsreader,Georgia,serif;font-size:3.6rem;font-weight:500;line-height:1.05;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-    .tc-date{margin:.1rem 0 0;opacity:.8;font-size:.9rem}
-    .tc-r{display:flex;flex-direction:column;align-items:flex-end;gap:.6rem}
-    .tc-fmt{display:inline-flex;border:1px solid rgba(255,255,255,.3);border-radius:999px;overflow:hidden}
-    .tc-fmt button{background:none;border:0;color:#fff;font-size:.78rem;font-weight:700;padding:.3rem .8rem;cursor:pointer}
-    .tc-fmt button.on{background:#fff;color:var(--forest)}
-    .tc-q{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-end}
-    .tc-q span{background:rgba(255,255,255,.1);border-radius:8px;padding:.35rem .6rem;font-size:.78rem;line-height:1.25;text-align:right}
-    .tc-q b{display:block;font-size:1rem;font-variant-numeric:tabular-nums}
-    @media (max-width:520px){.tc-time{font-size:2.9rem}.tc-r{align-items:flex-start;width:100%}.tc-q{justify-content:flex-start}.tc-q span{text-align:left}}
-    .tm-dst{background:#fff4e0;border:1px solid #f2d39b;color:#6b4407;border-radius:var(--r-card);padding:.75rem .9rem;font-size:.88rem;line-height:1.45;margin-bottom:1rem}
-    .tm-dst[hidden]{display:none}
-    .tm-dst p{margin:0}
-    .tm-dst p+p{margin-top:.35rem}
-    .tm-card{background:var(--card);border:1px solid var(--bd-card);border-radius:var(--r-card);box-shadow:var(--sh-card);padding:1rem 1rem 1.1rem;margin-bottom:1rem}
-    .tm-hd h2{font-size:1.3rem;font-weight:700;color:var(--ink);margin:0 0 .7rem}
-    .tm-note{font-size:.86rem;color:var(--ink-soft);margin:0}
-    .tm-src{font-size:.72rem;color:#9ca3af;margin:.7rem 0 0}
-    .tm-src a,.cv-foot a{text-decoration:underline}
-    .tm-btn{border:0;background:var(--mint);color:var(--forest);font-weight:700;font-size:.82rem;border-radius:999px;padding:.45rem .85rem;cursor:pointer;white-space:nowrap}
-    /* holidays */
-    .hl-top{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start}
-    .hl .tm-k{color:var(--clay)}
-    .hl-name{font-size:1.6rem;font-weight:700;color:var(--ink);margin:.15rem 0 .1rem;line-height:1.15}
-    .hl-when{margin:0;color:var(--ink-soft);font-size:.9rem}
-    .hl-big{text-align:center;background:var(--forest);color:#fff;border-radius:10px;padding:.5rem .8rem;min-width:4.6rem}
-    .hl-big b{display:block;font-family:Newsreader,Georgia,serif;font-size:2.2rem;line-height:1}
-    .hl-big small{font-size:.7rem;opacity:.85}
-    .hl-today{background:#e3efe6;color:var(--forest);font-weight:700;border-radius:8px;padding:.5rem .7rem;font-size:.88rem;margin:.8rem 0 0}
-    .hl-today[hidden]{display:none}
-    .hl-list{list-style:none;margin:.9rem 0 0;padding:0}
-    .hl-list li{display:flex;align-items:center;gap:.7rem;padding:.5rem 0;border-top:1px solid #f1ebdc}
-    .hl-d{flex:none;width:2.6rem;text-align:center;line-height:1}
-    .hl-d b{display:block;font-size:1.15rem;color:var(--ink)}
-    .hl-d small{font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;color:#9ca3af}
-    .hl-n{flex:1;min-width:0}
-    .hl-n b{display:block;font-size:.9rem;color:var(--ink)}
-    .hl-n small{font-size:.74rem;color:#8a8f86}
-    .hl-tag{flex:none;font-size:.62rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.18rem .5rem}
-    .hl-tag.lw{background:#e3efe6;color:var(--forest)}
-    .hl-tag.br{background:#fff4e0;color:#8a5a0c}
-    .hl-tag.we{background:#f1f1ef;color:#8a8f86}
-    .hl-c{flex:none;font-size:.72rem;color:#9ca3af;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
-    .hl-n .hl-tag{margin-left:.45rem;vertical-align:1px}
-    /* converter */
-    .cv-tabs{display:flex;gap:.25rem;background:#ebe3cf;border-radius:999px;padding:3px;margin:0 0 1rem;overflow-x:auto;scrollbar-width:none}
-    .cv-t{flex:1 0 auto;border:0;background:none;border-radius:999px;padding:.42rem .8rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);cursor:pointer;white-space:nowrap}
-    .cv-t.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-    .cv-p[hidden]{display:none}
-    .cv-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:stretch}
-    @media (max-width:600px){.cv-grid{grid-template-columns:1fr}}
-    .tm2 label{display:block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a8f86;margin:.6rem 0 .25rem}
-    .tm2 label:first-child{margin-top:0}
-    .tm2 select,.tm2 input[type=date],.tm2 input[type=number]{width:100%;border:1px solid #ddd5c2;border-radius:8px;background:#fff;padding:.5rem .6rem;font-size:.95rem;color:var(--ink);min-width:0}
-    .cv-row{display:flex;gap:.4rem;align-items:center}
-    .cv-row select,.cv-row input{flex:1}
-    .cv-row #conv-hour,.cv-row #conv-min,.cv-row #conv-ap{flex:0 0 auto;width:auto}
-    .cv-sep{color:#9ca3af}
-    .cv-swap{margin-top:.7rem}
-    .cv-res{background:var(--forest);color:#fff;border-radius:10px;padding:1rem;display:flex;flex-direction:column;justify-content:center;text-align:center;min-height:9rem}
-    .cv-res p{margin:0 0 .3rem;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
-    .cv-res b{font-family:Newsreader,Georgia,serif;font-size:2.6rem;line-height:1.1;font-weight:500;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-    .cv-res span{font-size:.9rem;opacity:.85;margin-top:.2rem}
-    .cv-res small{font-size:.76rem;opacity:.7;margin-top:.5rem}
-    .cv-res .alt{display:block;font-size:1.05rem;font-family:inherit;opacity:.9;margin-top:.35rem}
-    .cv-hint{font-size:.74rem;color:#9ca3af;margin:.4rem 0 0}
-    .cv-foot{font-size:.74rem;color:#8a8f86;margin:.8rem 0 0}
-    .un-cats{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem}
-    .un-c{border:1px solid var(--bd-card);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.8rem;font-weight:700;color:var(--ink);cursor:pointer}
-    .un-c.on{background:var(--forest);border-color:var(--forest);color:#fff}
-    .un-io{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.6rem;align-items:center}
-    .un-io input{font-size:1.15rem!important;font-weight:700}
-    .un-eq{font-family:Newsreader,Georgia,serif;font-size:1.6rem;color:#9ca3af}
-    @media (max-width:600px){.un-io{grid-template-columns:1fr}.un-eq{text-align:center;line-height:1}}
-    .un-ref{font-size:.8rem;color:var(--ink-soft);margin:.8rem 0 0}
-    /* call planner */
-    .ov-bar{display:flex;gap:1px;border-radius:8px;overflow:hidden;height:44px;margin-top:.7rem}
-    .ov-bar div{flex:1}
-    .ov-ax{display:flex;justify-content:space-between;font-size:.62rem;color:#9ca3af;margin-top:.25rem}
-    .ov-leg{display:flex;flex-wrap:wrap;gap:.4rem 1rem;font-size:.74rem;color:var(--ink-soft);margin-top:.7rem}
-    .ov-leg i{display:inline-block;width:.75rem;height:.75rem;border-radius:3px;margin-right:.35rem;vertical-align:-1px}
-    /* world clocks */
-    .wc{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.5rem}
-    .wc div{border:1px solid #efe8d8;border-radius:8px;padding:.55rem .6rem;background:#fff}
-    .wc div.home{background:var(--forest);border-color:var(--forest);color:#fff}
-    .wc p{margin:0;font-size:.78rem;font-weight:700}
-    .wc small{display:block;font-size:.66rem;color:#9ca3af}
-    .wc .home small{color:rgba(255,255,255,.6)}
-    .wc b{display:block;font-size:1.25rem;font-variant-numeric:tabular-nums;margin-top:.15rem}
-    .wc em{font-style:normal;font-size:.66rem;color:#9ca3af}
-    .tm-tbl{width:100%;border-collapse:collapse;font-size:.86rem}
-    .tm-tbl th{font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:#9ca3af;font-weight:800;text-align:left;padding:.4rem;border-bottom:1px solid #efe8d8;background:transparent}
-    .tm-tbl td{padding:.5rem .4rem;border-bottom:1px solid #f4efe3;color:var(--ink);vertical-align:top}
-    .tm-tbl small{display:block;color:#9ca3af;font-size:.72rem}
-    .tb-wrap{overflow-x:auto}
-    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-  </style>"""
-
-
-_TM2_I18N = {
- "en": {"utc": "Coordinated", "hu": "h", "mu": "m", "diffSame": "{a} has the same time as {b}", "diffAhead": "{a} is {s} ahead of {b}", "diffBehind": "{a} is {s} behind {b}", "dstBack": "On {d}, clocks in {c} go back one hour. From then {c} is {n} hours {dir} Suriname (now {m}).", "dstFwd": "On {d}, clocks in {c} go forward one hour. From then {c} is {n} hours {dir} Suriname (now {m}).", "ahead": "ahead of", "behind": "behind", "today": "Today", "tomorrow": "Tomorrow", "inD": "in {n} days", "day": "day", "days": "days", "holToday": "Today is a public holiday: {n}.", "yourTz": "Your time zone", "cities": "Cities", "mnNa": "Rates are not available right now.", "mnSrc": "CME cambio rate · {t}", "mnPay": "You pay about", "mnGet": "You get about", "mnSellAt": "Cambio sells USD at {u} and EUR at {e}", "mnBuyIt": "To buy it costs", "mnBuyAt": "Cambio buys {c} at {b}, sells at {s}", "plusCal": "+{n} calendar days", "plusWork": "+{n} working days", "holSkip": "Skips {n} public holiday(s): {l}", "between": "Between the dates", "weeks": "{w} weeks and {d} days", "workDays": "working days", "beyond": "Public holiday dates after {d} are not known yet: after that only weekends are skipped.", "relSame": "on the same time as Suriname", "relAhead": "{n} {h} ahead of Suriname", "relBehind": "{n} {h} behind Suriname", "ovNote": "Right now {c} is {d}. Green blocks are good times to call, when it is daytime in both places.", "diffNow": "Right now: the Netherlands is {nl} hours ahead of Suriname, and New York is {ny}.", "nySame": "on the same time", "nyAhead": "{n} {h} ahead", "nyBehind": "{n} {h} behind", "hr1": "hour", "hrN": "hours"},
- "nl": {"utc": "Gecoördineerd", "hu": "u", "mu": "m", "diffSame": "{a} heeft dezelfde tijd als {b}", "diffAhead": "{a} loopt {s} voor op {b}", "diffBehind": "{a} loopt {s} achter op {b}", "dstBack": "Op {d} gaat in {c} de klok een uur terug. Vanaf dan is het in {c} {n} uur {dir} Suriname (nu {m}).", "dstFwd": "Op {d} gaat in {c} de klok een uur vooruit. Vanaf dan is het in {c} {n} uur {dir} Suriname (nu {m}).", "ahead": "later dan in", "behind": "vroeger dan in", "today": "Vandaag", "tomorrow": "Morgen", "inD": "over {n} dagen", "day": "dag", "days": "dagen", "holToday": "Vandaag is een nationale feestdag: {n}.", "yourTz": "Jouw tijdzone", "cities": "Steden", "mnNa": "Koersen zijn nu niet beschikbaar.", "mnSrc": "CME-cambiokoers · {t}", "mnPay": "Je betaalt ongeveer", "mnGet": "Je krijgt ongeveer", "mnSellAt": "Cambio verkoopt USD voor {u} en EUR voor {e}", "mnBuyIt": "Kopen kost", "mnBuyAt": "Cambio koopt {c} voor {b}, verkoopt voor {s}", "plusCal": "+{n} kalenderdagen", "plusWork": "+{n} werkdagen", "holSkip": "Slaat {n} feestdag(en) over: {l}", "between": "Tussen de datums", "weeks": "{w} weken en {d} dagen", "workDays": "werkdagen", "beyond": "Feestdagen na {d} zijn nog niet bekend: daarna worden alleen weekenden overgeslagen.", "relSame": "op dezelfde tijd als Suriname", "relAhead": "{n} {h} later dan Suriname", "relBehind": "{n} {h} vroeger dan Suriname", "ovNote": "Op dit moment is het in {c} {d}. Groene blokken zijn goede tijden om te bellen, als het op beide plekken dag is.", "diffNow": "Nu: in Nederland is het {nl} uur later dan in Suriname, en in New York {ny}.", "nySame": "dezelfde tijd", "nyAhead": "{n} {h} later", "nyBehind": "{n} {h} vroeger", "hr1": "uur", "hrN": "uur"},
- "es": {"utc": "Coordinado", "hu": "h", "mu": "min", "diffSame": "{a} tiene la misma hora que {b}", "diffAhead": "{a} va {s} por delante de {b}", "diffBehind": "{a} va {s} por detrás de {b}", "dstBack": "El {d}, en {c} se atrasan los relojes una hora. Desde entonces {c} estará {n} horas {dir} Surinam (ahora {m}).", "dstFwd": "El {d}, en {c} se adelantan los relojes una hora. Desde entonces {c} estará {n} horas {dir} Surinam (ahora {m}).", "ahead": "por delante de", "behind": "por detrás de", "today": "Hoy", "tomorrow": "Mañana", "inD": "en {n} días", "day": "día", "days": "días", "holToday": "Hoy es feriado nacional: {n}.", "yourTz": "Tu zona horaria", "cities": "Ciudades", "mnNa": "Las tasas no están disponibles ahora.", "mnSrc": "Tasa de cambio CME · {t}", "mnPay": "Pagas aprox.", "mnGet": "Recibes aprox.", "mnSellAt": "La casa de cambio vende USD a {u} y EUR a {e}", "mnBuyIt": "Comprarlo cuesta", "mnBuyAt": "La casa de cambio compra {c} a {b}, vende a {s}", "plusCal": "+{n} días naturales", "plusWork": "+{n} días hábiles", "holSkip": "Omite {n} feriado(s): {l}", "between": "Entre las fechas", "weeks": "{w} semanas y {d} días", "workDays": "días hábiles", "beyond": "Los feriados después del {d} aún no se conocen: a partir de ahí solo se omiten fines de semana.", "relSame": "a la misma hora que Surinam", "relAhead": "{n} {h} por delante de Surinam", "relBehind": "{n} {h} por detrás de Surinam", "ovNote": "Ahora mismo {c} va {d}. Los bloques verdes son buenos momentos para llamar, cuando es de día en ambos lugares.", "diffNow": "Ahora: Países Bajos va {nl} horas por delante de Surinam y Nueva York {ny}.", "nySame": "tiene la misma hora", "nyAhead": "va {n} {h} por delante", "nyBehind": "va {n} {h} por detrás", "hr1": "hora", "hrN": "horas"},
- "zh": {"utc": "协调世界时", "hu": "小时", "mu": "分", "diffSame": "{a}与{b}时间相同", "diffAhead": "{a}比{b}快{s}", "diffBehind": "{a}比{b}慢{s}", "dstBack": "{d}，{c}的时钟将拨回一小时。届时{c}比苏里南{dir}{n}小时（目前{m}小时）。", "dstFwd": "{d}，{c}的时钟将拨快一小时。届时{c}比苏里南{dir}{n}小时（目前{m}小时）。", "ahead": "快", "behind": "慢", "today": "今天", "tomorrow": "明天", "inD": "{n}天后", "day": "天", "days": "天", "holToday": "今天是公共假日：{n}。", "yourTz": "你的时区", "cities": "城市", "mnNa": "暂时无法获取汇率。", "mnSrc": "CME兑换所汇率 · {t}", "mnPay": "约需支付", "mnGet": "约可得到", "mnSellAt": "兑换所卖出美元价 {u}，欧元价 {e}", "mnBuyIt": "买入需要", "mnBuyAt": "兑换所买入{c}价 {b}，卖出价 {s}", "plusCal": "+{n}个日历日", "plusWork": "+{n}个工作日", "holSkip": "跳过{n}个公共假日：{l}", "between": "两日期之间", "weeks": "{w}周{d}天", "workDays": "个工作日", "beyond": "{d}之后的公共假日尚未公布：之后只跳过周末。", "relSame": "与苏里南时间相同", "relAhead": "比苏里南快{n}{h}", "relBehind": "比苏里南慢{n}{h}", "ovNote": "现在{c}{d}。绿色时段是两地都在白天、适合打电话的时间。", "diffNow": "现在：荷兰比苏里南快{nl}小时，纽约{ny}。", "nySame": "时间相同", "nyAhead": "快{n}{h}", "nyBehind": "慢{n}{h}", "hr1": "小时", "hrN": "小时"},
- "fr": {"utc": "Temps universel", "hu": " h", "mu": " min", "diffSame": "{a} a la même heure que {b}", "diffAhead": "{a} a {s} d’avance sur {b}", "diffBehind": "{a} a {s} de retard sur {b}", "dstBack": "Le {d}, à {c}, on recule les horloges d’une heure. Ensuite, {c} aura {n} heures {dir} le Suriname (actuellement {m}).", "dstFwd": "Le {d}, à {c}, on avance les horloges d’une heure. Ensuite, {c} aura {n} heures {dir} le Suriname (actuellement {m}).", "ahead": "d’avance sur", "behind": "de retard sur", "today": "Aujourd’hui", "tomorrow": "Demain", "inD": "dans {n} jours", "day": "jour", "days": "jours", "holToday": "Aujourd’hui est un jour férié : {n}.", "yourTz": "Votre fuseau horaire", "cities": "Villes", "mnNa": "Les taux ne sont pas disponibles pour le moment.", "mnSrc": "Taux de change CME · {t}", "mnPay": "Vous payez environ", "mnGet": "Vous recevez environ", "mnSellAt": "Le bureau de change vend l’USD à {u} et l’EUR à {e}", "mnBuyIt": "L’acheter coûte", "mnBuyAt": "Le bureau de change achète l’{c} à {b} et le vend à {s}", "plusCal": "+{n} jours calendaires", "plusWork": "+{n} jours ouvrés", "holSkip": "Saute {n} jour(s) férié(s) : {l}", "between": "Entre les dates", "weeks": "{w} semaines et {d} jours", "workDays": "jours ouvrés", "beyond": "Les jours fériés après le {d} ne sont pas encore connus : ensuite, seuls les week-ends sont exclus.", "relSame": "à la même heure que le Suriname", "relAhead": "{n} {h} d’avance sur le Suriname", "relBehind": "{n} {h} de retard sur le Suriname", "ovNote": "En ce moment, {c} a {d}. Les blocs verts sont de bons moments pour appeler, quand il fait jour aux deux endroits.", "diffNow": "En ce moment : les Pays-Bas ont {nl} heures d’avance sur le Suriname, et New York {ny}.", "nySame": "a la même heure", "nyAhead": "a {n} {h} d’avance", "nyBehind": "a {n} {h} de retard", "hr1": "heure", "hrN": "heures"},
- "pt": {"utc": "Coordenado", "hu": "h", "mu": "min", "diffSame": "{a} tem o mesmo horário que {b}", "diffAhead": "{a} está {s} à frente de {b}", "diffBehind": "{a} está {s} atrás de {b}", "dstBack": "Em {d}, os relógios de {c} atrasam uma hora. A partir daí {c} fica {n} horas {dir} Suriname (agora {m}).", "dstFwd": "Em {d}, os relógios de {c} adiantam uma hora. A partir daí {c} fica {n} horas {dir} Suriname (agora {m}).", "ahead": "à frente do", "behind": "atrás do", "today": "Hoje", "tomorrow": "Amanhã", "inD": "em {n} dias", "day": "dia", "days": "dias", "holToday": "Hoje é feriado nacional: {n}.", "yourTz": "Seu fuso horário", "cities": "Cidades", "mnNa": "As cotações não estão disponíveis agora.", "mnSrc": "Cotação de câmbio CME · {t}", "mnPay": "Você paga cerca de", "mnGet": "Você recebe cerca de", "mnSellAt": "A casa de câmbio vende USD a {u} e EUR a {e}", "mnBuyIt": "Comprar custa", "mnBuyAt": "A casa de câmbio compra {c} a {b} e vende a {s}", "plusCal": "+{n} dias corridos", "plusWork": "+{n} dias úteis", "holSkip": "Pula {n} feriado(s): {l}", "between": "Entre as datas", "weeks": "{w} semanas e {d} dias", "workDays": "dias úteis", "beyond": "Os feriados depois de {d} ainda não são conhecidos: a partir daí só os fins de semana são pulados.", "relSame": "no mesmo horário que o Suriname", "relAhead": "{n} {h} à frente do Suriname", "relBehind": "{n} {h} atrás do Suriname", "ovNote": "Agora {c} está {d}. Os blocos verdes são bons horários para ligar, quando é dia nos dois lugares.", "diffNow": "Agora: a Holanda está {nl} horas à frente do Suriname, e Nova York {ny}.", "nySame": "tem o mesmo horário", "nyAhead": "está {n} {h} à frente", "nyBehind": "está {n} {h} atrás", "hr1": "hora", "hrN": "horas"},
-}
-
-
-_TM2_JS = r'''<script>
-(function(){
-  var D=document,W=window,SR='America/Paramaribo',NL='Europe/Amsterdam';
-  var LANG=(D.documentElement.lang||'en').slice(0,2).toLowerCase();
-  var I=W.TM2_I18N||{},T=Object.assign({},I.en||{},I[LANG]||{}),X=W.TM2||{hol:[]};
-  var LOC={en:'en-GB',nl:'nl-NL',es:'es-ES',zh:'zh-CN',fr:'fr-FR',pt:'pt-BR'}[LANG]||'en-GB';
-  function $(i){return D.getElementById(i);}
-  function $$(s){return Array.prototype.slice.call(D.querySelectorAll(s));}
-  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-  function pad(n){return (n<10?'0':'')+n;}
-  function tr(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return o[k]!=null?o[k]:m;});}
-  var REG=null;try{REG=new Intl.DisplayNames([LOC],{type:'region'});}catch(e){}
-  function reg(c,fb){try{return REG?REG.of(c):fb;}catch(e){return fb;}}
-  var use12=false;try{use12=(localStorage.getItem('esr_time_fmt')==='12');}catch(e){}
-  var CITIES=[
-    {tz:'America/Paramaribo',label:'Paramaribo',r:'SR',home:true},
-    {tz:'UTC',label:'UTC / GMT',sub:T.utc||'Coordinated'},
-    {tz:'Europe/Amsterdam',label:'Amsterdam',r:'NL'},
-    {tz:'Europe/Paris',label:'Paris',r:'FR'},
-    {tz:'Europe/London',label:'London',r:'GB'},
-    {tz:'America/New_York',label:'New York',r:'US'},
-    {tz:'America/Chicago',label:'Chicago',r:'US'},
-    {tz:'America/Sao_Paulo',label:'São Paulo',r:'BR'},
-    {tz:'America/Guyana',label:'Georgetown',r:'GY'},
-    {tz:'America/Cayenne',label:'Cayenne',r:'GF'},
-    {tz:'America/Curacao',label:'Willemstad',r:'CW'},
-    {tz:'Asia/Kolkata',label:'Mumbai',r:'IN'},
-    {tz:'Asia/Shanghai',label:'Beijing',r:'CN'},
-    {tz:'Asia/Jakarta',label:'Jakarta',r:'ID'}
-  ];
-  CITIES.forEach(function(c){if(c.r)c.sub=reg(c.r,c.r);});
-  var OFFSETS=(function(){var a=[];for(var z=-12;z<=14;z++){if(z===0)continue;var tz=z>0?('Etc/GMT-'+z):('Etc/GMT+'+(-z));a.push({tz:tz,label:'UTC'+(z<0?'-':'+')+pad(Math.abs(z))+':00',sub:'offset'});}return a;})();
-  var ZONES=CITIES.concat(OFFSETS);
-  function offMin(tz,date){
-    var dtf=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'});
-    var p={};dtf.formatToParts(date).forEach(function(x){p[x.type]=x.value;});
-    var h=(p.hour==='24')?0:parseInt(p.hour,10);
-    return Math.round((Date.UTC(+p.year,+p.month-1,+p.day,h,+p.minute,+p.second)-date.getTime())/60000);
-  }
-  function fmt(tz,date,opts){opts=opts||{};opts.timeZone=tz;return new Intl.DateTimeFormat(LOC,opts).format(date);}
-  function tOpts(sec){var o=use12?{hour:'numeric',minute:'2-digit',hour12:true}:{hour:'2-digit',minute:'2-digit',hour12:false};if(sec)o.second='2-digit';return o;}
-  function wallToUTC(y,mo,d,h,mi,tz){var g=Date.UTC(y,mo-1,d,h,mi),o=offMin(tz,new Date(g));o=offMin(tz,new Date(g-o*60000));return g-o*60000;}
-  function zLabel(tz){for(var i=0;i<ZONES.length;i++){if(ZONES[i].tz===tz)return ZONES[i];}return null;}
-  function labelFor(tz){var c=zLabel(tz);return c?(c.sub==='offset'?c.label:c.label+', '+c.sub):tz.split('/').pop().replace(/_/g,' ');}
-  function shortLabel(tz){var c=zLabel(tz);return c?c.label:tz.split('/').pop().replace(/_/g,' ');}
-  function hm(mins){var x=Math.abs(mins),h=Math.floor(x/60),m=x%60;return h+T.hu+(m?(' '+m+T.mu):'');}
-  function diffText(mins,a,b){if(mins===0)return tr(T.diffSame,{a:a,b:b});return tr(mins>0?T.diffAhead:T.diffBehind,{a:a,b:b,s:hm(mins)});}
-  function partsIn(tz,date){var f=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});var p={};f.formatToParts(date).forEach(function(x){p[x.type]=x.value;});return {y:p.year,mo:p.month,d:p.day,h:(p.hour==='24'?'00':p.hour),mi:p.minute};}
-  function srToday(){var p=partsIn(SR,new Date());return p.y+'-'+p.mo+'-'+p.d;}
-
-  /* ---------- clock + quick chips ---------- */
-  function tick(){
-    var now=new Date();
-    $('sr-clock').textContent=fmt(SR,now,tOpts(true));
-    $('sr-date').textContent=fmt(SR,now,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-    var q=[['NL',NL],['US','America/New_York']].map(function(x){var d=Math.round((offMin(x[1],now)-offMin(SR,now))/60);return '<span>'+esc(reg(x[0],x[0]))+'<b translate="no">'+fmt(x[1],now,tOpts(false))+'</b><small translate="no">'+(d>0?'+':'')+d+T.hu+'</small></span>';});
-    $('tc-q').innerHTML=q.join('');
-    $$('[data-clock]').forEach(function(el){var tz=el.getAttribute('data-clock');el.textContent=fmt(tz,now,tOpts(false));var dd=el.parentNode.querySelector('em');if(dd){var od=fmt(tz,now,{weekday:'short'}),here=fmt(SR,now,{weekday:'short'});dd.textContent=(od===here)?'':od;}});
-  }
-  function paintFmt(){$('fmt-24').classList.toggle('on',!use12);$('fmt-12').classList.toggle('on',use12);}
-  function setFmt(v){var cur=(hSel&&hSel.options.length)?get24():null;use12=v;try{localStorage.setItem('esr_time_fmt',v?'12':'24');}catch(e){}paintFmt();fillHM();if(cur)set24(cur[0],cur[1]);tick();compute();}
-
-  /* ---------- clock-change banner (next 70 days) ---------- */
-  function dst(){
-    var out=[],now=Date.now();
-    [['Amsterdam',NL],['New York','America/New_York']].forEach(function(x){
-      var prev=offMin(x[1],new Date(now));
-      for(var d=1;d<=70;d++){var t=new Date(now+d*864e5),o=offMin(x[1],t);if(o!==prev){
-        var lo=now+(d-1)*864e5,hi=t.getTime();while(hi-lo>3600e3){var mid=(lo+hi)/2;if(offMin(x[1],new Date(mid))===prev)lo=mid;else hi=mid;}
-        var ch=new Date(hi),nowD=Math.round((prev-offMin(SR,new Date(now)))/60),newD=Math.round((o-offMin(SR,ch))/60);
-        out.push(tr(o<prev?T.dstBack:T.dstFwd,{d:fmt(x[1],ch,{weekday:'long',day:'numeric',month:'long'}),c:x[0],n:Math.abs(newD),m:Math.abs(nowD),dir:newD>=0?T.ahead:T.behind}));break;}}
-    });
-    var b=$('tm-dst');if(out.length){b.innerHTML=out.map(function(s){return '<p>'+esc(s)+'</p>';}).join('');b.hidden=false;}
-  }
-
-  /* ---------- holidays ---------- */
-  function holName(h){return LANG==='nl'?h[2]:h[1];}
-  function holidays(){
-    var t=srToday(),today=new Date(t+'T12:00:00Z');
-    $$('[data-cd]').forEach(function(el){var d=new Date(el.getAttribute('data-cd')+'T12:00:00Z'),n=Math.round((d-today)/864e5);el.textContent=n===0?T.today:(n===1?T.tomorrow:tr(T.inD,{n:n}));});
-    var nx=(X.hol||[]).filter(function(h){return h[0]>=t;})[0];
-    if(nx&&$('hl-n')){var n=Math.round((new Date(nx[0]+'T12:00:00Z')-today)/864e5);$('hl-n').textContent=n;$('hl-u').textContent=n===1?T.day:T.days;
-      if(n===0){var ht=$('hl-today');ht.textContent=tr(T.holToday,{n:holName(nx)});ht.hidden=false;}}
-    $$('.hl-list li').forEach(function(li){if(li.getAttribute('data-d')<t)li.hidden=true;});
-    $$('[data-mo]').forEach(function(el){el.textContent=new Intl.DateTimeFormat(LOC,{month:'short',timeZone:'UTC'}).format(new Date(el.getAttribute('data-mo')+'T12:00:00Z')).replace('.','');});
-  }
-
-  /* ---------- converter tabs ---------- */
-  D.addEventListener('click',function(ev){
-    var b=ev.target.closest('.cv-t');if(b){var k=b.getAttribute('data-cvt');$$('.cv-t').forEach(function(x){x.classList.toggle('on',x===b);});$$('.cv-p').forEach(function(p){p.hidden=p.getAttribute('data-cv')!==k;});if(k==='money')money();if(k==='dates')dates();try{localStorage.setItem('tm-cv',k);}catch(e){}return;}
-    var u=ev.target.closest('.un-c');if(u){$$('.un-c').forEach(function(x){x.classList.toggle('on',x===u);});unitsCat(u.getAttribute('data-u'));return;}
-  });
-
-  /* time zones */
-  var cFrom=$('conv-from'),cTo=$('conv-to'),hSel=$('conv-hour'),mSel=$('conv-min'),apSel=$('conv-ap'),cDate=$('conv-date');
-  function fillSel(sel,def,extra){
-    var o='';
-    if(extra&&!zLabel(extra))o+='<option value="'+extra+'">'+esc(T.yourTz)+' ('+extra.split('/').pop().replace(/_/g,' ')+')</option>';
-    o+='<optgroup label="'+esc(T.cities)+'">'+CITIES.map(function(c){return '<option value="'+c.tz+'">'+esc(c.label)+(c.sub?' ('+esc(c.sub)+')':'')+'</option>';}).join('')+'</optgroup>';
-    o+='<optgroup label="UTC / GMT">'+OFFSETS.map(function(c){return '<option value="'+c.tz+'">'+c.label+'</option>';}).join('')+'</optgroup>';
-    sel.innerHTML=o;sel.value=def;
-  }
-  function fillHM(){var oh='';if(use12){for(var i=1;i<=12;i++)oh+='<option value="'+i+'">'+i+'</option>';}else{for(var k=0;k<24;k++)oh+='<option value="'+k+'">'+pad(k)+'</option>';}hSel.innerHTML=oh;var om='';for(var j=0;j<60;j++)om+='<option value="'+j+'">'+pad(j)+'</option>';mSel.innerHTML=om;apSel.style.display=use12?'':'none';}
-  function get24(){if(use12){var hh=(+hSel.value)%12;if(apSel.value==='PM')hh+=12;return [hh,+mSel.value];}return [+hSel.value,+mSel.value];}
-  function set24(h,mi){if(use12){apSel.value=h>=12?'PM':'AM';var hh=h%12;hSel.value=String(hh===0?12:hh);}else hSel.value=String(h);mSel.value=String(mi);}
-  function setNow(){var q=partsIn(cFrom.value,new Date());set24(+q.h,+q.mi);cDate.value=q.y+'-'+q.mo+'-'+q.d;compute();}
-  function compute(){
-    var d=(cDate.value||'').split('-');if(d.length!==3){var p=partsIn(cFrom.value,new Date());d=[p.y,p.mo,p.d];}
-    var t=get24(),obj=new Date(wallToUTC(+d[0],+d[1],+d[2],t[0],t[1],cFrom.value));
-    $('conv-result-time').textContent=fmt(cTo.value,obj,tOpts(false));
-    $('conv-result-date').textContent=fmt(cTo.value,obj,{weekday:'long',day:'numeric',month:'long'});
-    $('conv-result-label').textContent=labelFor(cTo.value);
-    $('conv-diff').textContent=diffText(offMin(cTo.value,obj)-offMin(cFrom.value,obj),shortLabel(cTo.value),shortLabel(cFrom.value));
-  }
-
-  /* money (CME rate from the homepage live feed) */
-  var RATES=null,rTried=false;
-  function money(){
-    if(!RATES&&!rTried){rTried=true;fetch('/data/home_live.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(j){var r=(j.items||{}).rates||{};if(r.ok&&r.usd&&r.eur)RATES=r;money();}).catch(function(){money();});return;}
-    var res=$('mn-res'),src=$('mn-src');
-    if(!RATES){res.innerHTML='<p>&nbsp;</p><b style="font-size:1.1rem">'+esc(T.mnNa)+'</b>';src.textContent='';return;}
-    var a=parseFloat($('mn-amt').value),c=$('mn-cur').value;if(!(a>=0)){res.innerHTML='<p>&nbsp;</p><b>–</b>';return;}
-    function f2(v){return v.toLocaleString(LOC,{minimumFractionDigits:2,maximumFractionDigits:2});}
-    var asOf=RATES.as_of?new Date(RATES.as_of):null;
-    src.textContent=tr(T.mnSrc,{t:asOf?fmt(SR,asOf,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}):''});
-    if(c==='SRD'){
-      res.innerHTML='<p>'+esc(T.mnPay)+'</p><b translate="no">USD '+f2(a/RATES.usd[1])+'</b><span class="alt" translate="no">EUR '+f2(a/RATES.eur[1])+'</span><small>'+esc(tr(T.mnSellAt,{u:f2(RATES.usd[1]),e:f2(RATES.eur[1])}))+'</small>';
-    }else{
-      var r=c==='USD'?RATES.usd:RATES.eur;
-      res.innerHTML='<p>'+esc(T.mnGet)+'</p><b translate="no">SRD '+f2(a*r[0])+'</b><span class="alt" translate="no">'+esc(T.mnBuyIt)+' SRD '+f2(a*r[1])+'</span><small>'+esc(tr(T.mnBuyAt,{c:c,b:f2(r[0]),s:f2(r[1])}))+'</small>';
-    }
-  }
-  ['mn-amt','mn-cur'].forEach(function(i){$(i).addEventListener('input',money);$(i).addEventListener('change',money);});
-
-  /* units */
-  var U={weight:[['kg',1],['g',0.001],['lb',0.45359237],['oz',0.028349523125],['t',1000]],
-    length:[['m',1],['km',1000],['cm',0.01],['mm',0.001],['mi',1609.344],['ft',0.3048],['in',0.0254],['yd',0.9144]],
-    volume:[['L',1],['mL',0.001],['gal (US)',3.785411784],['fl oz (US)',0.0295735295625],['m³',1000]],
-    temp:[['°C','c'],['°F','f']],
-    area:[['m²',1],['ha',10000],['km²',1e6],['ft²',0.09290304],['acre',4046.8564224]],
-    speed:[['km/h',1],['mph',1.609344],['kn',1.852],['m/s',3.6]]};
-  var DEF={weight:['kg','lb'],length:['km','mi'],volume:['L','gal (US)'],temp:['°C','°F'],area:['m²','ft²'],speed:['km/h','mph']};
-  var ucat='weight';
-  function uf(cat,u){var r=U[cat].filter(function(x){return x[0]===u;})[0];return r?r[1]:1;}
-  function conv(v,from,to){if(ucat==='temp'){if(from===to)return v;return from==='°C'?v*9/5+32:(v-32)*5/9;}return v*uf(ucat,from)/uf(ucat,to);}
-  function nice(v){if(!isFinite(v))return '';var a=Math.abs(v);return String(+v.toFixed(a>=100?2:a>=1?4:6));}
-  function unitsCat(cat){ucat=cat;var o=U[cat].map(function(x){return '<option>'+x[0]+'</option>';}).join('');$('un-ua').innerHTML=o;$('un-ub').innerHTML=o;$('un-ua').value=DEF[cat][0];$('un-ub').value=DEF[cat][1];if(cat==='temp')$('un-a').value='30';else $('un-a').value='1';uA();}
-  function uA(){$('un-b').value=nice(conv(parseFloat($('un-a').value),$('un-ua').value,$('un-ub').value));ref();}
-  function uB(){$('un-a').value=nice(conv(parseFloat($('un-b').value),$('un-ub').value,$('un-ua').value));ref();}
-  function ref(){var a=$('un-ua').value,b=$('un-ub').value;$('un-ref').textContent=ucat==='temp'?'30 °C = 86 °F · 0 °C = 32 °F · 37 °C = 98.6 °F':('1 '+a+' = '+nice(conv(1,a,b))+' '+b+' · 1 '+b+' = '+nice(conv(1,b,a))+' '+a);}
-  $('un-a').addEventListener('input',uA);$('un-b').addEventListener('input',uB);$('un-ua').addEventListener('change',uA);$('un-ub').addEventListener('change',uA);
-
-  /* dates (calendar + working days, SR public holidays) */
-  var HOL={};(X.hol||[]).forEach(function(h){HOL[h[0]]=h;});
-  function iso(d){return d.toISOString().slice(0,10);}
-  function isWork(d){var w=d.getUTCDay();return w!==0&&w!==6&&!HOL[iso(d)];}
-  function dates(){
-    var a=$('dt-a').value,b=$('dt-b').value,n=parseInt($('dt-n').value,10),k=$('dt-k').value,res=$('dt-res');
-    if(!a){res.innerHTML='<p>&nbsp;</p><b>–</b>';return;}
-    var A=new Date(a+'T12:00:00Z'),beyond=X.until&&((b&&b>X.until)||(!isNaN(n)&&n>0)),html='';
-    if(!isNaN(n)&&$('dt-n').value!==''){
-      var d=new Date(A),i=0,skipped=[];
-      if(k==='cal'){d=new Date(A.getTime()+n*864e5);}
-      else{var step=n<0?-1:1;while(i<Math.abs(n)){d=new Date(d.getTime()+step*864e5);if(isWork(d))i++;else if(HOL[iso(d)]&&d.getUTCDay()%6)skipped.push(holName(HOL[iso(d)]));}}
-      html='<p>'+esc(tr(k==='cal'?T.plusCal:T.plusWork,{n:n}))+'</p><b>'+esc(fmt('UTC',d,{day:'numeric',month:'long',year:'numeric'}))+'</b><span>'+esc(fmt('UTC',d,{weekday:'long'}))+'</span>'
-        +(skipped.length?'<small>'+esc(tr(T.holSkip,{n:skipped.length,l:skipped.join(', ')}))+'</small>':'');
-      beyond=X.until&&iso(d)>X.until;
-    }else if(b){
-      var B=new Date(b+'T12:00:00Z'),days=Math.round((B-A)/864e5),s=days<0?-1:1,wd=0,hs=[];
-      for(var t=new Date(A.getTime()+s*864e5);s>0?t<=B:t>=B;t=new Date(t.getTime()+s*864e5)){if(isWork(t))wd++;else if(HOL[iso(t)]&&t.getUTCDay()%6)hs.push(holName(HOL[iso(t)]));}
-      var w=Math.floor(Math.abs(days)/7),r=Math.abs(days)%7;
-      html='<p>'+esc(T.between)+'</p><b>'+Math.abs(days)+' '+esc(Math.abs(days)===1?T.day:T.days)+'</b><span>'+esc(tr(T.weeks,{w:w,d:r}))+'</span><span class="alt">'+wd+' '+esc(T.workDays)+'</span>'
-        +(hs.length?'<small>'+esc(tr(T.holSkip,{n:hs.length,l:hs.join(', ')}))+'</small>':'');
-    }else{html='<p>&nbsp;</p><b>–</b>';}
-    if(beyond)html+='<small>'+esc(tr(T.beyond,{d:fmt('UTC',new Date(X.until+'T12:00:00Z'),{day:'numeric',month:'short',year:'numeric'})}))+'</small>';
-    res.innerHTML=html;
-  }
-  ['dt-a','dt-b','dt-n','dt-k'].forEach(function(i){$(i).addEventListener('input',dates);$(i).addEventListener('change',dates);});
-
-  /* ---------- call planner ---------- */
-  function relDiff(d){var a=Math.abs(d);return d===0?T.relSame:tr(d>0?T.relAhead:T.relBehind,{n:a,h:a===1?T.hr1:T.hrN});}
-  function renderOverlap(){
-    var now=new Date(),tz=$('overlap-city').value||NL,c=zLabel(tz)||{label:tz,sub:''};
-    var diff=Math.round((offMin(tz,now)-offMin(SR,now))/60),srHour=+partsIn(SR,now).h;
-    $('overlap-note').innerHTML=tr(esc(T.ovNote),{c:'<strong>'+esc(c.label)+'</strong>',d:'<strong>'+esc(relDiff(diff))+'</strong>'});
-    var b='';for(var hh=0;hh<24;hh++){var oh=((hh+diff)%24+24)%24,col='#E5E7EB',srDay=hh>=7&&hh<=22,ocDay=oh>=7&&oh<=22;if(hh>=9&&hh<=17&&oh>=9&&oh<=17)col='var(--forest)';else if(srDay&&ocDay)col='var(--leaf)';
-      b+='<div style="background:'+col+(hh===srHour?';box-shadow:inset 0 0 0 2px var(--coral)':'')+'" title="Suriname '+pad(hh)+':00 = '+esc(c.label)+' '+pad(oh)+':00"></div>';}
-    $('overlap-bar').innerHTML=b;
-    var nl=Math.round((offMin(NL,now)-offMin(SR,now))/60),ny=Math.round((offMin('America/New_York',now)-offMin(SR,now))/60);
-    $('diff-now').textContent=tr(T.diffNow,{nl:nl,ny:ny===0?T.nySame:tr(ny>0?T.nyAhead:T.nyBehind,{n:Math.abs(ny),h:Math.abs(ny)===1?T.hr1:T.hrN})});
-  }
-  $('overlap-bar').addEventListener('click',function(ev){var d=ev.target.closest('#overlap-bar>div');if(d)$('overlap-note').textContent=d.title;});
-
-  /* ---------- init ---------- */
-  $('worldclock').innerHTML=CITIES.map(function(c){return '<div'+(c.home?' class="home"':'')+'><p translate="no">'+esc(c.label)+'</p><small>'+esc(c.sub||'')+'</small><b data-clock="'+c.tz+'" translate="no">00:00</b><em></em></div>';}).join('');
-  var userTz='UTC';try{userTz=Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC';}catch(e){}
-  fillSel(cFrom,userTz===SR?NL:userTz,userTz);fillSel(cTo,SR,userTz);fillHM();setNow();
-  [cFrom,cTo,hSel,mSel,apSel,cDate].forEach(function(el){el.addEventListener('change',compute);});
-  $('conv-swap').addEventListener('click',function(){var a=cFrom.value;cFrom.value=cTo.value;cTo.value=a;compute();});
-  $('conv-now').addEventListener('click',setNow);
-  $('fmt-24').addEventListener('click',function(){setFmt(false);});$('fmt-12').addEventListener('click',function(){setFmt(true);});
-  var oc=$('overlap-city');oc.innerHTML=CITIES.filter(function(c){return !c.home&&c.tz!=='UTC';}).map(function(c){return '<option value="'+c.tz+'"'+(c.tz===NL?' selected':'')+'>'+esc(c.label)+' ('+esc(c.sub)+')</option>';}).join('');
-  oc.addEventListener('change',renderOverlap);
-  $('dt-a').value=srToday();
-  unitsCat('weight');paintFmt();tick();renderOverlap();dst();holidays();
-  try{var lastCv=localStorage.getItem('tm-cv');if(lastCv&&lastCv!=='tz'){var tb=D.querySelector('.cv-t[data-cvt="'+lastCv+'"]');if(tb)tb.click();}}catch(e){}
-  if(location.hash==='#money'||location.hash==='#units'||location.hash==='#dates'){var hb=D.querySelector('.cv-t[data-cvt="'+location.hash.slice(1)+'"]');if(hb)hb.click();}
-  setInterval(tick,1000);setInterval(function(){renderOverlap();holidays();},60000);
-})();
-</script>'''
-
-
 def _time_holidays():
     """Public holidays from data/holidays.json + data/biz_holidays_extra.json,
     deduped by date, sorted. Returns (list of {d, en, nl}, covered_until_iso,
@@ -32336,185 +32002,6 @@ def _time_holidays():
     out.sort(key=lambda h: h["d"])
     until = out[-1]["d"] if out else ""
     return out, until, incomplete
-
-
-def build_time_page():
-    """suriname-time.html v2 (Oct 2026): time, dates and everyday converters.
-
-    Live Suriname clock + automatic clock-change banner (NL / US, from the
-    browser's time-zone data), public-holiday card with countdown and long
-    weekends, converter hub (time zones, money at the live CME rate from
-    /data/home_live.json, units, dates incl. working days), call planner,
-    world clocks, difference table and FAQ. JS strings in _TM2_I18N."""
-    esc = html_lib.escape
-    today = datetime.now(SR_TZ).date()
-    title = "Time in Suriname: Local Time, Holidays &amp; Converter"
-    desc = ("What time is it in Suriname? Live Paramaribo time, the next public holiday and long weekend, "
-            "a time-zone converter, SRD money and unit converters, and the difference to the Netherlands and the US.")
-    faq = [
-        ("Does Suriname use daylight saving time?",
-         "No. Suriname stays on UTC&minus;3 all year and never changes its clocks. Countries that do observe "
-         "daylight saving, such as the Netherlands, the United Kingdom and the United States, shift by an hour "
-         "twice a year, so the difference to Suriname changes with their seasons, not ours."),
-        ("What is the time difference between Suriname and the Netherlands?",
-         "The Netherlands is 4 hours ahead of Suriname in its winter (late October to late March) and 5 hours "
-         "ahead in its summer. The banner at the top of this page tells you when the next switch happens."),
-        ("What time zone is Suriname in?",
-         "Suriname Time (SRT), UTC&minus;3. It shares this offset with French Guiana, Argentina and the eastern "
-         "coast of Brazil. The whole country uses a single time zone."),
-        ("When is the next public holiday in Suriname?",
-         "The holiday card on this page counts down to the next official public holiday and shows which ones "
-         "make a long weekend. Dates of Hindu, Islamic, Chinese and Javanese holidays follow their own calendars "
-         "and are added once the government announces them."),
-        ("How do I count working days in Suriname?",
-         "Use the Dates tab of the converter: it skips Saturdays, Sundays and Surinamese public holidays. For "
-         "deadlines and payment terms there is also the full working days calculator on SurinameBusiness.com."),
-        ("Which exchange rate does the money converter use?",
-         "The latest cambio rate published by the Central Market Exchange (CME), the same rate shown on the "
-         "Market Rates page. Changing dollars or euros into SRD uses the buying rate, buying dollars or euros "
-         "uses the selling rate. Banks and cambios can differ slightly."),
-        ("When do the clocks change in Europe?",
-         "In the EU and the UK, clocks go forward on the last Sunday of March and back on the last Sunday of "
-         "October. On those two days the difference between Suriname and the Netherlands switches between 4 and "
-         "5 hours."),
-    ]
-    head = _hub_head(title, desc, "suriname-time.html", faq=faq)
-    head = head.replace("</head>", _TM2_CSS + "\n</head>")
-    hero = _hub_hero("Time, dates and converters", "What Time Is It in Suriname?",
-                     "Live Suriname time, the next holiday, and converters for time zones, money and units. "
-                     "Suriname is UTC&minus;3, all year, no daylight saving.").replace("{NAV}", nav_html("surtime"))
-
-    hols, until, incomplete = _time_holidays()
-    upcoming = [h for h in hols if h["d"] >= today.isoformat()][:8]
-    WD = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-
-    def _hol_tag(d):
-        wd = d.weekday()
-        if wd in (0, 4):
-            return '<span class="hl-tag lw">Long weekend</span>'
-        if wd in (1, 3):
-            return '<span class="hl-tag br">Bridge day possible</span>'
-        if wd in (5, 6):
-            return '<span class="hl-tag we">On a weekend</span>'
-        return ''
-    hol_rows = ""
-    for h in upcoming:
-        d = datetime.strptime(h["d"], "%Y-%m-%d").date()
-        hol_rows += ('<li data-d="' + h["d"] + '"><span class="hl-d"><b translate="no">' + str(d.day) + '</b>'
-                     '<small translate="no" data-mo="' + h["d"] + '">' + d.strftime("%b") + '</small></span>'
-                     '<span class="hl-n"><b>' + esc(h["en"]) + '</b><small>' + WD[d.weekday()] + '</small>'
-                     + _hol_tag(d) + '</span><span class="hl-c" data-cd="' + h["d"] + '"></span></li>')
-    nxt = upcoming[0] if upcoming else None
-    hol_card = ""
-    if nxt:
-        nd = datetime.strptime(nxt["d"], "%Y-%m-%d").date()
-        hol_card = ('<section class="tm-card hl" id="holidays" data-sec="holidays">'
-                    '<div class="hl-top"><div><p class="tm-k" id="hl-k">Next public holiday</p>'
-                    '<h2 class="serif hl-name">' + esc(nxt["en"]) + '</h2>'
-                    '<p class="hl-when"><span translate="no" data-srdate="' + nxt["d"] + '">' + WD[nd.weekday()] + ' ' + nd.strftime("%d %B") + '</span></p></div>'
-                    '<div class="hl-big"><b id="hl-n" translate="no">' + str((nd - today).days) + '</b><small id="hl-u">days</small></div></div>'
-                    '<p class="hl-today" id="hl-today" hidden></p>'
-                    '<ul class="hl-list">' + hol_rows + '</ul>'
-                    '<p class="tm-src">Official public holidays (Ministry of Education list). Lunar-calendar dates are added once announced. '
-                    'See all festivals on <a href="/events.html">Events &amp; Festivals</a>.</p></section>')
-
-    # Converter hub
-    conv_time = ('<div class="cv-p" data-cv="tz">'
-                 '<div class="cv-grid"><div><label for="conv-hour">Time</label><div class="cv-row">'
-                 '<select id="conv-hour" aria-label="Hour"></select><b class="cv-sep">:</b>'
-                 '<select id="conv-min" aria-label="Minute"></select>'
-                 '<select id="conv-ap" aria-label="AM or PM" style="display:none"><option value="AM">AM</option><option value="PM">PM</option></select>'
-                 '<button id="conv-now" type="button" class="tm-btn">Now</button></div>'
-                 '<label for="conv-date">Date</label><input type="date" id="conv-date">'
-                 '<label for="conv-from">From</label><select id="conv-from"></select>'
-                 '<button id="conv-swap" type="button" class="tm-btn cv-swap">&#8645; Swap</button>'
-                 '<label for="conv-to">To</label><select id="conv-to"></select></div>'
-                 '<div class="cv-res"><p id="conv-result-label">Result</p><b id="conv-result-time" translate="no">00:00</b>'
-                 '<span id="conv-result-date"></span><small id="conv-diff"></small></div></div></div>')
-    conv_money = ('<div class="cv-p" data-cv="money" hidden>'
-                  '<div class="cv-grid"><div><label for="mn-amt">Amount</label>'
-                  '<div class="cv-row"><input id="mn-amt" type="number" inputmode="decimal" min="0" step="any" value="100">'
-                  '<select id="mn-cur" aria-label="Currency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="SRD">SRD</option></select></div>'
-                  '<p class="cv-hint" id="mn-src">&nbsp;</p></div>'
-                  '<div class="cv-res" id="mn-res"><p>&nbsp;</p><b>&ndash;</b></div></div>'
-                  '<p class="cv-foot">Cambio rates from the Central Market Exchange. All banks and the official CBvS rate: '
-                  '<a href="/currency.html">Market Rates</a>.</p></div>')
-    UNITS_CATS = [("weight", "Weight"), ("length", "Length"), ("volume", "Volume &amp; fuel"),
-                  ("temp", "Temperature"), ("area", "Area &amp; land"), ("speed", "Speed")]
-    conv_units = ('<div class="cv-p" data-cv="units" hidden><div class="un-cats">'
-                  + "".join(f'<button type="button" class="un-c{" on" if i == 0 else ""}" data-u="{k}">{l}</button>'
-                            for i, (k, l) in enumerate(UNITS_CATS))
-                  + '</div><div class="un-io"><div class="cv-row"><input id="un-a" type="number" inputmode="decimal" step="any" value="1" aria-label="Value">'
-                  '<select id="un-ua" aria-label="Unit"></select></div><span class="un-eq">=</span>'
-                  '<div class="cv-row"><input id="un-b" type="number" inputmode="decimal" step="any" aria-label="Result">'
-                  '<select id="un-ub" aria-label="Unit"></select></div></div><p class="un-ref" id="un-ref"></p></div>')
-    conv_dates = ('<div class="cv-p" data-cv="dates" hidden><div class="cv-grid"><div>'
-                  '<label for="dt-a">From</label><input type="date" id="dt-a">'
-                  '<label for="dt-b">To</label><input type="date" id="dt-b">'
-                  '<label for="dt-n">Or add days to the first date</label>'
-                  '<div class="cv-row"><input id="dt-n" type="number" inputmode="numeric" step="1" placeholder="e.g. 30">'
-                  '<select id="dt-k" aria-label="Kind of days"><option value="cal">calendar days</option><option value="work">working days</option></select></div></div>'
-                  '<div class="cv-res" id="dt-res"><p>&nbsp;</p><b>&ndash;</b></div></div>'
-                  '<p class="cv-foot">Working days skip Saturdays, Sundays and Surinamese public holidays. For deadlines and payment terms: '
-                  '<a href="https://surinamebusiness.com/en/working-days-calculator" '
-                  'data-l10n-href=\'{"nl": "https://surinamebusiness.com/werkdagen-berekenen"}\'>'
-                  'Working days calculator</a>.</p></div>')
-    conv = ('<section class="tm-card" id="converter" data-sec="converter"><div class="tm-hd"><h2 class="serif">Converter</h2></div>'
-            '<div class="cv-tabs" role="tablist">'
-            '<button type="button" class="cv-t on" data-cvt="tz">Time zones</button>'
-            '<button type="button" class="cv-t" data-cvt="money">Money</button>'
-            '<button type="button" class="cv-t" data-cvt="units">Units</button>'
-            '<button type="button" class="cv-t" data-cvt="dates">Dates</button></div>'
-            + conv_time + conv_money + conv_units + conv_dates + '</section>')
-
-    clock = ('<section class="tm-clock" data-sec="clock"><div class="tc-l"><p class="tm-k">Suriname &middot; UTC&minus;3</p>'
-             '<b id="sr-clock" class="tc-time" translate="no">00:00:00</b><p id="sr-date" class="tc-date"></p></div>'
-             '<div class="tc-r"><div class="tc-fmt" role="group" aria-label="Clock format">'
-             '<button type="button" id="fmt-24">24h</button><button type="button" id="fmt-12">12h</button></div>'
-             '<div class="tc-q" id="tc-q"></div></div></section>'
-             '<div class="tm-dst" id="tm-dst" hidden></div>')
-
-    call = ('<section class="tm-card" id="call"><div class="tm-hd"><h2 class="serif">Best time to call abroad</h2></div>'
-            '<div class="cv-row" style="margin-bottom:.6rem"><label for="overlap-city" class="sr-only">Compare Suriname with</label>'
-            '<select id="overlap-city"></select></div>'
-            '<p id="overlap-note" class="tm-note">&nbsp;</p>'
-            '<div id="overlap-bar" class="ov-bar"></div>'
-            '<div class="ov-ax" translate="no"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>'
-            '<div class="ov-leg"><span><i style="background:var(--forest)"></i>Business hours in both</span>'
-            '<span><i style="background:var(--leaf)"></i>Awake in both, fine to call</span>'
-            '<span><i style="background:#E5E7EB"></i>Night somewhere, avoid</span>'
-            '<span><i style="background:#fff;box-shadow:inset 0 0 0 2px var(--coral)"></i>Now in Suriname</span></div>'
-            '<p class="tm-src">Hours are Suriname time. Tap or hover a block to see the time abroad.</p></section>')
-
-    rows = [
-        ("Netherlands", "Amsterdam", "4 hours ahead in winter, 5 in summer", "Yes"),
-        ("United Kingdom", "London", "3 hours ahead in winter, 4 in summer", "Yes"),
-        ("France", "Paris", "4 hours ahead in winter, 5 in summer", "Yes"),
-        ("US East Coast", "New York, Miami", "2 hours behind in winter, 1 in summer", "Yes"),
-        ("Brazil (east)", "S&atilde;o Paulo", "Same time", "No"),
-        ("French Guiana", "Cayenne", "Same time", "No"),
-        ("Guyana", "Georgetown", "1 hour behind", "No"),
-        ("India", "Mumbai", "8 hours 30 minutes ahead", "No"),
-        ("China", "Beijing", "11 hours ahead", "No"),
-        ("Indonesia (Java)", "Jakarta", "10 hours ahead", "No"),
-    ]
-    trs = "".join(f'<tr><td><b>{p}</b><small>{c}</small></td><td>{d}</td><td>{s}</td></tr>' for p, c, d, s in rows)
-    table = ('<section class="tm-card"><div class="tm-hd"><h2 class="serif">Time difference from Suriname</h2></div>'
-             '<p id="diff-now" class="tm-note">&nbsp;</p>'
-             '<div class="tb-wrap"><table class="tm-tbl"><thead><tr><th>Place</th><th>Difference from Suriname</th><th>Daylight saving?</th></tr></thead>'
-             '<tbody>' + trs + '</tbody></table></div>'
-             '<p class="tm-note" style="margin-top:.8rem">Suriname runs on one time zone, Suriname Time (SRT), 3 hours behind UTC, and never '
-             'changes its clocks. Because the Netherlands and the United States do change theirs, the difference shifts by an hour twice '
-             'a year. Every tool on this page uses live time-zone data, so it stays correct through those changes.</p></section>')
-    world = ('<section class="tm-card"><div class="tm-hd"><h2 class="serif">Suriname vs the world, right now</h2></div>'
-             '<div id="worldclock" class="wc"></div></section>')
-
-    main = ('<main class="tm2 max-w-3xl mx-auto px-5 py-6 pb-24">' + clock + hol_card + conv + call + world + table
-            + _hub_faq_html(faq) + '</main>')
-    data = {"hol": [[h["d"], h["en"], h["nl"]] for h in hols], "until": until, "inc": incomplete}
-    data_js = ('<script>window.TM2=' + json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-               + ';window.TM2_I18N=' + json.dumps(_TM2_I18N, ensure_ascii=False, separators=(",", ":")) + ';</script>')
-    return head + hero + main + data_js + _TM2_JS + "\n" + footer_html() + "\n</body>\n</html>"
 
 
 def _flight_page_slugs():
@@ -32642,7 +32129,6 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs, market_slugs=None):
         ("about-suriname",         "0.8", "monthly"),
         ("suriname-history.html",  "0.8", "monthly"),
         ("matches.html",            "0.8", "daily"),
-        ("suriname-time.html",      "0.7", "daily"),
         ("sranan-tongo-dictionary.html", "0.8", "monthly"),
         ("daily-notices.html", "0.9", "daily"),
         ("crossword.html",   "0.9", "daily"),
@@ -32786,7 +32272,6 @@ def build_llms_txt():
 - [ATM Finder]({S}/atms.html): every ATM in Suriname on a map with live up/down status where the bank publishes it, plus which cards each machine accepts (BNETS, Mastercard, Visa, foreign cards).
 - [Live Scores]({S}/matches.html): live scores and fixtures in Suriname time (UTC-3): Natio Suriname internationals (men, women, youth), the Suriname Major League with results and the official table, the Concacaf Caribbean Cup, Oranje and Brazil, world football (Champions League, Premier League, Eredivisie, World Cup when it runs and more), NBA games, India and West Indies cricket, Formula 1 and fight nights (UFC, Glory Kickboxing, boxing), plus recent results.
 - [Suriname Radio]({S}/radio): live streams of Surinamese FM stations in one player (Radio 10, Apintie, ABC, SRS, Boskopu, Rapar, Garuda, Trishul, Pertjajah, NIO and more), with favourites and the data use per hour.
-- [Suriname Time and World Clock]({S}/suriname-time.html): current Suriname time (UTC-3, no daylight saving), a live world-clock band and a two-way time-zone converter with a Netherlands call-overlap helper.
 
 ## Oil and gas
 - [Suriname Oil and Gas Overview]({S}/oil-and-gas.html): the whole sector in one page. Suriname has no offshore production yet; first oil from the GranMorgu development in Block 58 is targeted for 2028, while onshore fields produce around 17,000 barrels a day. Includes live Brent crude and the latest sector headlines.
@@ -36793,7 +36278,8 @@ if __name__ == "__main__":
             '<p>The 2026 World Cup is over. Every other kickoff, tip-off and fight night is on our '
             '<a href="/matches.html">Live Scores</a> page, in Suriname time.</p></body></html>'),
         "matches.html":            build_matches_page(matches_data),
-        "suriname-time.html":      build_time_page(),
+        # Time & Converter page removed 2 Dec 2026 (AB): old URL forwards to the homepage
+        "suriname-time.html":      _retired_stub("/", esr=True),
         "atms.html":               build_atms_page(atm_list, atm_meta, atm_ref),
         "gas-cylinders.html":      _gas_page_safe(gas_points, gas_info),
         "sranan-tongo-dictionary.html": build_dictionary_page(),
