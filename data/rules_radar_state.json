@@ -32,7 +32,9 @@
   "govsr_terms_a9f98f30ccf8": "2026-11-24",
   "dna_ingediend_0e75b11a61bc": "2026-11-27",
   "dna_in_behandeling_16c90351f9b8": "2026-11-27",
-  "belastingdienst_news_6808d874ac6a": "2026-11-30"
+  "belastingdienst_news_6808d874ac6a": "2026-11-30",
+  "dna_in_behandeling_fc3061a976f3": "2026-12-02",
+  "dna_goedgekeurd_05dfe54a29b6": "2026-12-02"
  },
  "belastingdienst_wetten": {
   "value": [
@@ -58,7 +60,7 @@
    "https://belastingdienst.sr/wp-content/uploads/2024/10/Wet-Loonbelasting.pdf",
    "https://belastingdienst.sr/wp-content/uploads/2024/10/Wet-Loterijbelasting.pdf"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "only 0 links found (layout changed?)"
  },
@@ -67,7 +69,7 @@
    "2024",
    "2"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "Command '['pdftotext', '/tmp/tmped17pves/x.pdf', '-']' returned non-zero exit status 1."
  },
@@ -76,7 +78,7 @@
    "2024",
    "3"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "Command '['pdftotext', '/tmp/tmpn8j3n3kw/x.pdf', '-']' returned non-zero exit status 1."
  },
@@ -85,7 +87,7 @@
    "2002",
    "96"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "Command '['pdftotext', '/tmp/tmpuah5zw5g/x.pdf', '-']' returned non-zero exit status 1."
  },
@@ -94,7 +96,7 @@
    "2025",
    "8"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "HTTP Error 403: Forbidden"
  },
@@ -103,7 +105,7 @@
    "500",
    "5000"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "HTTP Error 403: Forbidden"
  },
@@ -111,18 +113,18 @@
   "value": [
    "1"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "minimum_wage": {
   "value": "61,25",
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "cbvs_denominations": {
   "value": "SRD 5, SRD 10, SRD 20, SRD 50, SRD 100, SRD 200 en SRD 500",
   "ok": "2026-10-12",
-  "fails": 49,
+  "fails": 50,
   "error": "HTTP Error 403: Forbidden",
   "fail_alerted": "2026-10-15"
  },
@@ -140,7 +142,6 @@
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-eleltronische-communicatie/",
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-houdende-goedkeuring-overeenkomst-eco-en-technische-samenwerking-sur-en-jamaica/",
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-wijz-vuurwapenwet/",
-   "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-toezicht-betaaldienstverleners/",
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-algemene-douanewet-2024/",
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-toezicht-depositobeschermingssysteem/",
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-financiele-inclusie/",
@@ -194,7 +195,7 @@
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-houdende-nadere-wijz-wetboek-van-strafrecht-g-b-1911-no-1-zoals-laatstelijk-gewijz-bij-s-b-2020-no-42/",
    "/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/ontwerpwet-schadefonds-gewelds-en-verkeersmisdrijven/"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "dna_in_behandeling": {
@@ -209,7 +210,6 @@
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-vakantiewet-2021/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-ongevallenregeling-2021/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-houdende-intrekking-wet-rij-en-voertuigenbelasting-2018/",
-   "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-rechtspraak-belastingzaken/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-wet-collectieve-rechten-inheemse-en-tribale-volken-reg/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-bescherming-privacy-en-persoonsgegevens/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-wet-collectieve-rechten-inheemse-en-tribale-volken-traditionele-woon-en-leefgebieden/",
@@ -235,6 +235,7 @@
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-kostenwet-invordering-belastingen/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-algemene-douanewet-2026/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-wijz-wet-belastingdienst-suriname-s-b-2024-no-176/",
+   "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-toezicht-betaaldienstverleners/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-wet-duurzaam-natuurbeheer/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/wet-beschermd-kustgebied/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-wet-gebruik-wegbermen/",
@@ -269,7 +270,7 @@
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-houdende-nadere-wijziging-van-het-wetboek-van-strafvordering-ltstelijk-gewzg-s-b-2023-no-135/",
    "/wetgeving/ontwerpwetten-bij-dna/in-behandeling/ontwerpwet-instelling-verkeersautoriteit/"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "dna_goedgekeurd": {
@@ -281,6 +282,7 @@
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-minimum-age-convention-no-138-geneva-06-juni-1973/",
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-wijz-arbeidsadviescollege/",
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-algemene-wet-belastingen/",
+   "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-rechtspraak-belastingzaken/",
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-houdende-wijziging-surinaams-burgerlijk-wetboek/",
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-verlening-surinaamse-nationaliteit-aan-lia-kwok-tjon-en-103-anderen/",
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-houdende-goedkeuring-toetreding-rep-sur-tot-de-4-haagse-kinderbeschermende-verdragen/",
@@ -335,7 +337,7 @@
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-houdende-goedkeuring-united-national-convention-against-corruption-uncac/",
    "/wetgeving/ontwerpwetten-bij-dna/goedgekeurd/ontwerpwet-wijz-rijwet-1971-alsmede-nadere-wijz-wet-aansprakelijkheidsverzekering-motorrijtuigen-1/"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "govsr_terms": {
@@ -502,7 +504,7 @@
    "https://gov.sr/wijziging-besluit-negatieve-lijst/",
    "https://gov.sr/zvf/"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "belastingdienst_news": {
@@ -524,47 +526,47 @@
    "https://belastingdienst.sr/technische-storing-oktober-2026/",
    "https://belastingdienst.sr/technische-storing/"
   ],
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "mismatched tag: line 93, column 2"
  },
- "_last_run": "2026-11-30",
+ "_last_run": "2026-12-02",
  "guide_belastingdienst_contact": {
   "fails": 0,
   "error": "page almost empty (blocked or layout changed?)",
   "value": "ok",
-  "ok": "2026-11-30"
+  "ok": "2026-12-02"
  },
  "guide_apf_contact": {
   "value": "ok",
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0,
   "error": "HTTP Error 403: Forbidden"
  },
  "guide_kkf_contact": {
   "value": "ok",
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "guide_financieringswijzer": {
   "value": "ok",
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "guide_nob_products": {
   "fails": 0,
   "error": "page almost empty (blocked or layout changed?)",
   "value": "ok",
-  "ok": "2026-11-30"
+  "ok": "2026-12-02"
  },
  "guide_werktijden": {
   "value": "ok",
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  },
  "guide_iud_negatieve_lijst": {
   "value": "ok",
-  "ok": "2026-11-30",
+  "ok": "2026-12-02",
   "fails": 0
  }
 }
