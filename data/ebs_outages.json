@@ -50,6 +50,39 @@
       "date": "3 December 2026",
       "date_iso": "2026-12-03",
       "type": "planned",
+      "link": "https://nvebs.com/nieuws/1671/gepland-onderhoud-donderdag-3-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEDEELTE ABIGAELLUSTWEG TUSSEN SHARMALAAN EN RAMBALIE SOEMAIWEG, GEDEELTE RONALD KOORNDIJKWEG – NOORD TUSSEN WILLIAM BOURNEWEG EN GERRIT NIEKOOPWEG, GEDEELTE RONALD KOORNDIJKWEG – ZUID TUSSEN GUNO HOENWEG EN ANBIKAPERSAD JINKOE RAIWEG, GERRIT NIEKOOPWEG, PRIVISHANWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "ABIGAELLUSTWEG",
+        "RONALD KOORNDIJKWEG – NOORD",
+        "RONALD KOORNDIJKWEG – ZUID",
+        "GERRIT NIEKOOPWEG",
+        "PRIVISHANWEG"
+      ],
+      "cross": [
+        "SHARMALAAN",
+        "RAMBALIE SOEMAIWEG",
+        "WILLIAM BOURNEWEG",
+        "GERRIT NIEKOOPWEG",
+        "GUNO HOENWEG",
+        "ANBIKAPERSAD JINKOE RAIWEG"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.77017,
+          -55.22663
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=f539d8587bed45009d76671248522a27"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 3 DECEMBER 2026",
+      "date": "3 December 2026",
+      "date_iso": "2026-12-03",
+      "type": "planned",
       "link": "https://nvebs.com/nieuws/1668/gepland-onderhoud-donderdag-3-december-2026",
       "time": "09:00 – 14:00",
       "area": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN KARIMANWEG EN SATHOEWEG, BABOE G. SEWRAJSINGHWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
@@ -64,9 +97,30 @@
       "district": "",
       "district_src": "",
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD VRIJDAG 4 DECEMBER 2026",
+      "date": "4 December 2026",
+      "date_iso": "2026-12-04",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1669/gepland-onderhoud-vrijdag-4-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEHEEL LEIDING 9A EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "LEIDING 9A"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.8271,
+          -55.26467
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=600a9adf2bdb4d848f12d6bd5b0af2d5"
     }
   ],
-  "last_updated": "2026-12-02T11:07:46.020245+00:00",
+  "last_updated": "2026-12-02T15:07:52.625576+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }

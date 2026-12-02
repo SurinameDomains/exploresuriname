@@ -1,12 +1,54 @@
 {
-  "notices": [],
+  "notices": [
+    {
+      "kind": "planned",
+      "area": "Lust en Rust Serie A met met alle zijwegen",
+      "station": "",
+      "impact": "low",
+      "bulk_closed": false,
+      "bulk_alt": [],
+      "start_iso": "2026-12-02",
+      "end_iso": "2026-12-05",
+      "t_from": "08:00",
+      "t_to": "19:00",
+      "windows": [
+        [
+          "2026-12-02T08:00",
+          "2026-12-02T19:00"
+        ],
+        [
+          "2026-12-03T08:00",
+          "2026-12-03T19:00"
+        ],
+        [
+          "2026-12-04T08:00",
+          "2026-12-04T19:00"
+        ],
+        [
+          "2026-12-05T08:00",
+          "2026-12-05T19:00"
+        ]
+      ],
+      "end_dt": "2026-12-05T19:00",
+      "text": "De SWM maakt hierbij bekend dat zij van woensdag 2 december tot en met zaterdag 5 december 2026, dagelijks van 08.00 uur tot 19.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Lust en Rust, serie A, Commewijne.",
+      "link": "https://swm.sr/storing-onderhoud/"
+    }
+  ],
   "active": [],
-  "planned": [],
+  "planned": [
+    {
+      "area": "Lust en Rust Serie A met met alle zijwegen",
+      "description": "De SWM maakt hierbij bekend dat zij van woensdag 2 december tot en met zaterdag 5 december 2026, dagelijks van 08.00 uur tot 19.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Lust en Rust, serie A, Commewijne.",
+      "start": "2026-12-02",
+      "end": "2026-12-05",
+      "date": "2026-12-02"
+    }
+  ],
   "published": true,
-  "last_notice_seen": "2026-12-02T08:07",
-  "cards_on_page": 2,
+  "last_notice_seen": "2026-12-02T12:07",
+  "cards_on_page": 1,
   "page_ok": true,
-  "last_updated": "2026-12-02T11:07:42.516805+00:00",
+  "last_updated": "2026-12-02T15:07:24.271302+00:00",
   "source": "https://swm.sr/storing-onderhoud/",
   "v": 3
 }
