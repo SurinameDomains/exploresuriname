@@ -2,25 +2,25 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1796198508
+   "fetched": 1796199381
   },
   "fr24_EAX": {
    "ok": true,
-   "fetched": 1796198508
+   "fetched": 1796199381
   },
   "bw": {
    "ok": true,
-   "fetched": 1796198508
+   "fetched": 1796199381
   },
   "afkl": {
    "ok": true,
-   "fetched": 1796197587,
-   "calls_today": 9,
+   "fetched": 1796199381,
+   "calls_today": 10,
    "err": ""
   },
   "fr24_hist": {
    "ok": true,
-   "fetched": 1796193094
+   "fetched": 1796199381
   }
  },
  "fl_hist": {
@@ -60,6 +60,6 @@
   "T7JUN": 1794741363,
   "XSR723": 1795016770,
   "PY9940": 1795823197,
-  "VJT993": 1796126518
+  "VJT993": 1796199381
  }
 }
