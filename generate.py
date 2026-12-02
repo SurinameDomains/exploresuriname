@@ -2235,7 +2235,7 @@ _OG_PAGE_CARDS = {
     "suriname-oil-timeline.html": "suriname-oil-timeline", "suriname-oil-contracts.html": "suriname-oil-contracts",
     "suriname-oil-government.html": "suriname-oil-government", "suriname-oil-jobs.html": "suriname-oil-jobs",
     "korjaal.html": "korjaal", "heiligenweg-jam.html": "heiligenweg-jam", "anaconda.html": "anaconda",
-    "troefcall.html": "troefcall",
+    "troefcall.html": "troefcall", "radio.html": "radio",
     "muskieto.html": "muskieto", "quiz.html": "quiz", "map-game.html": "map-game",
     "about.html": "about", "contact.html": "contact", "privacy.html": "privacy",
     "submit-business.html": "submit-business", "activities.html": "activities",
@@ -5237,6 +5237,7 @@ _SI_LIST = [
     {"n": "Flights: PBM Arrivals and Departures", "u": "flights.html", "c": "Guides", "a": "Suriname"},
     {"n": "ATM Finder: Live Status & Which Cards Work", "u": "atms.html", "c": "Guides", "a": "Suriname"},
     {"n": "Gas Cylinder Finder: Refill Points & Prices", "u": "gas-cylinders.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Suriname Radio Live: FM Stations Online", "u": "radio.html", "c": "Guides", "a": "Suriname"},
     {"n": "Weather and Tides: 7-Day Forecast", "u": "conditions.html", "c": "Guides", "a": "Suriname"},
     {"n": "Suriname News: Oil, Gas and Finance", "u": "news.html", "c": "Guides", "a": "Suriname"},
     {"n": "Suriname Oil & Gas: Overview", "u": "oil-and-gas.html", "c": "Guides", "a": "Suriname"},
@@ -5333,6 +5334,9 @@ _GUIDE_KW = {
  "daily-notices.html":      "pharmacy pharmacies on call outage water power cinema movies apotheek dienstdoende stroomstoring waterstoring bioscoop films",
  "flights.html":            "flights arrivals departures airport pbm eax zanderij zorg en hoop flight status delay delayed landed klm slm copa gol pickup check-in vluchten aankomst vertrek vliegveld vertraging vertraagd geland ophalen inchecken",
  "atms.html":               "atm atms cash machine withdraw card geldautomaat pinautomaat pinnen geld opnemen bank",
+ "radio.html":              "radio live radio fm station stations zender zenders radiozender radiozenders luisteren "
+                            "online radio stream apintie radio 10 abc srs boskopu rapar acme garuda trishul pertjajah "
+                            "sangeetmala pipel nio koyeba shalom immanuel rasonic ishara sunrise trending color lpm",
  "gas-cylinders.html":      "gas cylinder cylinders cooking gas lpg propane refill bottle bottles gasbom gasbommen gasfles gasflessen "
                             "gascilinder gascilinders gas cilinder kookgas ogane ebs gas hervullen gas bestellen gasprijs "
                             "gasprijzen gas prijs 20 lbs 28 lbs 40 lbs 100 lbs composiet verkooppunten",
@@ -8223,7 +8227,7 @@ def nav_html(active="home", prefix=""):
     _EXPLORE = (_EXPL | _EAT) - {"events"}
     _PLAN  = {"visitor", "itinerary", "safety", "roads", "entry", "customs", "health", "getaround", "besttime"}
     # Flights moved Plan -> Live on 20 Oct 2026 (live board, flights.py)
-    _LIVE  = {"currency", "flights", "forecast", "daily-notices", "atms", "gas", "matches", "surtime"}
+    _LIVE  = {"currency", "flights", "forecast", "daily-notices", "atms", "gas", "matches", "radio", "surtime"}
     _GAMES = {"troefcall", "crossword", "quiz", "mapgame", "korjaal", "anaconda", "muskieto", "busjam"}
     _OILG  = {"oilgas", "oilblocks", "granmorgu", "oiltimeline", "oilcontracts",
               "oilgov", "oiljobs"}
@@ -8340,6 +8344,7 @@ def nav_html(active="home", prefix=""):
         f'<a href="{prefix}atms.html"           {_link_cls("atms")}          >ATM Finder</a>'
         f'<a href="{prefix}gas-cylinders.html"  {_link_cls("gas")}           >Gas Cylinders</a>'
         f'<a href="{prefix}matches.html"        {_link_cls("matches")}       >Live Scores</a>'
+        f'<a href="{prefix}radio.html"          {_link_cls("radio")} translate="no" data-l10n=\'{{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}}\'>Radio</a>'
         f'<a href="{prefix}suriname-time.html"  {_link_cls("surtime")}       >Time &amp; Converter</a>'
     )
 
@@ -8441,6 +8446,8 @@ def nav_html(active="home", prefix=""):
         _mob_link(f"{prefix}atms.html",          "ATM Finder",       "atms")          +
         _mob_link(f"{prefix}gas-cylinders.html", "Gas Cylinders",    "gas")           +
         _mob_link(f"{prefix}matches.html",       "Live Scores",      "matches")       +
+        _mob_link(f"{prefix}radio.html",         "Radio",            "radio").replace(
+            "<a ", '<a translate="no" data-l10n=\'{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}\' ', 1) +
         _mob_link(f"{prefix}suriname-time.html", "Time & Converter", "surtime")
     )
     mob_games_items = (
@@ -8710,6 +8717,7 @@ def footer_html(prefix=""):
         <a class="ftr-lnk" href="{prefix}atms.html">ATM Finder</a>
         <a class="ftr-lnk" href="{prefix}gas-cylinders.html">Gas Cylinders</a>
         <a class="ftr-lnk" href="{prefix}matches.html">Live Scores</a>
+        <a class="ftr-lnk" href="{prefix}radio.html" translate="no" data-l10n='{{"nl": "Radio", "es": "Radio", "zh": "电台", "fr": "Radio", "pt": "Rádio"}}'>Radio</a>
         <a class="ftr-lnk" href="{prefix}suriname-time.html">Time &amp; Converter</a>
         <a class="ftr-lnk" href="{prefix}news.html">News</a>
       </div>
@@ -32617,6 +32625,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs, market_slugs=None):
         ("flights.html",    "0.8", "daily"),
         ("atms.html",       "0.8", "daily"),
         ("gas-cylinders.html", "0.7", "weekly"),
+        ("radio.html",      "0.7", "weekly"),
         ("kfc.html",        "0.8", "weekly"),
         ("pizza-hut.html",  "0.8", "weekly"),
         ("conditions.html", "0.8", "daily"),
@@ -32776,6 +32785,7 @@ def build_llms_txt():
 - [Gas Cylinder Finder]({S}/gas-cylinders): the nearest Ogane sale points to swap a 20 or 28 lbs cooking gas cylinder (map and nearest-to-me), the official refill prices, and how to order 40 and 100 lbs cylinders with delivery days per neighbourhood.
 - [ATM Finder]({S}/atms.html): every ATM in Suriname on a map with live up/down status where the bank publishes it, plus which cards each machine accepts (BNETS, Mastercard, Visa, foreign cards).
 - [Live Scores]({S}/matches.html): live scores and fixtures in Suriname time (UTC-3): Natio Suriname internationals (men, women, youth), the Suriname Major League with results and the official table, the Concacaf Caribbean Cup, Oranje and Brazil, world football (Champions League, Premier League, Eredivisie, World Cup when it runs and more), NBA games, India and West Indies cricket, Formula 1 and fight nights (UFC, Glory Kickboxing, boxing), plus recent results.
+- [Suriname Radio]({S}/radio): live streams of Surinamese FM stations in one player (Radio 10, Apintie, ABC, SRS, Boskopu, Rapar, Garuda, Trishul, Pertjajah, NIO and more), with favourites and the data use per hour.
 - [Suriname Time and World Clock]({S}/suriname-time.html): current Suriname time (UTC-3, no daylight saving), a live world-clock band and a two-way time-zone converter with a Netherlands call-overlap helper.
 
 ## Oil and gas
@@ -36849,6 +36859,19 @@ if __name__ == "__main__":
         }))
     except Exception as _e:
         print(f"  troefcall page failed: {_e}")
+
+    # ── Radio (radio_pages.py; 1 Dec 2026) ── Live > Radio, /radio: Surinamese FM stations in one player.
+    # Streams play straight from the stations (no proxy). A failure here only drops this page.
+    try:
+        from radio_pages import build_radio_pages
+        pages.update(build_radio_pages({
+            "PAGE_HEAD":   PAGE_HEAD,
+            "nav_html":    nav_html,
+            "footer_html": footer_html,
+            "SITE_URL":    SITE_URL,
+        }))
+    except Exception as _e:
+        print(f"  radio page failed: {_e}")
 
     # ── Business tools (business_pages.py, data/business_rules.json) ────────
     # Pure local build: reads rules + data/biz_feeds.json + data/max_prices.json
