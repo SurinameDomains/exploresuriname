@@ -36331,16 +36331,7 @@ if __name__ == "__main__":
     except Exception as _e:
         print(f"  radio page failed: {_e}")
 
-    # ── Tax-deadline calendar feed (tax_calendar.py) ─────────────────────────
-    # The business tools moved to surinamebusiness.com (18 Oct 2026); only their
-    # calendar feed data/belasting-deadlines.ics stays here, so existing
-    # subscriptions keep updating (business engine removed 2 Dec 2026).
-    try:
-        from tax_calendar import build_tax_calendar
-        _biz_files = build_tax_calendar(SITE_URL)
-    except Exception as _e:  # never let the feed break the build; old file stays
-        print(f"  ERROR tax calendar skipped (previous version kept): {_e}")
-        _biz_files = {}
+    # ── Old business-tool URLs (tools moved to surinamebusiness.com 18 Oct 2026) ─
     # Every old business-tool URL is an instant redirect stub to its counterpart
     # on surinamebusiness.com (_moved_stub; build_i18n writes /nl/ stubs to the Dutch URL).
     pages.update({_f: _moved_stub(_f) for _f in _SB_MOVED})
@@ -36431,8 +36422,8 @@ if __name__ == "__main__":
             print(f"  OK  {fname}")
     if _ff_unchanged:
         print(f"  OK  flora & fauna: {_ff_unchanged} unchanged pages left as built")
-    # Non-HTML business files (calendar feed). Written verbatim: no HTML post-processing.
-    for _bfn, _bcontent in list(_biz_files.items()) + list(_ff_files.items()):
+    # Non-HTML Flora & Fauna files (css/js/search index). Written verbatim: no HTML post-processing.
+    for _bfn, _bcontent in list(_ff_files.items()):
         _bd = _os_pages.path.dirname(_bfn)
         if _bd:
             _os_pages.makedirs(_bd, exist_ok=True)
