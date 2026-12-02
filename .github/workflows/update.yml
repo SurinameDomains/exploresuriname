@@ -34,20 +34,6 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      # Business tools: the calculation engine must pass its tests before its
-      # pages are rebuilt. A failure does NOT stop the rest of the site: the
-      # business pages are then skipped and their previous versions stay live.
-      - name: Test business engine (biz_engine.js)
-        id: biztest
-        continue-on-error: true
-        run: node --test tests/biz_engine.test.cjs
-
-      - name: Keep previous business pages if the engine failed its tests
-        if: steps.biztest.outcome == 'failure'
-        run: |
-          echo "::warning::biz_engine.js failed its tests: business pages are NOT rebuilt this run (previous versions stay live)."
-          echo "BIZ_SKIP=1" >> "$GITHUB_ENV"
-
       - name: Generate all pages
         env:
           AERODATABOX_KEY:   ${{ secrets.AERODATABOX_KEY }}
@@ -73,7 +59,6 @@ jobs:
           git add nl/ es/ || true
           git add data/ || true
           git add listing/ .last_run sitemap.xml robots.txt llms.txt tailwind.css search-index.json listing_lastmod_cache.json || true
-          git add real-estate/ post-ad.html my-ads.html || true
           git add indexnow_state.json || true
           git add translations.json translation_segments.json i18n_segments.json || true
           git add images/ image_cache.json image_widths.json || true

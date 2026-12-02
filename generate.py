@@ -5271,21 +5271,6 @@ _SI_LIST = [
        "c": "Activities", "a": "Suriname", "k": _kw(a, "Activities")} for a in ACTIVITIES],
 ]
 
-# ── Business tools (business_pages.py, Sep 2026) ───────────────────────────
-# Registry lives in business_pages.py so nav, search, sitemap and llms.txt all
-# read the same list. Entries already carry their own Dutch keyword blob ("k").
-try:
-    from business_pages import (BIZ_SEARCH as _BIZTOOLS_SEARCH, BIZ_KEYS as _BIZTOOLS_KEYS,
-                                BIZ_SITEMAP as _BIZTOOLS_SITEMAP, llms_section as _biztools_llms,
-                                nav_groups as _biztools_nav_groups, NAV_MENU as _BIZTOOLS_NAV_MENU)
-except Exception as _biz_imp_err:  # never let the Business section break the rest of the site
-    print(f"  ERROR business_pages import failed, Business section skipped: {_biz_imp_err}")
-    _BIZTOOLS_SEARCH, _BIZTOOLS_KEYS, _BIZTOOLS_SITEMAP = [], set(), []
-    _BIZTOOLS_NAV_MENU = []
-    def _biztools_nav_groups():
-        return []
-    def _biztools_llms(_u):
-        return ""
 # Business tools moved to surinamebusiness.com (18 Oct 2026): their old URLs are
 # redirect stubs, so they left the search index. The Learn page "Doing Business
 # in Suriname" carries the business keywords and links on to the sister site.
@@ -32013,7 +31998,7 @@ def _flight_page_slugs():
         return set()
 
 
-def build_sitemap(biz_slugs, act_slugs, nat_slugs, market_slugs=None):
+def build_sitemap(biz_slugs, act_slugs, nat_slugs):
     """Generate sitemap.xml covering all pages and listing URLs."""
     today = datetime.now(SR_TZ).strftime("%Y-%m-%d")
 
@@ -32171,17 +32156,6 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs, market_slugs=None):
             f"  </url>"
         )
 
-    # Marketplace ads. Weekly on purpose: an ad is only worth indexing while it
-    # is still for sale. Sold ones carry noindex and are left out here.
-    for slug in (market_slugs or []):
-        urls.append(
-            f"  <url>\n"
-            f"    <loc>{SITE_URL}/marketplace/{slug}/</loc>\n"
-            f"    <lastmod>{today}</lastmod>\n"
-            f"    <changefreq>weekly</changefreq>\n"
-            f"    <priority>0.6</priority>\n"
-            f"  </url>"
-        )
 
     _act_nat_set = set(act_slugs) | set(nat_slugs)
     for slug in biz_slugs:
@@ -36299,9 +36273,7 @@ if __name__ == "__main__":
             '<a class="b o" href="/restaurants.html">Where to Eat</a>'
             '<a class="b o" href="/hotels.html">Where to Stay</a>'
             '<a class="b o" href="/services.html">Local Services</a>'
-            '</div>__MK_PENDING_JS__</body></html>').replace(
-                '</style>', __import__("market").PENDING_AD_CSS + '</style>').replace(
-                '__MK_PENDING_JS__', __import__("market").PENDING_AD_JS),
+            '</div></body></html>'),
     }
 
     # ── Oil & Gas section (oilgas_pages.py, data/oilgas.json) ───────────────
@@ -36359,40 +36331,19 @@ if __name__ == "__main__":
     except Exception as _e:
         print(f"  radio page failed: {_e}")
 
-    # ── Business tools (business_pages.py, data/business_rules.json) ────────
-    # Pure local build: reads rules + data/biz_feeds.json + data/max_prices.json
-    # (written by the separate biz_feeds.yml workflow). No network here.
+    # ── Tax-deadline calendar feed (tax_calendar.py) ─────────────────────────
+    # The business tools moved to surinamebusiness.com (18 Oct 2026); only their
+    # calendar feed data/belasting-deadlines.ics stays here, so existing
+    # subscriptions keep updating (business engine removed 2 Dec 2026).
     try:
-        from business_pages import build_business_pages
-    except Exception as _e:  # import already reported above
-        def build_business_pages(_ctx):
-            return {}, {}
-    _biz_pages, _biz_files = build_business_pages({
-        "hub_head":      _hub_head,
-        "hub_hero":      _hub_hero,
-        "hub_faq":       _hub_faq_html,
-        "nav_html":      nav_html,
-        "footer_html":   footer_html,
-        "SITE_URL":      SITE_URL,
-        "bank_rates":    bank_rates,
-        "banks_updated": banks_updated,
-        "cbvs_rates":    cbvs_rates,
-        "cbvs_live":     cbvs_live,
-        "cbvs_updated":  cbvs_updated,
-    })
-    # Moved 18 Oct 2026: the business tools live on surinamebusiness.com now.
-    # Every old URL becomes an instant redirect stub to its counterpart there
-    # (_moved_stub; build_i18n writes /nl/ stubs to the Dutch URL). The engine
-    # above still runs for the tax-deadline calendar feed (_biz_files), so
-    # existing calendar subscriptions keep updating; its pages are discarded.
+        from tax_calendar import build_tax_calendar
+        _biz_files = build_tax_calendar(SITE_URL)
+    except Exception as _e:  # never let the feed break the build; old file stays
+        print(f"  ERROR tax calendar skipped (previous version kept): {_e}")
+        _biz_files = {}
+    # Every old business-tool URL is an instant redirect stub to its counterpart
+    # on surinamebusiness.com (_moved_stub; build_i18n writes /nl/ stubs to the Dutch URL).
     pages.update({_f: _moved_stub(_f) for _f in _SB_MOVED})
-    try:
-        from business_pages import BIZ_FILES as _BF_CHECK
-        _unmapped = [_f for _f in _BF_CHECK if _f not in _SB_MOVED]
-        if _unmapped:
-            print("  WARN business pages without a surinamebusiness.com target:", ", ".join(_unmapped))
-    except Exception:
-        pass
 
     # ── Flora & Fauna (flora_fauna_pages.py, data/flora_fauna/*.json) ───────
     # Pure local build, no network. Pages are directories (flora-fauna/x/index.html);
@@ -36431,7 +36382,6 @@ if __name__ == "__main__":
         "post-ad.html":           _retired_stub("/doing-business-in-suriname"),
         "my-ads.html":            _retired_stub("/doing-business-in-suriname"),
     })
-    _market_slugs = []
 
     import os as _os_pages
     try:
@@ -36689,7 +36639,7 @@ if __name__ == "__main__":
     act_slugs = [b["slug"] for b in ADVENTURES_BIZ + SIGHTSEEING] + act_inline_slugs
 
     with open("sitemap.xml", "w", encoding="utf-8") as f:
-        f.write(build_sitemap(list(_BIZ.keys()), act_slugs, nat_slugs, _market_slugs))
+        f.write(build_sitemap(list(_BIZ.keys()), act_slugs, nat_slugs))
 
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write(build_robots())

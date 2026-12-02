@@ -1833,13 +1833,21 @@ def localize(soup, lang: str, rel_path: str, langs=None):
 
 # ── per-page hreflang/x-default (identical set on every tree) ─────────────────
 # Clean URLs: pages listed here are published without ".html" (GitHub Pages
-# serves x.html at /x). Read from the business registry; if that import fails,
-# fall back to the old behaviour (with .html) rather than breaking the build.
-try:
-    from business_pages import BIZ_FILES as _CLEAN_FILES
-    _CLEAN_FILES = set(_CLEAN_FILES)
-except Exception:
-    _CLEAN_FILES = set()
+# serves x.html at /x). These 33 are the old business-tool URLs (now redirect
+# stubs to surinamebusiness.com, _SB_MOVED in generate.py); the list was read
+# from business_pages.BIZ_FILES until that module was removed on 2 Dec 2026.
+_CLEAN_FILES = {
+    "business.html", "btw-calculator.html", "salary-calculator.html", "minimum-wage-suriname.html",
+    "timesheet.html", "vacation-calculator.html", "payslip-generator.html", "income-tax-calculator.html",
+    "tax-deadlines.html", "working-days-calculator.html", "pricing-calculator.html",
+    "import-cost-calculator.html", "invoice-generator.html", "receipt-generator.html",
+    "payment-reminder.html", "btw-register.html", "amount-in-words.html", "cash-counter.html",
+    "loan-calculator.html", "break-even-calculator.html", "qr-code-generator.html",
+    "barcode-generator.html", "pdf-tools.html", "image-tools.html", "business-card-maker.html",
+    "government-tenders.html", "max-prices-basic-goods.html", "start-business-suriname.html",
+    "btw-guide-suriname.html", "hiring-staff-suriname.html", "import-export-suriname.html",
+    "business-financing-suriname.html", "government-contacts-suriname.html",
+}
 # Non-business pages that are also published without ".html" (keep in sync with
 # the hrefs/canonical in generate.py).
 _CLEAN_FILES |= {"about-suriname.html", "heiligenweg-jam.html"}

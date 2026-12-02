@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./generate.py", "./oilgas_pages.py", "./market.py", "./business_pages.py", "./douane.py"],
+  content: ["./generate.py", "./oilgas_pages.py", "./douane.py"],
   theme: { extend: {} },
   plugins: [],
   // Nav class compaction (Oct 2026): these utilities were only written out in
