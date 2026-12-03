@@ -32,6 +32,27 @@
       "end_dt": "2026-12-05T19:00",
       "text": "De SWM maakt hierbij bekend dat zij van woensdag 2 december tot en met zaterdag 5 december 2026, dagelijks van 08.00 uur tot 19.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Lust en Rust, serie A, Commewijne.",
       "link": "https://swm.sr/storing-onderhoud/"
+    },
+    {
+      "kind": "planned",
+      "area": "De Mohamed Rashied Pierkhanweg en wel het gedeelte tussen de Mawakaboweg tot de Magentakanaalweg met alle zijwegen die er voorkomen",
+      "station": "",
+      "impact": "low",
+      "bulk_closed": false,
+      "bulk_alt": [],
+      "start_iso": "2026-12-03",
+      "end_iso": "2026-12-04",
+      "t_from": "19:00",
+      "t_to": "06:00",
+      "windows": [
+        [
+          "2026-12-03T19:00",
+          "2026-12-04T06:00"
+        ]
+      ],
+      "end_dt": "2026-12-04T06:00",
+      "text": "De SWM maakt hierbij bekend dat zij in de nacht van donderdag 3 op vrijdag 4 december 2026, van 19.00 uur tot 06.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet aan de Mohamed Rashied Pierkhanweg.",
+      "link": "https://swm.sr/storing-onderhoud/"
     }
   ],
   "active": [],
@@ -42,13 +63,20 @@
       "start": "2026-12-02",
       "end": "2026-12-05",
       "date": "2026-12-02"
+    },
+    {
+      "area": "De Mohamed Rashied Pierkhanweg en wel het gedeelte tussen de Mawakaboweg tot de Magentakanaalweg met alle zijwegen die er voorkomen",
+      "description": "De SWM maakt hierbij bekend dat zij in de nacht van donderdag 3 op vrijdag 4 december 2026, van 19.00 uur tot 06.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet aan de Mohamed Rashied Pierkhanweg.",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "date": "2026-12-03"
     }
   ],
   "published": true,
-  "last_notice_seen": "2026-12-03T04:09",
-  "cards_on_page": 1,
+  "last_notice_seen": "2026-12-03T08:07",
+  "cards_on_page": 2,
   "page_ok": true,
-  "last_updated": "2026-12-03T07:09:10.544592+00:00",
+  "last_updated": "2026-12-03T11:07:27.950797+00:00",
   "source": "https://swm.sr/storing-onderhoud/",
   "v": 3
 }
