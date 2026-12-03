@@ -1,63 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD DONDERDAG 3 DECEMBER 2026",
-      "date": "3 December 2026",
-      "date_iso": "2026-12-03",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1671/gepland-onderhoud-donderdag-3-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEDEELTE ABIGAELLUSTWEG TUSSEN SHARMALAAN EN RAMBALIE SOEMAIWEG, GEDEELTE RONALD KOORNDIJKWEG – NOORD TUSSEN WILLIAM BOURNEWEG EN GERRIT NIEKOOPWEG, GEDEELTE RONALD KOORNDIJKWEG – ZUID TUSSEN GUNO HOENWEG EN ANBIKAPERSAD JINKOE RAIWEG, GERRIT NIEKOOPWEG, PRIVISHANWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "ABIGAELLUSTWEG",
-        "RONALD KOORNDIJKWEG – NOORD",
-        "RONALD KOORNDIJKWEG – ZUID",
-        "GERRIT NIEKOOPWEG",
-        "PRIVISHANWEG"
-      ],
-      "cross": [
-        "SHARMALAAN",
-        "RAMBALIE SOEMAIWEG",
-        "WILLIAM BOURNEWEG",
-        "GERRIT NIEKOOPWEG",
-        "GUNO HOENWEG",
-        "ANBIKAPERSAD JINKOE RAIWEG"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.77038,
-          -55.22655
-        ],
-        [
-          5.77017,
-          -55.22663
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=f539d8587bed45009d76671248522a27"
-    },
-    {
-      "title": "GEPLAND ONDERHOUD DONDERDAG 3 DECEMBER 2026",
-      "date": "3 December 2026",
-      "date_iso": "2026-12-03",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1668/gepland-onderhoud-donderdag-3-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN KARIMANWEG EN SATHOEWEG, BABOE G. SEWRAJSINGHWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "COMMISSARIS WEYTHINGWEG",
-        "BABOE G. SEWRAJSINGHWEG"
-      ],
-      "cross": [
-        "KARIMANWEG",
-        "SATHOEWEG"
-      ],
-      "district": "",
-      "district_src": "",
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795"
-    },
-    {
       "title": "GEPLAND ONDERHOUD VRIJDAG 4 DECEMBER 2026",
       "date": "4 December 2026",
       "date_iso": "2026-12-04",
@@ -112,28 +55,97 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=b0bfeed7fc314a13b06af3d8202f58ec"
     },
     {
-      "title": "GEPLAND ONDERHOUD VRIJDAG 4 DECEMBER 2026",
-      "date": "4 December 2026",
-      "date_iso": "2026-12-04",
+      "title": "GEPLAND ONDERHOUD ZONDAG 6 DECEMBER 2026",
+      "date": "6 December 2026",
+      "date_iso": "2026-12-06",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1669/gepland-onderhoud-vrijdag-4-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEHEEL LEIDING 9A EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "link": "https://nvebs.com/nieuws/1673/gepland-onderhoud-zondag-6-december-2026",
+      "time": "08:00 – 16:00",
+      "area": "GEHEEL LEIDING 21B (ASFALTGEDEELTE), SAHTOEWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
       "streets": [
-        "LEIDING 9A"
+        "LEIDING 21B (ASFALTGEDEELTE)",
+        "SAHTOEWEG"
       ],
       "district": "Wanica",
       "district_src": "ebs",
       "pts": [
         [
-          5.8271,
-          -55.26467
+          5.75543,
+          -55.16795
         ]
       ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=600a9adf2bdb4d848f12d6bd5b0af2d5"
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=21628eaa0277424f830f3fb127c1b4e4"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD MAANDAG 7 DECEMBER 2026",
+      "date": "7 December 2026",
+      "date_iso": "2026-12-07",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1674/gepland-onderhoud-maandag-7-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEDEELTE LIVORNO BEEKHUIZENWEG TUSSEN 4E DWARSWEG EN MARTIN LUTHER KINGWEG, LIVORNOWEG, BLOEMENVELDWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "LIVORNO BEEKHUIZENWEG",
+        "LIVORNOWEG",
+        "BLOEMENVELDWEG"
+      ],
+      "cross": [
+        "4E DWARSWEG",
+        "MARTIN LUTHER KINGWEG"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.78655,
+          -55.17558
+        ],
+        [
+          5.77835,
+          -55.18691
+        ],
+        [
+          5.77858,
+          -55.19091
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=bc67a0f243764ecfb507a0d0dd70329e"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DINSDAG 8 DECEMBER 2026",
+      "date": "8 December 2026",
+      "date_iso": "2026-12-08",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1675/gepland-onderhoud-dinsdag-8-december-2026",
+      "time": "08:00 – 14:00",
+      "area": "GEHEEL JAKIN PROJECT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "JAKIN PROJECT"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=be3d1f33f25b4d2494ddf77b1a060557"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
+      "date": "9 December 2026",
+      "date_iso": "2026-12-09",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1676/gepland-onderhoud-woensdag-9-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "LA RECONTRE 1STE ZIJSTRAAT, LA RECONTRE 2E ZIJSTRAAT, LA RECONTRE 3E ZIJSTRAAT, LA RECONTRE MIDDENWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "LA RECONTRE 1STE ZIJSTRAAT",
+        "LA RECONTRE 2E ZIJSTRAAT",
+        "LA RECONTRE 3E ZIJSTRAAT",
+        "LA RECONTRE MIDDENWEG"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
     }
   ],
-  "last_updated": "2026-12-03T15:07:29.756149+00:00",
+  "last_updated": "2026-12-03T19:07:53.838236+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
