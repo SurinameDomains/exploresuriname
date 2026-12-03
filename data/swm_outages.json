@@ -35,6 +35,31 @@
     },
     {
       "kind": "planned",
+      "area": "Geheel Lachmanproject, Fredericiweg en zijwegen tot de Larecoweg",
+      "station": "",
+      "impact": "low_off",
+      "bulk_closed": false,
+      "bulk_alt": [],
+      "start_iso": "2026-12-03",
+      "end_iso": "2026-12-04",
+      "t_from": "08:00",
+      "t_to": "18:00",
+      "windows": [
+        [
+          "2026-12-03T08:00",
+          "2026-12-03T18:00"
+        ],
+        [
+          "2026-12-04T08:00",
+          "2026-12-04T18:00"
+        ]
+      ],
+      "end_dt": "2026-12-04T18:00",
+      "text": "De SWM maakt hierbij bekend dat zij op donderdag 3 december en vrijdag 4 december 2026, dagelijks van 08.00 uur tot 18.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet aan de Fredericiweg (omgeving Hazardsluis) in Nickerie.",
+      "link": "https://swm.sr/storing-onderhoud/"
+    },
+    {
+      "kind": "planned",
       "area": "De Mohamed Rashied Pierkhanweg en wel het gedeelte tussen de Mawakaboweg tot de Magentakanaalweg met alle zijwegen die er voorkomen",
       "station": "",
       "impact": "low",
@@ -65,6 +90,13 @@
       "date": "2026-12-02"
     },
     {
+      "area": "Geheel Lachmanproject, Fredericiweg en zijwegen tot de Larecoweg",
+      "description": "De SWM maakt hierbij bekend dat zij op donderdag 3 december en vrijdag 4 december 2026, dagelijks van 08.00 uur tot 18.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet aan de Fredericiweg (omgeving Hazardsluis) in Nickerie.",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "date": "2026-12-03"
+    },
+    {
       "area": "De Mohamed Rashied Pierkhanweg en wel het gedeelte tussen de Mawakaboweg tot de Magentakanaalweg met alle zijwegen die er voorkomen",
       "description": "De SWM maakt hierbij bekend dat zij in de nacht van donderdag 3 op vrijdag 4 december 2026, van 19.00 uur tot 06.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet aan de Mohamed Rashied Pierkhanweg.",
       "start": "2026-12-03",
@@ -73,10 +105,10 @@
     }
   ],
   "published": true,
-  "last_notice_seen": "2026-12-03T08:07",
-  "cards_on_page": 2,
+  "last_notice_seen": "2026-12-03T12:07",
+  "cards_on_page": 3,
   "page_ok": true,
-  "last_updated": "2026-12-03T11:07:27.950797+00:00",
+  "last_updated": "2026-12-03T15:07:27.373106+00:00",
   "source": "https://swm.sr/storing-onderhoud/",
   "v": 3
 }
