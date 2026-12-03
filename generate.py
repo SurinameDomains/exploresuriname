@@ -2236,6 +2236,9 @@ _OG_PAGE_CARDS = {
     "suriname-oil-government.html": "suriname-oil-government", "suriname-oil-jobs.html": "suriname-oil-jobs",
     "korjaal.html": "korjaal", "heiligenweg-jam.html": "heiligenweg-jam", "anaconda.html": "anaconda",
     "troefcall.html": "troefcall", "radio.html": "radio",
+    "official-documents-suriname.html": "official-documents", "suriname-passport.html": "official-documents",
+    "suriname-id-card.html": "official-documents", "suriname-extracts-certificates.html": "official-documents",
+    "suriname-driving-licence.html": "official-documents", "psa-document-suriname.html": "official-documents",
     "muskieto.html": "muskieto", "quiz.html": "quiz", "map-game.html": "map-game",
     "about.html": "about", "contact.html": "contact", "privacy.html": "privacy",
     "submit-business.html": "submit-business", "activities.html": "activities",
@@ -5218,6 +5221,12 @@ _SI_LIST = [
     {"n": "Local Services", "u": "services.html", "p": 1, "c": "Services", "a": "Suriname"},
     {"n": "Suriname Itinerary: 5, 7 and 10 Days", "u": "suriname-itinerary.html", "c": "Guides", "a": "Suriname"},
     {"n": "Is Suriname Safe? Safety Guide", "u": "is-suriname-safe.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Official Documents in Suriname", "u": "official-documents-suriname.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Surinamese Passport: Apply, Cost, Waiting Time", "u": "suriname-passport.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Surinamese ID Card: Apply, Replace, Lost", "u": "suriname-id-card.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Uittreksel, Birth Certificate and Declarations", "u": "suriname-extracts-certificates.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Surinamese Driving Licence: Renew Online", "u": "suriname-driving-licence.html", "c": "Guides", "a": "Suriname"},
+    {"n": "PSA Document: Who Qualifies and Cost", "u": "psa-document-suriname.html", "c": "Guides", "a": "Suriname"},
     {"n": "The Basics: Visas, SIMs and Money", "u": "visitor-guide.html", "c": "Guides", "a": "Suriname"},
     {"n": "Events and Festivals Calendar", "u": "events.html", "c": "Guides", "a": "Suriname"},
     {"n": "Market Rates: SRD Exchange", "u": "currency.html", "c": "Guides", "a": "Suriname"},
@@ -5297,6 +5306,19 @@ except Exception as _ff_imp_err:  # never let this section break the rest of the
 _GUIDE_KW = {
  "suriname-itinerary.html": "itinerary trip plan route days week guide reisschema rondreis",
  "is-suriname-safe.html":   "safe safety crime security veilig veiligheid",
+ "official-documents-suriname.html": "officiele documenten documenten papieren regelen burgerzaken cbb dbz bureau voor burgerzaken "
+                            "paspoort id-kaart uittreksel geboorteakte rijbewijs psa official documents papers government offices",
+ "suriname-passport.html":  "passport paspoort e-paspoort epaspoort pasport aanvragen verlengen vernieuwen kosten prijs wachttijd "
+                            "spoed noodpaspoort laissez-passer kinderpaspoort burgerzaken cbb reisdocument pasaporte passeport",
+ "suriname-id-card.html":   "id card id-kaart idkaart identiteitskaart e-id eid aanvragen vervangen verloren gestolen kosten boete "
+                            "ophalen klaar status burgerzaken cbb identity card cedula carte identite carteira identidade",
+ "suriname-extracts-certificates.html": "uittreksel uitreksel uittreksels gba bevolkingsregister nationaliteitsverklaring geboorteakte "
+                            "huwelijksakte overlijdensakte akte akten burgerlijke staat attestatie de vita szf aov familieboek "
+                            "stamboom legalisatie legaliseren apostille vertaling beedigde vertaler extract birth certificate",
+ "suriname-driving-licence.html": "rijbewijs rijbewijzen verlengen vernieuwen duplicaat internationaal rijbewijs rijbewijzen.gov.sr kps "
+                            "afdeling rijbewijzen nieuwe haven gooding rijschool theorie examen praktijk driving licence license",
+ "psa-document-suriname.html": "psa psa-document psa document psa kaart psa-kaart persoon personen van surinaamse afkomst diaspora "
+                            "aanvragen vernieuwen kosten psa.gov.sr entry fee visum zonder visum surinamers nederland",
  "visitor-guide.html":      "visa sim card esim money currency simkaart geld visum airport arrival tips basics tourist card toeristenkaart e-visa entry fee inreizen",
  "events.html":             "events festivals calendar agenda evenementen festival holidays feestdagen owru yari",
  "currency.html":           "exchange rate rates srd usd euro dollar cambio wisselkoers koers valuta money bank rates",
@@ -8208,7 +8230,7 @@ def nav_html(active="home", prefix=""):
     # Events has its own top-level link since 21 Oct 2026 (nav "B"), so it no
     # longer lights up / opens the Explore group (it is still listed inside it).
     _EXPLORE = (_EXPL | _EAT) - {"events"}
-    _PLAN  = {"visitor", "itinerary", "safety", "roads", "entry", "customs", "health", "getaround", "besttime"}
+    _PLAN  = {"visitor", "itinerary", "safety", "roads", "entry", "customs", "health", "getaround", "besttime", "papers"}
     # Flights moved Plan -> Live on 20 Oct 2026 (live board, flights.py)
     _LIVE  = {"currency", "flights", "forecast", "daily-notices", "atms", "gas", "matches", "radio"}
     _GAMES = {"troefcall", "crossword", "quiz", "mapgame", "korjaal", "anaconda", "muskieto", "busjam"}
@@ -8306,6 +8328,7 @@ def nav_html(active="home", prefix=""):
         f'<a href="{prefix}getting-around-suriname.html" {_link_cls("getaround")}  >Getting Around</a>'
         f'<a href="{prefix}on-the-road.html"             {_link_cls("roads")}      >Driving &amp; Traffic</a>'
         f'<a href="{prefix}is-suriname-safe.html"        {_link_cls("safety")}     >Is Suriname Safe?</a>'
+        f'<a href="{prefix}official-documents-suriname.html" {_link_cls("papers")} translate="no" data-l10n=\'{{"nl": "Officiële documenten", "es": "Documentos oficiales", "zh": "官方证件", "fr": "Documents officiels", "pt": "Documentos oficiais"}}\'>Official Documents</a>'
         f'<a href="{prefix}suriname-itinerary.html"      {_link_cls("itinerary")}  >Trip Itineraries</a>'
     )
     # Learn
@@ -8408,6 +8431,8 @@ def nav_html(active="home", prefix=""):
         _mob_link(f"{prefix}getting-around-suriname.html",  "Getting Around",     "getaround") +
         _mob_link(f"{prefix}on-the-road.html",              "Driving & Traffic",  "roads")     +
         _mob_link(f"{prefix}is-suriname-safe.html",         "Is Suriname Safe?",  "safety")    +
+        _mob_link(f"{prefix}official-documents-suriname.html", "Official Documents", "papers").replace(
+            "<a ", '<a translate="no" data-l10n=\'{"nl": "Officiële documenten", "es": "Documentos oficiales", "zh": "官方证件", "fr": "Documents officiels", "pt": "Documentos oficiais"}\' ', 1) +
         _mob_link(f"{prefix}suriname-itinerary.html",       "Trip Itineraries",   "itinerary")
     )
     mob_learn_items = (
@@ -8675,6 +8700,7 @@ def footer_html(prefix=""):
         <a class="ftr-lnk" href="{prefix}suriname-itinerary.html">Trip Itineraries</a>
         <a class="ftr-lnk" href="{prefix}is-suriname-safe.html">Is Suriname Safe?</a>
         <a class="ftr-lnk" href="{prefix}on-the-road.html">Driving &amp; Traffic</a>
+        <a class="ftr-lnk" href="{prefix}official-documents-suriname.html" translate="no" data-l10n='{{"nl": "Officiële documenten", "es": "Documentos oficiales", "zh": "官方证件", "fr": "Documents officiels", "pt": "Documentos oficiais"}}'>Official Documents</a>
       </div>
       <div class="ftr-h" style="margin-top:26px">Games</div>
       <div class="ftr-col">
@@ -28908,7 +28934,14 @@ if("IntersectionObserver" in window){
 
 
 def build_itinerary_page():
-    """Suriname itinerary hub: 5, 7 and 10 day plans linking nature and activity listings."""
+    """Suriname itinerary hub: 5, 7 and 10 day plans linking nature and activity listings.
+
+    v2 (3 Dec 2026): trip picker (5/7/10 days), a route map drawn from data/mapgame_places.json (the
+    official outline and verified coordinates of the map game), photo day cards and a plan-the-rest row.
+    Every English text that existed in v1 is kept word for word, so the translations in translations.json
+    keep matching; new words are data-l10n (6 languages) in _IT_TX. Map labels are place names (never
+    translated). Without JavaScript every section and the 5-day map stay visible."""
+    import json as _json
     title = "Suriname Itinerary: 5, 7 and 10 Day Plans"
     desc  = ("Day-by-day Suriname itineraries for 5, 7 and 10 days: Paramaribo&#8217;s UNESCO centre, "
              "the Commewijne plantations, Brownsberg, Galibi and the rainforest interior.")
@@ -28932,11 +28965,118 @@ def build_itinerary_page():
                      "Five, seven or ten days. City, plantations, jungle. "
                      "Built from the places listed on this site.").replace("{NAV}", nav_html("itinerary"))
 
-    def day(num, title_, body_):
-        return ('<div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-4">'
-                f'<p class="text-xs font-semibold uppercase tracking-widest mb-1" style="color:var(--coral)">Day {num}</p>'
-                f'<h3 class="serif text-lg font-bold text-gray-900 mb-3">{title_}</h3>'
-                f'<p class="text-gray-700 text-sm leading-relaxed">{body_}</p></div>')
+    def tx(d, tag="span", cls="", extra=""):
+        en = d["en"]
+        rest = {k: v for k, v in d.items() if k != "en"}
+        c = f' class="{cls}"' if cls else ""
+        return (f'<{tag}{c}{extra} translate="no" data-l10n="'
+                + html_lib.escape(_json.dumps(rest, ensure_ascii=False), quote=True) + f'">{en}</{tag}>')
+
+    T = _IT_TX
+
+    # ── photos (local cached copies when they exist) ──────────────────────────
+    _spot_img = {s["name"]: s.get("image", "") for s in NATURE_SPOTS}
+    _creds = []   # (label, Commons file page) for every Wikimedia photo used
+    def img(name_or_url, alt, eager=False):
+        u = _spot_img.get(name_or_url, name_or_url)
+        _m = re.search(r"upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)", u or "")
+        if _m and alt not in [c[0] for c in _creds]:
+            _creds.append((alt, "https://commons.wikimedia.org/wiki/File:" + _m.group(1)))
+        u = _localize_img(u) if u else ""
+        if not u:
+            return '<div class="it-ph it-ph0" aria-hidden="true"></div>'
+        ld = "eager" if eager else "lazy"
+        return (f'<div class="it-ph"><img src="{u}" alt="{alt}" translate="no" loading="{ld}" decoding="async" '
+                f'width="640" height="420"></div>')
+
+    # ── route map (equirectangular, same projection as the map game) ─────────
+    try:
+        with open("data/mapgame_places.json", encoding="utf-8") as _f:
+            _mg = _json.load(_f)
+        _ring, _geo = _mg["ring"], _mg["geo"]
+        _pl = {p["n"]: (p["la"], p["lo"]) for p in _mg["places"]}
+    except Exception:
+        _ring, _geo, _pl = [], {"lake": [], "rivers": []}, {}
+    _pl.setdefault("Palumeu", (3.35, -55.44))   # Wikipedia: 3°21'N 55°26'W (not in the map-game set)
+    _XMIN, _YMAX, _SC = -58.4773, 6.0435, 100.0
+    def _px(lo, la):
+        return ((lo - _XMIN) * _SC, (_YMAX - la) * _SC)
+    def _path(pts, close=True):
+        d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in (_px(lo, la) for lo, la in pts))
+        return d + (" Z" if close else "")
+    _land = (f'<path d="{_path(_ring)}" class="it-land"/>' if _ring else "")
+    _water = (f'<path d="{_path(_geo["lake"])}" class="it-lake"/>' if _geo.get("lake") else "") + "".join(
+        f'<path d="{_path(rv, close=False)}" class="it-riv"/>' for rv in _geo.get("rivers", []))
+
+    # stops: (place key, label, badge, trip) ; trip = 5 (core), 7 (coast), 10 (interior)
+    # stops: (place key, label, badge in the 5-day view, badge in the 7/10-day views or None = 5-day view only, trip)
+    # trip = 5 (core), 7 (coast), 10 (interior). In the wide views the core collapses to Paramaribo + Brownsberg.
+    STOPS = [("Paramaribo", "Paramaribo", "1·4", "1-5", 5), ("Nieuw Amsterdam", "Commewijne", "2", None, 5),
+             ("Brownsberg", "Brownsberg", "3", "3", 5), ("Colakreek", "Colakreek", "5", None, 5),
+             ("Jodensavanne", "Jodensavanne", "5", None, 5),
+             ("Galibi", "Galibi", "6-7", "6-7", 7), ("Bigi Pan", "Bigi Pan", "6-7", "6-7", 7),
+             ("Raleighvallen", "Raleighvallen", "6-10", "6-10", 10), ("Palumeu", "Palumeu", "6-10", "6-10", 10)]
+    # views: x0, y0, w, h in projected units; r = pin radius; which trips show
+    VIEWS = {"5": ((266, -2, 128, 122), 3.0, (5,)),
+             "7": ((120, -8, 356, 128), 7.5, (5, 7)),
+             "10": ((0, -8, 454, 478), 10.0, (5, 10))}
+    LBL = {"Paramaribo": (-1, 0), "Commewijne": (1, -1), "Brownsberg": (1, 0), "Colakreek": (-1, 0),
+           "Jodensavanne": (1, 0), "Galibi": (-1, 1.2), "Bigi Pan": (1, 1.2), "Raleighvallen": (1, 0),
+           "Palumeu": (1, 0)}
+
+    def _map(key):
+        (x0, y0, w, h), r, trips = VIEWS[key]
+        pins = []
+        for place, label, b5, bw_, trip in STOPS:
+            badge = b5 if key == "5" else bw_
+            if trip not in trips or place not in _pl or badge is None:
+                continue
+            x, y = _px(_pl[place][1], _pl[place][0])
+            cls = {5: "c5", 7: "c7", 10: "c10"}[trip]
+            dx, dy = LBL.get(label, (1, 0))
+            anchor = "start" if dx > 0 else "end"
+            fs = r * 1.15
+            tx_ = x + dx * r * 1.45
+            ty_ = y + fs * 0.36 + dy * r * 1.15
+            bw = max(1, len(badge)) * r * 0.62 + r * 0.9
+            pins.append(
+                f'<g class="it-pin {cls}"><rect x="{x - bw / 2:.1f}" y="{y - r:.1f}" width="{bw:.1f}" height="{2 * r:.1f}" '
+                f'rx="{r:.1f}"/><text x="{x:.1f}" y="{y + r * 0.36:.1f}" font-size="{r * 1.05:.1f}" '
+                f'text-anchor="middle" class="b">{badge}</text>'
+                f'<text x="{tx_:.1f}" y="{ty_:.1f}" font-size="{fs:.1f}" text-anchor="{anchor}" class="l" '
+                f'stroke-width="{r * 0.42:.1f}">{label}</text></g>')
+        return (f'<svg class="it-map" data-v="{key}" viewBox="{x0} {y0} {w} {h}" role="img" '
+                f'aria-label="{T["map_aria"]["en"]}" translate="no"{"" if key == "5" else " hidden"}>'
+                f'<rect x="-60" y="-60" width="600" height="620" class="it-sea"/>{_land}{_water}'
+                + "".join(pins) + "</svg>")
+
+    maps = "".join(_map(k) for k in ("5", "7", "10"))
+
+    # ── trip picker (the v1 summary sentences, now clickable) ────────────────
+    trips = [("5", "5 days", "Paramaribo, the Commewijne plantation loop and a Brownsberg overnight. City and easy day "
+                             "trips, no interior flights needed."),
+             ("7", "7 days", "The five-day core plus two days on the coast: leatherback turtle nesting at Galibi "
+                             "(February to August) or birdwatching at Bigi Pan."),
+             ("10", "10 days", "The deep interior, such as the Central Suriname Nature Reserve, Voltzberg or the Trio "
+                               "village at Palumeu, reached by small plane or long boat.")]
+    picker = "".join(
+        f'<button type="button" class="it-tab" role="tab" data-t="{k}" aria-selected="{"true" if k == "5" else "false"}">'
+        f'<span class="n">{lab}</span><span class="d">{d}</span></button>' for k, lab, d in trips)
+
+    def chip_book():
+        return tx(T["book"], "span", "it-chip it-book")
+
+    def chip_where(label, badge, cls="c5"):
+        return f'<span class="it-chip it-where {cls}" translate="no"><b>{badge}</b>{label}</span>'
+
+    def day(num, title_, body_, photo, where, book=False, eager=False):
+        return ('<article class="it-day">' + photo
+                + '<div class="it-body">'
+                f'<p class="it-k">Day {num}</p>'
+                f'<h3 class="serif">{title_}</h3>'
+                f'<p class="it-t">{body_}</p>'
+                f'<div class="it-chips">{where}{chip_book() if book else ""}</div>'
+                '</div></article>')
 
     body = ('<p class="text-gray-700 leading-relaxed mb-8">'
             'Suriname rewards a slow start: one or two days in the capital, then outward by river and road. '
@@ -28944,8 +29084,19 @@ def build_itinerary_page():
             'and the interior. Every stop links to a full page with photos, contact details and maps. '
             'Before you book anything, read ' + _ilink("visitor-guide.html", "The Basics")
             + ' for visas, SIM cards and money, and check ' + _ilink("is-suriname-safe.html", "our safety guide") + '.</p>')
-    body += '<!-- SURINAME ITINERARY: at-a-glance summary (high-extraction for search and AI answers) --><div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-6"><p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color:var(--forest2)">How Long Do You Need</p><h2 class="serif text-xl font-bold text-gray-900 mb-3">5, 7 or 10 days in Suriname</h2><p class="text-gray-700 text-sm leading-relaxed mb-5">Five days covers the capital and easy day trips. Seven days adds the coast or a rainforest overnight. Ten days reaches the deep interior. Compare at a glance, then read the day-by-day plans below.</p><div class="overflow-x-auto"><table class="w-full text-sm"><tbody><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">5 days</th><td class="py-3 text-gray-700 align-top">Paramaribo, the Commewijne plantation loop and a Brownsberg overnight. City and easy day trips, no interior flights needed.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">7 days</th><td class="py-3 text-gray-700 align-top">The five-day core plus two days on the coast: leatherback turtle nesting at Galibi (February to August) or birdwatching at Bigi Pan.</td></tr><tr><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">10 days</th><td class="py-3 text-gray-700 align-top">The deep interior, such as the Central Suriname Nature Reserve, Voltzberg or the Trio village at Palumeu, reached by small plane or long boat.</td></tr></tbody></table></div></div>'
-    body += '<h2 class="serif text-2xl font-bold text-gray-900 mb-5">The 5 Day Core</h2>'
+
+    body += ('<!-- SURINAME ITINERARY: at-a-glance summary (high-extraction for search and AI answers) -->'
+             '<section class="it-plan" id="plan">'
+             '<p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color:var(--forest2)">How Long Do You Need</p>'
+             '<h2 class="serif text-xl font-bold text-gray-900 mb-3">5, 7 or 10 days in Suriname</h2>'
+             '<p class="text-gray-700 text-sm leading-relaxed mb-5">Five days covers the capital and easy day trips. '
+             'Seven days adds the coast or a rainforest overnight. Ten days reaches the deep interior. Compare at a '
+             'glance, then read the day-by-day plans below.</p>'
+             f'<div class="it-grid"><div><div class="it-tabs" role="tablist">{picker}</div><p class="it-desc" id="it-desc" aria-live="polite"></p></div>'
+             f'<figure class="it-fig">{maps}<figcaption>{tx(T["map_cap"])}</figcaption></figure></div>'
+             '</section>')
+
+    body += '<h2 class="serif text-2xl font-bold text-gray-900 mb-5 mt-10">The 5 Day Core</h2><div class="it-days">'
 
     body += day(1, "Paramaribo&#8217;s Historic Centre",
         'Walk the ' + _ilink("listing/nature-paramaribo-historic-inner-city/", "UNESCO World Heritage inner city")
@@ -28953,47 +29104,169 @@ def build_itinerary_page():
         'Waterkant riverfront. Lunch at a roti shop such as '
         + _ilink("listing/roopram-roti-shop/", "Roopram") + ', dinner at '
         + _ilink("listing/souposo/", "Souposo") + ' or ' + _ilink("listing/baka-foto-restaurant/", "Baka Foto")
-        + ' inside the fort walls.')
+        + ' inside the fort walls.',
+        img("Paramaribo Historic Inner City", "Paramaribo", eager=True), chip_where("Paramaribo", "1"))
     body += day(2, "Commewijne Plantation Loop",
         'Cross the river for ' + _ilink("listing/nature-fort-nieuw-amsterdam/", "Fort Nieuw Amsterdam") + ', the coffee '
         'trails of ' + _ilink("listing/nature-peperpot-nature-park/", "Peperpot Nature Park") + ' and the restored '
         'plantation at ' + _ilink("listing/plantage-frederiksdorp/", "Frederiksdorp") + '. End with a sunset boat trip '
-        'on the ' + _ilink("listing/nature-commewijne-river/", "Commewijne River") + ' looking for river dolphins.')
+        'on the ' + _ilink("listing/nature-commewijne-river/", "Commewijne River") + ' looking for river dolphins.',
+        img("Fort Nieuw Amsterdam", "Fort Nieuw Amsterdam"), chip_where("Commewijne", "2"))
     body += day(3, "South to Brokopondo",
         'Head inland to ' + _ilink("listing/nature-brownsberg-nature-park/", "Brownsberg Nature Park") + ', the plateau '
         'overlooking the vast Brokopondo reservoir. Howler monkeys at dawn, waterfall trails by day. '
-        'Most travellers take a guided overnight package; see our ' + _ilink("activities.html", "tours and activities") + '.')
+        'Most travellers take a guided overnight package; see our ' + _ilink("activities.html", "tours and activities") + '.',
+        img("Brownsberg Nature Park", "Brownsberg"), chip_where("Brownsberg", "3"), book=True)
     body += day(4, "Brownsberg to the City",
         'Morning on the trails, then back to Paramaribo. Evening food crawl: Javanese warungs, '
         + _ilink("listing/de-gadri/", "De Gadri") + ' or Surinamese classics at '
-        + _ilink("listing/tori-oso/", "Tori Oso") + '.')
+        + _ilink("listing/tori-oso/", "Tori Oso") + '.',
+        img("/images/home-market.webp", "Paramaribo"), chip_where("Paramaribo", "4"))
     body += day(5, "Colakreek or Jodensavanne, Then Shopping",
         'Swim in the tea-coloured creeks at ' + _ilink("listing/nature-colakreek/", "Colakreek") + ', or visit the '
-        'Jodensavanne ruins, a UNESCO World Heritage site since 2023. Last-minute gifts: see our ' + _ilink("shopping.html", "shopping guide") + '.')
+        'Jodensavanne ruins, a UNESCO World Heritage site since 2023. Last-minute gifts: see our ' + _ilink("shopping.html", "shopping guide") + '.',
+        img("Colakreek", "Colakreek"), chip_where("Colakreek · Jodensavanne", "5"))
+    body += "</div>"
 
-    body += ('<h2 class="serif text-2xl font-bold text-gray-900 mb-5 mt-8">With 7 Days</h2>'
-             '<div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-6">'
-             '<p class="text-gray-700 text-sm leading-relaxed">Add two days on the coast. From February to '
-             'August, sea turtles nest on the beaches of '
-             + _ilink("listing/nature-galibi-nature-reserve/", "Galibi Nature Reserve")
-             + ', reached by boat from Albina. Giant leatherback numbers have fallen sharply since the early '
-             '2000s, so sightings are likely but not guaranteed. Outside turtle season, go west instead: the lagoons of '
-             + _ilink("listing/nature-bigi-pan-nature-reserve/", "Bigi Pan") + ' near Nickerie are one of the best '
-             'birdwatching sites in South America, scarlet ibis included.</p></div>')
+    def ext(key, heading, text_, photo, where_html):
+        return (f'<section class="it-ext" data-x="{key}" id="days-{key}">'
+                f'<h2 class="serif text-2xl font-bold text-gray-900 mb-5 mt-10">{heading}</h2>'
+                '<article class="it-day it-wide">' + photo
+                + '<div class="it-body">'
+                f'<p class="it-t">{text_}</p>'
+                f'<div class="it-chips">{where_html}{chip_book()}</div>'
+                '</div></article></section>')
 
-    body += ('<h2 class="serif text-2xl font-bold text-gray-900 mb-5">With 10 Days</h2>'
-             '<div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-6">'
-             '<p class="text-gray-700 text-sm leading-relaxed">Ten days unlocks the deep interior. Fly or boat '
-             'into the ' + _ilink("listing/nature-central-suriname-nature-reserve/", "Central Suriname Nature Reserve")
-             + ' and climb the granite dome of '
-             + _ilink("listing/nature-voltzberg-raleighvallen/", "Voltzberg at Raleighvallen") + ', or stay in the '
-             'Trio village lodge at ' + _ilink("listing/nature-palumeu-trio-village/", "Palumeu") + '. These trips run '
-             'as all-inclusive packages with local operators; compare options on our '
-             + _ilink("activities.html", "activities page") + '.</p></div>')
+    body += ext("7", "With 7 Days",
+        'Add two days on the coast. From February to '
+        'August, sea turtles nest on the beaches of '
+        + _ilink("listing/nature-galibi-nature-reserve/", "Galibi Nature Reserve")
+        + ', reached by boat from Albina. Giant leatherback numbers have fallen sharply since the early '
+        '2000s, so sightings are likely but not guaranteed. Outside turtle season, go west instead: the lagoons of '
+        + _ilink("listing/nature-bigi-pan-nature-reserve/", "Bigi Pan") + ' near Nickerie are one of the best '
+        'birdwatching sites in South America, scarlet ibis included.',
+        img("Galibi Nature Reserve", "Galibi"),
+        chip_where("Galibi", "6-7", "c7") + chip_where("Bigi Pan", "6-7", "c7"))
+
+    body += ext("10", "With 10 Days",
+        'Ten days unlocks the deep interior. Fly or boat '
+        'into the ' + _ilink("listing/nature-central-suriname-nature-reserve/", "Central Suriname Nature Reserve")
+        + ' and climb the granite dome of '
+        + _ilink("listing/nature-voltzberg-raleighvallen/", "Voltzberg at Raleighvallen") + ', or stay in the '
+        'Trio village lodge at ' + _ilink("listing/nature-palumeu-trio-village/", "Palumeu") + '. These trips run '
+        'as all-inclusive packages with local operators; compare options on our '
+        + _ilink("activities.html", "activities page") + '.',
+        img("Voltzberg & Raleighvallen", "Voltzberg"),
+        chip_where("Raleighvallen", "6-10", "c10") + chip_where("Palumeu", "6-10", "c10"))
+
+    if _creds:
+        body += ('<p class="it-cred" translate="no">' + tx(T["photos"]) + " "
+                 + ", ".join(f'<a href="{u}" target="_blank" rel="noopener" translate="no">{l}</a>' for l, u in _creds)
+                 + " (Wikimedia Commons).</p>")
+
+    # ── plan the rest ─────────────────────────────────────────────────────────
+    links = [("activities.html", T["l_tours"]), ("hotels.html", T["l_stay"]),
+             ("best-time-to-visit-suriname.html", T["l_when"]), ("getting-around-suriname.html", T["l_move"])]
+    body += ('<section class="it-next">' + tx(T["next"], "h2", "serif text-2xl font-bold text-gray-900 mb-4 mt-10")
+             + '<div class="it-links">' + "".join(
+                 f'<a class="it-lk" href="{h}">{tx(lab)}<span aria-hidden="true">&#8594;</span></a>' for h, lab in links)
+             + "</div></section>")
 
     body += _hub_faq_html(faq)
+    js = ("<script>(function(){var tabs=document.querySelectorAll('.it-tab');if(!tabs.length)return;"
+          "var maps=document.querySelectorAll('.it-map'),ext=document.querySelectorAll('.it-ext'),dsc=document.getElementById('it-desc');"
+          "function set(t,q){tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});"
+          "maps.forEach(function(m){if(m.dataset.v===t)m.removeAttribute('hidden');else m.setAttribute('hidden','')});"
+          "tabs.forEach(function(b){if(b.dataset.t===t&&dsc)dsc.textContent=b.querySelector('.d').textContent});"
+          "ext.forEach(function(s){s.hidden=!(t!=='5'&&s.dataset.x===t)});"
+          "try{if(!q&&window.gtag)gtag('event','itin_tab',{itin_days:t})}catch(e){}}"
+          "tabs.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.t)})});"
+          "var h=(location.hash.match(/days-(7|10)/)||[])[1];set(h||'5',1);"
+          "document.documentElement.classList.add('it-js');})();</script>")
     main = '<main class="max-w-5xl mx-auto px-5 py-12 pb-24">' + body + '</main>'
-    return head + hero + main + "\n" + footer_html() + "\n</body>\n</html>"
+    head = head.replace("</head>", "<style>" + _IT_CSS + "</style>\n</head>", 1)
+    return head + hero + main + "\n" + js + "\n" + footer_html() + "\n</body>\n</html>"
+
+
+_IT_TX = {
+    "map_aria": {"en": "Route map of the itineraries in Suriname"},
+    "map_cap": {"en": "Numbers on the map are the days of the trip.",
+                "nl": "De nummers op de kaart zijn de dagen van de reis.",
+                "es": "Los números del mapa son los días del viaje.",
+                "zh": "地图上的数字表示行程的第几天。",
+                "fr": "Les numéros sur la carte sont les jours du voyage.",
+                "pt": "Os números no mapa são os dias da viagem."},
+    "photos": {"en": "Photos:", "nl": "Foto's:", "es": "Fotos:", "zh": "图片：", "fr": "Photos\u00a0:", "pt": "Fotos:"},
+    "book": {"en": "Book ahead", "nl": "Vooraf boeken", "es": "Reserve antes", "zh": "需提前预订",
+             "fr": "À réserver", "pt": "Reserve antes"},
+    "next": {"en": "Plan the rest", "nl": "Plan de rest", "es": "Planifique el resto", "zh": "安排其余事项",
+             "fr": "Préparer la suite", "pt": "Planeje o resto"},
+    "l_tours": {"en": "Tours and activities", "nl": "Tours en activiteiten", "es": "Tours y actividades",
+                "zh": "旅游团与活动", "fr": "Excursions et activités", "pt": "Passeios e atividades"},
+    "l_stay": {"en": "Where to stay", "nl": "Waar overnachten", "es": "Dónde alojarse", "zh": "住宿",
+               "fr": "Où dormir", "pt": "Onde ficar"},
+    "l_when": {"en": "Best time to visit", "nl": "Beste reistijd", "es": "Mejor época para viajar",
+               "zh": "最佳旅行时间", "fr": "Meilleure période", "pt": "Melhor época para ir"},
+    "l_move": {"en": "Getting around", "nl": "Vervoer in Suriname", "es": "Cómo moverse", "zh": "当地交通",
+               "fr": "Se déplacer", "pt": "Como se locomover"},
+}
+
+_IT_CSS = r"""
+.it-plan{background:var(--card);border:1px solid var(--bd-card);border-radius:var(--r-card);box-shadow:var(--sh-card);padding:24px}
+@media(min-width:760px){.it-plan{padding:28px 30px}}
+.it-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:860px){.it-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}}
+.it-tabs{display:flex;flex-direction:column;gap:10px}
+.it-tab{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r-card);
+  padding:14px 16px 14px 18px;cursor:pointer;color:var(--ink);font:inherit;position:relative;transition:border-color .15s,box-shadow .15s}
+.it-tab:hover{border-color:rgba(27,67,50,.35)}
+.it-tab .n{display:block;font-family:Newsreader,Georgia,serif;font-size:21px;font-weight:600;color:var(--forest);margin-bottom:2px}
+.it-tab .d{display:block;font-size:14px;line-height:1.5;color:var(--ink-soft)}
+.it-js .it-tab[aria-selected="true"]{border-color:var(--forest);box-shadow:inset 4px 0 0 var(--forest),var(--sh-card)}
+.it-fig{margin:0;background:#dcebf0;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
+.it-map{display:block;width:100%;height:auto;max-height:520px}
+.it-map[hidden]{display:none}
+.it-sea{fill:#dcebf0}.it-land{fill:#eef3e4;stroke:#2D6A4F;stroke-width:1.1;vector-effect:non-scaling-stroke}
+.it-lake{fill:#a9d3e6;stroke:none}.it-riv{fill:none;stroke:#8cc0da;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.it-pin rect{fill:#1B4332;stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.it-pin.c7 rect{fill:#E76F51}.it-pin.c10 rect{fill:#9C5822}
+.it-pin .b{fill:#fff;font-weight:800;font-family:Inter,system-ui,sans-serif}
+.it-pin .l{fill:#233028;font-weight:700;font-family:Inter,system-ui,sans-serif;paint-order:stroke;stroke:#eef3e4;stroke-linejoin:round}
+.it-fig figcaption{font-size:13px;color:var(--ink-soft);padding:9px 14px;background:var(--card);border-top:1px solid var(--line)}
+.it-days{display:grid;gap:16px}
+.it-day{display:grid;grid-template-columns:minmax(0,1fr);background:var(--card);border:1px solid var(--bd-card);
+  border-radius:var(--r-card);box-shadow:var(--sh-card);overflow:hidden}
+@media(min-width:700px){.it-day{grid-template-columns:260px minmax(0,1fr)}.it-day.it-wide{grid-template-columns:320px minmax(0,1fr)}}
+.it-ph{position:relative;background:var(--paper-2);aspect-ratio:16/10}
+@media(min-width:700px){.it-ph{aspect-ratio:auto;min-height:100%}}
+.it-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.it-ph0{background:linear-gradient(135deg,#d8e6d4,#b9d3c0)}
+.it-body{padding:20px 22px 18px}
+.it-k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);margin:0 0 4px}
+.it-body h3{font-size:22px;line-height:1.25;font-weight:700;color:var(--ink);margin:0 0 8px}
+.it-t{font-size:15px;line-height:1.65;color:#3f4a3f;margin:0 0 12px}
+.it-chips{display:flex;flex-wrap:wrap;gap:8px}
+.it-chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 11px 4px 4px;
+  background:#eef3e4;color:var(--forest)}
+.it-chip b{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;
+  background:var(--forest);color:#fff;font-size:11px}
+.it-chip.c7 b{background:#E76F51}.it-chip.c10 b{background:#9C5822}
+.it-book{padding:4px 11px;background:#fdf0e1;color:#9C5822}
+.it-links{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:640px){.it-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.it-links{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.it-lk{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--bd-card);
+  border-radius:var(--r-card);padding:14px 16px;font-weight:700;color:var(--forest);text-decoration:none;transition:box-shadow .15s,transform .15s}
+.it-lk:hover{box-shadow:var(--sh-lift);transform:translateY(-2px)}
+.it-ext[hidden]{display:none}
+.it-next{margin-bottom:36px}
+.it-cred{font-size:12.5px;color:var(--ink-soft);margin:14px 2px 0}.it-cred a{color:inherit;text-decoration:underline}
+.it-desc{display:none}
+@media(max-width:859px){.it-js .it-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.it-js .it-tab{text-align:center;padding:10px 6px}.it-js .it-tab .n{font-size:18px;margin:0}.it-js .it-tab .d{display:none}
+.it-js .it-tab[aria-selected="true"]{box-shadow:inset 0 -3px 0 var(--forest)}
+.it-js .it-desc{display:block;font-size:14.5px;line-height:1.55;color:var(--ink-soft);margin:12px 2px 0;min-height:4.6em}}
+"""
 
 
 def build_safety_page():
@@ -32105,6 +32378,12 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         ("on-the-road.html", "0.7", "monthly"),
         ("suriname-itinerary.html", "0.8", "monthly"),
         ("is-suriname-safe.html",   "0.7", "monthly"),
+        ("official-documents-suriname.html",   "0.7", "monthly"),
+        ("suriname-passport.html",             "0.7", "monthly"),
+        ("suriname-id-card.html",              "0.7", "monthly"),
+        ("suriname-extracts-certificates.html", "0.7", "monthly"),
+        ("suriname-driving-licence.html",      "0.7", "monthly"),
+        ("psa-document-suriname.html",         "0.7", "monthly"),
         ("suriname-entry-requirements.html", "0.8", "monthly"),
         ("suriname-customs.html",            "0.7", "monthly"),
         ("suriname-health.html",             "0.7", "monthly"),
@@ -32228,6 +32507,14 @@ def build_llms_txt():
 - [Flora & Fauna of Suriname]({S}/flora-fauna/): every animal, plant and fungus recorded in Suriname (about 18,500 species, 4,000 profiles) with names in English, Dutch, Spanish, Chinese, Sranan Tongo and Latin, where each species has been recorded by district, photos and sources.
 - [Suriname Itinerary]({S}/suriname-itinerary.html): suggested multi-day routes combining Paramaribo and the interior.
 - [Driving and Traffic]({S}/on-the-road.html): driving, road rules, a live traffic map and emergency numbers.
+
+## Official documents
+- [Official Documents in Suriname]({S}/official-documents-suriname): where to get Surinamese official documents (passport, ID card, extracts, certificates, driving licence, PSA), with Burgerzaken offices and fees.
+- [Surinamese Passport]({S}/suriname-passport): how to apply for a Surinamese e-passport: documents, fees (SRD 2,100 adults), rush service, waiting time.
+- [Surinamese ID Card]({S}/suriname-id-card): how to get or replace a Surinamese e-ID card: documents, fees and fines, photo rules, status check.
+- [Extracts and Certificates]({S}/suriname-extracts-certificates): which uittreksel or declaration you need (SZF, AOV, licence, nationality), fees, birth and marriage certificates, legalisation.
+- [Surinamese Driving Licence]({S}/suriname-driving-licence): renewing, replacing or getting a first Surinamese driving licence: the online portal, driving schools, extract and e-ID.
+- [PSA Document]({S}/psa-document-suriname): the PSA document for people of Surinamese origin: who qualifies, rights, documents, fees (EUR 120 / US$130), online application.
 
 ## Recipes
 - [Surinamese Recipes]({S}/recipes): home recipes for Surinamese dishes in English, Dutch, Spanish, Chinese, French and Portuguese, from Creole, Hindostani, Javanese and Chinese-Surinamese kitchens.
@@ -36330,6 +36617,20 @@ if __name__ == "__main__":
         }))
     except Exception as _e:
         print(f"  radio page failed: {_e}")
+
+    # ── Official Documents (papers_pages.py + papers_content.py; 3 Dec 2026) ── Plan > Official Documents:
+    # hub + passport, ID card, extracts/certificates, driving licence, PSA. Static content in 6 languages.
+    # A failure here only drops these pages.
+    try:
+        from papers_pages import build_papers_pages
+        pages.update(build_papers_pages({
+            "PAGE_HEAD":   PAGE_HEAD,
+            "nav_html":    nav_html,
+            "footer_html": footer_html,
+            "SITE_URL":    SITE_URL,
+        }))
+    except Exception as _e:
+        print(f"  official documents pages failed: {_e}")
 
     # ── Old business-tool URLs (tools moved to surinamebusiness.com 18 Oct 2026) ─
     # Every old business-tool URL is an instant redirect stub to its counterpart
