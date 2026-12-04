@@ -32873,12 +32873,6 @@ _WX2_CSS = """  <style>
     .wx-legend{font-size:.72rem;color:#8a8f86;margin:.45rem 0 0;display:flex;align-items:baseline;gap:.4rem}
     .wx-legend i{flex:none}
     .wx-legend i{width:8px;height:8px;border-radius:50%;background:#2563eb;display:inline-block}
-    /* nowcast */
-    .wx-nc-s{font-size:.85rem;color:#2563eb}
-    .wx-nc-bars{display:flex;align-items:flex-end;gap:3px;height:46px}
-    .wx-nc-bars i{flex:1;border-radius:3px 3px 0 0;background:#c7d7f0;min-height:3px}
-    .wx-nc-t{display:flex;gap:3px;margin-top:.3rem}
-    .wx-nc-t span{flex:1;text-align:center;font-size:.66rem;color:#9ca3af;font-variant-numeric:tabular-nums}
     /* hourly */
     .wx-hr{overflow-x:auto;scrollbar-width:thin;margin:0 -1rem;padding:0 1rem}
     .wx-hr svg{display:block}
@@ -32958,7 +32952,7 @@ _WX2_I18N = {
   "hdDryToday":"A dry day: no rain expected for the rest of today.","hdDryTom":"Tomorrow looks dry.","hdWet":"Rain likely {p}.","hdMaybe":"A shower is possible {p}.",
   "in_morning":"during the morning commute","in_midday":"around midday","in_afternoon":"during the afternoon commute","in_evening":"in the evening","and":" and ",
   "hdDry2":"Dry from {a} to {b}.","hdUv":"Up to {t}° with very strong sun around midday.",
-  "ncDry":"Dry for the next 2 hours","ncNow":"Raining now","ncAt":"Rain from about {t}","hourly":"Hourly forecast","now":"Now","rainTotal":"Rain total","na":"Not available right now",
+  "hourly":"Hourly forecast","now":"Now","rainTotal":"Rain total","na":"Not available right now",
   "aqGood":"Good","aqMod":"Moderate","aqUsg":"Unhealthy for sensitive groups","aqUnh":"Unhealthy","aqVunh":"Very unhealthy",
   "aqA0":"No precautions needed.","aqA1":"Unusually sensitive people may want to limit long, intense time outdoors.","aqA2":"Children, older people and people with heart or lung conditions should limit long exertion outdoors.","aqA3":"Everyone may feel effects; sensitive groups should stay out of long exertion outdoors.","aqA4":"Health alert: everyone should avoid long exertion outdoors.",
   "dustHigh":"Saharan dust is elevated over this district.","dustLater":"Saharan dust expected to rise later today.","dustLow":"Saharan dust low.","dust":"Dust",
@@ -32973,7 +32967,7 @@ _WX2_I18N = {
   "hdDryToday":"Een droge dag: de rest van vandaag geen regen verwacht.","hdDryTom":"Morgen ziet er droog uit.","hdWet":"Regen waarschijnlijk {p}.","hdMaybe":"Een bui is mogelijk {p}.",
   "in_morning":"tijdens de ochtendspits","in_midday":"rond het middaguur","in_afternoon":"tijdens de middagspits","in_evening":"in de avond","and":" en ",
   "hdDry2":"Droog van {a} tot {b}.","hdUv":"Tot {t}° met zeer felle zon rond het middaguur.",
-  "ncDry":"Droog de komende 2 uur","ncNow":"Het regent nu","ncAt":"Regen vanaf ongeveer {t}","hourly":"Verwachting per uur","now":"Nu","rainTotal":"Totale regen","na":"Nu niet beschikbaar",
+  "hourly":"Verwachting per uur","now":"Nu","rainTotal":"Totale regen","na":"Nu niet beschikbaar",
   "aqGood":"Goed","aqMod":"Matig","aqUsg":"Ongezond voor gevoelige groepen","aqUnh":"Ongezond","aqVunh":"Zeer ongezond",
   "aqA0":"Geen voorzorg nodig.","aqA1":"Zeer gevoelige mensen kunnen lange, zware inspanning buiten beperken.","aqA2":"Kinderen, ouderen en mensen met hart- of longklachten beperken lange inspanning buiten.","aqA3":"Iedereen kan klachten krijgen; gevoelige groepen vermijden lange inspanning buiten.","aqA4":"Gezondheidswaarschuwing: vermijd lange inspanning buiten.",
   "dustHigh":"Verhoogd Saharastof boven dit district.","dustLater":"Saharastof neemt later vandaag toe.","dustLow":"Weinig Saharastof.","dust":"Stof",
@@ -32988,7 +32982,7 @@ _WX2_I18N = {
   "hdDryToday":"Día seco: no se espera lluvia el resto de hoy.","hdDryTom":"Mañana se ve seco.","hdWet":"Lluvia probable {p}.","hdMaybe":"Posible chubasco {p}.",
   "in_morning":"en la hora punta de la mañana","in_midday":"hacia el mediodía","in_afternoon":"en la hora punta de la tarde","in_evening":"por la noche","and":" y ",
   "hdDry2":"Seco de {a} a {b}.","hdUv":"Hasta {t}° con sol muy fuerte al mediodía.",
-  "ncDry":"Seco las próximas 2 horas","ncNow":"Está lloviendo","ncAt":"Lluvia desde aprox. las {t}","hourly":"Pronóstico por horas","now":"Ahora","rainTotal":"Lluvia total","na":"No disponible ahora",
+  "hourly":"Pronóstico por horas","now":"Ahora","rainTotal":"Lluvia total","na":"No disponible ahora",
   "aqGood":"Buena","aqMod":"Moderada","aqUsg":"Dañina para grupos sensibles","aqUnh":"Dañina","aqVunh":"Muy dañina",
   "aqA0":"No hace falta tomar precauciones.","aqA1":"Las personas muy sensibles pueden limitar el esfuerzo largo al aire libre.","aqA2":"Niños, mayores y personas con problemas cardíacos o pulmonares deben limitar el esfuerzo largo al aire libre.","aqA3":"Todos pueden notar efectos; los grupos sensibles deben evitar el esfuerzo largo al aire libre.","aqA4":"Alerta sanitaria: evita el esfuerzo largo al aire libre.",
   "dustHigh":"Polvo del Sahara elevado sobre este distrito.","dustLater":"Se espera más polvo del Sahara hoy.","dustLow":"Poco polvo del Sahara.","dust":"Polvo",
@@ -33003,7 +32997,7 @@ _WX2_I18N = {
   "hdDryToday":"今天余下时间预计无雨。","hdDryTom":"明天看起来无雨。","hdWet":"{p}可能下雨。","hdMaybe":"{p}可能有阵雨。",
   "in_morning":"早高峰","in_midday":"中午前后","in_afternoon":"晚高峰","in_evening":"晚上","and":"和",
   "hdDry2":"{a}至{b}无雨。","hdUv":"最高{t}°，中午阳光非常强烈。",
-  "ncDry":"未来2小时无雨","ncNow":"正在下雨","ncAt":"约{t}起下雨","hourly":"逐小时预报","now":"现在","rainTotal":"总降雨量","na":"暂时无法获取",
+  "hourly":"逐小时预报","now":"现在","rainTotal":"总降雨量","na":"暂时无法获取",
   "aqGood":"良好","aqMod":"中等","aqUsg":"对敏感人群不健康","aqUnh":"不健康","aqVunh":"非常不健康",
   "aqA0":"无需采取防护措施。","aqA1":"特别敏感的人可减少长时间剧烈户外活动。","aqA2":"儿童、老人及心肺疾病患者应减少长时间户外活动。","aqA3":"所有人都可能受到影响，敏感人群应避免长时间户外活动。","aqA4":"健康警报：所有人应避免长时间户外活动。",
   "dustHigh":"该地区撒哈拉沙尘浓度偏高。","dustLater":"今天晚些时候撒哈拉沙尘将增加。","dustLow":"撒哈拉沙尘较少。","dust":"沙尘",
@@ -33018,7 +33012,7 @@ _WX2_I18N = {
   "hdDryToday":"Journée sèche : pas de pluie prévue pour le reste de la journée.","hdDryTom":"Demain s’annonce sec.","hdWet":"Pluie probable {p}.","hdMaybe":"Une averse est possible {p}.",
   "in_morning":"pendant le trajet du matin","in_midday":"vers midi","in_afternoon":"pendant le trajet du soir","in_evening":"en soirée","and":" et ",
   "hdDry2":"Sec de {a} à {b}.","hdUv":"Jusqu’à {t}° avec un soleil très fort vers midi.",
-  "ncDry":"Sec pendant les 2 prochaines heures","ncNow":"Il pleut","ncAt":"Pluie vers {t}","hourly":"Prévisions heure par heure","now":"Maint.","rainTotal":"Cumul de pluie","na":"Indisponible pour le moment",
+  "hourly":"Prévisions heure par heure","now":"Maint.","rainTotal":"Cumul de pluie","na":"Indisponible pour le moment",
   "aqGood":"Bonne","aqMod":"Moyenne","aqUsg":"Mauvaise pour les personnes sensibles","aqUnh":"Mauvaise","aqVunh":"Très mauvaise",
   "aqA0":"Aucune précaution nécessaire.","aqA1":"Les personnes très sensibles peuvent limiter les efforts longs et intenses en plein air.","aqA2":"Enfants, personnes âgées et personnes souffrant du cœur ou des poumons : limitez les efforts prolongés en plein air.","aqA3":"Chacun peut ressentir des effets ; les personnes sensibles évitent les efforts prolongés en plein air.","aqA4":"Alerte santé : évitez les efforts prolongés en plein air.",
   "dustHigh":"Poussières du Sahara élevées sur ce district.","dustLater":"Hausse des poussières du Sahara attendue plus tard.","dustLow":"Peu de poussières du Sahara.","dust":"Poussières",
@@ -33033,7 +33027,7 @@ _WX2_I18N = {
   "hdDryToday":"Dia seco: sem chuva prevista pelo resto do dia.","hdDryTom":"Amanhã deve ser seco.","hdWet":"Chuva provável {p}.","hdMaybe":"Pode cair uma pancada {p}.",
   "in_morning":"na ida ao trabalho","in_midday":"por volta do meio-dia","in_afternoon":"na volta do trabalho","in_evening":"à noite","and":" e ",
   "hdDry2":"Seco das {a} às {b}.","hdUv":"Até {t}° com sol muito forte ao meio-dia.",
-  "ncDry":"Seco nas próximas 2 horas","ncNow":"Chovendo agora","ncAt":"Chuva a partir das {t}","hourly":"Previsão por hora","now":"Agora","rainTotal":"Chuva total","na":"Indisponível no momento",
+  "hourly":"Previsão por hora","now":"Agora","rainTotal":"Chuva total","na":"Indisponível no momento",
   "aqGood":"Boa","aqMod":"Moderada","aqUsg":"Ruim para grupos sensíveis","aqUnh":"Ruim","aqVunh":"Muito ruim",
   "aqA0":"Nenhuma precaução necessária.","aqA1":"Pessoas muito sensíveis podem limitar esforço longo e intenso ao ar livre.","aqA2":"Crianças, idosos e pessoas com problemas cardíacos ou pulmonares devem limitar esforço longo ao ar livre.","aqA3":"Todos podem sentir efeitos; grupos sensíveis devem evitar esforço longo ao ar livre.","aqA4":"Alerta de saúde: evite esforço longo ao ar livre.",
   "dustHigh":"Poeira do Saara elevada sobre este distrito.","dustLater":"Poeira do Saara deve aumentar mais tarde.","dustLow":"Pouca poeira do Saara.","dust":"Poeira",
@@ -33076,7 +33070,7 @@ function load(){
   var la=cur.lat,lo=cur.lon,q='latitude='+la+'&longitude='+lo;
   $('#wx-pl').textContent=cur.label;$('#wx-err').hidden=true;
   var A=fetchJ('https://api.open-meteo.com/v1/forecast?'+q+'&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m,uv_index,is_day'
-    +'&minutely_15=precipitation&hourly=temperature_2m,weather_code,precipitation_probability,precipitation,uv_index,is_day'
+    +'&hourly=temperature_2m,weather_code,precipitation_probability,precipitation,uv_index,is_day'
     +'&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,sunrise,sunset,uv_index_max'
     +'&wind_speed_unit=kmh&timezone=America%2FParamaribo&forecast_days=7');
   var B=fetchJ('https://api.open-meteo.com/v1/forecast?'+q+'&hourly=precipitation,precipitation_probability&models='+MODELS.join(',')+'&timezone=America%2FParamaribo&forecast_days=2').catch(function(){return null;});
@@ -33180,23 +33174,6 @@ function renderUmb(){
   var mx=F.daily.temperature_2m_max[isToday?0:1],uvx=F.daily.uv_index_max[isToday?0:1];
   if(hd&&uvx>=8)hd+=' '+T.hdUv.replace('{t}',r0(mx));
   $('#wx-head').textContent=hd;
-}
-
-/* ---------- 2-hour nowcast ---------- */
-function renderNc(){
-  var m=F.minutely_15;if(!m||!m.time)return;
-  var now=new Date(),s=0;for(var k=0;k<m.time.length;k++){if(srd(m.time[k])>=new Date(now-900e3)){s=k;break;}}
-  var n=Math.min(8,m.time.length-s),mx=0.6,bars='',ts='',first=null,any=false;
-  for(var k=s;k<s+n;k++){mx=Math.max(mx,m.precipitation[k]||0);}
-  for(var k=s;k<s+n;k++){var p=m.precipitation[k]||0,h=Math.max(3,r0(p/mx*44)),col=p<0.05?'#dbe5f3':p<0.3?'#93c5fd':p<1.5?'#3b82f6':'#1e3a8a';
-    bars+='<i style="height:'+h+'px;background:'+col+'" title="'+p.toFixed(1)+' mm"></i>';
-    ts+='<span>'+((k-s)%2===0?fmtH(srd(m.time[k])):'')+'</span>';
-    if(p>=0.1&&first==null){first=k;any=true;}}
-  $('#wx-nc-b').innerHTML=bars;$('#wx-nc-t').innerHTML=ts;
-  var el=$('#wx-nc-s');
-  if(!any){el.textContent=T.ncDry;el.style.color='#15803d';}
-  else if(first===s){el.textContent=T.ncNow;el.style.color='#1d4ed8';}
-  else{el.textContent=T.ncAt.replace('{t}',fmtH(srd(m.time[first])));el.style.color='#1d4ed8';}
 }
 
 /* ---------- hourly chart (svg) ---------- */
@@ -33308,7 +33285,7 @@ function renderTide(loc){
 }
 
 /* ---------- events ---------- */
-function render(){try{renderNow();}catch(e){}try{renderUmb();}catch(e){}try{renderNc();}catch(e){}try{renderHourly();}catch(e){}try{render7();}catch(e){}}
+function render(){try{renderNow();}catch(e){}try{renderUmb();}catch(e){}try{renderHourly();}catch(e){}try{render7();}catch(e){}}
 D.addEventListener('click',function(ev){
   var t=ev.target,d=t.closest('.wx-d');
   if(d&&!d.classList.contains('wx-me')){$$('.wx-d').forEach(function(b){b.classList.toggle('on',b===d);});cur={lat:+d.getAttribute('data-lat'),lon:+d.getAttribute('data-lon'),label:d.textContent};try{localStorage.setItem('wx-d',d.textContent);}catch(e){}openDay=null;load();gtag2('wx_district',{d:cur.label});return;}
@@ -33508,7 +33485,7 @@ def build_conditions_page(tides_data):
     Server side: hero, place picker, the tide section (crawlable extremes table
     per river, spring-tide outlook from the harmonic model), FAQ.
     Client side (_WX2_JS, strings in _WX2_I18N): Open-Meteo forecast (current,
-    15-min rain nowcast, hourly, 7-day), a 4-model rain consensus (ECMWF, GFS,
+    hourly, 7-day), a 4-model rain consensus (ECMWF, GFS,
     ICON, UKMO ensembles) for the commute card, air quality / Saharan dust,
     marine wave height, and a live tide curve computed from the same harmonic
     constituents as the build (no tide API). 'Near me' uses the browser's location."""
@@ -33573,14 +33550,13 @@ def build_conditions_page(tides_data):
 
     title = "Suriname Weather Today & River Tides"
     desc = ("Will it rain on your way to work? Rain chances for the morning and afternoon commute from four "
-            "weather models, the 2-hour rain radar line, 7-day forecast by district, UV, Saharan dust, "
+            "weather models, 7-day forecast by district, UV, Saharan dust, "
             "sea state and live river tides for Paramaribo, Nickerie and Albina.")
     faq = [
         ("How accurate is the rain forecast for Suriname?",
          "Tropical showers are hard to pin down, so instead of trusting one model we compare four: the "
          "European ECMWF, the American GFS, the German ICON and the British UKMO ensembles. When they agree, "
-         "the forecast is reliable; when they disagree you see it, and an umbrella is the safe bet. The 2-hour "
-         "rain line uses 15-minute data and is the most precise part of the forecast."),
+         "the forecast is reliable; when they disagree you see it, and an umbrella is the safe bet."),
         ("When is the rainy season in Suriname?",
          "Suriname has two rainy and two dry seasons: the long rainy season from about mid-April to "
          "mid-August, the long dry season from mid-August to early December, a short rainy season from "
@@ -33610,7 +33586,7 @@ def build_conditions_page(tides_data):
     head = _hub_head(title, desc, "conditions.html", faq=faq)
     head = head.replace("</head>", _WX2_CSS + "\n</head>")
     hero = _hub_hero("Weather, rain and tides for the day ahead", "Weather Today in Suriname",
-                     "Will it rain on your way to work? Four weather models, the next two hours of rain and the "
+                     "Will it rain on your way to work? Four weather models, the 7-day forecast and the "
                      "river tides, for your district.").replace("{NAV}", nav_html("forecast"))
     glyphs = "".join(f'<template data-g="{k}">{v}</template>' for k, v in _WX_SVG.items())
 
@@ -33634,9 +33610,6 @@ def build_conditions_page(tides_data):
             '<div class="wx-per" id="wx-per"></div><p class="wx-dry" id="wx-dry"></p>'
             '<p class="wx-legend" id="wx-leg"></p></section>'
             '<section class="wx-card" id="wx-alert" data-sec="alerts" hidden></section>'
-            # nowcast
-            '<section class="wx-card" id="wx-nc"><div class="wx-hd2"><h2 class="serif">Next 2 hours</h2><b id="wx-nc-s" class="wx-nc-s"></b></div>'
-            '<div class="wx-nc-bars" id="wx-nc-b"></div><div class="wx-nc-t" id="wx-nc-t"></div></section>'
             # hourly
             '<section class="wx-card"><div class="wx-hd2"><h2 class="serif" id="wx-hr-h">Next 24 hours</h2></div>'
             '<div class="wx-hr" id="wx-hr"></div></section>'
