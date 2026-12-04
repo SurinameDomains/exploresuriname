@@ -4,83 +4,83 @@
    {
     "currency": "USD",
     "name": "US Dollar",
-    "buy": "37.056",
-    "sell": "37.708",
+    "buy": "37.202",
+    "sell": "37.633",
     "flag": "🇺🇸"
    },
    {
     "currency": "EUR",
     "name": "Euro",
-    "buy": "40.186",
-    "sell": "40.976",
+    "buy": "40.442",
+    "sell": "41.046",
     "flag": "🇪🇺"
    },
    {
     "currency": "GBP",
     "name": "British Pound",
-    "buy": "47.983",
-    "sell": "48.923",
+    "buy": "48.173",
+    "sell": "49.117",
     "flag": "🇬🇧"
    },
    {
     "currency": "XCG",
     "name": "Curaçao Guilder",
-    "buy": "20.360",
-    "sell": "20.759",
+    "buy": "20.441",
+    "sell": "20.842",
     "flag": "🇨🇼"
    },
    {
     "currency": "AWG",
     "name": "Aruban Florin",
-    "buy": "20.587",
-    "sell": "20.990",
+    "buy": "20.668",
+    "sell": "21.073",
     "flag": "🇦🇼"
    },
    {
     "currency": "BRL",
     "name": "Brazilian Real",
-    "buy": "6.497",
-    "sell": "6.624",
+    "buy": "6.523",
+    "sell": "6.651",
     "flag": "🇧🇷"
    },
    {
     "currency": "TTD",
     "name": "T&T Dollar",
-    "buy": "5.472",
-    "sell": "5.579",
+    "buy": "5.493",
+    "sell": "5.601",
     "flag": "🇹🇹"
    },
    {
     "currency": "BBD",
     "name": "Barbados Dollar",
-    "buy": "18.267",
-    "sell": "18.625",
+    "buy": "18.339",
+    "sell": "18.699",
     "flag": "🇧🇧"
    },
    {
     "currency": "XCD",
     "name": "E. Caribbean Dollar",
-    "buy": "13.724",
-    "sell": "13.993",
+    "buy": "13.779",
+    "sell": "14.049",
     "flag": "🏝️"
    },
    {
     "currency": "GYD",
     "name": "Guyana Dollar",
-    "buy": "0.17608",
-    "sell": "0.17953",
+    "buy": "0.17678",
+    "sell": "0.18024",
     "flag": "🇬🇾"
    },
    {
     "currency": "CNY",
     "name": "Chinese Yuan",
-    "buy": "5.555",
-    "sell": "5.664",
+    "buy": "5.577",
+    "sell": "5.686",
     "flag": "🇨🇳"
    }
   ],
-  "updated": "CBVS: 04 december - 12:30u",
-  "fetched_at": "2026-12-04T12:46:15-0300"
+  "updated": "CBVS: 04 december - 15:00u",
+  "fetched_at": "2026-12-04T15:31:36-0300"
  },
  "cme": {
   "rates": [
@@ -99,7 +99,7 @@
     "sell": "40.75"
    }
   ],
-  "updated": "CME: 04 Dec 2026 15:16 SR",
-  "fetched_at": "2026-12-04T15:16:26-0300"
+  "updated": "CME: 04 Dec 2026 15:31 SR",
+  "fetched_at": "2026-12-04T15:31:35-0300"
  }
 }
