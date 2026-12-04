@@ -32470,7 +32470,12 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
 
 def build_robots():
     """Return robots.txt content."""
-    return f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n"
+    # Disallow ?lang=: old Flora & Fauna language links (replaced by #lang= on
+    # 19 Oct 2026). Google kept re-crawling ~28k of them (GSC 4 Dec 2026: 2/3 of
+    # "Crawled - currently not indexed" examples), spending crawl on URLs that are
+    # never indexed while real pages waited in "Discovered". No page uses ?lang=.
+    return (f"User-agent: *\nAllow: /\nDisallow: /*?lang=\n"
+            f"Sitemap: {SITE_URL}/sitemap.xml\n")
 
 
 def build_llms_txt():
