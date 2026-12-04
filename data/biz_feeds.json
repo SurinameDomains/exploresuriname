@@ -1,6 +1,11 @@
 {
  "belastingdienst": [
   {
+   "title": "Belastingdienst informeert Vereniging Surinaams Bedrijfsleven over vernieuwing belastingwetgeving",
+   "link": "https://belastingdienst.sr/belastingdienst-informeert-vereniging-surinaams-bedrijfsleven-over-vernieuwing-belastingwetgeving/",
+   "date": "2026-12-03"
+  },
+  {
    "title": "Belastingdienst participeert in Diplomatic Village & Exhibition",
    "link": "https://belastingdienst.sr/belastingdienst-participeert-in-diplomatic-village-exhibition/",
    "date": "2026-11-26"
@@ -27,6 +32,12 @@
   }
  ],
  "bekendmakingen": [
+  {
+   "title": "AdeKUS Notes",
+   "link": "https://gov.sr/bekendmaking/adekus-notes/",
+   "date": "2026-12-03",
+   "tender": false
+  },
   {
    "title": "BEKENDMAKING",
    "link": "https://gov.sr/bekendmaking/bekendmaking-73/",
@@ -211,16 +222,16 @@
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-02T23:36-03:00",
+   "ok": "2026-12-04T01:30-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-02T23:36-03:00",
+   "ok": "2026-12-04T01:30-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-02T23:36-03:00"
+ "updated": "2026-12-04T01:30-03:00"
 }
