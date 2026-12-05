@@ -1,60 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD VRIJDAG 4 DECEMBER 2026",
-      "date": "4 December 2026",
-      "date_iso": "2026-12-04",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1672/gepland-onderhoud-vrijdag-4-december-2026",
-      "time": "08:00 – 15:00",
-      "area": "GEDEELTE TOURTONNELAAN TUSSEN PLUTOSTRAAT EN VERLENGDE MAHONYLAAN, GEDEELTE SCHIETBAANWEG TUSSEN SINT JOZEFSTRAAT EN TOURTONNELAAN, GEDEELTE PRINSESSESTRAAT TUSSEN RINGWEG-ZUID EN SCHIETBAANWEG, GEDEELTE DAVID SIMONSTRAAT TUSSEN HERMESSTRAAT EN TOURTONNELAAN, GEDEELTE PLUTOSTRAAT TUSSEN DOBRUSTRAAT EN LEO HEINEMANNSTRAAT, GEDEELTE MA RETRAITTEWEG TUSSEN GIJSBERTUSSTRAAT EN DAVID SIMONSTRAAT, NENGREKOPOESTRAAT, FLAMINGOSTRAAT, EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "TOURTONNELAAN",
-        "SCHIETBAANWEG",
-        "PRINSESSESTRAAT",
-        "DAVID SIMONSTRAAT",
-        "PLUTOSTRAAT",
-        "MA RETRAITTEWEG",
-        "NENGREKOPOESTRAAT",
-        "FLAMINGOSTRAAT"
-      ],
-      "cross": [
-        "PLUTOSTRAAT",
-        "VERLENGDE MAHONYLAAN",
-        "SINT JOZEFSTRAAT",
-        "RINGWEG-ZUID",
-        "HERMESSTRAAT",
-        "DOBRUSTRAAT",
-        "LEO HEINEMANNSTRAAT",
-        "GIJSBERTUSSTRAAT"
-      ],
-      "district": "Paramaribo",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.84038,
-          -55.15078
-        ],
-        [
-          5.8403,
-          -55.15462
-        ],
-        [
-          5.84247,
-          -55.15433
-        ],
-        [
-          5.84465,
-          -55.14713
-        ],
-        [
-          5.83999,
-          -55.13838
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=b0bfeed7fc314a13b06af3d8202f58ec"
-    },
-    {
       "title": "GEPLAND ONDERHOUD ZONDAG 6 DECEMBER 2026",
       "date": "6 December 2026",
       "date_iso": "2026-12-06",
@@ -145,7 +91,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
     }
   ],
-  "last_updated": "2026-12-04T23:18:13.191644+00:00",
+  "last_updated": "2026-12-05T03:07:29.801098+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
