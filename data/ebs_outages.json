@@ -73,6 +73,36 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=be3d1f33f25b4d2494ddf77b1a060557"
     },
     {
+      "title": "GEPLAND ONDERHOUD DINSDAG 8 DECEMBER 2026",
+      "date": "8 December 2026",
+      "date_iso": "2026-12-08",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1677/gepland-onderhoud-dinsdag-8-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEDEELTE COESEWIJNESTRAAT TUSSEN DUISBURGLAAN EN TYRONNEWEG, NW. INDUSTRIEWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "COESEWIJNESTRAAT",
+        "NW. INDUSTRIEWEG"
+      ],
+      "cross": [
+        "DUISBURGLAAN",
+        "TYRONNEWEG"
+      ],
+      "district": "Paramaribo",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.79741,
+          -55.18945
+        ],
+        [
+          5.80273,
+          -55.18774
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=756c46b5b6054548b9c20c64af276d0d"
+    },
+    {
       "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
       "date": "9 December 2026",
       "date_iso": "2026-12-09",
@@ -91,7 +121,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
     }
   ],
-  "last_updated": "2026-12-05T17:16:33.331230+00:00",
+  "last_updated": "2026-12-05T19:07:36.781731+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
