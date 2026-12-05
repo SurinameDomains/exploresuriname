@@ -18558,6 +18558,9 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         '#ev-dlg-m .ev-typo{position:relative;min-height:170px;border-radius:0}'
         '#ev-dlg-m .ev-typo-ph{min-height:260px}'
         '#ev-dlg-m .ev-pos{aspect-ratio:auto;width:100%;border-radius:0}'
+        # photo events (stock photo, no flyer): the flyer rule above set the photo to width:auto, leaving the
+        # category colour beside it (5 Dec 2026). The photo must cover the whole header.
+        '#ev-dlg-m .ev-pos .ev-ph{width:100%;height:100%;max-width:none;max-height:none;border-radius:0;object-fit:cover}'
         '.ev-dlg-b{padding:1.1rem 1.4rem 0}'
         '.ev-dlg-t{font-size:1.6rem;line-height:1.2;font-weight:700;color:#111827;margin:.1rem 0 .3rem}'
         '.ev-dlg-sv{display:inline-flex;align-items:center;gap:.35rem}'
