@@ -435,6 +435,28 @@ def _event_venue_slug(loc):
 # homepage can use them without resolving events twice.
 _HOME_EVENTS: dict = {}
 _EVENT_PAGE_SLUGS: list = []
+# Events with their own guide page (4 Dec 2026): slug -> clean path. /event-<slug> becomes a forward stub and
+# every link to the event (cards, schema, homepage, month pages) goes to the guide. If the guide fails to build,
+# main() puts the normal event page back (_EVENT_OWN_FALLBACK) and the guide URL forwards to it.
+_EVENT_OWN_PAGES: dict = {"owru-yari": "owru-yari"}
+_EVENT_OWN_FALLBACK: dict = {}
+_OY_EVENTS: list = []   # other events 24 Dec - 2 Jan, listed on the Owru Yari guide
+
+
+def _evp_path(slug):
+    """Clean path of an event's page: its own guide when it has one, else event-<slug>."""
+    return _EVENT_OWN_PAGES.get(slug) or ("event-" + slug)
+
+
+def _own_page_stub(path):
+    """Forward stub (no noindex, like a renamed listing): every language copy forwards to /<lang>/<path>."""
+    return ('<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            f'<meta name="esr-stub" content="/{path}">'
+            f'<meta http-equiv="refresh" content="0;url=/{path}">'
+            f'<link rel="canonical" href="{SITE_URL}/{path}">'
+            '<title>Explore Suriname</title></head><body>'
+            f'<p><a href="/{path}">Explore Suriname</a></p></body></html>')
 # Month pages (30 Nov 2026): indexable /events-<month> stems for the sitemap.
 _EVENT_MONTH_PAGES: list = []
 try:
@@ -5229,6 +5251,7 @@ _SI_LIST = [
     {"n": "PSA Document: Who Qualifies and Cost", "u": "psa-document-suriname.html", "c": "Guides", "a": "Suriname"},
     {"n": "The Basics: Visas, SIMs and Money", "u": "visitor-guide.html", "c": "Guides", "a": "Suriname"},
     {"n": "Events and Festivals Calendar", "u": "events.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Owru Yari Fest 2026: Guide, Map & Pagara Estafette", "u": "owru-yari.html", "c": "Guides", "a": "Paramaribo"},
     {"n": "Market Rates: SRD Exchange", "u": "currency.html", "c": "Guides", "a": "Suriname"},
     {"n": "Live Scores: Natio, SML, Football, NBA, Cricket in Suriname Time", "u": "matches.html", "c": "Guides", "a": "Suriname"},
     {"n": "Sranan Tongo Dictionary and Phrasebook", "u": "sranan-tongo-dictionary.html", "c": "Guides", "a": "Suriname"},
@@ -5321,6 +5344,8 @@ _GUIDE_KW = {
                             "aanvragen vernieuwen kosten psa.gov.sr entry fee visum zonder visum surinamers nederland",
  "visitor-guide.html":      "visa sim card esim money currency simkaart geld visum airport arrival tips basics tourist card toeristenkaart e-visa entry fee inreizen",
  "events.html":             "events festivals calendar agenda evenementen festival holidays feestdagen owru yari",
+ "owru-yari.html":          "owru yari owruyari owru yari fest oud jaar oudjaar oudejaarsdag oudejaarsavond pagara pagara estafette "
+                            "pagaraestafette new year's eve nye 31 december jaarwisseling vuurwerk fireworks binnenstad straatfeest",
  "currency.html":           "exchange rate rates srd usd euro dollar cambio wisselkoers koers valuta money bank rates",
  "matches.html":            "live scores livescore uitslagen vandaag sports football soccer natio sml nba fight schedule "
                             "voetbal wedstrijden oranje brazil cricket india west indies f1 "
@@ -14010,7 +14035,7 @@ def _venue_events_html(slug, pfx="../../"):
     if not evs:
         return ""
     items = "".join(
-        '<li style="margin:0 0 .7rem"><a href="' + pfx + 'event-' + s + '" style="font-weight:600;color:var(--forest2)">'
+        '<li style="margin:0 0 .7rem"><a href="' + pfx + _evp_path(s) + '" style="font-weight:600;color:var(--forest2)">'
         + html_lib.escape(n) + '</a><br><span style="font-size:.85rem;color:#4b5563">' + html_lib.escape(lbl) + '</span></li>'
         for _d, n, lbl, s in evs)
     return ('\n      <section style="margin:0 0 2rem"><h2 class="text-lg font-bold text-gray-900 mb-3">Upcoming events here</h2>'
@@ -16425,11 +16450,11 @@ _EVM_TX = {
 # Facts: Owru Yari Fest on 31 Dec in central Paramaribo draws 50,000-60,000
 # people and the Owru Yari period covers most of December (Times of Suriname,
 # Nov 2026); 25, 26 Dec and 1 Jan from data/holidays.json; pagara estafette text
-# as on /event-owru-yari. No fireworks rules: no current official source found.
+# as on /owru-yari. No fireworks rules: no current official source found.
 _EVM_GUIDE = {12: {
     "en": ('<h2 class="serif">December in Suriname</h2>'
            '<p>December is the busiest month on the Surinamese calendar. The Owru Yari season builds all month with tap yari parties, '
-           'Christmas concerts and end-of-year events, and peaks on 31 December, when <a href="event-owru-yari">Owru Yari Fest</a> '
+           'Christmas concerts and end-of-year events, and peaks on 31 December, when <a href="owru-yari">Owru Yari Fest</a> '
            'brings tens of thousands of people to the heart of Paramaribo.</p>'
            '<p>On Owru Yari the pagara estafette runs through the shopping streets from late morning: businesses set off long ribbons '
            'of red firecrackers, one after another. Go early, wear closed shoes and expect the city centre to be closed to traffic.</p>'
@@ -16437,7 +16462,7 @@ _EVM_GUIDE = {12: {
            'and so is New Year’s Day (1 January). Banks and government offices are closed on those days, so check opening times before you go.</p>'),
     "nl": ('<h2 class="serif">December in Suriname</h2>'
            '<p>December is de drukste maand van de Surinaamse kalender. Het Owru Yari-seizoen bouwt de hele maand op met tap yari-feesten, '
-           'kerstconcerten en eindejaarsevenementen, en bereikt op 31 december zijn hoogtepunt, wanneer <a href="event-owru-yari">Owru Yari Fest</a> '
+           'kerstconcerten en eindejaarsevenementen, en bereikt op 31 december zijn hoogtepunt, wanneer <a href="owru-yari">Owru Yari Fest</a> '
            'tienduizenden mensen naar het hart van Paramaribo trekt.</p>'
            '<p>Op Owru Yari trekt de pagara-estafette vanaf de late ochtend door de winkelstraten: zaken laten lange slierten rode pagara '
            'na elkaar afgaan. Ga op tijd, draag dichte schoenen en reken erop dat het centrum is afgesloten voor verkeer.</p>'
@@ -16445,7 +16470,7 @@ _EVM_GUIDE = {12: {
            'net als nieuwjaarsdag (1 januari). Banken en overheidskantoren zijn dan dicht, dus check de openingstijden voordat je gaat.</p>'),
     "es": ('<h2 class="serif">Diciembre en Surinam</h2>'
            '<p>Diciembre es el mes más movido del calendario surinamés. La temporada de Owru Yari crece durante todo el mes con fiestas tap yari, '
-           'conciertos navideños y eventos de fin de año, y alcanza su punto máximo el 31 de diciembre, cuando el <a href="event-owru-yari">Owru Yari Fest</a> '
+           'conciertos navideños y eventos de fin de año, y alcanza su punto máximo el 31 de diciembre, cuando el <a href="owru-yari">Owru Yari Fest</a> '
            'reúne a decenas de miles de personas en el corazón de Paramaribo.</p>'
            '<p>En Owru Yari, la pagara estafette recorre las calles comerciales desde media mañana: los negocios encienden, uno tras otro, '
            'largas tiras de petardos rojos. Ve temprano, usa zapatos cerrados y cuenta con que el centro estará cerrado al tráfico.</p>'
@@ -16453,7 +16478,7 @@ _EVM_GUIDE = {12: {
            'igual que Año Nuevo (1 de enero). Los bancos y las oficinas públicas cierran esos días, así que consulta los horarios antes de ir.</p>'),
     "zh": ('<h2 class="serif">苏里南的十二月</h2>'
            '<p>十二月是苏里南全年最热闹的月份。Owru Yari（旧年）季节贯穿整个月，tap yari 派对、圣诞音乐会和年终活动接连不断，'
-           '并在12月31日达到高潮：<a href="event-owru-yari">Owru Yari Fest</a> 届时会把数万人带到帕拉马里博市中心。</p>'
+           '并在12月31日达到高潮：<a href="owru-yari">Owru Yari Fest</a> 届时会把数万人带到帕拉马里博市中心。</p>'
            '<p>Owru Yari 当天，pagara 接力（pagara estafette）从上午晚些时候开始在购物街展开：商家一家接一家地点燃长长的红色鞭炮。'
            '请尽早前往，穿包头鞋，并做好市中心禁止车辆通行的准备。</p>'
            '<p><a href="event-christmas">圣诞节（12月25日）和圣诞节第二天（12月26日）</a>都是法定假日，元旦（1月1日）也是。'
@@ -16461,7 +16486,7 @@ _EVM_GUIDE = {12: {
     "fr": ('<h2 class="serif">Décembre au Suriname</h2>'
            '<p>Décembre est le mois le plus animé du calendrier surinamais. La saison d’Owru Yari monte en puissance tout au long du mois avec '
            'les fêtes tap yari, les concerts de Noël et les événements de fin d’année, et culmine le 31 décembre, lorsque '
-           'l’<a href="event-owru-yari">Owru Yari Fest</a> réunit des dizaines de milliers de personnes au cœur de Paramaribo.</p>'
+           'l’<a href="owru-yari">Owru Yari Fest</a> réunit des dizaines de milliers de personnes au cœur de Paramaribo.</p>'
            '<p>Le jour d’Owru Yari, la pagara estafette parcourt les rues commerçantes dès la fin de la matinée : les commerces font éclater, '
            'l’un après l’autre, de longs rubans de pétards rouges. Venez tôt, portez des chaussures fermées et attendez-vous à ce que '
            'le centre-ville soit fermé à la circulation.</p>'
@@ -16469,7 +16494,7 @@ _EVM_GUIDE = {12: {
            '(1er janvier). Les banques et les administrations sont fermées ces jours-là ; vérifiez donc les horaires avant de vous déplacer.</p>'),
     "pt": ('<h2 class="serif">Dezembro no Suriname</h2>'
            '<p>Dezembro é o mês mais agitado do calendário surinamês. A temporada de Owru Yari cresce o mês inteiro com festas tap yari, '
-           'shows de Natal e eventos de fim de ano, e chega ao auge em 31 de dezembro, quando o <a href="event-owru-yari">Owru Yari Fest</a> '
+           'shows de Natal e eventos de fim de ano, e chega ao auge em 31 de dezembro, quando o <a href="owru-yari">Owru Yari Fest</a> '
            'reúne dezenas de milhares de pessoas no coração de Paramaribo.</p>'
            '<p>No dia de Owru Yari, a pagara estafette percorre as ruas comerciais a partir do fim da manhã: as lojas estouram, uma após a outra, '
            'longas fitas de bombinhas vermelhas. Chegue cedo, use sapatos fechados e conte com o centro fechado para o trânsito.</p>'
@@ -17245,7 +17270,7 @@ def build_events_page():
         _sd, _c, _lbl, _st, _en, _ev = r
         _tm = _short_time(_ev)
         _ven = (_ev.get("location", "") or "").split(",")[0].strip()
-        return ('<a class="evp-card" href="event-' + _evp_slug(_ev) + '">'
+        return ('<a class="evp-card" href="' + _evp_path(_evp_slug(_ev)) + '">'
                 '<div class="ev-pos b-' + _bk[id(_ev)] + '">' + _poster(_ev, _bk[id(_ev)], True, _st, _sd, _lbl) + '</div>'
                 '<div class="evp-cm"><p class="ev-when">' + _esc(when or _when_short(_st, _en))
                 + ((' &middot; ' + _esc(_tm)) if _tm else '') + '</p>'
@@ -17496,7 +17521,7 @@ def build_events_page():
                 '<p class="evp-empty">Nothing is listed for this weekend yet. Here is what is coming up next.</p>')
         nxt_html = (('\n  <section class="evp-sec"><h2 class="serif">Coming up next</h2>'
                      '<div class="evp-grid">' + "".join(_evp_card(x) for x in nxt) + '</div></section>') if nxt else "")
-        items = [{"@type": "ListItem", "position": i + 1, "url": SITE_URL + "/event-" + _evp_slug(x[5]),
+        items = [{"@type": "ListItem", "position": i + 1, "url": SITE_URL + "/" + _evp_path(_evp_slug(x[5])),
                   "name": x[5].get("name", "")} for i, x in enumerate(wk)]
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
@@ -17684,7 +17709,7 @@ def build_events_page():
                 guide += ('\n  <section class="evp-sec evm-faq" data-l10n-group>'
                           + "".join(_faq(lg) for lg in ("en",) + _EVM_LANGS) + '</section>')
 
-        items = [{"@type": "ListItem", "position": i + 1, "url": SITE_URL + "/event-" + _evp_slug(x[5]),
+        items = [{"@type": "ListItem", "position": i + 1, "url": SITE_URL + "/" + _evp_path(_evp_slug(x[5])),
                   "name": x[5].get("name", "")} for i, x in enumerate(M["dated"])]
         ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
@@ -17762,11 +17787,14 @@ def build_events_page():
                 continue
             try:
                 _EVENT_PAGE_FILES["event-" + _s + ".html"] = _evp_page(_r)
+                if _s in _EVENT_OWN_PAGES:
+                    _EVENT_OWN_FALLBACK["event-" + _s + ".html"] = _EVENT_PAGE_FILES["event-" + _s + ".html"]
+                    _EVENT_PAGE_FILES["event-" + _s + ".html"] = _own_page_stub(_EVENT_OWN_PAGES[_s])
                 _evp_built.add(_s)
             except Exception as _pe:
                 print(f"  Warning: event page for '{_s}' skipped — {_pe}")
         _EVENT_PAGE_FILES["events-this-weekend.html"] = _evp_weekend()
-        _EVENT_PAGE_SLUGS.extend(sorted(_evp_built))
+        _EVENT_PAGE_SLUGS.extend(sorted(s for s in _evp_built if s not in _EVENT_OWN_PAGES))
         for _M in _evm_all:
             try:
                 _EVENT_PAGE_FILES[_M["file"] + ".html"] = _evm_page(_M, _evm_all)
@@ -17815,6 +17843,24 @@ def build_events_page():
         _evm_ok.clear()
         _evp_built = set()
 
+    # ── Owru Yari guide (owru_yari_pages.py): other events from 24 Dec to 2 Jan ──
+    try:
+        del _OY_EVENTS[:]
+        _oy_y = today.year - (1 if (today.month == 1 and today.day <= 2) else 0)
+        _oy_a, _oy_b = today.replace(year=_oy_y, month=12, day=24), today.replace(year=_oy_y + 1, month=1, day=2)
+        for _r in sorted(_conf, key=lambda r: (r[3], r[5].get("name", ""))):
+            _sd, _confd, _lbl, _st, _en, _ev = _r
+            _s = _evp_slug(_ev)
+            if (_en < today or _st > _oy_b or _en < _oy_a or _ev.get("holiday")
+                    or _s in _EVENT_OWN_PAGES or _s not in _evp_built):
+                continue
+            _OY_EVENTS.append({"name": _ev.get("name", ""), "date": max(_st, today).isoformat(),
+                               "label": max(_st, today).strftime("%a %-d %b"), "href": _evp_path(_s),
+                               "venue": (_ev.get("location", "") or "").split(",")[0].strip()})
+    except Exception as _oy_err:
+        print(f"  Warning: Owru Yari event list skipped — {_oy_err}")
+        del _OY_EVENTS[:]
+
     # ── Homepage feed (Phase 1): upcoming events, weekend window, spotlight ──
     try:
         _HOME_EVENTS.clear()
@@ -17828,7 +17874,7 @@ def build_events_page():
                 "holiday": bool(_ev.get("holiday")), "bucket": _bk.get(id(_ev), ""),
                 "category": _ev.get("category", ""), "location": _ev.get("location", "") or "",
                 "free": bool(_ev.get("free")), "flyer": _flyer_src(_ev) or "",
-                "page": ("/event-" + _slug) if _slug in _evp_built else "/events.html",
+                "page": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events.html",
             })
             if len(_he_up) >= 12 and (not _spot or any(u["id"] == (_spot[5].get("id") or "") for u in _he_up)):
                 break
@@ -18063,9 +18109,9 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
             foot += ('<a href="https://www.google.com/maps/search/?api=1&amp;query=' + _up.quote(_loc2 + ", Suriname")
                      + '" target="_blank" rel="noopener" class="ev-act">Directions</a>')
         _pslug = _evp_slug(_ev)
-        _purl = (SITE_URL + "/event-" + _pslug) if _pslug in _evp_built else ""
+        _purl = (SITE_URL + "/" + _evp_path(_pslug)) if _pslug in _evp_built else ""
         if _purl:
-            foot += '<a href="event-' + _pslug + '" class="ev-act">Event page</a>'
+            foot += '<a href="' + _evp_path(_pslug) + '" class="ev-act">Event page</a>'
         if _confd:
             _wa = (_ev.get("name", "") + " – " + _when_short(_st, _en) + ", " + (_venue or "Suriname")
                    + ". " + (_purl or (SITE_URL + "/events.html#ev-" + _ev.get("id", ""))))
@@ -18236,7 +18282,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         if _ev.get("free", True):
             _eo["isAccessibleForFree"] = True
         if _evp_slug(_ev) in _evp_built:
-            _eo["url"] = SITE_URL + "/event-" + _evp_slug(_ev)
+            _eo["url"] = SITE_URL + "/" + _evp_path(_evp_slug(_ev))
         elif _ev.get("website"):
             _eo["url"] = _ev["website"]
         if _ev.get("image"):
@@ -32371,6 +32417,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         ("atms.html",       "0.8", "daily"),
         ("gas-cylinders.html", "0.7", "weekly"),
         ("radio.html",      "0.7", "weekly"),
+        ("owru-yari.html",  "0.9", "daily"),
         ("kfc.html",        "0.8", "weekly"),
         ("pizza-hut.html",  "0.8", "weekly"),
         ("conditions.html", "0.8", "daily"),
@@ -32498,6 +32545,7 @@ def build_llms_txt():
 - [Markets in Suriname]({S}/markets-in-suriname): which market is on which day: the Centrale Markt, the Maroon market, farmers' markets in Kwatta and Wanica and the Sunday markets of Paramaribo.
 - [Local Services]({S}/services.html): {n_serv} banks, pharmacies, salons and other everyday services.
 - [Events and Festivals]({S}/events.html): annual festivals, public holidays and one-off events, with dates.
+- [Owru Yari Fest 2026]({S}/owru-yari): the 31 December street festival in the Paramaribo city centre: festival map, programme, pagara estafette, road closures, rules, aftermovies and FAQ.
 
 ## Travel guides
 - [The Basics]({S}/visitor-guide.html): visas, customs, SIM cards, money, ATMs and getting around for first-time visitors.
@@ -36609,6 +36657,25 @@ if __name__ == "__main__":
         }))
     except Exception as _e:
         print(f"  official documents pages failed: {_e}")
+
+    # ── Owru Yari guide (owru_yari_pages.py + owru_yari_content.py; 4 Dec 2026) ── /owru-yari, the page for
+    # "owru yari" searches. The events.json entry "owru-yari" links here (_EVENT_OWN_PAGES). If this fails, the
+    # normal /event-owru-yari page comes back and /owru-yari forwards to it, so no link breaks.
+    try:
+        from owru_yari_pages import build_owru_yari_pages
+        pages.update(build_owru_yari_pages({
+            "PAGE_HEAD":   PAGE_HEAD,
+            "nav_html":    nav_html,
+            "footer_html": footer_html,
+            "SITE_URL":    SITE_URL,
+            "today":       datetime.now(SR_TZ).date(),
+            "events":      list(_OY_EVENTS),
+        }))
+    except Exception as _e:
+        print(f"  owru yari page failed: {_e}")
+        _EVENT_PAGE_FILES.update(_EVENT_OWN_FALLBACK)
+        for _s, _path in _EVENT_OWN_PAGES.items():
+            pages[_path + ".html"] = _own_page_stub("event-" + _s)
 
     # ── Old business-tool URLs (tools moved to surinamebusiness.com 18 Oct 2026) ─
     # Every old business-tool URL is an instant redirect stub to its counterpart
