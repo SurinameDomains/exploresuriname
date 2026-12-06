@@ -5,22 +5,7 @@
       "date": "6 December 2026",
       "date_iso": "2026-12-06",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1673/gepland-onderhoud-zondag-6-december-2026",
-      "time": "08:00 – 16:00",
-      "area": "GEHEEL LEIDING 21B (ASFALTGEDEELTE), SAHTOEWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "LEIDING 21B (ASFALTGEDEELTE)",
-        "SAHTOEWEG"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.75543,
-          -55.16795
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=21628eaa0277424f830f3fb127c1b4e4"
+      "link": "https://nvebs.com/nieuws/1673/gepland-onderhoud-zondag-6-december-2026"
     },
     {
       "title": "GEPLAND ONDERHOUD MAANDAG 7 DECEMBER 2026",
@@ -121,7 +106,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
     }
   ],
-  "last_updated": "2026-12-06T15:07:28.882488+00:00",
+  "last_updated": "2026-12-06T17:13:42.736613+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
