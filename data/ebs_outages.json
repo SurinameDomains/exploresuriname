@@ -1,13 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD ZONDAG 6 DECEMBER 2026",
-      "date": "6 December 2026",
-      "date_iso": "2026-12-06",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1673/gepland-onderhoud-zondag-6-december-2026"
-    },
-    {
       "title": "GEPLAND ONDERHOUD MAANDAG 7 DECEMBER 2026",
       "date": "7 December 2026",
       "date_iso": "2026-12-07",
@@ -106,7 +99,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
     }
   ],
-  "last_updated": "2026-12-06T19:07:51.230332+00:00",
+  "last_updated": "2026-12-06T23:07:31.190218+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
