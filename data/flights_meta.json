@@ -2,11 +2,11 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1796605325
+   "fetched": 1796606218
   },
   "fr24_EAX": {
    "ok": true,
-   "fetched": 1796602647
+   "fetched": 1796606218
   },
   "bw": {
    "ok": true,
@@ -14,8 +14,8 @@
   },
   "afkl": {
    "ok": true,
-   "fetched": 1796597245,
-   "calls_today": 0,
+   "fetched": 1796606218,
+   "calls_today": 1,
    "err": ""
   },
   "fr24_hist": {
