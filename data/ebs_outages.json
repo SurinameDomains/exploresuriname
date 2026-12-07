@@ -1,54 +1,35 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD MAANDAG 7 DECEMBER 2026",
-      "date": "7 December 2026",
-      "date_iso": "2026-12-07",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1674/gepland-onderhoud-maandag-7-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEDEELTE LIVORNO BEEKHUIZENWEG TUSSEN 4E DWARSWEG EN MARTIN LUTHER KINGWEG, LIVORNOWEG, BLOEMENVELDWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "LIVORNO BEEKHUIZENWEG",
-        "LIVORNOWEG",
-        "BLOEMENVELDWEG"
-      ],
-      "cross": [
-        "4E DWARSWEG",
-        "MARTIN LUTHER KINGWEG"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.78655,
-          -55.17558
-        ],
-        [
-          5.77835,
-          -55.18691
-        ],
-        [
-          5.77858,
-          -55.19091
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=bc67a0f243764ecfb507a0d0dd70329e"
-    },
-    {
       "title": "GEPLAND ONDERHOUD DINSDAG 8 DECEMBER 2026",
       "date": "8 December 2026",
       "date_iso": "2026-12-08",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1675/gepland-onderhoud-dinsdag-8-december-2026",
-      "time": "08:00 – 14:00",
-      "area": "GEHEEL JAKIN PROJECT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "link": "https://nvebs.com/nieuws/1679/gepland-onderhoud-dinsdag-8-december-2026",
+      "time": "08:30 – 16:00",
+      "area": "GEDEELTE NIEUWE CHARLESBURGWEG TUSSEN RINGWEG-NOORD EN JAHOERWEG, GEHEEL SCHMELTZWEG, SOEKROELAAN EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
       "streets": [
-        "JAKIN PROJECT"
+        "NIEUWE CHARLESBURGWEG",
+        "SCHMELTZWEG",
+        "SOEKROELAAN"
       ],
-      "district": "Wanica",
+      "cross": [
+        "RINGWEG-NOORD",
+        "JAHOERWEG"
+      ],
+      "district": "Paramaribo",
       "district_src": "ebs",
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=be3d1f33f25b4d2494ddf77b1a060557"
+      "pts": [
+        [
+          5.87446,
+          -55.16638
+        ],
+        [
+          5.86118,
+          -55.1537
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=a213aa2a5e304dd5bb24fb0e0b4cdb6a"
     },
     {
       "title": "GEPLAND ONDERHOUD DINSDAG 8 DECEMBER 2026",
@@ -85,6 +66,72 @@
       "date": "9 December 2026",
       "date_iso": "2026-12-09",
       "type": "planned",
+      "link": "https://nvebs.com/nieuws/1681/gepland-onderhoud-woensdag-9-december-2026",
+      "time": "08:00 – 14:00",
+      "area": "GEDEELTE PRONKWEG TUSSEN COMMISSARIS ROBLESWEG EN DIVISIEWEG, VOORBURGWEG, BEVELHEBBERWEG-NOORD, BEVELHEBBERWEG-ZUID, BRIGADE GENERAALWEG - NOORD EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "PRONKWEG",
+        "VOORBURGWEG",
+        "BEVELHEBBERWEG-NOORD",
+        "BEVELHEBBERWEG-ZUID",
+        "BRIGADE GENERAALWEG - NOORD"
+      ],
+      "cross": [
+        "COMMISSARIS ROBLESWEG",
+        "DIVISIEWEG"
+      ],
+      "district": "Commewijne",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.8657,
+          -55.07609
+        ],
+        [
+          5.87745,
+          -55.08525
+        ],
+        [
+          5.8757,
+          -55.08451
+        ],
+        [
+          5.8779,
+          -55.08166
+        ],
+        [
+          5.87397,
+          -55.08346
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=2b6036af6e59444e81fa5fbd6459a9e4"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
+      "date": "9 December 2026",
+      "date_iso": "2026-12-09",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1680/gepland-onderhoud-woensdag-9-december-2026",
+      "time": "08:30 – 14:00",
+      "area": "GEHEEL LEIDING 7A EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "LEIDING 7A"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.82788,
+          -55.2873
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=67c06e7dd6bd47f5ba51d7ccd139fc39"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
+      "date": "9 December 2026",
+      "date_iso": "2026-12-09",
+      "type": "planned",
       "link": "https://nvebs.com/nieuws/1676/gepland-onderhoud-woensdag-9-december-2026",
       "time": "09:00 – 14:00",
       "area": "LA RECONTRE 1STE ZIJSTRAAT, LA RECONTRE 2E ZIJSTRAAT, LA RECONTRE 3E ZIJSTRAAT, LA RECONTRE MIDDENWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
@@ -99,7 +146,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
     }
   ],
-  "last_updated": "2026-12-07T11:41:11.930928+00:00",
+  "last_updated": "2026-12-07T19:07:47.382093+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
