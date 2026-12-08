@@ -1,12 +1,90 @@
 {
-  "notices": [],
+  "notices": [
+    {
+      "kind": "planned",
+      "area": "Lust en Rust Serie A met met alle zijwegen",
+      "station": "",
+      "impact": "low",
+      "bulk_closed": false,
+      "bulk_alt": [],
+      "start_iso": "2026-12-07",
+      "end_iso": "2026-12-12",
+      "t_from": "08:00",
+      "t_to": "19:00",
+      "windows": [
+        [
+          "2026-12-07T08:00",
+          "2026-12-07T19:00"
+        ],
+        [
+          "2026-12-08T08:00",
+          "2026-12-08T19:00"
+        ],
+        [
+          "2026-12-09T08:00",
+          "2026-12-09T19:00"
+        ],
+        [
+          "2026-12-10T08:00",
+          "2026-12-10T19:00"
+        ],
+        [
+          "2026-12-11T08:00",
+          "2026-12-11T19:00"
+        ],
+        [
+          "2026-12-12T08:00",
+          "2026-12-12T19:00"
+        ]
+      ],
+      "end_dt": "2026-12-12T19:00",
+      "text": "De SWM maakt hierbij bekend dat zij van maandag 7 december tot en met zaterdag 12 december 2026, dagelijks van 08.00 uur tot 19.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Lust en Rust, serie A, Commewijne.",
+      "link": "https://swm.sr/storing-onderhoud/"
+    },
+    {
+      "kind": "planned",
+      "area": "Coronie",
+      "station": "",
+      "impact": "low_off",
+      "bulk_closed": false,
+      "bulk_alt": [],
+      "start_iso": "2026-12-23",
+      "end_iso": "2026-12-23",
+      "t_from": "08:00",
+      "t_to": "18:00",
+      "windows": [
+        [
+          "2026-12-23T08:00",
+          "2026-12-23T18:00"
+        ]
+      ],
+      "end_dt": "2026-12-23T18:00",
+      "text": "De SWM maakt hierbij bekend dat zij van heden tot en met 23 december 2026 dagelijks van 08.00 uur tot 18.00 uur noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan het waterleidingnet te Johanna Maria en Mary's Hope.",
+      "link": "https://swm.sr/storing-onderhoud/"
+    }
+  ],
   "active": [],
-  "planned": [],
+  "planned": [
+    {
+      "area": "Lust en Rust Serie A met met alle zijwegen",
+      "description": "De SWM maakt hierbij bekend dat zij van maandag 7 december tot en met zaterdag 12 december 2026, dagelijks van 08.00 uur tot 19.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Lust en Rust, serie A, Commewijne.",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "date": "2026-12-07"
+    },
+    {
+      "area": "Coronie",
+      "description": "De SWM maakt hierbij bekend dat zij van heden tot en met 23 december 2026 dagelijks van 08.00 uur tot 18.00 uur noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan het waterleidingnet te Johanna Maria en Mary's Hope.",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "date": "2026-12-23"
+    }
+  ],
   "published": true,
-  "last_notice_seen": "2026-12-08T04:07",
-  "cards_on_page": 3,
+  "last_notice_seen": "2026-12-08T08:07",
+  "cards_on_page": 2,
   "page_ok": true,
-  "last_updated": "2026-12-08T07:07:27.101126+00:00",
+  "last_updated": "2026-12-08T11:07:25.349526+00:00",
   "source": "https://swm.sr/storing-onderhoud/",
   "v": 3
 }
