@@ -33,6 +33,18 @@
  ],
  "bekendmakingen": [
   {
+   "title": "Request For Expression Of Interest",
+   "link": "https://gov.sr/bekendmaking/request-for-expression-of-interest-6/",
+   "date": "2026-12-07",
+   "tender": true
+  },
+  {
+   "title": "Bekendmaking",
+   "link": "https://gov.sr/bekendmaking/bekendmaking-74/",
+   "date": "2026-12-07",
+   "tender": false
+  },
+  {
    "title": "AdeKUS Notes",
    "link": "https://gov.sr/bekendmaking/adekus-notes/",
    "date": "2026-12-03",
@@ -199,27 +211,21 @@
    "link": "https://gov.sr/bekendmaking/bekendmaking-openbare-aanbesteding-voor-het-leveren-van-8-acht-a1-voertuigen-ten-behoeve-van-het-ministerie-van-defensie/",
    "date": "2026-10-09",
    "tender": true
-  },
-  {
-   "title": "BEKENDMAKING VOEDSELPAKKETTEN",
-   "link": "https://gov.sr/bekendmaking/bekendmaking-voedselpakketten/",
-   "date": "2026-10-08",
-   "tender": false
   }
  ],
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-07T10:46-03:00",
+   "ok": "2026-12-08T01:27-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-07T10:46-03:00",
+   "ok": "2026-12-08T01:28-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-07T10:46-03:00"
+ "updated": "2026-12-08T01:28-03:00"
 }
