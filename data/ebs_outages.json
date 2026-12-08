@@ -128,25 +128,45 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=67c06e7dd6bd47f5ba51d7ccd139fc39"
     },
     {
-      "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
-      "date": "9 December 2026",
-      "date_iso": "2026-12-09",
+      "title": "GEPLAND ONDERHOUD VRIJDAG 11 DECEMBER 2026",
+      "date": "11 December 2026",
+      "date_iso": "2026-12-11",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1676/gepland-onderhoud-woensdag-9-december-2026",
+      "link": "https://nvebs.com/nieuws/1678/gepland-onderhoud-vrijdag-11-december-2026",
       "time": "09:00 – 14:00",
-      "area": "LA RECONTRE 1STE ZIJSTRAAT, LA RECONTRE 2E ZIJSTRAAT, LA RECONTRE 3E ZIJSTRAAT, LA RECONTRE MIDDENWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "area": "GEDEELTE KASOEDJIEWEG TUSSEN RODE IBISSTRAAT EN ANTON DRAGTENWEG, GEDEELTE GRAPEFRUITSTRAAT TUSSEN RODE IBISSTRAAT EN ADVOCAATSTRAAT, GEDEELTE LEPELAARSTRAAT TUSSEN SABAKOESTRAAT EN KORTJESTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
       "streets": [
-        "LA RECONTRE 1STE ZIJSTRAAT",
-        "LA RECONTRE 2E ZIJSTRAAT",
-        "LA RECONTRE 3E ZIJSTRAAT",
-        "LA RECONTRE MIDDENWEG"
+        "KASOEDJIEWEG",
+        "GRAPEFRUITSTRAAT",
+        "LEPELAARSTRAAT"
       ],
-      "district": "Wanica",
+      "cross": [
+        "RODE IBISSTRAAT",
+        "ANTON DRAGTENWEG",
+        "ADVOCAATSTRAAT",
+        "SABAKOESTRAAT",
+        "KORTJESTRAAT"
+      ],
+      "district": "Paramaribo",
       "district_src": "ebs",
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d77a6460755a466bb73771bda077c09e"
+      "pts": [
+        [
+          5.86441,
+          -55.11135
+        ],
+        [
+          5.86409,
+          -55.11198
+        ],
+        [
+          5.86288,
+          -55.11432
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d753a3031a4b492b83be6b59852c6a1f"
     }
   ],
-  "last_updated": "2026-12-08T13:21:28.912802+00:00",
+  "last_updated": "2026-12-08T15:07:36.315280+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
