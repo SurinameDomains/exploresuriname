@@ -220,27 +220,21 @@
    "link": "https://gov.sr/bekendmaking/bekendmaking-65/",
    "date": "2026-10-13",
    "tender": false
-  },
-  {
-   "title": "BEKENDMAKING: Openbare aanbesteding voor het leveren van 8 (acht) A1 voertuigen ten behoeve van het Ministerie van Defensie",
-   "link": "https://gov.sr/bekendmaking/bekendmaking-openbare-aanbesteding-voor-het-leveren-van-8-acht-a1-voertuigen-ten-behoeve-van-het-ministerie-van-defensie/",
-   "date": "2026-10-09",
-   "tender": true
   }
  ],
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-08T15:43-03:00",
+   "ok": "2026-12-09T02:54-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-08T15:43-03:00",
+   "ok": "2026-12-09T02:54-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-08T15:43-03:00"
+ "updated": "2026-12-09T02:54-03:00"
 }
