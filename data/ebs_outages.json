@@ -1,67 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD DINSDAG 8 DECEMBER 2026",
-      "date": "8 December 2026",
-      "date_iso": "2026-12-08",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1679/gepland-onderhoud-dinsdag-8-december-2026",
-      "time": "08:30 – 16:00",
-      "area": "GEDEELTE NIEUWE CHARLESBURGWEG TUSSEN RINGWEG-NOORD EN JAHOERWEG, GEHEEL SCHMELTZWEG, SOEKROELAAN EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "NIEUWE CHARLESBURGWEG",
-        "SCHMELTZWEG",
-        "SOEKROELAAN"
-      ],
-      "cross": [
-        "RINGWEG-NOORD",
-        "JAHOERWEG"
-      ],
-      "district": "Paramaribo",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.87446,
-          -55.16638
-        ],
-        [
-          5.86118,
-          -55.1537
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=a213aa2a5e304dd5bb24fb0e0b4cdb6a"
-    },
-    {
-      "title": "GEPLAND ONDERHOUD DINSDAG 8 DECEMBER 2026",
-      "date": "8 December 2026",
-      "date_iso": "2026-12-08",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1677/gepland-onderhoud-dinsdag-8-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEDEELTE COESEWIJNESTRAAT TUSSEN DUISBURGLAAN EN TYRONNEWEG, NW. INDUSTRIEWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "COESEWIJNESTRAAT",
-        "NW. INDUSTRIEWEG"
-      ],
-      "cross": [
-        "DUISBURGLAAN",
-        "TYRONNEWEG"
-      ],
-      "district": "Paramaribo",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.79741,
-          -55.18945
-        ],
-        [
-          5.80273,
-          -55.18774
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=756c46b5b6054548b9c20c64af276d0d"
-    },
-    {
       "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
       "date": "9 December 2026",
       "date_iso": "2026-12-09",
@@ -166,7 +105,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d753a3031a4b492b83be6b59852c6a1f"
     }
   ],
-  "last_updated": "2026-12-09T00:48:41.104700+00:00",
+  "last_updated": "2026-12-09T03:07:28.461197+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
