@@ -1,72 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
-      "date": "9 December 2026",
-      "date_iso": "2026-12-09",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1681/gepland-onderhoud-woensdag-9-december-2026",
-      "time": "08:00 – 14:00",
-      "area": "GEDEELTE PRONKWEG TUSSEN COMMISSARIS ROBLESWEG EN DIVISIEWEG, VOORBURGWEG, BEVELHEBBERWEG-NOORD, BEVELHEBBERWEG-ZUID, BRIGADE GENERAALWEG - NOORD EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "PRONKWEG",
-        "VOORBURGWEG",
-        "BEVELHEBBERWEG-NOORD",
-        "BEVELHEBBERWEG-ZUID",
-        "BRIGADE GENERAALWEG - NOORD"
-      ],
-      "cross": [
-        "COMMISSARIS ROBLESWEG",
-        "DIVISIEWEG"
-      ],
-      "district": "Commewijne",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.8657,
-          -55.07609
-        ],
-        [
-          5.87745,
-          -55.08525
-        ],
-        [
-          5.8757,
-          -55.08451
-        ],
-        [
-          5.8779,
-          -55.08166
-        ],
-        [
-          5.87397,
-          -55.08346
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=2b6036af6e59444e81fa5fbd6459a9e4"
-    },
-    {
-      "title": "GEPLAND ONDERHOUD WOENSDAG 9 DECEMBER 2026",
-      "date": "9 December 2026",
-      "date_iso": "2026-12-09",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1680/gepland-onderhoud-woensdag-9-december-2026",
-      "time": "08:30 – 14:00",
-      "area": "GEHEEL LEIDING 7A EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "LEIDING 7A"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.82788,
-          -55.2873
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=67c06e7dd6bd47f5ba51d7ccd139fc39"
-    },
-    {
       "title": "GEPLAND ONDERHOUD VRIJDAG 11 DECEMBER 2026",
       "date": "11 December 2026",
       "date_iso": "2026-12-11",
@@ -105,7 +39,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d753a3031a4b492b83be6b59852c6a1f"
     }
   ],
-  "last_updated": "2026-12-09T23:07:28.537818+00:00",
+  "last_updated": "2026-12-10T03:07:29.286993+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
