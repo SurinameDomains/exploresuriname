@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll, which skips folders that start
+# with a dot. The Android app (com.exploresuriname.app) needs
+# /.well-known/assetlinks.json to prove it belongs to this domain.
+# Nothing else changes: Jekyll's defaults stay as they were.
+include:
+  - .well-known

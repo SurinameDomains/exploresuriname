@@ -16512,9 +16512,6 @@ def build_today_page():
 
 </main>
 
-<!-- Google AdSense -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3887503553930215" crossorigin="anonymous"></script>
-
 {footer_html()}
 
 <script>window.DN_I18N={_dn_i18n};window.DN_DATA={_dn_data_js};</script>
@@ -32388,12 +32385,11 @@ __FOOTER__
 
 
 def build_privacy_page():
-    """Privacy Policy page — required for Google AdSense compliance.
-    Discloses cookie use, third-party advertising, and how to opt out."""
-    policy_date = "29 October 2026"
+    """Privacy Policy page. Discloses data use, cookies (analytics only; AdSense removed 11 Dec 2026) and how to opt out."""
+    policy_date = "11 December 2026"
     return f"""{PAGE_HEAD}
   <title>Privacy Policy | Explore Suriname</title>
-  <meta name="description" content="Privacy Policy for ExploreSuriname.com. What data we collect, what stays on your device, and how analytics and Google advertising work on this site.">
+  <meta name="description" content="Privacy Policy for ExploreSuriname.com. What data we collect, what stays on your device, and how analytics work on this site.">
   <link rel="canonical" href="{SITE_URL}/privacy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Explore Suriname">
@@ -32462,15 +32458,15 @@ def build_privacy_page():
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
-    <h2 class="serif text-xl font-bold text-gray-900 mb-3">5. Analytics and advertising</h2>
+    <h2 class="serif text-xl font-bold text-gray-900 mb-3">5. Analytics</h2>
     <div class="space-y-4 text-sm text-gray-700">
       <div>
         <p class="font-semibold text-gray-900 mb-1">Google Analytics</p>
         <p class="leading-relaxed">We use Google Analytics 4 to count page views and clicks on parts of the Site, so we can see what is useful. It sets cookies, and Google processes your IP address and device data. We do not use it to identify you. You can block it with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener" style="color:var(--forest2)">Google Analytics opt-out browser add-on</a>.</p>
       </div>
       <div>
-        <p class="font-semibold text-gray-900 mb-1">Google AdSense</p>
-        <p class="leading-relaxed">Some pages show ads from Google AdSense, a service of Google LLC. Google and its partners use cookies, including the DoubleClick cookie, to show ads based on your visits to this and other websites. You can opt out of personalised advertising in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener" style="color:var(--forest2)">Google Ads Settings</a> or at <a href="https://www.aboutads.info" target="_blank" rel="noopener" style="color:var(--forest2)">www.aboutads.info</a>. We have no access to or control over Google&rsquo;s cookies; see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" style="color:var(--forest2)">how Google uses data</a>.</p>
+        <p class="font-semibold text-gray-900 mb-1">No advertising</p>
+        <p class="leading-relaxed">The Site and the app show no ads and set no advertising cookies.</p>
       </div>
     </div>
   </div>
