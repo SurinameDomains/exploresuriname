@@ -933,6 +933,8 @@ def _biz_url(b):
     return f"https://www.google.com/search?q={urllib.parse.quote(b['name'] + ' Suriname')}"
 
 _IMGS = {
+    # Dec 11 2026: own logo sent by Flora & Fauna Tours (mail 30 Nov 2026)
+    'flora-fauna-tours': 'https://exploresuriname.com/images/flora-fauna-tours-logo.webp',
     # Oct 30 2026 markets: own photo of the Centrale Markt (homepage image)
     'centrale-markt-paramaribo': 'https://exploresuriname.com/images/home-market.webp',
     # Wikimedia Commons photos (credited on the listing hero via _listing_img_credit)
