@@ -459,6 +459,220 @@ def _own_page_stub(path):
             f'<p><a href="/{path}">Explore Suriname</a></p></body></html>')
 # Month pages (30 Nov 2026): indexable /events-<month> stems for the sitemap.
 _EVENT_MONTH_PAGES: list = []
+
+# ── Event details + English/Dutch page text (Dec 2026) ───────────────────────
+# The approved-events feed may carry "extra" (D1 column `extra`, filled in the
+# esr-admin panel): lineup, age, kids, setting, dress, contact, and page text
+# en/nl that the event writer made from the organiser's description (src).
+# MIRRORS evxClean() in both Workers: change all three together.
+# The written text is used only while src still equals the description it was
+# written from. An event without "extra" renders exactly as it did before.
+_EVENT_PEOPLE_PAGES: list = []      # indexable artist-/organiser- pages for the sitemap
+_EVX_PEOPLE_FILE = "data/event_people.json"
+_EVX_JUNK = {"dj", "djs", "mc", "mcs", "band", "live band", "various artists", "tba", "tbc",
+             "special guest", "special guests", "surprise", "surprise act", "and more", "more",
+             "guests", "host", "hosts", "resident dj", "resident djs", "residents", "live music",
+             "artists", "artiesten"}
+_EVX_TX = {
+    "h": {"en": "Practical information", "nl": "Praktische informatie", "es": "Información práctica",
+          "zh": "实用信息", "fr": "Informations pratiques", "pt": "Informações práticas"},
+    "time": {"en": "Time", "nl": "Tijd", "es": "Hora", "zh": "时间", "fr": "Heure", "pt": "Horário"},
+    "entry": {"en": "Entry", "nl": "Entree", "es": "Entrada", "zh": "入场", "fr": "Entrée", "pt": "Entrada"},
+    "free": {"en": "Free", "nl": "Gratis", "es": "Gratis", "zh": "免费", "fr": "Gratuite", "pt": "Gratuita"},
+    "age": {"en": "Minimum age", "nl": "Minimumleeftijd", "es": "Edad mínima", "zh": "最低年龄",
+            "fr": "Âge minimum", "pt": "Idade mínima"},
+    "kids": {"en": "Children", "nl": "Kinderen", "es": "Niños", "zh": "儿童", "fr": "Enfants", "pt": "Crianças"},
+    "kids_yes": {"en": "Welcome", "nl": "Welkom", "es": "Bienvenidos", "zh": "欢迎", "fr": "Bienvenus",
+                 "pt": "Bem-vindas"},
+    "kids_no": {"en": "Adults only", "nl": "Alleen volwassenen", "es": "Solo adultos", "zh": "仅限成人",
+                "fr": "Adultes uniquement", "pt": "Somente adultos"},
+    "setting": {"en": "Indoors or outdoors", "nl": "Binnen of buiten", "es": "Interior o exterior",
+                "zh": "室内或户外", "fr": "Intérieur ou extérieur", "pt": "Interno ou ao ar livre"},
+    "indoor": {"en": "Indoors", "nl": "Binnen", "es": "Interior", "zh": "室内", "fr": "À l’intérieur",
+               "pt": "Interno"},
+    "outdoor": {"en": "Outdoors", "nl": "Buiten", "es": "Al aire libre", "zh": "户外", "fr": "En plein air",
+                "pt": "Ao ar livre"},
+    "both": {"en": "Indoors and outdoors", "nl": "Binnen en buiten", "es": "Interior y exterior",
+             "zh": "室内和户外", "fr": "Intérieur et extérieur", "pt": "Interno e ao ar livre"},
+    "dress": {"en": "Dress code", "nl": "Dresscode", "es": "Código de vestimenta", "zh": "着装要求",
+              "fr": "Code vestimentaire", "pt": "Traje"},
+    "lineup": {"en": "Line-up", "nl": "Line-up", "es": "Artistas", "zh": "演出阵容", "fr": "Programmation",
+               "pt": "Atrações"},
+    "org": {"en": "Organiser", "nl": "Organisator", "es": "Organizador", "zh": "主办方", "fr": "Organisateur",
+            "pt": "Organizador"},
+    "contact": {"en": "Reservations and info", "nl": "Reserveren en info", "es": "Reservas e información",
+                "zh": "预订与咨询", "fr": "Réservations et infos", "pt": "Reservas e informações"},
+    # line-up / organiser pages
+    "p_artist": {"en": "Artist", "nl": "Artiest", "es": "Artista", "zh": "艺人", "fr": "Artiste", "pt": "Artista"},
+    "p_org": {"en": "Organiser", "nl": "Organisator", "es": "Organizador", "zh": "主办方", "fr": "Organisateur",
+              "pt": "Organizador"},
+    "p_up": {"en": "Upcoming events", "nl": "Komende evenementen", "es": "Próximos eventos", "zh": "即将举行的活动",
+             "fr": "Événements à venir", "pt": "Próximos eventos"},
+    "p_past": {"en": "Earlier events", "nl": "Eerdere evenementen", "es": "Eventos anteriores", "zh": "以往活动",
+               "fr": "Événements passés", "pt": "Eventos anteriores"},
+    "p_none": {"en": "No upcoming events are listed right now.",
+               "nl": "Er staan op dit moment geen komende evenementen op de kalender.",
+               "es": "Por ahora no hay próximos eventos en el calendario.",
+               "zh": "目前日历上没有即将举行的活动。",
+               "fr": "Aucun événement à venir n’est annoncé pour le moment.",
+               "pt": "No momento não há próximos eventos no calendário."},
+    "p_intro_a": {"en": "Events in Suriname with {name}, from the Explore Suriname events calendar: what is coming up and where {name} performed before.",
+                  "nl": "Evenementen in Suriname met {name}, uit de evenementenkalender van Explore Suriname: wat eraan komt en waar {name} eerder optrad.",
+                  "es": "Eventos en Surinam con {name}, del calendario de eventos de Explore Suriname: lo que viene y dónde se presentó antes.",
+                  "zh": "来自 Explore Suriname 活动日历的 {name} 在苏里南的活动：即将举行的演出和以往的演出。",
+                  "fr": "Les événements au Suriname avec {name}, tirés du calendrier d’Explore Suriname : ce qui arrive et où {name} s’est produit avant.",
+                  "pt": "Eventos no Suriname com {name}, do calendário de eventos do Explore Suriname: o que vem por aí e onde {name} já se apresentou."},
+    "p_intro_o": {"en": "Events in Suriname organised by {name}, from the Explore Suriname events calendar.",
+                  "nl": "Evenementen in Suriname georganiseerd door {name}, uit de evenementenkalender van Explore Suriname.",
+                  "es": "Eventos en Surinam organizados por {name}, del calendario de eventos de Explore Suriname.",
+                  "zh": "来自 Explore Suriname 活动日历、由 {name} 主办的苏里南活动。",
+                  "fr": "Les événements au Suriname organisés par {name}, tirés du calendrier d’Explore Suriname.",
+                  "pt": "Eventos no Suriname organizados por {name}, do calendário de eventos do Explore Suriname."},
+    "p_title_a": {"en": "{name}: Events in Suriname | Explore Suriname",
+                  "nl": "{name}: evenementen in Suriname | Explore Suriname",
+                  "es": "{name}: eventos en Surinam | Explore Suriname",
+                  "zh": "{name}：苏里南活动 | Explore Suriname",
+                  "fr": "{name} : événements au Suriname | Explore Suriname",
+                  "pt": "{name}: eventos no Suriname | Explore Suriname"},
+    "p_title_o": {"en": "Events by {name} in Suriname | Explore Suriname",
+                  "nl": "Evenementen van {name} in Suriname | Explore Suriname",
+                  "es": "Eventos de {name} en Surinam | Explore Suriname",
+                  "zh": "{name}在苏里南的活动 | Explore Suriname",
+                  "fr": "Événements de {name} au Suriname | Explore Suriname",
+                  "pt": "Eventos de {name} no Suriname | Explore Suriname"},
+    "p_meta_a": {"en": "Where to see {name} in Suriname: upcoming events with dates, venues and flyers, plus earlier events.",
+                 "nl": "Waar je {name} in Suriname kunt zien: komende evenementen met datum, locatie en flyer, en eerdere evenementen.",
+                 "es": "Dónde ver a {name} en Surinam: próximos eventos con fecha, lugar y flyer, y eventos anteriores.",
+                 "zh": "在苏里南哪里可以看到 {name}：即将举行的活动（含日期、场地和海报）以及以往活动。",
+                 "fr": "Où voir {name} au Suriname : les événements à venir avec date, lieu et affiche, et les événements passés.",
+                 "pt": "Onde ver {name} no Suriname: próximos eventos com data, local e flyer, além de eventos anteriores."},
+    "p_meta_o": {"en": "Events in Suriname organised by {name}: upcoming dates, venues and flyers, plus earlier events.",
+                 "nl": "Evenementen in Suriname van {name}: komende data, locaties en flyers, en eerdere evenementen.",
+                 "es": "Eventos en Surinam organizados por {name}: próximas fechas, lugares y flyers, y eventos anteriores.",
+                 "zh": "由 {name} 主办的苏里南活动：即将举行的日期、场地和海报，以及以往活动。",
+                 "fr": "Les événements au Suriname organisés par {name} : dates à venir, lieux et affiches, et événements passés.",
+                 "pt": "Eventos no Suriname organizados por {name}: próximas datas, locais e flyers, além de eventos anteriores."},
+}
+
+
+def _evx_l10n(key, **kw):
+    """'translate="no" data-l10n="{...}">English' (attribute part + text), like _evb_lbl."""
+    import html as _h
+    d = {lg: v.format(**kw) for lg, v in _EVX_TX[key].items()}
+    return ('translate="no" data-l10n="' + _h.escape(json.dumps(d, ensure_ascii=False), quote=True)
+            + '">' + _h.escape(d["en"], quote=False))
+
+
+def _evx_norm(t):
+    """Same rules as evxText() in the Workers: lines trimmed, whitespace collapsed,
+    at most one blank line between paragraphs."""
+    t = str(t or "").replace("\r\n", "\n").replace("\r", "\n")
+    t = "\n".join(" ".join(l.split()) for l in t.split("\n")).strip()
+    return re.sub(r"\n{3,}", "\n\n", t)
+
+
+def _ev_extra(cs):
+    """The feed's "extra" for one community event, re-validated; {} when there is none.
+    Page text (en/nl) is only kept while its src equals the event's own description."""
+    x = cs.get("extra") if isinstance(cs, dict) else None
+    if isinstance(x, str):
+        try:
+            x = json.loads(x)
+        except Exception:
+            x = None
+    if not isinstance(x, dict):
+        return {}
+
+    def _s(v, n):
+        return " ".join(str(v).split())[:n] if isinstance(v, (str, int, float)) else ""
+
+    out = {}
+    raw = x.get("lineup")
+    if isinstance(raw, str):
+        raw = re.split(r"[,;\n]+", raw)
+    lu, seen = [], set()
+    for a in (raw if isinstance(raw, list) else []):
+        a = _s(a, 60)
+        if len(a) >= 2 and a.lower() not in seen:
+            seen.add(a.lower())
+            lu.append(a)
+        if len(lu) >= 12:
+            break
+    if lu:
+        out["lineup"] = lu
+    for k, allowed in (("age", ("16", "18", "21")), ("kids", ("yes", "no")),
+                       ("setting", ("indoor", "outdoor", "both"))):
+        v = _s(x.get(k), 10).lower()
+        if v in allowed:
+            out[k] = v
+    for k, n in (("dress", 80), ("contact", 120)):
+        v = _s(x.get(k), n)
+        if v:
+            out[k] = v
+    en = _evx_norm(x.get("en"))[:1500] if isinstance(x.get("en"), str) else ""
+    nl = _evx_norm(x.get("nl"))[:1500] if isinstance(x.get("nl"), str) else ""
+    src = _evx_norm(x.get("src"))[:1500] if isinstance(x.get("src"), str) else ""
+    if en and src and src == _evx_norm(cs.get("blurb", ""))[:1500]:
+        out["en"] = en
+        if nl:
+            out["nl"] = nl
+    return out
+
+
+def _evx_pkey(kind, name):
+    """Registry key + page slug for a line-up name or organiser ("" for junk)."""
+    # "Lien & Wim", "Lien and Wim" and "Lien en Wim" are one organiser.
+    n = re.sub(r"(^| )(and|en)( |$)", r"\1and\3", _ev_norm(name))
+    if len(n) < 2 or n in _EVX_JUNK:
+        return ""
+    return kind + ":" + n.replace(" ", "-")[:60].strip("-")
+
+
+def _evx_people_merge(rows, save):
+    """Line-up names and organisers of upcoming community events -> registry
+    (data/event_people.json), so their pages keep the events that have passed.
+    rows: (event id, event dict, start date, end date). Saved only from a live
+    feed answer, never from the cached copy. Never raises."""
+    try:
+        with open(_EVX_PEOPLE_FILE, encoding="utf-8") as _f:
+            _d = json.load(_f)
+        reg = _d.get("p") if isinstance(_d, dict) and isinstance(_d.get("p"), dict) else {}
+    except Exception:
+        reg = {}
+    before = json.dumps(reg, sort_keys=True, ensure_ascii=False)
+    for eid, ev, st, en in rows:
+        x = ev.get("x") or {}
+        names = [("artist", a) for a in x.get("lineup", [])]
+        org = (ev.get("organizer") or "").strip()
+        if org and not _event_venue_slug(org)[0]:
+            names.append(("org", org))
+        for kind, nm in names:
+            k = _evx_pkey(kind, nm)
+            if not k:
+                continue
+            p = reg.get(k)
+            if not isinstance(p, dict) or not isinstance(p.get("e"), dict):
+                p = reg[k] = {"k": kind, "n": nm, "e": {}}
+            p["n"] = nm
+            p["e"][eid] = [ev.get("name", ""), st.isoformat(), en.isoformat()]
+            if len(p["e"]) > 60:
+                for old in sorted(p["e"], key=lambda i: str(p["e"][i][1]))[:len(p["e"]) - 60]:
+                    del p["e"][old]
+    if save and json.dumps(reg, sort_keys=True, ensure_ascii=False) != before:
+        try:
+            os.makedirs(os.path.dirname(_EVX_PEOPLE_FILE), exist_ok=True)
+            _tmp = _EVX_PEOPLE_FILE + ".tmp"
+            with open(_tmp, "w", encoding="utf-8") as _f:
+                json.dump({"v": 1, "p": reg}, _f, ensure_ascii=False, sort_keys=True, indent=0)
+            os.replace(_tmp, _EVX_PEOPLE_FILE)
+        except Exception as _e:
+            print(f"  Warning: {_EVX_PEOPLE_FILE} not saved — {_e}")
+    return reg
+
+
+def _evx_people_path(k):
+    kind, slug = k.split(":", 1)
+    return ("artist-" if kind == "artist" else "organiser-") + slug
 try:
     _ev_rows, _ev_live = _feed_get(_EV_SUB_URL, "events_approved")
     for _e in (_ev_rows if isinstance(_ev_rows, list) else []):
@@ -16576,6 +16790,90 @@ def build_events_page():
                     + "<br>".join(_esc(l) for l in _lines) + '</p>')
         return out
 
+    # ── Written page text + practical information (Dec 2026) ────────────────
+    # Only events whose feed row carries "extra" (ev["x"]) use these; every
+    # other event goes through _ev_paras / tip_html exactly as before.
+    _ppl_link = {}   # registry key -> page path, filled before the event pages
+
+    def _evx_text(ev, first_mt=False):
+        x = ev.get("x") or {}
+        if not x.get("en"):
+            return _ev_paras(ev.get("blurb", ""), first_mt)
+        en = _ev_paras(x["en"], first_mt)
+        if not x.get("nl"):
+            return en
+        # English and Dutch baked in; build_i18n keeps the Dutch on /nl/ and the
+        # English everywhere else (es/zh/fr/pt show the English on purpose).
+        return ('<div translate="no" data-l10n-group><div data-l10n-lang="en">' + en
+                + '</div><div data-l10n-lang="nl" hidden>' + _ev_paras(x["nl"], first_mt) + '</div></div>')
+
+    def _evx_meta(t):
+        p1 = next((p for p in re.split(r"\n[ \t]*\n+", t or "") if p.strip()), "")
+        m = " ".join(p1.split())
+        return (m[:297].rsplit(" ", 1)[0] + "…") if len(m) > 300 else m
+
+    def _evx_spot(ev):
+        x = ev.get("x") or {}
+        if not x.get("en"):
+            return '<p class="ev-spot-d">' + _esc(ev.get("blurb", "")) + '</p>'
+        en = " ".join(x["en"].split())
+        if not x.get("nl"):
+            return '<p class="ev-spot-d">' + _esc(en) + '</p>'
+        return ('<p class="ev-spot-d" translate="no" data-l10n="'
+                + _esc(_json.dumps({"nl": " ".join(x["nl"].split())}, ensure_ascii=False)) + '">' + _esc(en) + '</p>')
+
+    def _evx_name_link(kind, nm):
+        if kind == "org":
+            _ls = _event_venue_slug(nm)[0]
+            if _ls:
+                return '<a href="listing/' + _ls + '/">' + _esc(nm) + '</a>'
+        _p = _ppl_link.get(_evx_pkey(kind, nm))
+        return ('<a href="' + _p + '">' + _esc(nm) + '</a>') if _p else _esc(nm)
+
+    _EVX_CSS = ('<style>.evx-f{margin:1.1rem 0 0;border:1px solid #e5e7eb;border-radius:12px;padding:.85rem 1rem;background:#fff}'
+                '.evx-f .evx-fh{font-family:inherit;font-size:.72rem;line-height:1.3;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--forest2);margin:0 0 .55rem}'
+                '.evx-dl{margin:0;display:grid;gap:.45rem}'
+                '.evx-dl>div{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:.75rem;font-size:.9rem;line-height:1.45}'
+                '.evx-dl dt{color:#6b7280;margin:0}.evx-dl dd{margin:0;color:#111827;font-weight:600;overflow-wrap:anywhere}'
+                '.evx-dl dd a{color:var(--forest2);text-decoration:underline}'
+                '@media(max-width:420px){.evx-dl>div{grid-template-columns:minmax(0,1fr);gap:.05rem}}</style>')
+
+    def _evx_facts(ev):
+        """Practical information list for an event with details; "" otherwise
+        (the caller then shows the old "Good to know" line)."""
+        x = ev.get("x")
+        if not x:
+            return ""
+        rows = []
+
+        def _row(key, val):
+            rows.append('<div><dt ' + _evx_l10n(key) + '</dt><dd translate="no">' + val + '</dd></div>')
+
+        if (ev.get("time_text") or "").strip():
+            _row("time", _esc(ev["time_text"].strip()))
+        if ev.get("free"):
+            _row("entry", '<span ' + _evx_l10n("free") + '</span>')
+        elif (ev.get("price") or "").strip():
+            _row("entry", _esc(ev["price"].strip()))
+        if x.get("age"):
+            _row("age", _esc(x["age"]) + "+")
+        if x.get("kids"):
+            _row("kids", '<span ' + _evx_l10n("kids_yes" if x["kids"] == "yes" else "kids_no") + '</span>')
+        if x.get("setting"):
+            _row("setting", '<span ' + _evx_l10n(x["setting"]) + '</span>')
+        if x.get("dress"):
+            _row("dress", _esc(x["dress"]))
+        if x.get("lineup"):
+            _row("lineup", ", ".join(_evx_name_link("artist", a) for a in x["lineup"]))
+        if (ev.get("organizer") or "").strip():
+            _row("org", _evx_name_link("org", ev["organizer"].strip()))
+        if x.get("contact"):
+            _row("contact", _esc(x["contact"]))
+        if not rows:
+            return ""
+        return (_EVX_CSS + '<section class="evx-f"><h2 class="evx-fh" ' + _evx_l10n("h") + '</h2>'
+                '<dl class="evx-dl">' + "".join(rows) + '</dl></section>')
+
     try:
         with open("events.json", encoding="utf-8") as _f:
             _events = _json.load(_f).get("events", [])
@@ -16636,6 +16934,7 @@ def build_events_page():
                 "start": _cs.get("start_date", ""),
                 "end": (_cs.get("end_date") or _cs.get("start_date") or ""),
             }
+        _cx = _ev_extra(_cs)
         _events.append({
             "id": _cid,
             "name": _cs.get("name", ""),
@@ -16656,6 +16955,7 @@ def build_events_page():
             # the short time on the card). Nothing else reads them.
             "cat_key": (_cs.get("category") or "").strip(),
             "time_text": _tt,
+            **({"x": _cx} if _cx else {}),
         })
     try:
         with open("data/holidays.json", encoding="utf-8") as _f:
@@ -17095,7 +17395,7 @@ def build_events_page():
             '\n      <p class="ev-kick">Featured &middot; ' + _esc(_when) + '</p>'
             '\n      <h2 class="serif ev-spot-t">' + _esc(_ev.get("name", "")) + '</h2>'
             '\n      <p class="ev-spot-w">' + _esc(_lbl) + ' &middot; ' + _esc(_ev.get("location", "")) + '</p>'
-            '\n      <p class="ev-spot-d">' + _esc(_ev.get("blurb", "")) + '</p>'
+            '\n      ' + _evx_spot(_ev) +
             '\n      <div class="ev-spot-a">'
             '<a href="#ev-' + _esc(_ev.get("id", "")) + '" class="ev-btn ev-btn-p">See details</a>'
             '<a href="' + _gcal(_ev.get("name", ""), _st, _en, _ev.get("location", ""), _ev.get("blurb", ""))
@@ -17153,6 +17453,7 @@ def build_events_page():
     _VENUE_EVENTS.clear()
     del _EVENT_PAGE_SLUGS[:]
     del _EVENT_MONTH_PAGES[:]
+    del _EVENT_PEOPLE_PAGES[:]
     _evm_ok = {}
     _evp_built = set()
 
@@ -17327,6 +17628,16 @@ def build_events_page():
             meta = meta[:297].rsplit(" ", 1)[0] + "…"
         if not meta:
             meta = name + ": " + _lbl + ", " + loc_full + "."
+        # Written page text (Dec 2026): English meta from it, Dutch meta for /nl/.
+        _x = _ev.get("x") or {}
+        _meta_nl, _mnl = "", ""
+        if _x.get("en"):
+            _bl = _x["en"]
+            meta = _evx_meta(_x["en"]) or meta
+            if _x.get("nl"):
+                _meta_nl = _evx_meta(_x["nl"])
+                if _meta_nl:
+                    _mnl = ' data-l10n-content="' + _esc(_json.dumps({"nl": _meta_nl}, ensure_ascii=False)) + '"'
         title = name + " – " + _lbl + " | Events in Suriname"
 
         flyer = _flyer_src(_ev)
@@ -17455,27 +17766,46 @@ def build_events_page():
             if _of:
                 eo["offers"] = _of
             ld.append(eo)
+        # Dutch structured data for /nl/ (Dec 2026): WebPage + Event once per
+        # language in the body (the head cannot hold a language group). The
+        # breadcrumb stays in the head. Only for events with Dutch page text.
+        _ld_body = ""
+        if _x.get("nl"):
+            import copy as _cp
+            _ld_nl = _cp.deepcopy(ld)
+            for _o in _ld_nl:
+                if _o.get("@type") == "WebPage" and _meta_nl:
+                    _o["description"] = _meta_nl
+                if _o.get("@type") == "Event":
+                    _o["description"] = " ".join(_x["nl"].split())
+
+            def _ld_sc(lst):
+                return "".join('<script type="application/ld+json">' + _ld_safe(_json.dumps(o, ensure_ascii=False))
+                               + '</script>' for o in lst if o.get("@type") != "BreadcrumbList")
+            _ld_body = ('\n<div translate="no" data-l10n-group><div data-l10n-lang="en">' + _ld_sc(ld)
+                        + '</div><div data-l10n-lang="nl" hidden>' + _ld_sc(_ld_nl) + '</div></div>')
+            ld = [o for o in ld if o.get("@type") == "BreadcrumbList"]
         ld_tags = "".join('\n  <script type="application/ld+json">\n  ' + _ld_safe(_json.dumps(x, ensure_ascii=False))
                           + '\n  </script>' for x in ld)
 
         return f"""{PAGE_HEAD}
   <title>{_esc(title)}</title>
-  <meta name="description" content="{_esc(meta)}">
+  <meta name="description" content="{_esc(meta)}"{_mnl}>
   <link rel="canonical" href="{url}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Explore Suriname">
   <meta property="og:url" content="{url}">
   <meta property="og:title" content="{_esc(title)}">
-  <meta property="og:description" content="{_esc(meta)}">
+  <meta property="og:description" content="{_esc(meta)}"{_mnl}>
   <meta property="og:image" content="{_esc(og_img)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{_esc(title)}">
-  <meta name="twitter:description" content="{_esc(meta)}">
+  <meta name="twitter:description" content="{_esc(meta)}"{_mnl}>
   <meta name="twitter:image" content="{_esc(og_img)}">{ld_tags}
 </head>
 <body class="bg-gray-50 overflow-x-hidden">
 {nav_html("events")}
-<main class="pb-24">
+<main class="pb-24">{_ld_body}
 {_evp_css}
 <div class="evp">
   <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events in Suriname</a><span aria-hidden="true">&#8250;</span><span>{nm}</span></nav>
@@ -17490,9 +17820,9 @@ def build_events_page():
       {('<div class="ev-acts">' + acts + '</div>') if acts else ''}
       <div class="evp-sec evp-txt">
         <div class="ev-tags">{badges}</div>
-        {_ev_paras(_ev.get("blurb", ""))}
+        {_evx_text(_ev)}
         {_ev_paras(_ev.get("more", ""), first_mt=True)}
-        {tip_html}
+        {_evx_facts(_ev) or tip_html}
         {credit}
       </div>
     </div>
@@ -17780,6 +18110,127 @@ def build_events_page():
         _evm_all = []
         _evm_ok.clear()
 
+
+    def _evp_person(k, p):
+        """Line-up or organiser page (Dec 2026): every event of one artist or
+        organiser on the calendar, upcoming first. Built for anyone with 2+ events
+        in data/event_people.json; indexed only while something is coming up."""
+        kind = p.get("k") if p.get("k") in ("artist", "org") else "artist"
+        name = str(p.get("n") or "").strip()
+        stem = _evx_people_path(k)
+        url = SITE_URL + "/" + stem
+        evs = p.get("e") if isinstance(p.get("e"), dict) else {}
+        up = [r for r in _evp_upcoming if (r[5].get("id") or "") in evs]
+        up_ids = {(r[5].get("id") or "") for r in up}
+        past = []
+        for _eid, _v in evs.items():
+            if _eid in up_ids or not isinstance(_v, list) or len(_v) < 3:
+                continue
+            try:
+                _pe = _p(str(_v[2]))
+            except Exception:
+                continue
+            if _pe < today:
+                past.append((_pe, str(_v[0])))
+        past.sort(key=lambda t: t[0], reverse=True)
+        past = past[:20]
+        a = (kind == "artist")
+        _t = {lg: v.format(name=name) for lg, v in _EVX_TX["p_title_a" if a else "p_title_o"].items()}
+        _m = {lg: v.format(name=name) for lg, v in _EVX_TX["p_meta_a" if a else "p_meta_o"].items()}
+        title, meta = _t["en"], _m["en"]
+        _mnl = ' data-l10n-content="' + _esc(_json.dumps({lg: v for lg, v in _m.items() if lg != "en"}, ensure_ascii=False)) + '"'
+        _tl = _esc(_json.dumps({lg: v for lg, v in _t.items() if lg != "en"}, ensure_ascii=False))
+        robots = '' if up else '\n  <meta name="robots" content="noindex,follow">'
+        up_html = (('<div class="evp-grid">' + "".join(_evp_card(r) for r in up) + '</div>') if up else
+                   ('<p class="evp-empty" ' + _evx_l10n("p_none") + '</p>'))
+        past_html = ""
+        if past:
+            past_html = ('\n  <section class="evp-sec"><h2 class="serif" ' + _evx_l10n("p_past") + '</h2>'
+                         '<ul class="evx-past">' + "".join(
+                             '<li><span translate="no" data-srdate-long="' + d.isoformat() + '">'
+                             + d.strftime("%A") + " " + str(d.day) + " " + d.strftime("%B") + " " + str(d.year)
+                             + '</span> <span aria-hidden="true">&middot;</span> <span translate="no">' + _esc(n) + '</span></li>'
+                             for d, n in past) + '</ul></section>')
+        items = [{"@type": "ListItem", "position": i + 1, "url": SITE_URL + "/" + _evp_path(_evp_slug(r[5])),
+                  "name": r[5].get("name", "")} for i, r in enumerate(up)]
+        ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Events in Suriname", "item": SITE_URL + "/events.html"},
+            {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
+            {"@context": "https://schema.org", "@type": "WebPage", "name": title.split(" | ")[0], "url": url,
+             "description": meta, "dateModified": today.isoformat(),
+             "isPartOf": {"@type": "WebSite", "name": "Explore Suriname", "url": SITE_URL + "/"}}]
+        if items:
+            ld.append({"@context": "https://schema.org", "@type": "ItemList", "name": title.split(" | ")[0],
+                       "itemListElement": items})
+        ld_tags = "".join('\n  <script type="application/ld+json">\n  ' + _ld_safe(_json.dumps(x, ensure_ascii=False))
+                          + '\n  </script>' for x in ld)
+        html_out = f"""{PAGE_HEAD}
+  <title translate="no" data-l10n="{_tl}">{_esc(title)}</title>
+  <meta name="description" content="{_esc(meta)}"{_mnl}>{robots}
+  <link rel="canonical" href="{url}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Explore Suriname">
+  <meta property="og:url" content="{url}">
+  <meta property="og:title" content="{_esc(title)}">
+  <meta property="og:description" content="{_esc(meta)}"{_mnl}>
+  <meta property="og:image" content="{SITE_URL}/images/events-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{_esc(title)}">
+  <meta name="twitter:description" content="{_esc(meta)}"{_mnl}>
+  <meta name="twitter:image" content="{SITE_URL}/images/events-og.jpg">{ld_tags}
+</head>
+<body class="bg-gray-50 overflow-x-hidden">
+{nav_html("events")}
+<main class="pb-24">
+{_evp_css}
+<style>.evx-past{{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.92rem;color:#374151}}.evx-past li span:first-child{{color:#6b7280}}</style>
+<div class="evp">
+  <nav class="evp-bc" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">&#8250;</span><a href="events.html">Events in Suriname</a><span aria-hidden="true">&#8250;</span><span translate="no">{_esc(name)}</span></nav>
+  <p class="evp-kick" {_evx_l10n("p_artist" if a else "p_org")}</p>
+  <h1 class="serif evp-h1" translate="no">{_esc(name)}</h1>
+  <p class="evp-loc" style="max-width:44rem" {_evx_l10n("p_intro_a" if a else "p_intro_o", name=name)}</p>
+  <section class="evp-sec" style="margin-top:1.5rem"><h2 class="serif" {_evx_l10n("p_up")}</h2>{up_html}</section>
+{past_html}
+  <div class="evp-cta">
+    <a href="events.html" class="ev-btn ev-btn-p">See the full events calendar</a>
+    <a href="submit-event.html" class="ev-btn ev-btn-o">Submit your event</a>
+  </div>
+</div>
+</main>
+{footer_html()}
+</body>
+</html>"""
+        return stem, bool(up), html_out
+
+    # Line-up + organiser pages (Dec 2026). Built before the event pages so the
+    # practical-information lists only ever link to pages that exist. A failure
+    # here costs these pages, never the event pages.
+    try:
+        _ppl_rows = [((r[5].get("id") or ""), r[5], r[3], r[4]) for r in _evp_upcoming
+                     if r[5].get("community") and (r[5].get("id") or "")]
+        _ppl_reg = _evx_people_merge(_ppl_rows, _EVENT_SUBS_OK)
+        for _k in sorted(_ppl_reg):
+            _pp = _ppl_reg[_k]
+            if not (isinstance(_pp, dict) and isinstance(_pp.get("e"), dict) and len(_pp["e"]) >= 2):
+                continue
+            try:
+                _stem, _idx, _ph = _evp_person(_k, _pp)
+                _EVENT_PAGE_FILES[_stem + ".html"] = _ph
+                _ppl_link[_k] = _stem
+                if _idx:
+                    _EVENT_PEOPLE_PAGES.append(_stem)
+            except Exception as _ppe:
+                print(f"  Warning: page for {_k} skipped — {_ppe}")
+        if _ppl_link:
+            print(f"  OK  {len(_ppl_link)} line-up/organiser pages ({len(_EVENT_PEOPLE_PAGES)} indexable)")
+    except Exception as _ppl_err:
+        print(f"  Warning: line-up/organiser pages skipped — {_ppl_err}")
+        for _k in list(_ppl_link):
+            _EVENT_PAGE_FILES.pop(_ppl_link[_k] + ".html", None)
+        _ppl_link.clear()
+        del _EVENT_PEOPLE_PAGES[:]
+
     try:
         for _r in resolved:
             _s = _evp_slug(_r[5])
@@ -17840,6 +18291,7 @@ def build_events_page():
         _VENUE_EVENTS.clear()
         del _EVENT_PAGE_SLUGS[:]
         del _EVENT_MONTH_PAGES[:]
+        del _EVENT_PEOPLE_PAGES[:]
         _evm_ok.clear()
         _evp_built = set()
 
@@ -18186,7 +18638,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
             '<details class="ev-d"><summary>Details</summary><div class="ev-db">'
             '<div class="ev-db-b">' + _db_badges + '</div>'
             '<p class="ev-dl">' + _dateline + ' &middot; ' + _esc(_ev.get("location", "")) + '</p>'
-            + _ev_paras(_ev.get("blurb", ""))
+            + _evx_text(_ev)
             + _ev_paras(_ev.get("more", ""), first_mt=True)
             + tip_html + foot + credit_html + '</div></details>'
             '</article>'
@@ -18277,7 +18729,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
             "eventStatus": "https://schema.org/EventScheduled",
             "location": {"@type": "Place", "name": _ev.get("location", "Suriname"),
                          "address": _ld_addr(_ev.get("location", ""))},
-            "description": _ev.get("blurb", ""),
+            "description": ((_ev.get("x") or {}).get("en") or _ev.get("blurb", "")),
         }
         if _ev.get("free", True):
             _eo["isAccessibleForFree"] = True
@@ -31230,6 +31682,9 @@ def build_submit_event_page():
     .aibox.bad{{background:#fef2f2;color:#991b1b}}
     .aibox ul{{margin:.45rem 0 0 1.15rem;list-style:disc}}
     .aifill{{background:#fffbeb!important;border-color:#fcd34d!important}}
+    details.opt{{border:1px solid #e3e7e3;border-radius:14px;padding:.85rem 1rem;margin:0 0 1.2rem;background:#fbfcfb}}
+    details.opt summary{{cursor:pointer;font-weight:700;color:var(--forest);font-size:.95rem}}
+    details.opt[open] summary{{margin-bottom:.8rem}}
   </style>
 </head>
 <body class="bg-gray-50 overflow-x-hidden">
@@ -31388,6 +31843,35 @@ __NAV__
         placeholder="What happens, who it is for, who is playing or performing, what to expect. Two or three sentences is plenty." data-l10n-placeholder='{"nl": "Wat er gebeurt, voor wie het is, wie er speelt of optreedt en wat je kunt verwachten. Twee of drie zinnen is genoeg.", "es": "Qué pasa, para quién es, quién toca o actúa y qué esperar. Con dos o tres frases basta."}'></textarea>
       <div class="hint"><span id="cnt">0</span> of 1200 characters. Minimum 20.</div>
     </div>
+
+    <details class="opt" id="f-more">
+      <summary translate="no" data-l10n="{&quot;en&quot;: &quot;More details (optional)&quot;, &quot;nl&quot;: &quot;Meer details (optioneel)&quot;, &quot;es&quot;: &quot;Más detalles (opcional)&quot;, &quot;zh&quot;: &quot;更多信息（可选）&quot;, &quot;fr&quot;: &quot;Plus de détails (facultatif)&quot;, &quot;pt&quot;: &quot;Mais detalhes (opcional)&quot;}">More details (optional)</summary>
+      <p class="hint" style="margin:0 0 .9rem" translate="no" data-l10n="{&quot;en&quot;: &quot;Only what is on your flyer or what you know for sure. Leave the rest empty.&quot;, &quot;nl&quot;: &quot;Alleen wat op je flyer staat of wat je zeker weet. Laat de rest leeg.&quot;, &quot;es&quot;: &quot;Solo lo que está en tu flyer o lo que sabes con seguridad. Deja vacío el resto.&quot;, &quot;zh&quot;: &quot;只填写海报上有的或您确定的信息，其余留空即可。&quot;, &quot;fr&quot;: &quot;Seulement ce qui figure sur votre flyer ou ce que vous savez avec certitude. Laissez le reste vide.&quot;, &quot;pt&quot;: &quot;Só o que está no seu flyer ou o que você sabe com certeza. Deixe o resto em branco.&quot;}">Only what is on your flyer or what you know for sure. Leave the rest empty.</p>
+      <div class="fld">
+        <label for="f-lineup" translate="no" data-l10n="{&quot;en&quot;: &quot;Line-up&quot;, &quot;nl&quot;: &quot;Line-up&quot;, &quot;es&quot;: &quot;Artistas&quot;, &quot;zh&quot;: &quot;演出阵容&quot;, &quot;fr&quot;: &quot;Programmation&quot;, &quot;pt&quot;: &quot;Atrações&quot;}">Line-up</label>
+        <input type="text" id="f-lineup" name="lineup" maxlength="400" placeholder="Artists, DJs or bands, separated by commas" data-l10n-placeholder="{&quot;nl&quot;: &quot;Artiesten, dj&#x27;s of bands, gescheiden door komma&#x27;s&quot;, &quot;es&quot;: &quot;Artistas, DJ o bandas, separados por comas&quot;, &quot;zh&quot;: &quot;艺人、DJ 或乐队，用逗号分隔&quot;, &quot;fr&quot;: &quot;Artistes, DJ ou groupes, séparés par des virgules&quot;, &quot;pt&quot;: &quot;Artistas, DJs ou bandas, separados por vírgulas&quot;}">
+      </div>
+      <div class="two">
+        <div class="fld">
+          <label for="f-age" translate="no" data-l10n="{&quot;en&quot;: &quot;Minimum age&quot;, &quot;nl&quot;: &quot;Minimumleeftijd&quot;, &quot;es&quot;: &quot;Edad mínima&quot;, &quot;zh&quot;: &quot;最低年龄&quot;, &quot;fr&quot;: &quot;Âge minimum&quot;, &quot;pt&quot;: &quot;Idade mínima&quot;}">Minimum age</label>
+          <select id="f-age" name="age"><option value="" translate="no" data-l10n="{&quot;en&quot;: &quot;Not stated&quot;, &quot;nl&quot;: &quot;Niet vermeld&quot;, &quot;es&quot;: &quot;No indicado&quot;, &quot;zh&quot;: &quot;未注明&quot;, &quot;fr&quot;: &quot;Non précisé&quot;, &quot;pt&quot;: &quot;Não informado&quot;}">Not stated</option><option value="16">16+</option><option value="18">18+</option><option value="21">21+</option></select>
+        </div>
+        <div class="fld">
+          <label for="f-kids" translate="no" data-l10n="{&quot;en&quot;: &quot;Children&quot;, &quot;nl&quot;: &quot;Kinderen&quot;, &quot;es&quot;: &quot;Niños&quot;, &quot;zh&quot;: &quot;儿童&quot;, &quot;fr&quot;: &quot;Enfants&quot;, &quot;pt&quot;: &quot;Crianças&quot;}">Children</label>
+          <select id="f-kids" name="kids"><option value="" translate="no" data-l10n="{&quot;en&quot;: &quot;Not stated&quot;, &quot;nl&quot;: &quot;Niet vermeld&quot;, &quot;es&quot;: &quot;No indicado&quot;, &quot;zh&quot;: &quot;未注明&quot;, &quot;fr&quot;: &quot;Non précisé&quot;, &quot;pt&quot;: &quot;Não informado&quot;}">Not stated</option><option value="yes" translate="no" data-l10n="{&quot;en&quot;: &quot;Children welcome&quot;, &quot;nl&quot;: &quot;Kinderen welkom&quot;, &quot;es&quot;: &quot;Niños bienvenidos&quot;, &quot;zh&quot;: &quot;欢迎儿童&quot;, &quot;fr&quot;: &quot;Enfants bienvenus&quot;, &quot;pt&quot;: &quot;Crianças bem-vindas&quot;}">Children welcome</option><option value="no" translate="no" data-l10n="{&quot;en&quot;: &quot;Adults only&quot;, &quot;nl&quot;: &quot;Alleen volwassenen&quot;, &quot;es&quot;: &quot;Solo adultos&quot;, &quot;zh&quot;: &quot;仅限成人&quot;, &quot;fr&quot;: &quot;Adultes uniquement&quot;, &quot;pt&quot;: &quot;Somente adultos&quot;}">Adults only</option></select>
+        </div>
+      </div>
+      <div class="two">
+        <div class="fld">
+          <label for="f-setting" translate="no" data-l10n="{&quot;en&quot;: &quot;Indoors or outdoors&quot;, &quot;nl&quot;: &quot;Binnen of buiten&quot;, &quot;es&quot;: &quot;Interior o exterior&quot;, &quot;zh&quot;: &quot;室内或户外&quot;, &quot;fr&quot;: &quot;Intérieur ou extérieur&quot;, &quot;pt&quot;: &quot;Interno ou ao ar livre&quot;}">Indoors or outdoors</label>
+          <select id="f-setting" name="setting"><option value="" translate="no" data-l10n="{&quot;en&quot;: &quot;Not stated&quot;, &quot;nl&quot;: &quot;Niet vermeld&quot;, &quot;es&quot;: &quot;No indicado&quot;, &quot;zh&quot;: &quot;未注明&quot;, &quot;fr&quot;: &quot;Non précisé&quot;, &quot;pt&quot;: &quot;Não informado&quot;}">Not stated</option><option value="indoor" translate="no" data-l10n="{&quot;en&quot;: &quot;Indoors&quot;, &quot;nl&quot;: &quot;Binnen&quot;, &quot;es&quot;: &quot;Interior&quot;, &quot;zh&quot;: &quot;室内&quot;, &quot;fr&quot;: &quot;À l’intérieur&quot;, &quot;pt&quot;: &quot;Interno&quot;}">Indoors</option><option value="outdoor" translate="no" data-l10n="{&quot;en&quot;: &quot;Outdoors&quot;, &quot;nl&quot;: &quot;Buiten&quot;, &quot;es&quot;: &quot;Al aire libre&quot;, &quot;zh&quot;: &quot;户外&quot;, &quot;fr&quot;: &quot;En plein air&quot;, &quot;pt&quot;: &quot;Ao ar livre&quot;}">Outdoors</option><option value="both" translate="no" data-l10n="{&quot;en&quot;: &quot;Indoors and outdoors&quot;, &quot;nl&quot;: &quot;Binnen en buiten&quot;, &quot;es&quot;: &quot;Interior y exterior&quot;, &quot;zh&quot;: &quot;室内和户外&quot;, &quot;fr&quot;: &quot;Intérieur et extérieur&quot;, &quot;pt&quot;: &quot;Interno e ao ar livre&quot;}">Indoors and outdoors</option></select>
+        </div>
+        <div class="fld">
+          <label for="f-dress" translate="no" data-l10n="{&quot;en&quot;: &quot;Dress code&quot;, &quot;nl&quot;: &quot;Dresscode&quot;, &quot;es&quot;: &quot;Código de vestimenta&quot;, &quot;zh&quot;: &quot;着装要求&quot;, &quot;fr&quot;: &quot;Code vestimentaire&quot;, &quot;pt&quot;: &quot;Traje&quot;}">Dress code</label>
+          <input type="text" id="f-dress" name="dress" maxlength="80" placeholder="e.g. All white" data-l10n-placeholder="{&quot;nl&quot;: &quot;bijv. All white&quot;, &quot;es&quot;: &quot;p. ej., All white&quot;, &quot;zh&quot;: &quot;例如：All white&quot;, &quot;fr&quot;: &quot;p. ex. All white&quot;, &quot;pt&quot;: &quot;ex.: All white&quot;}">
+        </div>
+      </div>
+    </details>
 
     <h2 class="serif text-xl font-bold text-gray-900 mt-9 mb-5">You</h2>
     <p class="text-sm text-gray-600 mb-5">Not published. We only use this to confirm the details before the event goes on the calendar.</p>
@@ -31763,8 +32247,15 @@ __FOOTER__
     if(f.free){ $("f-free").checked = true; $("f-price").value = ""; }
 
     var blurb = f.blurb || "";
-    if(j.artists && j.artists.length)
-      blurb = (blurb ? blurb + " " : "") + "Line-up: " + j.artists.join(", ") + ".";
+    if(j.artists && j.artists.length){
+      // Line-up goes in its own field now; only an old page without it keeps
+      // adding it to the description.
+      if($("f-lineup")){
+        if(setv("f-lineup", j.artists.join(", "))){ n++; var mo = $("f-more"); if(mo) mo.open = true; }
+      } else {
+        blurb = (blurb ? blurb + " " : "") + "Line-up: " + j.artists.join(", ") + ".";
+      }
+    }
     if(setv("f-blurb", blurb)) n++;
     $("cnt").textContent = $("f-blurb").value.length;
 
@@ -32470,6 +32961,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
     ] + [("doing-business-in-suriname", "0.7", "monthly")] + list(_ff_sitemap_entries()) \
       + [("event-" + _s, "0.7", "weekly") for _s in _EVENT_PAGE_SLUGS] \
       + [(_s, "0.8", "daily") for _s in _EVENT_MONTH_PAGES] \
+      + [(_s, "0.5", "weekly") for _s in _EVENT_PEOPLE_PAGES] \
       + [(_s, "0.6", "daily") for _s in sorted(_flight_page_slugs())] \
       + [("recipes.html", "0.7", "monthly")] + [("recipe-" + _s, "0.6", "monthly") for _s, _t, _d in _RECIPE_INDEX]
 
