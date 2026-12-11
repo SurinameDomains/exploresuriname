@@ -71,6 +71,9 @@
     .aibox.bad{background:#fef2f2;color:#991b1b}
     .aibox ul{margin:.45rem 0 0 1.15rem;list-style:disc}
     .aifill{background:#fffbeb!important;border-color:#fcd34d!important}
+    details.opt{border:1px solid #e3e7e3;border-radius:14px;padding:.85rem 1rem;margin:0 0 1.2rem;background:#fbfcfb}
+    details.opt summary{cursor:pointer;font-weight:700;color:var(--forest);font-size:.95rem}
+    details.opt[open] summary{margin-bottom:.8rem}
   </style>
 <style>nav button,nav a{white-space:nowrap}</style><link href="https://exploresuriname.com/submit-event" hreflang="en" rel="alternate"/><link href="https://exploresuriname.com/nl/submit-event" hreflang="nl" rel="alternate"/><link href="https://exploresuriname.com/es/submit-event" hreflang="es" rel="alternate"/><link href="https://exploresuriname.com/zh/submit-event" hreflang="zh-Hans" rel="alternate"/><link href="https://exploresuriname.com/fr/submit-event" hreflang="fr" rel="alternate"/><link href="https://exploresuriname.com/pt/submit-event" hreflang="pt-BR" rel="alternate"/><link href="https://exploresuriname.com/submit-event" hreflang="x-default" rel="alternate"/></head>
 <body class="bg-gray-50 overflow-x-hidden">
@@ -247,6 +250,34 @@
 <textarea id="f-blurb" maxlength="1200" name="blurb" placeholder="Qué pasa, para quién es, quién toca o actúa y qué esperar. Con dos o tres frases basta." required=""></textarea>
 <div class="hint"><span id="cnt">0</span> de 1200 caracteres. Mínimo 20.</div>
 </div>
+<details class="opt" id="f-more">
+<summary>Más detalles (opcional)</summary>
+<p class="hint" style="margin:0 0 .9rem">Solo lo que está en tu flyer o lo que sabes con seguridad. Deja vacío el resto.</p>
+<div class="fld">
+<label for="f-lineup">Artistas</label>
+<input id="f-lineup" maxlength="400" name="lineup" placeholder="Artistas, DJ o bandas, separados por comas" type="text"/>
+</div>
+<div class="two">
+<div class="fld">
+<label for="f-age">Edad mínima</label>
+<select id="f-age" name="age"><option value="">No indicado</option><option value="16">16+</option><option value="18">18+</option><option value="21">21+</option></select>
+</div>
+<div class="fld">
+<label for="f-kids">Niños</label>
+<select id="f-kids" name="kids"><option value="">No indicado</option><option value="yes">Niños bienvenidos</option><option value="no">Solo adultos</option></select>
+</div>
+</div>
+<div class="two">
+<div class="fld">
+<label for="f-setting">Interior o exterior</label>
+<select id="f-setting" name="setting"><option value="">No indicado</option><option value="indoor">Interior</option><option value="outdoor">Al aire libre</option><option value="both">Interior y exterior</option></select>
+</div>
+<div class="fld">
+<label for="f-dress">Código de vestimenta</label>
+<input id="f-dress" maxlength="80" name="dress" placeholder="p. ej., All white" type="text"/>
+</div>
+</div>
+</details>
 <h2 class="serif text-xl font-bold text-gray-900 mt-9 mb-5">Tú</h2>
 <p class="text-sm text-gray-600 mb-5">No se publica. Solo lo usamos para confirmar los datos antes de que el evento aparezca en el calendario.</p>
 <div class="two">
@@ -706,8 +737,15 @@
     if(f.free){ $("f-free").checked = true; $("f-price").value = ""; }
 
     var blurb = f.blurb || "";
-    if(j.artists && j.artists.length)
-      blurb = (blurb ? blurb + " " : "") + "Line-up: " + j.artists.join(", ") + ".";
+    if(j.artists && j.artists.length){
+      // Line-up goes in its own field now; only an old page without it keeps
+      // adding it to the description.
+      if($("f-lineup")){
+        if(setv("f-lineup", j.artists.join(", "))){ n++; var mo = $("f-more"); if(mo) mo.open = true; }
+      } else {
+        blurb = (blurb ? blurb + " " : "") + "Line-up: " + j.artists.join(", ") + ".";
+      }
+    }
     if(setv("f-blurb", blurb)) n++;
     $("cnt").textContent = $("f-blurb").value.length;
 

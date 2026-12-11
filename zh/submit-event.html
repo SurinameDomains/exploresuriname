@@ -71,6 +71,9 @@
     .aibox.bad{background:#fef2f2;color:#991b1b}
     .aibox ul{margin:.45rem 0 0 1.15rem;list-style:disc}
     .aifill{background:#fffbeb!important;border-color:#fcd34d!important}
+    details.opt{border:1px solid #e3e7e3;border-radius:14px;padding:.85rem 1rem;margin:0 0 1.2rem;background:#fbfcfb}
+    details.opt summary{cursor:pointer;font-weight:700;color:var(--forest);font-size:.95rem}
+    details.opt[open] summary{margin-bottom:.8rem}
   </style>
 <style>nav button,nav a{white-space:nowrap}</style><link href="https://exploresuriname.com/submit-event" hreflang="en" rel="alternate"/><link href="https://exploresuriname.com/nl/submit-event" hreflang="nl" rel="alternate"/><link href="https://exploresuriname.com/es/submit-event" hreflang="es" rel="alternate"/><link href="https://exploresuriname.com/zh/submit-event" hreflang="zh-Hans" rel="alternate"/><link href="https://exploresuriname.com/fr/submit-event" hreflang="fr" rel="alternate"/><link href="https://exploresuriname.com/pt/submit-event" hreflang="pt-BR" rel="alternate"/><link href="https://exploresuriname.com/submit-event" hreflang="x-default" rel="alternate"/></head>
 <body class="bg-gray-50 overflow-x-hidden">
@@ -247,6 +250,34 @@
 <textarea id="f-blurb" maxlength="1200" name="blurb" placeholder="活动内容、面向人群、演出者或参与者、现场体验。两三句话就够了。" required=""></textarea>
 <div class="hint"><span id="cnt">0</span> /1200 字符，至少 20 字符。</div>
 </div>
+<details class="opt" id="f-more">
+<summary>更多信息（可选）</summary>
+<p class="hint" style="margin:0 0 .9rem">只填写海报上有的或您确定的信息，其余留空即可。</p>
+<div class="fld">
+<label for="f-lineup">演出阵容</label>
+<input id="f-lineup" maxlength="400" name="lineup" placeholder="艺人、DJ 或乐队，用逗号分隔" type="text"/>
+</div>
+<div class="two">
+<div class="fld">
+<label for="f-age">最低年龄</label>
+<select id="f-age" name="age"><option value="">未注明</option><option value="16">16+</option><option value="18">18+</option><option value="21">21+</option></select>
+</div>
+<div class="fld">
+<label for="f-kids">儿童</label>
+<select id="f-kids" name="kids"><option value="">未注明</option><option value="yes">欢迎儿童</option><option value="no">仅限成人</option></select>
+</div>
+</div>
+<div class="two">
+<div class="fld">
+<label for="f-setting">室内或户外</label>
+<select id="f-setting" name="setting"><option value="">未注明</option><option value="indoor">室内</option><option value="outdoor">户外</option><option value="both">室内和户外</option></select>
+</div>
+<div class="fld">
+<label for="f-dress">着装要求</label>
+<input id="f-dress" maxlength="80" name="dress" placeholder="例如：All white" type="text"/>
+</div>
+</div>
+</details>
 <h2 class="serif text-xl font-bold text-gray-900 mt-9 mb-5">您的位置</h2>
 <p class="text-sm text-gray-600 mb-5">不会公开。我们仅用它在活动上线日历前核实信息。</p>
 <div class="two">
@@ -706,8 +737,15 @@
     if(f.free){ $("f-free").checked = true; $("f-price").value = ""; }
 
     var blurb = f.blurb || "";
-    if(j.artists && j.artists.length)
-      blurb = (blurb ? blurb + " " : "") + "Line-up: " + j.artists.join(", ") + ".";
+    if(j.artists && j.artists.length){
+      // Line-up goes in its own field now; only an old page without it keeps
+      // adding it to the description.
+      if($("f-lineup")){
+        if(setv("f-lineup", j.artists.join(", "))){ n++; var mo = $("f-more"); if(mo) mo.open = true; }
+      } else {
+        blurb = (blurb ? blurb + " " : "") + "Line-up: " + j.artists.join(", ") + ".";
+      }
+    }
     if(setv("f-blurb", blurb)) n++;
     $("cnt").textContent = $("f-blurb").value.length;
 
