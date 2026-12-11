@@ -691,11 +691,13 @@ FEEDS = [
     {"name": "Suriname Herald",  "url": "https://www.srherald.com/feed/",                "color": "#7c2d12", "wp": "https://www.srherald.com"},
     {"name": "United News",      "url": "https://unitednews.sr/feed/",                   "color": "#4338ca", "wp": "https://unitednews.sr"},
     {"name": "GFC Nieuws",       "url": "https://www.gfcnieuws.com/feed/",               "color": "#0e7490", "wp": "https://www.gfcnieuws.com"},
-    {"name": "Dagblad Suriname", "url": "https://www.dbsuriname.com/feed/",              "color": "#9d174d", "wp": "https://www.dbsuriname.com"},
     {"name": "ABC Online",       "url": "https://www.abcsuriname.com/feed/",             "color": "#a16207", "wp": "https://www.abcsuriname.com"},
     {"name": "Parbode",          "url": "https://parbode.com/feed/",                     "color": "#6d28d9", "wp": "https://parbode.com"},
     {"name": "Overheid (gov.sr)","url": "https://www.gov.sr/feed/",                      "color": "#1f2937", "wp": "https://www.gov.sr"},
 ]
+# Outlets removed from the news (AB, 11 Dec 2026: Dagblad Suriname posted too much spam).
+# Their stories are also dropped from the 4-day archive, so they disappear on the next build.
+NEWS_DROPPED_SOURCES = {"Dagblad Suriname"}
 # Images (Oct 2026): the outlets' RSS feeds carry no pictures. "wp" outlets are
 # WordPress: one REST call per build returns the featured image of the latest
 # posts (matched to the RSS items by link). "og" outlets (Starnieuws) get the
@@ -6034,6 +6036,8 @@ def _news_archive_merge(live):
     def _keep(row, dt):
         link = (row.get("link") or "").strip()
         if not link or link == "#":
+            return
+        if row.get("source") in NEWS_DROPPED_SOURCES:
             return
         if dt <= epoch or dt < cutoff or dt > now + timedelta(hours=6):
             return          # missing/absurd dates would otherwise pin to the top
@@ -16062,7 +16066,7 @@ def _dn_data():
                 continue
             if ts.tzinfo is None:
                 ts = ts.replace(tzinfo=timezone.utc)
-            if ts < cut or not _DN_NEWS_RX.search(t):
+            if ts < cut or not _DN_NEWS_RX.search(t) or r.get("source") in NEWS_DROPPED_SOURCES:
                 continue
             hits.append((ts, t, r))
         hits.sort(key=lambda x: x[0], reverse=True)
