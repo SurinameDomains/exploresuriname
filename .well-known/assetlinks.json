@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.exploresuriname.app",
+      "sha256_cert_fingerprints": [
+        "DF:F8:35:7F:5E:5A:57:61:1B:1A:E5:24:2F:6B:8A:3A:94:53:49:E9:CB:00:43:68:A0:F2:45:50:88:49:28:9A"
+      ]
+    }
+  }
+]
