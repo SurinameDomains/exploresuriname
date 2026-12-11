@@ -1,45 +1,57 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD VRIJDAG 11 DECEMBER 2026",
-      "date": "11 December 2026",
-      "date_iso": "2026-12-11",
+      "title": "GEPLAND ONDERHOUD ZATERDAG 12 DECEMBER 2026",
+      "date": "12 December 2026",
+      "date_iso": "2026-12-12",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1678/gepland-onderhoud-vrijdag-11-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEDEELTE KASOEDJIEWEG TUSSEN RODE IBISSTRAAT EN ANTON DRAGTENWEG, GEDEELTE GRAPEFRUITSTRAAT TUSSEN RODE IBISSTRAAT EN ADVOCAATSTRAAT, GEDEELTE LEPELAARSTRAAT TUSSEN SABAKOESTRAAT EN KORTJESTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "link": "https://nvebs.com/nieuws/1682/gepland-onderhoud-zaterdag-12-december-2026",
+      "time": "08:30 – 16:00",
+      "area": "GEDEELTE NIEUW WEERGEVONDENWEG TUSSEN INDIRA GANDHIWEG EN GHIRAOWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
       "streets": [
-        "KASOEDJIEWEG",
-        "GRAPEFRUITSTRAAT",
-        "LEPELAARSTRAAT"
+        "NIEUW WEERGEVONDENWEG"
       ],
       "cross": [
-        "RODE IBISSTRAAT",
-        "ANTON DRAGTENWEG",
-        "ADVOCAATSTRAAT",
-        "SABAKOESTRAAT",
-        "KORTJESTRAAT"
+        "INDIRA GANDHIWEG",
+        "GHIRAOWEG"
       ],
       "district": "Paramaribo",
       "district_src": "ebs",
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=8a12999e93d14a39a63127e5ad3f9f69"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD ZONDAG 13 DECEMBER 2026",
+      "date": "13 December 2026",
+      "date_iso": "2026-12-13",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1683/gepland-onderhoud-zondag-13-december-2026",
+      "time": "08:00 – 15:00",
+      "area": "GEDEELTE AFOBAKAWEG TUSSEN KRAKKAWEG EN WEG NAAR BABUNHOL, GEHEEL KRAKKAWEG, CABENDADORP EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "AFOBAKAWEG",
+        "KRAKKAWEG",
+        "CABENDADORP"
+      ],
+      "cross": [
+        "KRAKKAWEG",
+        "WEG NAAR BABUNHOL"
+      ],
+      "district": "Para",
+      "district_src": "osm",
       "pts": [
         [
-          5.86441,
-          -55.11135
+          5.6161,
+          -55.09852
         ],
         [
-          5.86409,
-          -55.11198
-        ],
-        [
-          5.86288,
-          -55.11432
+          5.42904,
+          -55.19311
         ]
       ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d753a3031a4b492b83be6b59852c6a1f"
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c624ce9570f04406b99632dfb7310d78"
     }
   ],
-  "last_updated": "2026-12-11T11:07:27.974544+00:00",
+  "last_updated": "2026-12-11T15:08:16.374438+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
