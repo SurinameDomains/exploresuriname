@@ -146,10 +146,16 @@ def parse_card(card, kind):
     i_lines = sentences(paras(rows["info"])) if "info" in rows else []
     date_cell = clean(rows["date"].get_text()) if "date" in rows else ""
     area = clean(" ".join(a_lines)).rstrip(".").strip()
+    area = re.sub(r"\b(met|en|van|tot|te|in|op|de|het)\s+\1\b", r"\1", area)   # SWM typo "met met"
     full = " ".join(i_lines)
     start, end = parse_dates(date_cell, full)
     if not start:
         return None
+    # "van heden tot en met 23 december" with an empty start in the calendar row: runs from today
+    if start == end and re.search(r"\b(?:van|vanaf)\s+heden\s+(?:tot|t/m)\b", full, re.I):
+        today = datetime.now(SR_TZ).date()
+        if today < end:
+            start = today
     tf, tt = parse_times(full)
     st = re.search(r"productie(?:station|bedrijf)\s+(?:te|in|op|aan)\s+(?:de\s+)?([A-Z][\w'’\- ]{1,40}?)(?=[,.;\n]|\s+(?:en|ter|waarbij|zal|waardoor)\b|$)", full)
     bulk_closed = bool(re.search(r"geen\s+bulkwater", full, re.I))
