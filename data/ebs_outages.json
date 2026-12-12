@@ -49,9 +49,29 @@
         ]
       ],
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c624ce9570f04406b99632dfb7310d78"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DINSDAG 15 DECEMBER 2026",
+      "date": "15 December 2026",
+      "date_iso": "2026-12-15",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1686/gepland-onderhoud-dinsdag-15-december-2026",
+      "time": "08:30 – 14:30",
+      "area": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN KARIMANWEG EN SATHOEWEG, BABOE G. SEWRAJSINGHWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "COMMISSARIS WEYTHINGWEG",
+        "BABOE G. SEWRAJSINGHWEG"
+      ],
+      "cross": [
+        "KARIMANWEG",
+        "SATHOEWEG"
+      ],
+      "district": "",
+      "district_src": "",
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795"
     }
   ],
-  "last_updated": "2026-12-12T15:07:31.709100+00:00",
+  "last_updated": "2026-12-12T19:07:29.339169+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
