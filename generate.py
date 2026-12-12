@@ -441,6 +441,7 @@ _APP_LISTINGS: dict = {}
 _APP_EVENTS: list = []
 _APP_BANKS: dict = {}
 _APP_SCORES: dict = {}
+_APP_DETAIL: dict = {}
 # Events with their own guide page (4 Dec 2026): slug -> clean path. /event-<slug> becomes a forward stub and
 # every link to the event (cards, schema, homepage, month pages) goes to the guide. If the guide fails to build,
 # main() puts the normal event page back (_EVENT_OWN_FALLBACK) and the guide URL forwards to it.
@@ -8254,6 +8255,18 @@ def write_app_feeds():
         for rec in _APP_LISTINGS.values():
             r = dict(rec)
             full = r.pop("dfull", "")
+            _m = re.match(r"listing/([^/]+)/$", r.get("u", ""))
+            _det = _APP_DETAIL.get(_m.group(1)) if _m else None
+            if _det:
+                for _k, _v in _det.items():
+                    if _k == "df":
+                        _v = " ".join(_v.split())
+                        if _v == r.get("d") or len(_v) <= 172:
+                            continue
+                        _vn = nl(_det["df"])
+                        if _vn:
+                            r["dfn"] = " ".join(_vn.split())
+                    r[_k] = _v
             dn = nl(full)
             if dn:
                 dn = " ".join(dn.split())
@@ -14531,6 +14544,11 @@ def build_listing_page(slug, b, brand_short=None):
     # Description already in b via _make_biz; _JSON_DESCS as belt-and-braces fallback
     if not desc:
         desc = _JSON_DESCS.get(slug, "")
+    try:  # details for the app's native place screen (data/app_listings.json)
+        _APP_DETAIL[slug] = {k: v for k, v in (("w", _utm(ext_url) if ext_url else ""), ("ad", address), ("em", email),
+                                               ("fb", b.get("facebook", "")), ("df", desc)) if v}
+    except Exception:
+        pass
     # Build meta description: prefer structured data (address/hours/phone) over raw marketing copy.
     # Searchers looking up a specific business want to know WHERE it is and WHETHER it's open —
     # not a marketing blurb. Structured snippets also improve CTR from GSC position 8-12.
