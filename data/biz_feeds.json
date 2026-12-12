@@ -48,6 +48,12 @@
  ],
  "bekendmakingen": [
   {
+   "title": "Vacancy Notice Suriname GRID Project",
+   "link": "https://gov.sr/bekendmaking/vacancy-notice-suriname-grid-project-2/",
+   "date": "2026-12-11",
+   "tender": false
+  },
+  {
    "title": "BEKENDMAKING VACATURES IN DE OLIE- EN GASINDUSTRIE",
    "link": "https://gov.sr/bekendmaking/bekendmaking-vacatures-in-de-olie-en-gasindustrie/",
    "date": "2026-12-10",
@@ -237,16 +243,16 @@
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-11T04:39-03:00",
+   "ok": "2026-12-11T23:34-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-11T04:39-03:00",
+   "ok": "2026-12-11T23:34-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-11T04:39-03:00"
+ "updated": "2026-12-11T23:34-03:00"
 }
