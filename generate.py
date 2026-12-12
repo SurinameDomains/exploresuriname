@@ -440,6 +440,7 @@ _EVENT_PAGE_SLUGS: list = []
 _APP_LISTINGS: dict = {}
 _APP_EVENTS: list = []
 _APP_BANKS: dict = {}
+_APP_SCORES: dict = {}
 # Events with their own guide page (4 Dec 2026): slug -> clean path. /event-<slug> becomes a forward stub and
 # every link to the event (cards, schema, homepage, month pages) goes to the guide. If the guide fails to build,
 # main() puts the normal event page back (_EVENT_OWN_FALLBACK) and the guide URL forwards to it.
@@ -8292,6 +8293,32 @@ def write_app_feeds():
             print(f"  OK  data/app_live.json ({', '.join(k for k in live if k not in ('v', 'built'))})")
     except Exception as e:
         print(f"  Warning: app live feed not written — {e}")
+    # data/app_scores.json (Live Scores) and data/app_radio.json (stations)
+    try:
+        if _APP_SCORES.get("rows"):
+            with open("data/app_scores.json", "w", encoding="utf-8") as f:
+                json.dump({"v": 1, "built": datetime.now(SR_TZ).isoformat(timespec="minutes"), **_APP_SCORES},
+                          f, ensure_ascii=False, separators=(",", ":"))
+            print(f"  OK  data/app_scores.json ({len(_APP_SCORES['rows'])} matches)")
+    except Exception as e:
+        print(f"  Warning: app scores feed not written — {e}")
+    try:
+        import radio_pages as _rp
+        st = []
+        for x in _rp.STATIONS:
+            r = {k: x[k] for k in ("id", "name", "fm", "also", "slogan", "kbps", "stream", "site") if x.get(k)}
+            if x.get("about"):
+                r["about"] = {"en": _rp.ABOUT[x["about"]]["en"], "nl": _rp.ABOUT[x["about"]]["nl"]}
+            if x.get("tags"):
+                r["tags"] = list(x["tags"])
+            st.append(r)
+        tags = {k: {"en": v["en"], "nl": v["nl"]} for k, v in _rp.TAGS.items()}
+        if st:
+            with open("data/app_radio.json", "w", encoding="utf-8") as f:
+                json.dump({"v": 1, "stations": st, "tags": tags}, f, ensure_ascii=False, separators=(",", ":"))
+            print(f"  OK  data/app_radio.json ({len(st)} stations)")
+    except Exception as e:
+        print(f"  Warning: app radio feed not written — {e}")
 
 
 def write_home_live(cme_rates, cme_live, cbvs_rates, cbvs_live, articles, flights_data):
@@ -24125,7 +24152,47 @@ def build_matches_page(matches):
               'running events from the organisers&#8217; own sites. Schedules rebuild every 15 minutes; live scores '
               'refresh in your browser.</p></main>')
 
+    try:
+        _app_score_feed(rows, lg_meta, _PRIO, _tbl, _ng, tables, now)
+    except Exception as _ae:
+        print(f"  Warning: app scores feed skipped — {_ae}")
     return head + hero + main + sheet + i18n_js + _MT2_JS + "\n" + footer_html() + "\n</body>\n</html>"
+
+
+def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now):
+    """Fills _APP_SCORES (written as data/app_scores.json) from what matches.html shows."""
+    out, used = [], set()
+    for dt, key, label, col, e in rows:
+        # the app keeps a shorter look back than the page (except Natio and SML)
+        if key not in ("natio", "natiow", "natioy", "sml", "carib") and dt < now - timedelta(days=3):
+            continue
+        h, a = e.get("h") or {}, e.get("a") or {}
+        r = {"ts": int(dt.timestamp()), "k": key, "sx": e.get("sx", "pre")}
+        for f in ("st", "pz", "t", "g", "gx", "v", "win", "id", "lc", "sp", "tbc"):
+            if e.get(f):
+                r[f] = e[f]
+        if not e.get("t"):
+            r["h"] = {"n": h.get("n", ""), "l": _espn_logo(h.get("l", ""), 60), "s": h.get("s", "")}
+            r["a"] = {"n": a.get("n", ""), "l": _espn_logo(a.get("l", ""), 60), "s": a.get("s", "")}
+        if e.get("k"):
+            r["ks"] = e["k"]
+        out.append(r)
+        used.add(key)
+    _APP_SCORES.clear()
+    _APP_SCORES.update({
+        "leagues": {k: list(lg_meta.get(k, (k, "#374151", "foot"))) for k in used},
+        "prio": [k for k in prio],
+        "rows": out,
+        "sml_table": {"season": sml_tbl.get("season", ""), "src": sml_tbl.get("src", ""),
+                      "rows": [{f: r.get(f) for f in ("n", "b", "p", "w", "d", "l", "gd", "pts")} for r in (sml_tbl.get("rows") or [])]},
+        "natio_groups": [{"title": " \u00b7 ".join(x for x in (g.get("comp"), g.get("season"), " ".join(y for y in (g.get("round"), g.get("group")) if y)) if x),
+                          "rows": [{"n": r.get("n"), "l": r.get("l"), "p": r.get("p"), "w": r.get("w"), "d": r.get("d"), "lo": r.get("lo"),
+                                    "gd": r.get("gd"), "pts": r.get("pts")} for r in (g.get("rows") or [])]} for g in (natio_groups or [])],
+        "tables": {k: {"label": t.get("label", k), "groups": [{"name": g.get("name", ""), "rows": [
+            {"n": r.get("n"), "l": _espn_logo(r.get("l", ""), 60), "p": r.get("p"), "w": r.get("w"), "d": r.get("d"), "lo": r.get("lo"),
+             "gd": r.get("gd"), "pts": r.get("pts")} for r in (g.get("rows") or [])]} for g in (t.get("groups") or [])]}
+            for k, t in (tables or {}).items() if isinstance(t, dict)},
+    })
 
 
 # ── Game leaderboards (client for the Cloudflare Worker API) ─────────────────
