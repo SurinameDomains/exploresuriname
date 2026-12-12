@@ -16143,7 +16143,7 @@ _DN_BREAKS = {"Christmas break": {"zh": "圣诞假期", "fr": "Vacances de Noël
 # Headlines that are notices: closures, diversions, utility interruptions, school days off.
 # Phrases only (a bare "gesloten" also matches "akkoord gesloten").
 _DN_NEWS_RX = re.compile(
-    r"\b(?:afgesloten|afsluiting|wegafsluiting|stremming|gestremd|omleiding|omgeleid|geen water|lage waterdruk|"
+    r"\b(?:(?<!succesvol )(?<!feestelijk )afgesloten|weg ?afsluiting|stremming|gestremd|omleiding|omgeleid|geen water|lage waterdruk|"
     r"waterdruk|waterstoring|watertoevoer|stroomuitval|stroomstoring|stroomonderbreking|black-?out|zonder stroom|"
     r"zonder water|spanningsuitval|veerdienst|pontveer|schoolvrij|lesvrij|scholen dicht|scholen gesloten|"
     r"geen dienstverlening|buiten gebruik|netwerkstoring|internetstoring|storing bij)\b", re.I)
