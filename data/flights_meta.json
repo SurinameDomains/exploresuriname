@@ -2,11 +2,11 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1797118283
+   "fetched": 1797119172
   },
   "fr24_EAX": {
    "ok": true,
-   "fetched": 1797115573
+   "fetched": 1797119172
   },
   "bw": {
    "ok": true,
@@ -14,13 +14,13 @@
   },
   "afkl": {
    "ok": true,
-   "fetched": 1797118283,
-   "calls_today": 44,
+   "fetched": 1797119172,
+   "calls_today": 45,
    "err": ""
   },
   "fr24_hist": {
    "ok": true,
-   "fetched": 1797118283
+   "fetched": 1797119172
   }
  },
  "fl_hist": {
@@ -44,7 +44,7 @@
   "GUM41": 1797118283,
   "GUM42": 1797118283,
   "TGY431": 1797118283,
-  "TGY441": 1797046275,
+  "TGY441": 1797119172,
   "GUM43": 1796983276,
   "GUM44": 1796998586,
   "DO649": 1797086786,
