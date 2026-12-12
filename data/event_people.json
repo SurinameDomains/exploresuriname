@@ -145,6 +145,17 @@
 "k": "artist",
 "n": "Bad Buddha"
 },
+"artist:badderman": {
+"e": {
+"gaza-gives-back-20261226": [
+"GAZA GIVES BACK",
+"2026-12-26",
+"2026-12-26"
+]
+},
+"k": "artist",
+"n": "Badderman"
+},
 "artist:big-time": {
 "e": {
 "mp-tapyari-20261228": [
@@ -177,6 +188,17 @@
 },
 "k": "artist",
 "n": "Bobby"
+},
+"artist:booster": {
+"e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+]
+},
+"k": "artist",
+"n": "Booster"
 },
 "artist:bose-krioro": {
 "e": {
@@ -589,6 +611,17 @@
 "k": "artist",
 "n": "DJ Røoze"
 },
+"artist:dj-timo": {
+"e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+]
+},
+"k": "artist",
+"n": "DJ Timo"
+},
 "artist:dj-v-do": {
 "e": {
 "shaandaar-christmas-edition-20261212": [
@@ -602,6 +635,11 @@
 },
 "artist:dj-varo": {
 "e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+],
 "welkom-in-su-kankantrie-december-tour-20261220": [
 "Welkom in SU: Kankantrie December Tour",
 "2026-12-20",
@@ -672,10 +710,26 @@
 "Ala Na Wan Festival",
 "2026-12-20",
 "2026-12-20"
+],
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
 ]
 },
 "k": "artist",
 "n": "Effe Anders"
+},
+"artist:effectief": {
+"e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+]
+},
+"k": "artist",
+"n": "Effectief"
 },
 "artist:ernesto-van-dal": {
 "e": {
@@ -1196,6 +1250,17 @@
 "k": "artist",
 "n": "Kenny B"
 },
+"artist:king-koyeba": {
+"e": {
+"gaza-gives-back-20261226": [
+"GAZA GIVES BACK",
+"2026-12-26",
+"2026-12-26"
+]
+},
+"k": "artist",
+"n": "King Koyeba"
+},
 "artist:king-witje": {
 "e": {
 "ala-na-wan-festival-20261220": [
@@ -1592,6 +1657,17 @@
 },
 "k": "artist",
 "n": "New Style"
+},
+"artist:newstars": {
+"e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+]
+},
+"k": "artist",
+"n": "The Newstars"
 },
 "artist:odyke-band": {
 "e": {
@@ -2036,6 +2112,17 @@
 "k": "artist",
 "n": "Steven"
 },
+"artist:sukru-tiki": {
+"e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+]
+},
+"k": "artist",
+"n": "Sukru Tiki"
+},
 "artist:surilatino": {
 "e": {
 "salsamas-with-surilatino-20261223": [
@@ -2249,6 +2336,17 @@
 },
 "k": "org",
 "n": "Alexion Events"
+},
+"org:andy-hart": {
+"e": {
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+]
+},
+"k": "org",
+"n": "Andy Hart"
 },
 "org:bjm-entertainment-bjm-tap-yari": {
 "e": {
@@ -2506,6 +2604,17 @@
 },
 "k": "org",
 "n": "Influx Events"
+},
+"org:king-koyeba": {
+"e": {
+"gaza-gives-back-20261226": [
+"GAZA GIVES BACK",
+"2026-12-26",
+"2026-12-26"
+]
+},
+"k": "org",
+"n": "KING KOYEBA"
 },
 "org:korps-militaire-politie-suriname": {
 "e": {
