@@ -435,6 +435,11 @@ def _event_venue_slug(loc):
 # homepage can use them without resolving events twice.
 _HOME_EVENTS: dict = {}
 _EVENT_PAGE_SLUGS: list = []
+# App feeds (11 Dec 2026): filled while the category pages / events page are built,
+# written by write_app_feeds() as data/app_listings.json and data/app_events.json.
+_APP_LISTINGS: dict = {}
+_APP_EVENTS: list = []
+_APP_BANKS: dict = {}
 # Events with their own guide page (4 Dec 2026): slug -> clean path. /event-<slug> becomes a forward stub and
 # every link to the event (cards, schema, homepage, month pages) goes to the guide. If the guide fails to build,
 # main() puts the normal event page back (_EVENT_OWN_FALLBACK) and the guide URL forwards to it.
@@ -8173,6 +8178,122 @@ def record_rate_history(cme_rates, cme_live, cbvs_rates, cbvs_live):
 
 _HOME_LIVE_PATH = "data/home_live.json"
 
+def _app_reg(item, cat_key, img, featured=False, url=None, sub_lbl="", desc=""):
+    """Record one category-page card for data/app_listings.json. Never raises."""
+    try:
+        url = (url or item.get("url", "") or "").lstrip("/")
+        if not url or url in _APP_LISTINGS:
+            return
+        slug = item.get("slug", "")
+        sub = item.get("subcat", "")
+        grp = ""
+        for gk, glabel, gkeys in (SUBCAT_GROUPS.get(cat_key) or []):
+            if sub in gkeys:
+                grp = glabel
+                break
+        # card image: the -480 copy when the site has one (same rule as _card_srcset)
+        im = img or ""
+        rel = im[len(SITE_URL):] if im.startswith(SITE_URL + "/images/") else im
+        if rel.startswith("/images/") and rel.endswith(".webp"):
+            v = rel[:-5] + "-480.webp"
+            if os.path.exists(v.lstrip("/")):
+                rel = v
+            im = SITE_URL + rel
+        elif im.startswith("/"):
+            im = SITE_URL + im
+        d = " ".join((desc or "").split())
+        if len(d) > 170:
+            d = d[:170].rsplit(" ", 1)[0].rstrip(" ,.;:-") + "\u2026"
+        rec = {"u": url, "n": item.get("name", ""), "c": cat_key, "t": sub, "tl": sub_lbl or "",
+               "g": grp, "a": item.get("area") or item.get("location") or "", "i": im, "d": d,
+               "dfull": " ".join((desc or "").split())}
+        if featured:
+            rec["f"] = 1
+        if item.get("chain_count"):
+            rec["ch"] = item["chain_count"]
+            rec["a"] = ", ".join((item.get("chain_districts") or [])[:3]) or rec["a"]
+        if item.get("phone"):
+            rec["ph"] = item["phone"]
+        if slug and not item.get("chain_count"):
+            g = _geo_of(slug)
+            if g:
+                rec["ll"] = [round(g[0], 5), round(g[1], 5)]
+        oh = _oh_attrs(item) if slug else ""
+        m = re.search(r'data-h="([^"]+)"', oh)
+        if m:
+            rec["oh"] = m.group(1)
+        if 'data-hc="1"' in oh:
+            rec["ohc"] = 1
+        if rec["a"] == "Suriname":
+            rec["a"] = ""
+        _APP_LISTINGS[url] = rec
+    except Exception:
+        pass
+
+
+def write_app_feeds():
+    """data/app_listings.json + data/app_events.json for the Explore Suriname app.
+
+    Built from what the category pages and the events page already computed this build
+    (_APP_LISTINGS, _APP_EVENTS). Dutch text comes from translations.json where it exists.
+    Written only when non-empty; never raises (the app keeps its last good copy)."""
+    try:
+        try:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "translations.json"), encoding="utf-8") as f:
+                tr = json.load(f)
+        except Exception:
+            tr = {}
+
+        def nl(t):
+            v = (tr.get(t) or {}).get("nl") if t else ""
+            return v if isinstance(v, str) else ""
+
+        built = datetime.now(SR_TZ).isoformat(timespec="minutes")
+        rows = []
+        for rec in _APP_LISTINGS.values():
+            r = dict(rec)
+            full = r.pop("dfull", "")
+            dn = nl(full)
+            if dn:
+                dn = " ".join(dn.split())
+                r["dn"] = (dn[:170].rsplit(" ", 1)[0].rstrip(" ,.;:-") + "\u2026") if len(dn) > 170 else dn
+            for k, kn in (("tl", "tln"), ("g", "gn")):
+                v = nl(r.get(k, ""))
+                if v and v != r.get(k):
+                    r[kn] = v
+            rows.append({k: v for k, v in r.items() if v not in ("", None)})
+        if len(rows) >= 100:
+            os.makedirs("data", exist_ok=True)
+            with open("data/app_listings.json", "w", encoding="utf-8") as f:
+                json.dump({"v": 1, "built": built, "listings": rows}, f, ensure_ascii=False, separators=(",", ":"))
+            print(f"  OK  data/app_listings.json ({len(rows)} places)")
+        else:
+            print(f"  Warning: app listings feed skipped ({len(rows)} places)")
+        if _APP_EVENTS:
+            with open("data/app_events.json", "w", encoding="utf-8") as f:
+                json.dump({"v": 1, "built": built, "events": _APP_EVENTS}, f, ensure_ascii=False, separators=(",", ":"))
+            print(f"  OK  data/app_events.json ({len(_APP_EVENTS)} events)")
+    except Exception as e:
+        print(f"  Warning: app feeds not written — {e}")
+    # data/app_live.json: bank rates + the Daily Notices data (each part optional)
+    try:
+        live = {"v": 1, "built": datetime.now(SR_TZ).isoformat(timespec="minutes")}
+        if _APP_BANKS.get("banks"):
+            live["banks"] = _APP_BANKS["banks"]
+            live["banks_updated"] = _APP_BANKS.get("updated", "")
+        try:
+            live["dn"] = _dn_data()
+        except Exception as e:
+            print(f"  Warning: app live feed without notices data — {e}")
+        if len(live) > 2:
+            os.makedirs("data", exist_ok=True)
+            with open("data/app_live.json", "w", encoding="utf-8") as f:
+                json.dump(live, f, ensure_ascii=False, separators=(",", ":"))
+            print(f"  OK  data/app_live.json ({', '.join(k for k in live if k not in ('v', 'built'))})")
+    except Exception as e:
+        print(f"  Warning: app live feed not written — {e}")
+
+
 def write_home_live(cme_rates, cme_live, cbvs_rates, cbvs_live, articles, flights_data):
     """data/home_live.json: everything the homepage shows live, in one small file.
 
@@ -9070,6 +9191,8 @@ def nature_card(spot, eager=False):
     _nimg = _localize_img(spot['image'])
     _ss = _card_srcset(_nimg)
     _sub_lbl = _subcat_label("adventure", spot.get('subcat', 'nature-parks'))
+    _app_reg({"name": spot["name"], "subcat": spot.get("subcat", "nature-parks"), "area": "Suriname"},
+             "adventure", _nimg, url=internal_url, sub_lbl=_sub_lbl, desc=spot.get("desc", ""))
     return f"""
 <a href="{internal_url}" data-sub="{spot.get('subcat','nature-parks')}" class="listing-card group relative card-hover flex flex-col">
   <div class="listing-ph">
@@ -9096,6 +9219,8 @@ def activity_card_rich(act, eager=False):
     _ss = _card_srcset(img)
     img_html = f'<img src="{img}"{_ss} alt="{html_lib.escape(act["name"] + " in Suriname")}" loading="{_loading}" width="400" height="300" class="w-full h-full object-cover" onerror="this.style.display=\'none\'">' if img else ""
     _sub_lbl = _subcat_label("adventure", act.get('subcat', 'tours-expeditions'))
+    _app_reg({"name": act["name"], "subcat": act.get("subcat", "tours-expeditions"), "area": "Suriname"},
+             "adventure", img, url=internal_url, sub_lbl=_sub_lbl, desc=act.get("desc") or act.get("description", ""))
     return f"""
 <a href="{internal_url}" data-sub="{act.get('subcat','tours-expeditions')}" class="listing-card group relative card-hover flex flex-col">
   <div class="listing-ph">
@@ -9479,6 +9604,8 @@ def poi_card(item, badge_key="cuisine", eager=False, featured=False, cat_key=Non
         desc_html = f'<p class="listing-blurb">{html_lib.escape(_desc)}</p>' if _desc else ""
 
     _cat_lbl   = _subcat_label(cat_key, item.get("subcat", "")) if cat_key and item.get("subcat") else ""
+    if cat_key:
+        _app_reg(item, cat_key, img, featured, url=url, sub_lbl=_cat_lbl, desc=_desc)
     district   = item.get("area", item.get("location", "Paramaribo"))
     # "Suriname" is the no-district placeholder; it says nothing on a card.
     area_lbl   = area if area and area != "Suriname" else ""
@@ -18345,6 +18472,41 @@ def build_events_page():
     except Exception as _he_err:
         print(f"  Warning: homepage event feed not built — {_he_err}")
         _HOME_EVENTS.clear()
+
+    # ── App feed: every upcoming event with the details its page shows ──
+    try:
+        del _APP_EVENTS[:]
+        for _r in sorted((r for r in _conf if r[4] >= today and (r[3] - today).days <= 180),
+                         key=lambda r: (r[3], r[5].get("name", ""))):
+            _sd, _confd, _lbl, _st, _en, _ev = _r
+            _slug = _evp_slug(_ev)
+            _x = _ev.get("x") or {}
+            _desc = _x.get("en") or "\n\n".join(t for t in (_ev.get("blurb", ""), _ev.get("more", "")) if t)
+            _loc = _ev.get("location", "") or ""
+            _vs = _event_venue_slug(_loc)[0] if _loc else ""
+            _fl = _flyer_src(_ev) or ""
+            _rec = {
+                "id": _ev.get("id") or _slug or "", "n": _ev.get("name", ""),
+                "s": _st.isoformat(), "e": _en.isoformat(), "lb": _lbl,
+                "h": 1 if _ev.get("holiday") else 0, "b": _bk.get(id(_ev), ""),
+                "cat": _ev.get("category", ""), "loc": _loc,
+                "v": (f"listing/{_vs}/" if _vs else ""),
+                "free": 1 if _ev.get("free") else 0,
+                "fl": (SITE_URL + _fl) if _fl.startswith("/") else _fl,
+                "p": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events",
+                "tm": _ev.get("time") or _ev.get("time_text") or "",
+                "pr": _ev.get("price") or "", "w": _ev.get("website") or "",
+                "org": _ev.get("organizer") or _ev.get("organiser") or "",
+                "d": _desc[:2000], "dn": _x.get("nl", ""),
+                "lu": _x.get("lineup", []), "age": _x.get("age", ""), "dr": _x.get("dress", ""),
+                "tip": _ev.get("tip", "") if _ev.get("holiday") or not _ev.get("community") else "",
+            }
+            _APP_EVENTS.append({k: v for k, v in _rec.items() if v not in ("", [], None)})
+            if len(_APP_EVENTS) >= 300:
+                break
+    except Exception as _ae_err:
+        print(f"  Warning: app event feed not built — {_ae_err}")
+        del _APP_EVENTS[:]
 
     # ── Filter bar ───────────────────────────────────────────────────────────
     _present = []
@@ -36954,6 +37116,12 @@ if __name__ == "__main__":
         print(f"  Douanekoers: skipped ({_dk_err})")
         douane_state = None
     bank_rates, banks_updated           = fetch_bank_rates()
+    try:
+        _APP_BANKS.update({"updated": banks_updated, "banks": [
+            {"key": b["key"], "name": b["name"], "usd": list(b["usd"]), "eur": list(b["eur"]),
+             "live": bool(b.get("live")), "site": b.get("site", "")} for b in bank_rates]})
+    except Exception:
+        pass
     brent_price, brent_updated          = fetch_brent_price()
     record_rate_history(cme_rates, cme_live, cbvs_rates, cbvs_live)
     build_rail_data(cme_rates)
@@ -37481,6 +37649,9 @@ if __name__ == "__main__":
     with open("llms.txt", "w", encoding="utf-8") as f:
         f.write(build_llms_txt())
     print("  OK  llms.txt")
+
+    # App feeds: the category pages and events page above filled them
+    write_app_feeds()
 
     # PWA files
     with open("manifest.webmanifest", "w", encoding="utf-8") as f:
