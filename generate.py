@@ -439,6 +439,7 @@ _EVENT_PAGE_SLUGS: list = []
 # written by write_app_feeds() as data/app_listings.json and data/app_events.json.
 _APP_LISTINGS: dict = {}
 _APP_EVENTS: list = []
+_APP_EVENT_MONTHS: dict = {}   # "YYYY-MM" -> month guide page (events-december), for the app
 _APP_BANKS: dict = {}
 _APP_SCORES: dict = {}
 _APP_DETAIL: dict = {}
@@ -8285,7 +8286,7 @@ def write_app_feeds():
             print(f"  Warning: app listings feed skipped ({len(rows)} places)")
         if _APP_EVENTS:
             with open("data/app_events.json", "w", encoding="utf-8") as f:
-                json.dump({"v": 1, "built": built, "events": _APP_EVENTS}, f, ensure_ascii=False, separators=(",", ":"))
+                json.dump({"v": 1, "built": built, "events": _APP_EVENTS, "months": _APP_EVENT_MONTHS}, f, ensure_ascii=False, separators=(",", ":"))
             print(f"  OK  data/app_events.json ({len(_APP_EVENTS)} events)")
     except Exception as e:
         print(f"  Warning: app feeds not written — {e}")
@@ -12580,6 +12581,43 @@ def _nw_write_live(stories, built):
         print(f"  news_live.json write failed: {e}")
 
 
+def _write_app_news(stories, lead_i, top_ids, sports, econ, now_sr):
+    """data/app_news.json: what news.html shows (clusters, top stories, topics, Sports and
+    Economy & Energy tabs) for the Android app."""
+    def _iso(d):
+        return _nw_sr(d).isoformat(timespec="minutes") if hasattr(d, "astimezone") else ""
+
+    def _one(a, local=False):
+        r = {"t": a.get("title") or "", "u": _feed_url(a.get("link")), "s": a.get("pub") or a.get("source") or "",
+             "c": a.get("color") or "", "d": _iso(a.get("date")), "sum": a.get("summary") or "",
+             "img": a.get("image") or "", "th": a.get("thumb") or ""}
+        if local:
+            r["key"] = _nw_story_key(a.get("link"))
+            r["tp"] = list(a.get("topics") or [])
+            _k, _h = _nw_ctx(a)
+            if _k:
+                r["ctx"] = _k
+            _also = sorted((x for x in (a.get("also") or []) if hasattr(x.get("date"), "astimezone")), key=lambda x: x["date"])
+            if _also:
+                r["also"] = [{"s": x.get("source") or "", "t": x.get("title") or "", "u": _feed_url(x.get("link")),
+                              "c": x.get("color") or "", "d": _iso(x["date"])} for x in _also]
+        return r
+
+    out = {"v": 1, "built": now_sr.isoformat(timespec="minutes"),
+           "lead": lead_i if lead_i is not None else -1, "top": list(top_ids),
+           "topics": [[k, lbl] for k, lbl, _r in _NW_TOPIC_RE],
+           "local": [_one(a, True) for a in stories],
+           "sports": [_one(a) for a in sports],
+           "econ": [dict(_one(a), kind=a.get("kind") or "") for a in econ]}
+    if not out["local"]:
+        return            # keep the last good copy
+    Path("data").mkdir(exist_ok=True)
+    tmp = Path("data/app_news.json.tmp")
+    tmp.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    os.replace(tmp, "data/app_news.json")
+    print(f"  OK  data/app_news.json ({len(out['local'])} local, {len(out['sports'])} sports, {len(out['econ'])} economy)")
+
+
 def build_news(articles, oil_articles, finance_articles, sports_articles=None):
     sports_articles = sports_articles or []
     now = datetime.now(timezone.utc)
@@ -12661,6 +12699,10 @@ def build_news(articles, oil_articles, finance_articles, sports_articles=None):
     sports_cards_html = "\n".join(news_card_html(a, eager=False) for a in sports_articles[:30]) if sports_articles else (
         '<p class="nw-empty">No sports articles available right now. Check back soon.</p>')
     sports_count = min(len(sports_articles), 30)
+    try:
+        _write_app_news(stories, lead_i, top_ids, sports_articles[:30], econ, now_sr)
+    except Exception as _ane:
+        print(f"  Warning: app news feed skipped — {_ane}")
 
     # Structured data: the front stories as an ItemList (outbound links)
     _il = [{"@type": "ListItem", "position": p + 1, "url": _feed_url(stories[i]["link"]),
@@ -18521,7 +18563,7 @@ def build_events_page():
     # ── App feed: every upcoming event with the details its page shows ──
     try:
         del _APP_EVENTS[:]
-        for _r in sorted((r for r in _conf if r[4] >= today and (r[3] - today).days <= 180),
+        for _r in sorted((r for r in _conf if r[4] >= today and (r[3] - today).days <= 366),
                          key=lambda r: (r[3], r[5].get("name", ""))):
             _sd, _confd, _lbl, _st, _en, _ev = _r
             _slug = _evp_slug(_ev)
@@ -18549,6 +18591,26 @@ def build_events_page():
             _APP_EVENTS.append({k: v for k, v in _rec.items() if v not in ("", [], None)})
             if len(_APP_EVENTS) >= 300:
                 break
+        # Holidays and festivals whose date is not confirmed yet (the site's "Date to be confirmed" cards):
+        # "s" is only the expected month (for sorting), "tbc" tells the app not to show it as a date.
+        for _r in (r for r in resolved if not r[1] and r[0] >= today and (r[0] - today).days <= 366):
+            _ev = _r[5]
+            _slug = _evp_slug(_ev)
+            _x = _ev.get("x") or {}
+            _desc = _x.get("en") or "\n\n".join(t for t in (_ev.get("blurb", ""), _ev.get("more", "")) if t)
+            _rec = {
+                "id": _ev.get("id") or _slug or "", "n": _ev.get("name", ""),
+                "s": _r[0].isoformat(), "lb": _r[2], "tbc": 1,
+                "h": 1 if _ev.get("holiday") else 0, "b": _bk.get(id(_ev), ""),
+                "cat": _ev.get("category", ""), "loc": _ev.get("location", "") or "",
+                "p": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events",
+                "d": _desc[:2000], "dn": _x.get("nl", ""),
+                "tip": _ev.get("tip", "") if _ev.get("holiday") or not _ev.get("community") else "",
+            }
+            _APP_EVENTS.append({k: v for k, v in _rec.items() if v not in ("", [], None)})
+        _APP_EVENT_MONTHS.clear()
+        if _EVENT_PAGE_FILES:
+            _APP_EVENT_MONTHS.update({f"{_y}-{_m:02d}": _f for (_y, _m), _f in _evm_ok.items()})
     except Exception as _ae_err:
         print(f"  Warning: app event feed not built — {_ae_err}")
         del _APP_EVENTS[:]
@@ -24171,13 +24233,13 @@ def build_matches_page(matches):
               'refresh in your browser.</p></main>')
 
     try:
-        _app_score_feed(rows, lg_meta, _PRIO, _tbl, _ng, tables, now)
+        _app_score_feed(rows, lg_meta, _PRIO, _tbl, _ng, tables, now, svb=_svb)
     except Exception as _ae:
         print(f"  Warning: app scores feed skipped — {_ae}")
     return head + hero + main + sheet + i18n_js + _MT2_JS + "\n" + footer_html() + "\n</body>\n</html>"
 
 
-def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now):
+def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now, svb=None):
     """Fills _APP_SCORES (written as data/app_scores.json) from what matches.html shows."""
     out, used = [], set()
     for dt, key, label, col, e in rows:
@@ -24186,7 +24248,7 @@ def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now):
             continue
         h, a = e.get("h") or {}, e.get("a") or {}
         r = {"ts": int(dt.timestamp()), "k": key, "sx": e.get("sx", "pre")}
-        for f in ("st", "pz", "t", "g", "gx", "v", "win", "id", "lc", "sp", "tbc"):
+        for f in ("st", "pz", "t", "g", "gx", "v", "win", "id", "lc", "sp", "tbc", "lk", "fifa", "cc", "ce"):
             if e.get(f):
                 r[f] = e[f]
         if not e.get("t"):
@@ -24202,7 +24264,9 @@ def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now):
         "prio": [k for k in prio],
         "rows": out,
         "sml_table": {"season": sml_tbl.get("season", ""), "src": sml_tbl.get("src", ""),
-                      "rows": [{f: r.get(f) for f in ("n", "b", "p", "w", "d", "l", "gd", "pts")} for r in (sml_tbl.get("rows") or [])]},
+                      "rows": [{f: r.get(f) for f in ("n", "b", "p", "w", "d", "l", "gd", "pts")} for r in (sml_tbl.get("rows") or [])],
+                      "honours": [{f: h.get(f) for f in ("s", "c", "r", "t", "tg") if h.get(f)} for h in (sml_tbl.get("honours") or [])]},
+        "svb": [{f: n.get(f, "") for f in ("c", "t", "d", "u")} for n in (svb or []) if n.get("u")],
         "natio_groups": [{"title": " \u00b7 ".join(x for x in (g.get("comp"), g.get("season"), " ".join(y for y in (g.get("round"), g.get("group")) if y)) if x),
                           "rows": [{"n": r.get("n"), "l": r.get("l"), "p": r.get("p"), "w": r.get("w"), "d": r.get("d"), "lo": r.get("lo"),
                                     "gd": r.get("gd"), "pts": r.get("pts")} for r in (g.get("rows") or [])]} for g in (natio_groups or [])],
