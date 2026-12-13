@@ -32719,8 +32719,9 @@ __FOOTER__
 
 
 def build_privacy_page():
-    """Privacy Policy page. Discloses data use, cookies (analytics only; AdSense removed 11 Dec 2026) and how to opt out."""
-    policy_date = "11 December 2026"
+    """Privacy Policy page. Discloses data use, cookies (analytics only; AdSense removed 11 Dec 2026), how to opt out,
+    and (section 7, 13 Dec 2026) what the Android app stores and contacts. Keep section 7 in step with the app."""
+    policy_date = "13 December 2026"
     return f"""{PAGE_HEAD}
   <title>Privacy Policy | Explore Suriname</title>
   <meta name="description" content="Privacy Policy for ExploreSuriname.com. What data we collect, what stays on your device, and how analytics work on this site.">
@@ -32746,6 +32747,9 @@ def build_privacy_page():
     <h2 class="serif text-xl font-bold text-gray-900 mb-3">1. Who we are</h2>
     <p class="text-gray-700 text-sm leading-relaxed">
       This Privacy Policy applies to <strong>ExploreSuriname.com</strong> (&ldquo;the Site&rdquo;), an independent travel and lifestyle guide to Suriname, and to its app. For questions about this policy, contact us at <a href="mailto:{CONTACT_EMAIL}" style="color:var(--forest2)">{CONTACT_EMAIL}</a>.
+    </p>
+    <p class="text-gray-700 text-sm leading-relaxed mt-3">
+      The Site and the app are not directed at children under 13.
     </p>
   </div>
 
@@ -32816,21 +32820,40 @@ def build_privacy_page():
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
-    <h2 class="serif text-xl font-bold text-gray-900 mb-3">7. External links</h2>
+    <h2 class="serif text-xl font-bold text-gray-900 mb-3">7. The Explore Suriname app</h2>
+    <p class="text-gray-700 text-sm leading-relaxed mb-3">
+      The Explore Suriname app for Android shows the same information as the Site. It has no account or sign-in, shows no ads and contains no analytics or tracking code. Site pages that open inside the app run with Google Analytics switched off. The Add your business and Submit your event forms in the app are pages of the Site, so section 3 applies to them.
+    </p>
+    <p class="text-gray-700 text-sm leading-relaxed mb-3">
+      The app keeps a copy of the Site’s public data (places, events, rates and similar) on your phone, so it opens quickly and works without a connection. Your saved places and events, favourite teams and radio stations, the news you have already seen, and your choice of language, theme, weather place and Home screen sections also stay on your phone only. If backup is on in Android, Android can include them in your own Google backup; we cannot see it. Uninstalling the app removes them.
+    </p>
+    <p class="text-gray-700 text-sm leading-relaxed mb-3">
+      The app asks for your location only when you tap Near me or Nearest (places, ATMs, cooking gas and weather). Distances are worked out on your phone and your location is not sent to us or anyone else. You can say no and still use everything else.
+    </p>
+    <p class="text-gray-700 text-sm leading-relaxed mb-3">
+      Like the Site, the app loads data from the Site itself, Open-Meteo, ESPN, FIFA and Concacaf, and images from the servers that host them. It also loads the gold price from gold-api.com and the Brent oil price from Yahoo Finance, and the radio plays each station’s stream directly from that station. These services see your IP address, as with any internet connection.
+    </p>
+    <p class="text-gray-700 text-sm leading-relaxed">
+      If you add an Explore Suriname widget to your home screen, it fetches the Site’s public data about every 30 minutes. It sends nothing about you.
+    </p>
+  </div>
+
+  <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+    <h2 class="serif text-xl font-bold text-gray-900 mb-3">8. External links</h2>
     <p class="text-gray-700 text-sm leading-relaxed">
       The Site links to news outlets, business websites, booking pages and map services. We are not responsible for the privacy practices or content of those sites.
     </p>
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
-    <h2 class="serif text-xl font-bold text-gray-900 mb-3">8. How long we keep data</h2>
+    <h2 class="serif text-xl font-bold text-gray-900 mb-3">9. How long we keep data</h2>
     <p class="text-gray-700 text-sm leading-relaxed">
       We keep submissions and the contact details that come with them as long as needed to review them, publish the listing or event and contact you about it, and email for as long as needed to answer you. You can ask us to delete them at any time. We take reasonable steps to protect information but cannot guarantee the security of data sent over the internet.
     </p>
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
-    <h2 class="serif text-xl font-bold text-gray-900 mb-3">9. Your rights</h2>
+    <h2 class="serif text-xl font-bold text-gray-900 mb-3">10. Your rights</h2>
     <p class="text-gray-700 text-sm leading-relaxed mb-3">
       You may ask for access to, correction of or deletion of any personal data we hold about you by contacting us at <a href="mailto:{CONTACT_EMAIL}" style="color:var(--forest2)">{CONTACT_EMAIL}</a>.
     </p>
@@ -32840,7 +32863,7 @@ def build_privacy_page():
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
-    <h2 class="serif text-xl font-bold text-gray-900 mb-3">10. Changes to this policy</h2>
+    <h2 class="serif text-xl font-bold text-gray-900 mb-3">11. Changes to this policy</h2>
     <p class="text-gray-700 text-sm leading-relaxed">
       We may update this Privacy Policy from time to time. Changes are posted on this page with a new &ldquo;Last updated&rdquo; date.
     </p>
