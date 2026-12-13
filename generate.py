@@ -18592,6 +18592,11 @@ def build_events_page():
                 "v": (f"listing/{_vs}/" if _vs else ""),
                 "free": 1 if _ev.get("free") else 0,
                 "fl": (SITE_URL + _fl) if _fl.startswith("/") else _fl,
+                # No flyer: the credited photo the events page shows (holidays, annual festivals).
+                "ph": _localize_img(_photo(_ev)["src"]) if _photo(_ev) else "",
+                "phc": ", ".join(x for x in ((_photo(_ev) or {}).get("credit") or ("Wikimedia Commons" if (_photo(_ev) or {}).get("source") else ""),
+                                             (_photo(_ev) or {}).get("license", "")) if x),
+                "phu": (_photo(_ev) or {}).get("source", ""), "pos": (_photo(_ev) or {}).get("pos", ""),
                 "p": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events",
                 "tm": _ev.get("time") or _ev.get("time_text") or "",
                 "pr": _ev.get("price") or "", "w": _ev.get("website") or "",
@@ -18614,6 +18619,10 @@ def build_events_page():
             _rec = {
                 "id": _ev.get("id") or _slug or "", "n": _ev.get("name", ""),
                 "s": _r[0].isoformat(), "lb": _r[2], "tbc": 1,
+                "ph": _localize_img(_photo(_ev)["src"]) if _photo(_ev) else "",
+                "phc": ", ".join(x for x in ((_photo(_ev) or {}).get("credit") or ("Wikimedia Commons" if (_photo(_ev) or {}).get("source") else ""),
+                                             (_photo(_ev) or {}).get("license", "")) if x),
+                "phu": (_photo(_ev) or {}).get("source", ""), "pos": (_photo(_ev) or {}).get("pos", ""),
                 "h": 1 if _ev.get("holiday") else 0, "b": _bk.get(id(_ev), ""),
                 "cat": _ev.get("category", ""), "loc": _ev.get("location", "") or "",
                 "p": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events",
