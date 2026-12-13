@@ -1752,10 +1752,9 @@
   "furniture-city-north": {
     "slug": "furniture-city-north",
     "found": true,
-    "osm_name": "Furniture City",
-    "address": "308, Kwattaweg, Paramaribo",
-    "lat": 5.8421265,
-    "lon": -55.196688
+    "osm_name": "Furniture city",
+    "lat": 5.8111952,
+    "lon": -55.256971
   },
   "galaxy": {
     "slug": "galaxy",
@@ -1853,9 +1852,9 @@
     "slug": "gow2-energy",
     "found": true,
     "osm_name": "GOw2",
-    "address": "Kasabaholoweg, Paramaribo",
-    "lat": 5.8227891,
-    "lon": -55.2097171
+    "address": "Kwattaweg, Wanica",
+    "lat": 5.8465999,
+    "lon": -55.2356518
   },
   "gpa-automotive": {
     "slug": "gpa-automotive",
