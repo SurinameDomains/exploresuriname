@@ -8285,8 +8285,20 @@ def write_app_feeds():
         else:
             print(f"  Warning: app listings feed skipped ({len(rows)} places)")
         if _APP_EVENTS:
+            evs = []
+            for e in _APP_EVENTS:
+                r = {k: v for k, v in e.items() if k != "_src"}
+                for k, kn in (("n", "nn"), ("loc", "ln"), ("lb", "lbn"), ("tip", "tipn"), ("cat", "catn")):
+                    v = nl(r.get(k, ""))
+                    if v and v != r.get(k):
+                        r[kn] = v
+                if not r.get("dn") and e.get("_src"):
+                    parts = [nl(t) for t in e["_src"] if t]
+                    if parts and all(parts):
+                        r["dn"] = "\n\n".join(parts)[:2000]
+                evs.append(r)
             with open("data/app_events.json", "w", encoding="utf-8") as f:
-                json.dump({"v": 1, "built": built, "events": _APP_EVENTS, "months": _APP_EVENT_MONTHS}, f, ensure_ascii=False, separators=(",", ":"))
+                json.dump({"v": 1, "built": built, "events": evs, "months": _APP_EVENT_MONTHS}, f, ensure_ascii=False, separators=(",", ":"))
             print(f"  OK  data/app_events.json ({len(_APP_EVENTS)} events)")
     except Exception as e:
         print(f"  Warning: app feeds not written — {e}")
@@ -18587,6 +18599,7 @@ def build_events_page():
                 "d": _desc[:2000], "dn": _x.get("nl", ""),
                 "lu": _x.get("lineup", []), "age": _x.get("age", ""), "dr": _x.get("dress", ""),
                 "tip": _ev.get("tip", "") if _ev.get("holiday") or not _ev.get("community") else "",
+                "_src": [] if _x.get("en") else [_ev.get("blurb", ""), _ev.get("more", "")],
             }
             _APP_EVENTS.append({k: v for k, v in _rec.items() if v not in ("", [], None)})
             if len(_APP_EVENTS) >= 300:
@@ -18606,6 +18619,7 @@ def build_events_page():
                 "p": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events",
                 "d": _desc[:2000], "dn": _x.get("nl", ""),
                 "tip": _ev.get("tip", "") if _ev.get("holiday") or not _ev.get("community") else "",
+                "_src": [] if _x.get("en") else [_ev.get("blurb", ""), _ev.get("more", "")],
             }
             _APP_EVENTS.append({k: v for k, v in _rec.items() if v not in ("", [], None)})
         _APP_EVENT_MONTHS.clear()
