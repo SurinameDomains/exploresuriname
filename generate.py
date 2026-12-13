@@ -35074,7 +35074,7 @@ def fetch_atms():
             st = str(a.get("status", "")).lower()
             online = ("open" in st) and ("out" not in st)
             cp_raw.append({
-                "name": _atm_clean_ws(a.get("title", "")) or _atm_clean_ws(a.get("address", "")),
+                "name": re.sub(r"\bJfk\b", "JFK", _atm_clean_ws(a.get("title", "")) or _atm_clean_ws(a.get("address", ""))),
                 "district": _atm_clean_ws(a.get("district", "")),
                 "lat": round(lat, 6), "lng": round(lng, 6), "online": online,
             })
@@ -35373,6 +35373,15 @@ def build_atms_page(atms, meta, ref=None):
                      "cards": _REF_CARDS.get(r["net"], ["local"]), "machines": 1, "online": 0,
                      "address": r["address"]} for r in ref]
     allmachines = list(atms) + ref_machines
+    # data/app_atms.json: the same machines the page lists (live Cashpnt/DSB + every other bank), for the app.
+    try:
+        if allmachines:
+            os.makedirs("data", exist_ok=True)
+            with open("data/app_atms.json", "w", encoding="utf-8") as _af:
+                json.dump({"v": 1, "built": datetime.now(SR_TZ).isoformat(timespec="minutes"), "meta": meta,
+                           "atms": allmachines}, _af, ensure_ascii=False, separators=(",", ":"))
+    except Exception as _ae:
+        print(f"  Warning: app ATM feed skipped — {_ae}")
     title = "Suriname ATM Finder: Live Status &amp; Cards"
     desc = ("Find a working ATM in Suriname: live status for Cashpnt and DSB machines, a map, and "
             "exactly which cards each network takes (BNETS, Mastercard, Visa).")
