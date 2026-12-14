@@ -5125,12 +5125,14 @@ def _brand_desc(brand, n):
 
 # Brand pages v2 (29 Oct 2026): order-first layout. Images are the brands' own
 # (kfc.sr banner, pizzahut.sr photos), stored in images/. "shade" = hero overlay.
+# "og" points at the JPEG share twin in images/og/ (cache_images.py makes it from the
+# .webp and converts any JPEG left directly in images/, so images/x.jpg would 404).
 _BRAND_STYLE = {
     "KFC": {"color": "#C8102E", "logo": "images/kfc-suriname-logo.webp", "logo_bg": "#ffffff",
-            "hero": "images/kfc-suriname-hero.webp", "og": "images/kfc-suriname-og.jpg",
+            "hero": "images/kfc-suriname-hero.webp", "og": "images/og/kfc-suriname-og.jpg",
             "shade": "linear-gradient(90deg,rgba(90,0,12,.55) 0%,rgba(90,0,12,.30) 60%,rgba(90,0,12,.15) 100%)"},
     "Pizza Hut": {"color": "#B5121B", "logo": "images/pizza-hut-suriname-logo.webp", "logo_bg": "#C8102E",
-                  "hero": "images/pizza-hut-suriname-hero.webp", "og": "images/pizza-hut-suriname-og.jpg",
+                  "hero": "images/pizza-hut-suriname-hero.webp", "og": "images/og/pizza-hut-suriname-og.jpg",
                   "shade": "linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.55) 50%,rgba(0,0,0,.25) 100%)"},
 }
 _BRAND_TX.update({
