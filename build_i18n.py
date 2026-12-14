@@ -46,7 +46,8 @@ TARGETS = ["nl", "es", "zh", "fr", "pt"]     # generated subtrees (en stays at r
 ALL_LANGS = ["en"] + TARGETS
 # hreflang / inLanguage code per tree (the URL prefix stays the short code: /zh/, /pt/)
 HREFLANG = {"en": "en", "nl": "nl", "es": "es", "zh": "zh-Hans", "fr": "fr", "pt": "pt-BR"}
-# Hand-translated trees: never machine-filled (translate_cache.py only does nl/es).
+# Hand-translated trees: never machine-filled. (Machine translation is no longer
+# used at all; every language is written into translations.json by hand.)
 HAND_LANGS = ("zh", "fr", "pt")
 FP = ("fr", "pt")
 
@@ -79,8 +80,7 @@ def load_protected():
 
 PROTECTED = load_protected()
 
-# Brand names that must never be machine-translated (news sources etc.).
-# Keep in sync with BRANDS in translate_cache.py.
+# Brand names that must never be translated (news sources etc.).
 BRANDS_NO_TRANSLATE = {
     "Starnieuws", "De Ware Tijd", "Waterkant", "OilNow", "Offshore Energy",
     "Rigzone", "Google News", "Staatsolie",
@@ -108,13 +108,30 @@ BRAND_RE = re.compile(r'items-baseline')      # the ExploreSuriname logo anchor
 
 BRAND_WORDS = {"Explore", "Suriname", "ExploreSuriname"}
 SERIF_RE = re.compile(r'serif')
+def _anc_class(node, rx, name=None):
+    """True if an ancestor (named `name`, if given) has a class matching rx.
+    Same result as node.find_parent(name, class_=rx), without bs4's generic
+    filter machinery (that cost ~25% of every page's localize, Dec 2026). rx is
+    tried on each class and on the joined class string, as bs4 does."""
+    for p in node.parents:
+        if name is not None and p.name != name:
+            continue
+        c = p.attrs.get("class") if getattr(p, "attrs", None) else None
+        if c is None:
+            continue
+        vals = c if isinstance(c, list) else [c]
+        if any(rx.search(v) for v in vals) or rx.search(" ".join(vals)):
+            return True
+    return False
+
+
 def in_brand(node):
     # nav logo anchor
-    if node.find_parent("a", class_=BRAND_RE) is not None:
+    if _anc_class(node, BRAND_RE, "a"):
         return True
     # serif wordmark parts ("Explore"/"Suriname") in nav or footer — keep brand intact.
     # (the hero is a single combined "Explore Suriname" string, so it is NOT matched)
-    if str(node).strip() in BRAND_WORDS and node.find_parent(class_=SERIF_RE) is not None:
+    if str(node).strip() in BRAND_WORDS and _anc_class(node, SERIF_RE):
         return True
     return False
 
@@ -124,8 +141,14 @@ def no_translate(node):
     the marketplace: an ad page's chrome should appear in Dutch and Spanish, but
     the seller's own words must not go through MT (most are already Dutch, and
     round-tripping them produces nonsense).
+    Same result as node.find_parent(attrs={"translate": "no"}), done as a plain
+    walk up the tree (translate is a single-valued attribute).
     """
-    return node.find_parent(attrs={"translate": "no"}) is not None
+    for p in node.parents:
+        a = getattr(p, "attrs", None)
+        if a and a.get("translate") == "no":
+            return True
+    return False
 
 
 def translatable(s: str) -> bool:
@@ -1569,7 +1592,7 @@ def _prefix_key(pre: str, lang: str = None):
         i += 1
     return best
 
-# ── collect every translatable source segment (for translate_cache.py) ────────
+# ── collect every translatable source segment (i18n_segments.json, zh_pending.py) ──
 def collect_segments(soup) -> set:
     segs = set()
     for node in soup.find_all(string=True):
@@ -2454,11 +2477,10 @@ def main():
         purge_orphan_listings()
         localize_sitemap(partial_langs)
 
-        # dump the segment inventory for translate_cache.py to consume.
-        # complete even on a fully cached run: every English page is still parsed.
-        # Stable text first: translate_cache.py works through this list in order
-        # with a --limit, so headlines and fixtures that are gone tomorrow no
-        # longer use up the budget ahead of listings and page text.
+        # dump the segment inventory (zh_pending.py reads it to list missing
+        # hand translations). Complete even on a fully cached run: every English
+        # page is still parsed. Stable text first, then headlines and fixtures
+        # that are gone tomorrow.
         _ordered = sorted(stable_segments) + sorted(all_segments - stable_segments)
         (ROOT / "i18n_segments.json").write_text(
             json.dumps(_ordered, ensure_ascii=False, indent=0),

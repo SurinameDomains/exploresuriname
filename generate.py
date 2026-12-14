@@ -14,6 +14,13 @@ import concurrent.futures as cf
 from pathlib import Path
 import urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timezone, timedelta
+import sys as _sys
+# Print each log line as it happens (GitHub Actions timestamps every line, so the
+# build log shows where the time goes). Output itself is unchanged.
+try:
+    _sys.stdout.reconfigure(line_buffering=True)
+except Exception:
+    pass
 
 
 def _ld_safe(s):
@@ -424,8 +431,13 @@ def _event_venue_slug(loc):
         if n in _EV_VENUE_ALIAS and _EV_VENUE_ALIAS[n] in _BIZ:
             return _EV_VENUE_ALIAS[n], part
         best = ""
+        # Whole-word containment. n and k are both _ev_norm() output (a-z, 0-9 and
+        # single spaces), so a padded substring test gives exactly the result of
+        # re.search(r"(^| )" + re.escape(k) + r"( |$)", n) without compiling a
+        # regex per listing name (that took ~100 s per build, Dec 2026).
+        _pn = " " + n + " "
         for k in _EV_NAME_IDX:
-            if len(k) >= 8 and " " in k and len(k) > len(best) and re.search(r"(^| )" + re.escape(k) + r"( |$)", n):
+            if len(k) >= 8 and " " in k and len(k) > len(best) and (" " + k + " ") in _pn:
                 best = k
         if best:
             return _EV_NAME_IDX[best], part
@@ -5827,39 +5839,7 @@ def time_ago(dt):
     if secs < 86400: return f"{secs//3600}h ago"
     return f"{secs//86400}d ago"
 
-def fetch_overpass(query, limit=12):
-    try:
-        url  = "https://overpass-api.de/api/interpreter"
-        data = urllib.parse.urlencode({"data": query}).encode()
-        req  = urllib.request.Request(url, data=data, headers={"User-Agent": "ExploreSuriname/1.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            result = json.loads(r.read().decode())
-        pois = []
-        for el in result.get("elements", []):
-            tags = el.get("tags", {})
-            name = tags.get("name") or tags.get("name:en", "")
-            if not name or len(name) < 2: continue
-            pois.append({
-                "name":     name,
-                "cuisine":  tags.get("cuisine", "").replace(";", " · ").title(),
-                "category": tags.get("tourism", tags.get("amenity", "")).replace("_", " ").title(),
-                "area":     tags.get("addr:city", tags.get("addr:suburb", "Paramaribo")),
-                "desc":     tags.get("description", ""),
-                "url":      tags.get("website", f"https://www.google.com/search?q={urllib.parse.quote(name + ' suriname')}"),
-            })
-            if len(pois) >= limit: break
-        return pois
-    except Exception as e:
-        print(f"  Overpass error: {e}")
-        return []
 
-def merge_with_fallbacks(live, fallbacks, target=20):
-    used = {r["name"].lower() for r in live}
-    for fb in fallbacks:
-        if len(live) >= target: break
-        if fb["name"].lower() not in used:
-            live.append(fb)
-    return live
 
 _OBIT_KEYWORDS = {
     "rouwberichten", "rouwadvertentie", "rouwkaart", "rouwbericht",
@@ -7687,7 +7667,7 @@ PAGE_HEAD = """\
   <!-- Google tag (gtag.js) -->
   <script>(function(){var d=false;function l(){if(d)return;d=true;var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id=G-6LTYHZYNSF";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("js",new Date());gtag("config","G-6LTYHZYNSF");}["scroll","click","touchstart","keydown"].forEach(function(e){window.addEventListener(e,l,{once:true,passive:true})});window.addEventListener("load",function(){setTimeout(l,4000)});})();</script>
   <!-- GA4 interaction events: WhatsApp / phone / email / directions / outbound clicks -->
-  <script>window.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest?ev.target.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"",n="",p={};if(h.indexOf("https://wa.me/")===0){n="whatsapp_click"}else if(h.indexOf("tel:")===0){n="phone_click"}else if(h.indexOf("mailto:")===0){n="email_click"}else if(h.indexOf("google.com/maps")!==-1){n="directions_click"}else if(/^https?:\/\//.test(h)&&h.indexOf("exploresuriname.com")===-1){n="outbound_click";try{p.link_domain=new URL(h).hostname}catch(e){}}if(!n)return;p.link_url=h.slice(0,100);window.dataLayer=window.dataLayer||[];if(!window.gtag){window.gtag=function(){window.dataLayer.push(arguments)}}window.gtag("event",n,p)});</script>
+  <script>window.addEventListener("click",function(ev){var a=ev.target&&ev.target.closest?ev.target.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"",n="",p={};if(h.indexOf("https://wa.me/")===0){n="whatsapp_click"}else if(h.indexOf("tel:")===0){n="phone_click"}else if(h.indexOf("mailto:")===0){n="email_click"}else if(h.indexOf("google.com/maps")!==-1){n="directions_click"}else if(/^https?:\\/\\//.test(h)&&h.indexOf("exploresuriname.com")===-1){n="outbound_click";try{p.link_domain=new URL(h).hostname}catch(e){}}if(!n)return;p.link_url=h.slice(0,100);window.dataLayer=window.dataLayer||[];if(!window.gtag){window.gtag=function(){window.dataLayer.push(arguments)}}window.gtag("event",n,p)});</script>
   <script>/* Keeps Explore's copy of the CBvS rates current: cbvs.sr only answers visitors in Suriname, so a browser
      here nudges the esr-cbvs relay at most every 15 minutes. Sends nothing about the visitor; the relay ignores
      other countries (see ExploreSR/cbvs-worker/). */
@@ -7809,40 +7789,6 @@ _AIRPORT_NAMES = {
 }
 
 
-def _decode_flight(row, direction):
-    """Parse an OpenSky flights API row into a display dict."""
-    import re as _re
-    callsign = (row.get("callsign") or "").strip()
-    m = _re.match(r'^([A-Z]{2,3})(\d+)$', callsign)
-    if m:
-        prefix, number = m.group(1), m.group(2)
-    else:
-        prefix = callsign[:3].upper() if callsign else "???"
-        number = callsign[3:] if len(callsign) > 3 else ""
-
-    airline   = _AIRLINE_ICAO.get(prefix, prefix)
-    flight_no = f"{prefix}{number}" if number else callsign or "???"
-
-    if direction == "arrival":
-        ap_icao = row.get("estDepartureAirport") or "???"
-        ts      = row.get("lastSeen") or row.get("firstSeen") or 0
-    else:
-        ap_icao = row.get("estArrivalAirport") or "???"
-        ts      = row.get("firstSeen") or row.get("lastSeen") or 0
-
-    ap_name = _AIRPORT_NAMES.get(ap_icao, ap_icao)
-
-    time_str = (datetime.fromtimestamp(ts, tz=SR_TZ).strftime("%d %b %H:%M SR")
-                if ts else "—")
-
-    return {
-        "flight":  flight_no,
-        "airline": airline,
-        "airport": ap_name,
-        "icao":    ap_icao,
-        "time":    time_str,
-        "ts":      ts,
-    }
 
 
 # ── AeroDataBox flight fetching ───────────────────────────────────────────────
@@ -9289,18 +9235,7 @@ def activity_card_rich(act, eager=False):
   </div>
 </a>"""
 
-def activity_card_icon(act):
-    url = act.get("url", "#")
-    return f"""
-<a href="{url}" target="_blank" rel="noopener noreferrer"
-   class="flex flex-col items-center text-center p-6 rounded-2xl transition"
-   style="background:rgba(255,255,255,0.08)"
-   onmouseover="this.style.background='rgba(255,255,255,0.18)'"
-   onmouseout="this.style.background='rgba(255,255,255,0.08)'">
-  <span class="text-4xl mb-3">{act['icon']}</span>
-  <h4 class="serif text-white font-bold text-base mb-2">{html_lib.escape(act['name'])}</h4>
-  <p class="text-white/65 text-sm leading-relaxed">{html_lib.escape(act['desc'])}</p>
-</a>"""
+
 
 def _first_img_idx(items):
     """Index of the first item with a photo.
@@ -9840,7 +9775,7 @@ function _applyFilters() {{
   var lbl = document.getElementById('result-count');
   /* The static text is already translated ("633 resultaten"); keep its wording. */
   if (lbl) {{
-    if (!lbl.dataset.tpl) lbl.dataset.tpl = lbl.textContent.replace(/\d+/, '#');
+    if (!lbl.dataset.tpl) lbl.dataset.tpl = lbl.textContent.replace(/\\d+/, '#');
     lbl.textContent = lbl.dataset.tpl.replace('#', visible) + (_activeDist !== 'all' ? ' \u00b7 ' + _activeDist : '');
   }}
   var _mb = document.querySelector('.fbar-more');
@@ -9962,7 +9897,7 @@ function filterDistrict(el, dist) {{
     var chips = document.querySelectorAll('#{bar_id} .filter-chip');
     for (var i = 0; i < chips.length; i++) {{
       var oc = chips[i].getAttribute('onclick') || '';
-      var m  = oc.match(/filterSub\(this,\s*'([^']+)'\)/);
+      var m  = oc.match(/filterSub\\(this,\\s*'([^']+)'\\)/);
       if (m && m[1] === want) {{ filterSub(chips[i], want); return; }}
     }}
   }}
@@ -13320,13 +13255,6 @@ def _nature_slug(name):
     """Convert a nature spot name to a URL-safe slug, prefixed with 'nature-'."""
     return "nature-" + re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
 
-
-def _cat_back(category):
-    cat = category.lower()
-    for keywords, page, label in _CAT_MAP:
-        if any(k in cat for k in keywords):
-            return page, label
-    return "services.html", "Services"
 
 
 
@@ -19901,7 +19829,7 @@ function setLang(l){cwLang=l;localStorage.setItem('cw-lang',l);
   renderClues();updateActive();$('cw-note').textContent=CT[l].note;updateLabel();}
 (function migrate(){try{if(localStorage.getItem('cw-mig2'))return;
   const kill=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);
-    if(k&&k.indexOf('cw-fill-')===0&&/^cw-fill-\d+$/.test(k))kill.push(k);}
+    if(k&&k.indexOf('cw-fill-')===0&&/^cw-fill-\\d+$/.test(k))kill.push(k);}
   kill.forEach(k=>localStorage.removeItem(k));localStorage.setItem('cw-mig2','1');}catch(e){}})();
 buildKB();document.addEventListener('click',function(ev){if($('cw-kb').style.display==='block'&&!ev.target.closest('#cw')&&!ev.target.closest('#cw-kb'))$('cw-kb').style.display='none';});
 show();setLang(cwLang);
@@ -20977,39 +20905,6 @@ _BOX_MON = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
 _BOX_UA = "Mozilla/5.0 (compatible; ExploreSuriname/1.0)"
 
 
-def _boxing_matchroom():
-    """Matchroom (Joshua, Taylor, DAZN cards). Server-rendered HTML, no times
-    published -> tbc. Raises on network/parse failure."""
-    today = datetime.now(SR_TZ).date()
-    req = urllib.request.Request("https://www.matchroomboxing.com/events/",
-                                 headers={"User-Agent": _BOX_UA})
-    with urllib.request.urlopen(req, timeout=15) as r:
-        page = r.read().decode("utf-8", "ignore")
-    m = re.search(r'<section class="events-upcoming">(.*?)</section>', page, re.S)
-    up = m.group(1) if m else ""
-    evs = []
-    for block in up.split('<div class="fight-card">')[1:]:
-        tm = re.search(r'title="([^"]+)">', block)
-        dm = re.search(r'class="day">([^<]+)<', block)
-        lm = re.search(r'class="location">([^<]*)<', block)
-        if not (tm and dm):
-            continue
-        dmo = re.match(r'(\d{1,2})\s+([A-Za-z]{3})', dm.group(1).strip())
-        if not dmo:
-            continue
-        dd, mon = int(dmo.group(1)), _BOX_MON.get(dmo.group(2).lower())
-        if not mon:
-            continue
-        try:
-            fdate = datetime(today.year, mon, dd).date()
-        except ValueError:
-            continue
-        if (fdate - today).days < -7:
-            fdate = datetime(today.year + 1, mon, dd).date()
-        loc = html_lib.unescape(lm.group(1)).strip() if lm else ""
-        evs.append({"d": fdate.isoformat(), "t": html_lib.unescape(tm.group(1)).strip(),
-                    "v": loc, "g": "", "st": "", "sx": "pre", "tbc": True})
-    return evs
 
 
 def _boxing_pbc():
@@ -31853,7 +31748,7 @@ __FOOTER__
   hSync();   // checkboxes the browser restored after a reload
   // {v: "Mo-Fr 08:00-17:00; Sa 09:00-13:00"} ("" = no hours) or {err: day}
   function hRead(){
-    var TM = /^\d\d:\d\d$/, keys = [];
+    var TM = /^\\d\\d:\\d\\d$/, keys = [];
     for(var d = 0; d < 7; d++){
       var trs = [];
       if(hOn(d)){
@@ -35007,12 +34902,6 @@ def build_roads_page():
 </html>"""
 
 
-def build_map_page(gmaps_key=""):
-    """Removed — map page disabled."""
-    return ""
-
-
-
 
 
 # ── ATM finder: live status feeds + card acceptance ─────────────────────────
@@ -35312,23 +35201,7 @@ def _atm_render_card(a):
         + '</div></div>'
     )
 
-def _atm_ref_table(rows, mapped_names):
-    trs = ""
-    for name, addr, dist in rows:
-        pin = ''
-        if html_lib.unescape(name) in mapped_names:
-            pin = '<span class="atm-pin-tag" title="Shown on the map (approximate)">on map</span>'
-        trs += (f'<tr class="border-b border-gray-100">'
-                f'<td class="py-2.5 pr-4 font-semibold text-gray-800 align-top">{name}{pin}</td>'
-                f'<td class="py-2.5 pr-4 text-gray-600 align-top">{addr}</td>'
-                f'<td class="py-2.5 text-gray-600 align-top whitespace-nowrap">{dist}</td></tr>')
-    return (
-        '<div class="overflow-x-auto"><table class="w-full text-sm border-collapse">'
-        '<thead><tr class="text-left text-xs uppercase tracking-wide text-gray-400 border-b border-gray-200">'
-        '<th class="py-2 pr-4 font-semibold">Location</th><th class="py-2 pr-4 font-semibold">Address</th>'
-        '<th class="py-2 font-semibold">District</th></tr></thead>'
-        f'<tbody>{trs}</tbody></table></div>'
-    )
+
 
 def _atm_ref_card(a, net, net_col, cards):
     name = html_lib.escape(a["name"]); addr = html_lib.escape(a["address"]); dist = a["district"]
@@ -35353,9 +35226,6 @@ def _atm_ref_card(a, net, net_col, cards):
         + '</div></div>'
     )
 
-def _atm_ref_cards(entries, net, net_col, cards):
-    inner = "".join(_atm_ref_card(a, net, net_col, cards) for a in entries)
-    return f'<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-3">{inner}</div>'
 
 
 _MAP_TOUCH_JS = """<script>

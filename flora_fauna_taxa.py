@@ -2,7 +2,7 @@
 
 Shared by the offline data script (scripts/flora_fauna_build_data.py) and the
 page builder (flora_fauna_pages.py). Labels are hand-written in EN / NL / ES /
-ZH (Simplified), plus FR / PT-BR in flora_fauna_frpt.py. Chinese is never machine-filled (see README_i18n.md).
+ZH (Simplified), plus FR / PT-BR in flora_fauna_frpt.py. Chinese is never machine-filled (HAND_LANGS in build_i18n.py).
 
 A species lands in exactly one GROUP (mammals, birds, ...) and one SUBGROUP
 inside it (parrots, snakes, orchids by family, ...). Rules match on the GBIF
