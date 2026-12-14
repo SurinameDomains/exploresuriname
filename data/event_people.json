@@ -233,6 +233,22 @@
 "k": "artist",
 "n": "Brassband"
 },
+"artist:caliente": {
+"e": {
+"sunday-tequila-exclusive-20261227": [
+"Sunday Tequila Exclusive",
+"2026-12-27",
+"2026-12-27"
+],
+"tequila-red-christmas-20261225": [
+"Tequila Red Christmas",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "artist",
+"n": "Caliente"
+},
 "artist:carlos-aaron": {
 "e": {
 "owru-yari-party-20261231": [
@@ -377,6 +393,11 @@
 "2026-12-23",
 "2026-12-23"
 ],
+"sunday-tequila-exclusive-20261227": [
+"Sunday Tequila Exclusive",
+"2026-12-27",
+"2026-12-27"
+],
 "the-gold-x-mas-20261224": [
 "The Gold X-Mas",
 "2026-12-24",
@@ -384,7 +405,7 @@
 ]
 },
 "k": "artist",
-"n": "DAMARU"
+"n": "Damaru"
 },
 "artist:damaru-and-the-love-messengers": {
 "e": {
@@ -807,6 +828,11 @@
 "2026-12-20",
 "2026-12-20"
 ],
+"all-black-tequila-special-20261226": [
+"All Black Tequila Special",
+"2026-12-26",
+"2026-12-26"
+],
 "christmas-madness-party-20261222": [
 "Christmas Madness Party",
 "2026-12-22",
@@ -818,6 +844,11 @@
 },
 "artist:effectief": {
 "e": {
+"all-black-tequila-special-20261226": [
+"All Black Tequila Special",
+"2026-12-26",
+"2026-12-26"
+],
 "christmas-madness-party-20261222": [
 "Christmas Madness Party",
 "2026-12-22",
@@ -992,6 +1023,11 @@
 },
 "artist:gilly-gonzales": {
 "e": {
+"tequila-red-christmas-20261225": [
+"Tequila Red Christmas",
+"2026-12-25",
+"2026-12-25"
+],
 "viva-la-fiesta-20261211": [
 "Viva La Fiesta",
 "2026-12-11",
@@ -1142,6 +1178,17 @@
 },
 "k": "artist",
 "n": "Highguest"
+},
+"artist:hotfire": {
+"e": {
+"tapyari-djugu-djugu-20261229": [
+"Tapyari Djugu Djugu",
+"2026-12-29",
+"2026-12-29"
+]
+},
+"k": "artist",
+"n": "Hotfire"
 },
 "artist:il-cool-and-youngcool": {
 "e": {
@@ -1323,6 +1370,27 @@
 },
 "k": "artist",
 "n": "Jim Westfa"
+},
+"artist:joa-the-boa": {
+"e": {
+"all-black-tequila-special-20261226": [
+"All Black Tequila Special",
+"2026-12-26",
+"2026-12-26"
+],
+"tapyari-djugu-djugu-20261229": [
+"Tapyari Djugu Djugu",
+"2026-12-29",
+"2026-12-29"
+],
+"tequila-all-white-exclusive-20261224": [
+"Tequila All White Exclusive",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Joa The Boa"
 },
 "artist:jonna-fraser": {
 "e": {
@@ -1581,6 +1649,17 @@
 "k": "artist",
 "n": "Lousandro"
 },
+"artist:love-messengers": {
+"e": {
+"sunday-tequila-exclusive-20261227": [
+"Sunday Tequila Exclusive",
+"2026-12-27",
+"2026-12-27"
+]
+},
+"k": "artist",
+"n": "The Love Messengers"
+},
 "artist:lrv": {
 "e": {
 "housecall-club-night-20261221": [
@@ -1673,6 +1752,17 @@
 },
 "k": "artist",
 "n": "Marianne"
+},
+"artist:mascot": {
+"e": {
+"tequila-all-white-exclusive-20261224": [
+"Tequila All White Exclusive",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Mascot"
 },
 "artist:mc-av": {
 "e": {
@@ -1839,6 +1929,16 @@
 "New Wave",
 "2026-12-12",
 "2026-12-12"
+],
+"sunday-tequila-exclusive-20261227": [
+"Sunday Tequila Exclusive",
+"2026-12-27",
+"2026-12-27"
+],
+"tequila-red-christmas-20261225": [
+"Tequila Red Christmas",
+"2026-12-25",
+"2026-12-25"
 ]
 },
 "k": "artist",
@@ -1915,6 +2015,11 @@
 "Housecall Club Night",
 "2026-12-21",
 "2026-12-21"
+],
+"sunday-tequila-exclusive-20261227": [
+"Sunday Tequila Exclusive",
+"2026-12-27",
+"2026-12-27"
 ],
 "the-gold-x-mas-20261224": [
 "The Gold X-Mas",
@@ -2192,6 +2297,11 @@
 "Moengo Opo Yari Party",
 "2027-01-01",
 "2027-01-01"
+],
+"tequila-all-white-exclusive-20261224": [
+"Tequila All White Exclusive",
+"2026-12-24",
+"2026-12-24"
 ]
 },
 "k": "artist",
@@ -2602,6 +2712,17 @@
 "k": "artist",
 "n": "Tazza"
 },
+"artist:tranga-rugie-and-the-music-lovers": {
+"e": {
+"tequila-red-christmas-20261225": [
+"Tequila Red Christmas",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "artist",
+"n": "Tranga Rugie & The Music Lovers"
+},
 "artist:tranga-rugie-and-tml": {
 "e": {
 "welcome-corona-band-20261218": [
@@ -2612,6 +2733,27 @@
 },
 "k": "artist",
 "n": "Tranga Rugie & TML"
+},
+"artist:varo": {
+"e": {
+"all-black-tequila-special-20261226": [
+"All Black Tequila Special",
+"2026-12-26",
+"2026-12-26"
+],
+"tapyari-djugu-djugu-20261229": [
+"Tapyari Djugu Djugu",
+"2026-12-29",
+"2026-12-29"
+],
+"tequila-all-white-exclusive-20261224": [
+"Tequila All White Exclusive",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Varo"
 },
 "artist:vier1": {
 "e": {
@@ -2637,6 +2779,11 @@
 },
 "artist:wang-ede": {
 "e": {
+"tapyari-djugu-djugu-20261229": [
+"Tapyari Djugu Djugu",
+"2026-12-29",
+"2026-12-29"
+],
 "the-gold-x-mas-20261224": [
 "The Gold X-Mas",
 "2026-12-24",
@@ -2644,7 +2791,7 @@
 ]
 },
 "k": "artist",
-"n": "WANG EDE"
+"n": "Wang Ede"
 },
 "artist:williams-dj": {
 "e": {
