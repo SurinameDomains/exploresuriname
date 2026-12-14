@@ -446,6 +446,9 @@ def _event_venue_slug(loc):
 # resolved upcoming events / weekend window / spotlight so write_home_live() and the
 # homepage can use them without resolving events twice.
 _HOME_EVENTS: dict = {}
+# Illustrative photo (events.json "photo") per upcoming event id, for homepage cards of events
+# without their own flyer (e.g. Owru Yari). Kept out of _HOME_EVENTS so home_live.json is unchanged.
+_HOME_EV_PHOTO: dict = {}
 _EVENT_PAGE_SLUGS: list = []
 # App feeds (11 Dec 2026): filled while the category pages / events page are built,
 # written by write_app_feeds() as data/app_listings.json and data/app_events.json.
@@ -10905,6 +10908,7 @@ def build_index(restaurants, hotels, cme_rates=None, live=None):
         if href.startswith("/"):
             href = href[1:]
         art = (('<img loading="lazy" decoding="async" src="' + _esc(e["flyer"]) + '" alt="">') if e.get("flyer") else
+               _HOME_EV_PHOTO.get(e.get("id") or "") or
                ('<div class="wo-typo" aria-hidden="true"><span class="wo-d">' + str(sd.day) + '</span><span class="wo-m">' + sd.strftime("%b") + '</span></div>'))
         cd = _countdown(e.get("start", ""), e.get("end", ""))
         when = '<span data-srdate="' + e["start"] + '" translate="no">' + sd.strftime("%a %-d %B") + '</span>'
@@ -18475,6 +18479,7 @@ def build_events_page():
     # ── Homepage feed (Phase 1): upcoming events, weekend window, spotlight ──
     try:
         _HOME_EVENTS.clear()
+        _HOME_EV_PHOTO.clear()
         _he_up = []
         for _r in sorted((r for r in _conf if r[4] >= today), key=lambda r: (r[3], r[5].get("name", ""))):
             _sd, _confd, _lbl, _st, _en, _ev = _r
@@ -18487,6 +18492,23 @@ def build_events_page():
                 "free": bool(_ev.get("free")), "flyer": _flyer_src(_ev) or "",
                 "page": ("/" + _evp_path(_slug)) if _slug in _evp_built else "/events.html",
             })
+            try:   # never lets a photo problem cost the homepage its events
+                _hph = _photo(_ev)
+            except Exception:
+                _hph = None
+            if _hph and _ev.get("id") and not _he_up[-1]["flyer"]:
+                _hsrc = _localize_img(_hph["src"])
+                if _hsrc.startswith(SITE_URL + "/images/"):
+                    _hsrc = _hsrc[len(SITE_URL):]
+                _hss = ""
+                if _hsrc.startswith("/images/") and _hsrc.endswith(".webp") \
+                        and os.path.exists((_hsrc[:-5] + "-480.webp").lstrip("/")):
+                    _hss = (' srcset="' + _hsrc[:-5] + '-480.webp 480w, ' + _hsrc + ' '
+                            + str(_IMG_WIDTHS.get(os.path.basename(_hsrc), 900)) + 'w"'
+                            ' sizes="(max-width:767px) 46vw, 25vw"')
+                _hst = (' style="object-position:' + _esc(_hph["pos"]) + '"') if _hph.get("pos") else ""
+                _HOME_EV_PHOTO[_ev["id"]] = ('<img loading="lazy" decoding="async" src="' + _esc(_hsrc) + '"'
+                                             + _hss + _hst + ' alt="">')
             if len(_he_up) >= 12 and (not _spot or any(u["id"] == (_spot[5].get("id") or "") for u in _he_up)):
                 break
         _HOME_EVENTS.update({
