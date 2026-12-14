@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "a89906b09077f526a951e87224ea50e7",
+    "hash": "77350ebdfc67ac5b5a025e912a584feb",
     "date": "2026-12-14"
   },
   "static:restaurants.html": {
@@ -28,15 +28,15 @@
     "date": "2026-12-07"
   },
   "static:currency.html": {
-    "hash": "86318b9df4914c7cc0c6d308c4903d5c",
+    "hash": "043a43c933224762c767dfa2755d819e",
     "date": "2026-12-14"
   },
   "static:flights.html": {
-    "hash": "a3e6e81d0c7bb05a6a3cf3544b005c56",
+    "hash": "a961538031570b88b76d1eb1f57cf510",
     "date": "2026-12-14"
   },
   "static:conditions.html": {
-    "hash": "7643c63a39f724f6ae9f1699b35e4d15",
+    "hash": "c85b73f68d25242fa59af30a85e22eb8",
     "date": "2026-12-14"
   },
   "static:visitor-guide.html": {
@@ -52,7 +52,7 @@
     "date": "2026-12-14"
   },
   "static:news.html": {
-    "hash": "ba340892cff25fc25b1f2dfd9a57bed4",
+    "hash": "e434ca7b285873e3571c033dadfb5c38",
     "date": "2026-12-14"
   },
   "static:about.html": {
@@ -596,8 +596,8 @@
     "date": "2026-12-03"
   },
   "residence-inn-paramaribo": {
-    "hash": "fd972a611d23081025fc008acba63bd3",
-    "date": "2026-12-03"
+    "hash": "deef8802f5d3116197fccb56d024d3a5",
+    "date": "2026-12-14"
   },
   "residence-inn-nickerie": {
     "hash": "9f1b2d5f7cb58c1ba2fef863d71072b3",
@@ -620,8 +620,8 @@
     "date": "2026-12-03"
   },
   "bar-qle": {
-    "hash": "d9d3ff9335d8e832ed73abdfeb5a22f4",
-    "date": "2026-12-03"
+    "hash": "5b56d9b3d0349a4ba010e377707ca18f",
+    "date": "2026-12-14"
   },
   "bingo-pizza-coppename": {
     "hash": "7171b000e0978c713fbb969d052bdb2e",
@@ -2736,8 +2736,8 @@
     "date": "2026-12-03"
   },
   "clevia-park": {
-    "hash": "3c1e5d5a0e7dc2aa707fa48a49d5d93c",
-    "date": "2026-12-03"
+    "hash": "f2243a583a8148e0193360b076d92759",
+    "date": "2026-12-14"
   },
   "folo-nature-tours": {
     "hash": "9312562c3fd84027abd1120ff5b08f29",
@@ -3016,7 +3016,7 @@
     "date": "2026-06-12"
   },
   "static:events.html": {
-    "hash": "ab42f303e3b21995ffba4f99d9e60747",
+    "hash": "28e154b449646633a23a6d2f98707298",
     "date": "2026-12-14"
   },
   "fort-zeelandia": {
@@ -3072,7 +3072,7 @@
     "date": "2026-12-03"
   },
   "static:oil-and-gas.html": {
-    "hash": "a3060d6439f6fa66569c815e7480960d",
+    "hash": "8d413e6f7e5aeea4df4546276e13df60",
     "date": "2026-12-14"
   },
   "static:suriname-oil-blocks.html": {
@@ -6344,8 +6344,8 @@
     "date": "2026-12-03"
   },
   "the-ramada-rooftop-lounge-bar": {
-    "hash": "10f9e39fae0f670ee0e3c74a79601847",
-    "date": "2026-12-03"
+    "hash": "93b552a187e4a70b6954453535703231",
+    "date": "2026-12-14"
   },
   "the-smile-factory": {
     "hash": "d96e01b62f550bdf7ba56f2bbb14727d",
@@ -32016,7 +32016,7 @@
     "date": "2026-12-03"
   },
   "static:events-this-weekend": {
-    "hash": "6b0a510731333c10bd49149476a41884",
+    "hash": "4de6c4ed44275d1398fdc630857812ca",
     "date": "2026-12-14"
   },
   "static:event-12th-salsuri-congress-gala-event-20261024": {
@@ -32036,11 +32036,11 @@
     "date": "2026-11-21"
   },
   "static:event-avond-vierdaagse": {
-    "hash": "466f38739cb8b6953491b87304f695d9",
+    "hash": "15b7b2fe172430ad0697b99aca53f8f0",
     "date": "2026-12-14"
   },
   "static:event-balin-festival-20270109": {
-    "hash": "dc149b8dd06b931a6740482e07c50975",
+    "hash": "73e09cdf82267d204a12d8e759ba6074",
     "date": "2026-12-14"
   },
   "static:event-bites-burgers-business-20261211": {
@@ -32056,39 +32056,39 @@
     "date": "2026-12-01"
   },
   "static:event-chinese-new-year": {
-    "hash": "4e74728e6e4d367ef85c0bb588719a4a",
+    "hash": "8cb72d6748c4d43e75b6d4b62b84a170",
     "date": "2026-12-14"
   },
   "static:event-christmas": {
-    "hash": "a407982966d23c836f0edb04bf7a1a53",
-    "date": "2026-12-07"
+    "hash": "434da74f9ccfee5b1d553dda290bdffa",
+    "date": "2026-12-14"
   },
   "static:event-club-night-20261010": {
     "hash": "3e3adb729ac072060801456b455aa4b6",
     "date": "2026-10-11"
   },
   "static:event-dag-der-inheemsen": {
-    "hash": "3a0047104e96110811cdc6d6cefb8cb2",
+    "hash": "77a03d56080c646274219b45a5b61020",
     "date": "2026-12-14"
   },
   "static:event-dag-der-marrons": {
-    "hash": "43816ccfdc105fd1458faa0563f4f4ac",
+    "hash": "904992c53a38af6486c19932c6596f33",
     "date": "2026-12-14"
   },
   "static:event-divali": {
-    "hash": "25b815a2448e35c4f1af363be4dc6088",
+    "hash": "3d75cc3e82837def09b0eeb81dc447df",
     "date": "2026-12-14"
   },
   "static:event-easter-weekend": {
-    "hash": "c3f1dee2163ba42f22151a82061d9d76",
+    "hash": "42b88ab4fde46de66918a7de8c2db5cb",
     "date": "2026-12-14"
   },
   "static:event-eid-ul-adha": {
-    "hash": "60155696545e9e3f2427147c0ad4e599",
+    "hash": "421ce8994d2aa200e5aa899431d40b96",
     "date": "2026-12-14"
   },
   "static:event-eid-ul-fitr": {
-    "hash": "dc51ef6e903ef414a4817940c928fd97",
+    "hash": "57e295ed399ad59e499a29090ada7c41",
     "date": "2026-12-14"
   },
   "static:event-fosi-flashback-of-sound-2026": {
@@ -32104,7 +32104,7 @@
     "date": "2026-10-11"
   },
   "static:event-holi-phagwa": {
-    "hash": "ffb53f28d3b5af7fc4a585986ab4c637",
+    "hash": "d3ef00151d28fea62318de665221dfbe",
     "date": "2026-12-14"
   },
   "static:event-house-of-horros-20261031": {
@@ -32112,7 +32112,7 @@
     "date": "2026-10-20"
   },
   "static:event-javanese-new-year": {
-    "hash": "b42179e4c79c8ca382bfe16d40b83403",
+    "hash": "e6f7c3d2930d87298a3d355bcdf51ffc",
     "date": "2026-12-14"
   },
   "static:event-karaoke-night-20261008": {
@@ -32120,7 +32120,7 @@
     "date": "2026-10-08"
   },
   "static:event-keti-koti": {
-    "hash": "de356202049ffbcf39e63c43cd9f2ade",
+    "hash": "3d8c28e4300bf7cd1defd811aedab12d",
     "date": "2026-12-14"
   },
   "static:event-kfc-5k-run-20261011": {
@@ -32180,8 +32180,8 @@
     "date": "2026-10-30"
   },
   "static:event-owru-skoro-tap-yari-edition-20261229": {
-    "hash": "6bee34c8a224d9a084a85873296ddf4f",
-    "date": "2026-12-12"
+    "hash": "92baede2e73eeeebf00e99dd837c8c75",
+    "date": "2026-12-14"
   },
   "static:event-owru-yari": {
     "hash": "633f98ebe0322e99e917f88d8f91b11f",
@@ -32208,7 +32208,7 @@
     "date": "2026-12-04"
   },
   "static:event-srefidensi": {
-    "hash": "9f1fe48399499295f280eeabaef41559",
+    "hash": "fefacf7ead9424f0b7552fe2dc769d71",
     "date": "2026-12-14"
   },
   "static:event-suriname-colombia-business-matchmaking-day-20261028": {
@@ -32224,8 +32224,8 @@
     "date": "2026-10-25"
   },
   "static:event-tuf-26-20261227": {
-    "hash": "3734e8430838fd0b5a49af74fb2b7272",
-    "date": "2026-12-11"
+    "hash": "631ee6c7f4339d6b3467873d86f903e7",
+    "date": "2026-12-14"
   },
   "static:event-naks-kaseko-loco-20261010": {
     "hash": "2618359c8e625e60f87a581132e445ef",
@@ -32397,91 +32397,91 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "403171f0bd850f83bb989afd42341f9b",
+    "hash": "b87fc07df8650ec5be133481cf8afc0c",
     "date": "2026-12-14"
   },
   "static:flight-cm319": {
-    "hash": "76ba4bf6be45db171ad72319fdcd74f5",
+    "hash": "3b4b8dcb75390f81c9857fa69798489d",
     "date": "2026-12-14"
   },
   "static:flight-g37472": {
-    "hash": "1e45ac1d73165d4cc272eed5bee66731",
+    "hash": "0b1089a6b3fda13ea24f32f0bc4fc15a",
     "date": "2026-12-14"
   },
   "static:flight-g37473": {
-    "hash": "db01b12af62d45fc8711efef859d6d35",
+    "hash": "f4a9ef9b28f7201527304f2c6887b8fe",
     "date": "2026-12-14"
   },
   "static:flight-gum41": {
-    "hash": "378685dbfc62d8684cea656047aa79cc",
+    "hash": "1120b639fd4948b5664a64d33a4a57e9",
     "date": "2026-12-14"
   },
   "static:flight-gum42": {
-    "hash": "343710d977d532007ac8cf707da701a4",
+    "hash": "752f2bf9c561bc7f66f60135603254b4",
     "date": "2026-12-14"
   },
   "static:flight-gum43": {
-    "hash": "c9cc9df4ee7285b9fb5753134702eb57",
+    "hash": "91c88075c7dac94b4779fdb8b5a7832f",
     "date": "2026-12-14"
   },
   "static:flight-gum44": {
-    "hash": "42c803e95840e520283dd247823a6ba0",
+    "hash": "f30aa9cd6f6a2142c910dbce418740ca",
     "date": "2026-12-14"
   },
   "static:flight-kl713": {
-    "hash": "85b03b5875f6a8622028d232c0df5a25",
+    "hash": "4d796838cd5ef32912dbee84ee89a556",
     "date": "2026-12-14"
   },
   "static:flight-kl714": {
-    "hash": "7085f12be31c2ccdf6bcdc61059d755d",
+    "hash": "6f02e2ca5b6f1551a7d3c254bb1c894c",
     "date": "2026-12-14"
   },
   "static:flight-py431": {
-    "hash": "1a3725e2d56dd2c5bb152310c355dbb3",
+    "hash": "acbd32d63c0bb31e902ab1aef7e00e86",
     "date": "2026-12-14"
   },
   "static:flight-tgy431": {
-    "hash": "de94abd62e824098c4f670ddf79133fc",
+    "hash": "00e0318b926e34a0f89e50648dbe2e8d",
     "date": "2026-12-14"
   },
   "static:flight-tgy441": {
-    "hash": "1221c4c18669ba60b562b99801f38d41",
+    "hash": "7e08adb5e42cdf3f33b31d34a90211ea",
     "date": "2026-12-14"
   },
   "static:flight-py421": {
-    "hash": "519c2cd2640a445c5a2a76a572562dfc",
+    "hash": "f0c53b066290699194ad7e8fe4f1dabd",
     "date": "2026-12-14"
   },
   "static:flight-bw883": {
-    "hash": "7d44b4e70f227ff827971f0c12acceea",
+    "hash": "d05d0ca61a187262947495d09cc9de7c",
     "date": "2026-12-14"
   },
   "static:flight-py422": {
-    "hash": "598affc6800ed69ae9dd9569fb15529b",
+    "hash": "8fa0c2492847ce4254b6c895f3447600",
     "date": "2026-12-14"
   },
   "static:flight-bw884": {
-    "hash": "19325cb9a720dcc85bb094a9e637a6d6",
+    "hash": "1c8d4d08616e7ced118d8c91bcce4829",
     "date": "2026-12-14"
   },
   "static:flight-py9913": {
-    "hash": "26b176fe6b980224323d4459795c65de",
+    "hash": "035fc616286ee89849930b027bda74b0",
     "date": "2026-12-14"
   },
   "static:flight-py9914": {
-    "hash": "ecab08bd6fc37401ea9a3bfa2cd6b578",
+    "hash": "5e136ef8704b0856c0068906f8e75caa",
     "date": "2026-12-14"
   },
   "static:flight-py993": {
-    "hash": "7d52b7a8fef96e85f8a1310dd5a8e7af",
+    "hash": "0c82b655078e31a132da6fc09a76def8",
     "date": "2026-12-14"
   },
   "static:flight-py994": {
-    "hash": "6d9c98f4a9d9b1cf06769bac4aae3643",
+    "hash": "c2df43d9126cc2a3efe7021da70fda58",
     "date": "2026-12-14"
   },
   "static:flight-do649": {
-    "hash": "bf4c7dcea2423edc41f61934864d758e",
+    "hash": "ea83ba8d96ce6271dbc3aeceb775990b",
     "date": "2026-12-14"
   },
   "royalry-s-beauty-boutique": {
@@ -32510,7 +32510,7 @@
     "date": "2026-10-26"
   },
   "static:flight-8w725": {
-    "hash": "f8fd6c25574da59170198f44e123b376",
+    "hash": "086fcf7d5f46c8c3097e4db2658168e7",
     "date": "2026-12-14"
   },
   "static:event-club-vibes-20261024": {
@@ -32518,11 +32518,11 @@
     "date": "2026-10-24"
   },
   "static:flight-8w726": {
-    "hash": "e87ff6892e6d961f5dbe2e69b02b882b",
+    "hash": "941bc916b7ff7fbc0ac1c17c0f5c427f",
     "date": "2026-12-14"
   },
   "static:flight-8w629": {
-    "hash": "b565fc0a3a762844ada5799453f0a297",
+    "hash": "2550db28644e83d4ac84c24bd2bd9c0d",
     "date": "2026-12-14"
   },
   "static:event-full-sranang-pokoe-halloween-editionsranang-20261023": {
@@ -32534,11 +32534,11 @@
     "date": "2026-10-25"
   },
   "static:flight-py9916": {
-    "hash": "19f01429a5728853046c1024a5c60cda",
+    "hash": "f3d40826910f3353da1def1773d8bf19",
     "date": "2026-12-14"
   },
   "static:flight-py9915": {
-    "hash": "26f25f629b21cf73ba15b0877740c25b",
+    "hash": "38443619ab5177b34a7bfb3d0e06461b",
     "date": "2026-12-14"
   },
   "static:event-freaky-friday-20261023": {
@@ -32559,7 +32559,7 @@
     "first_seen": "2026-10-23"
   },
   "static:flight-8w630": {
-    "hash": "5596484c2ed7033a90373963261774f4",
+    "hash": "3d223adfe43222c211b5de5b0d4a7ad7",
     "date": "2026-12-14"
   },
   "static:suriname-entry-requirements.html": {
@@ -32596,7 +32596,7 @@
     "first_seen": "2026-10-26"
   },
   "static:event-karaoke-hetpark": {
-    "hash": "9769c478d464df7fdf569dcb5c8dd444",
+    "hash": "52575b0d3e1865338fafc96ab2a8b910",
     "date": "2026-12-14"
   },
   "static:event-melange-midweek-chillout-20261028": {
@@ -32747,8 +32747,8 @@
     "date": "2026-11-05"
   },
   "static:event-meat-lovers-wednesday": {
-    "hash": "5299373102186f05f973751c891993b8",
-    "date": "2026-12-10"
+    "hash": "6a1c88d47e9c79a972da92aa07eb0a2f",
+    "date": "2026-12-14"
   },
   "redjo-s-technical-services-rts": {
     "hash": "c785b5e2b6f827015e863bf2edc0c146",
@@ -32756,7 +32756,7 @@
     "first_seen": "2026-10-31"
   },
   "static:flight-w12493": {
-    "hash": "aa6baed76d7aaecf6e8d1210b0646d39",
+    "hash": "8b9520cd54d5df5546889d017baace7d",
     "date": "2026-12-14"
   },
   "static:flight-w12494": {
@@ -33040,7 +33040,7 @@
     "date": "2026-11-29"
   },
   "static:event-the-green-dream-20261231": {
-    "hash": "44408f3ecfacd0b59c73dccab8895839",
+    "hash": "df056e2f857bf0e312ea079605623898",
     "date": "2026-12-14"
   },
   "static:event-fun-fuckup-nights-paramaribo-horeca-edition-20261110": {
@@ -33097,8 +33097,8 @@
     "first_seen": "2026-11-12"
   },
   "static:event-mp-tapyari-20261228": {
-    "hash": "95a871f0a4fdcd7916fa90d6ad3b570c",
-    "date": "2026-12-11"
+    "hash": "ba8a85679f8980dc7c0882421750797d",
+    "date": "2026-12-14"
   },
   "static:event-the-alt-market-2026-different-together-20261205": {
     "hash": "c26c0874241d0ae3e8a1942a0ff65277",
@@ -33156,8 +33156,8 @@
     "date": "2026-12-11"
   },
   "static:event-loyal-fest-20261230": {
-    "hash": "5877bd2e04385ba9f9ac41a5e828ef92",
-    "date": "2026-12-11"
+    "hash": "55bfa01ea23d0fec98f175cd8a3a1859",
+    "date": "2026-12-14"
   },
   "stichting-boekoe": {
     "hash": "ff4d6a9b1e9414bf34508a09dc9c0a9d",
@@ -33165,8 +33165,8 @@
     "first_seen": "2026-11-19"
   },
   "static:event-douane-owu-yari-fesa-20261229": {
-    "hash": "a591f65af3e7bfff4fcc514ef7b3f557",
-    "date": "2026-12-12"
+    "hash": "29b1fb7348719fab2272574e3cde78f6",
+    "date": "2026-12-14"
   },
   "van-axel-dongen-revalidatie-service": {
     "hash": "e2197f3904e19ec39a5a76e25eb40f8b",
@@ -33230,8 +33230,8 @@
     "date": "2026-11-28"
   },
   "static:event-the-gold-x-mas-20261224": {
-    "hash": "32f4b9d7c9fe456b67cd24f8c8c1f4ed",
-    "date": "2026-12-11"
+    "hash": "8516a52b5b8bdf677e04384a4d39a046",
+    "date": "2026-12-14"
   },
   "keekestudio": {
     "hash": "1aee9d282ff26f223e8aca0d0d82e687",
@@ -33328,8 +33328,8 @@
     "date": "2026-11-30"
   },
   "static:event-studentenavond": {
-    "hash": "d7ef2638ab13a050b52f7a6e85541511",
-    "date": "2026-12-11"
+    "hash": "90b3e9e3f285e9b2a688e3a8b3fc9eca",
+    "date": "2026-12-14"
   },
   "static:event-tech-house-20261204": {
     "hash": "4f0f7aad79c35dd124328191e55feb7c",
@@ -33348,16 +33348,16 @@
     "date": "2026-12-05"
   },
   "static:events-december": {
-    "hash": "9c253198411a16874adb244773d649b4",
+    "hash": "5e6879b64d05fd0cf56a885e1590d4a8",
     "date": "2026-12-14"
   },
   "static:events-march": {
-    "hash": "e22dc96b4cfed5f17663a8ce4e936779",
+    "hash": "7bf8d3429736ec4e665193f3d218a87f",
     "date": "2026-12-14"
   },
   "static:event-far-away-20261226": {
-    "hash": "11fbe6213acba1c824aa210c9160b557",
-    "date": "2026-12-11"
+    "hash": "5ae33692aedda06921d73ef9bf3cc5fe",
+    "date": "2026-12-14"
   },
   "static:event-70-s-80-s-disco-night-20261212": {
     "hash": "824cb961e83d22cdafa1e36835b8843c",
@@ -33368,8 +33368,8 @@
     "date": "2026-12-05"
   },
   "static:event-banamba-virus-party-20261218": {
-    "hash": "a24c49e093d84dc9a4627ba9c535616f",
-    "date": "2026-12-11"
+    "hash": "00c736f22cae2b5094d7f28e11819581",
+    "date": "2026-12-14"
   },
   "static:event-disco-night-20261204": {
     "hash": "a9e180173e745e4f28cd2da4e68abace",
@@ -33404,7 +33404,7 @@
     "date": "2026-12-03"
   },
   "static:event-latin-social-dance-devotion-20261215": {
-    "hash": "7fe283afa7565819e623cbf48f8ff1c9",
+    "hash": "c3d936bb840220cc646312b768175466",
     "date": "2026-12-14"
   },
   "static:event-13de-kinderdagviering-20261206": {
@@ -33428,7 +33428,7 @@
     "date": "2026-12-11"
   },
   "static:event-sara-s-ferjar-dey-20261215": {
-    "hash": "d9634a035dfd7ac40b526d1a9b8ef1ba",
+    "hash": "8fc3e944060a50eddf5c797c3dbe8531",
     "date": "2026-12-14"
   },
   "static:event-satra-bakana-cafe-party-20261205": {
@@ -33497,24 +33497,24 @@
     "date": "2026-12-12"
   },
   "static:event-all-you-can-eat-wings-20261214": {
-    "hash": "8d15896ba8552598fe5ab5a018874b1c",
+    "hash": "f9057199b5aa35d17c36d59609cf05ec",
     "date": "2026-12-14"
   },
   "static:event-celebrate-the-holiday-hits-with-daimarys-dan-20261224": {
-    "hash": "47351ad141eeb0311cabc2897ad486a5",
-    "date": "2026-12-11"
+    "hash": "2ede3a97c327dd09d8560fb6f8be595f",
+    "date": "2026-12-14"
   },
   "static:event-celebrate-the-holiday-hits-with-derril-naomi-20261226": {
-    "hash": "94bff64ddb94e54481e4a86fe281c7d0",
-    "date": "2026-12-11"
+    "hash": "85a8c46e7b994cd2d2c83e38c280d1ac",
+    "date": "2026-12-14"
   },
   "static:event-celebrate-the-holiday-hits-with-knack-music-20261211": {
     "hash": "343ac32a15abde5038c6219ca593b828",
     "date": "2026-12-11"
   },
   "static:event-celebrate-the-holiday-hits-with-serjay-euten-20261225": {
-    "hash": "5af486f32ac5ee6b916686b193b69231",
-    "date": "2026-12-10"
+    "hash": "2ca33096c9b5afed798ae6255195c0cb",
+    "date": "2026-12-14"
   },
   "static:event-celebrate-the-holiday-hits-with-zipporra-ari-20261219": {
     "hash": "3f0e183be1d6c4635c7f6e2f5f314a25",
@@ -33533,23 +33533,23 @@
     "date": "2026-12-12"
   },
   "static:event-owru-yari-bbq-bakana-fatu-20261227": {
-    "hash": "1b79e152653afc72f0caf181c0655a46",
-    "date": "2026-12-11"
+    "hash": "824eb11324143ccf4d6df5b393fd745a",
+    "date": "2026-12-14"
   },
   "static:event-mystique-brasil-20261205": {
     "hash": "274c07197abf6027c32712be1f7218f7",
     "date": "2026-12-05"
   },
   "static:event-surya-and-lucky-singh-with-rhydhun-20261219": {
-    "hash": "c4920d160c3abc9a2ab83534406bcad0",
-    "date": "2026-12-11"
+    "hash": "6b557fa704652dc01329ee45f8a9bbc4",
+    "date": "2026-12-14"
   },
   "static:event-r-b-ladies-night-20261223": {
     "hash": "1d33290c690fe9580ac787de80a9eb97",
     "date": "2026-12-11"
   },
   "static:owru-yari.html": {
-    "hash": "2e00050ee8477935752d62cc76588378",
+    "hash": "d3c4b5dff1b54810280c08af005b45c8",
     "date": "2026-12-14"
   },
   "static:event-70-80-90-s-xmas-edition-owru-yari-heads-up-20261223": {
@@ -33557,12 +33557,12 @@
     "date": "2026-12-11"
   },
   "static:event-guyanese-chutney-soca-all-white-guyanese-chu": {
-    "hash": "f9c81f3c4e910a23094c141ea42a18dc",
-    "date": "2026-12-12"
+    "hash": "50611c9c01abd39776b0c42e2b3790ad",
+    "date": "2026-12-14"
   },
   "static:event-old-school-r-b-brunch-all-white-edition-20261228": {
-    "hash": "e1e8b98dd2817c0242ff71f5889cc127",
-    "date": "2026-12-11"
+    "hash": "e2dac3aa843798e541d12a018b6825dc",
+    "date": "2026-12-14"
   },
   "traverco-track-service-nv": {
     "hash": "36d24b711745f7a97c73bf92af66ae4f",
@@ -33575,20 +33575,20 @@
     "first_seen": "2026-12-07"
   },
   "static:event-reset-official-countdown-party-20261231": {
-    "hash": "735c9f97d44b53127b1f1b3b36ff3dd5",
+    "hash": "da59ca385b76b6c237334a76fd06c9a8",
     "date": "2026-12-14"
   },
   "static:event-la-rouge-20261222": {
-    "hash": "a034f6d788c88d645986a43aee59373d",
-    "date": "2026-12-11"
+    "hash": "3f4be657ada08540a944fd5fd79676c9",
+    "date": "2026-12-14"
   },
   "static:event-sweetlips-20261219": {
     "hash": "dddf166733c2de13be6fc0584f55a2a0",
     "date": "2026-12-11"
   },
   "static:event-white-night-xxl-20261224": {
-    "hash": "780118bb0729e3d6a270382edd21d793",
-    "date": "2026-12-11"
+    "hash": "bf6e3a4d0aa82f30dfa514279a540338",
+    "date": "2026-12-14"
   },
   "static:event-shaandaar-christmas-edition-20261211": {
     "hash": "281117ed8fc90410a713b2c782074944",
@@ -33599,11 +33599,11 @@
     "date": "2026-12-13"
   },
   "static:flight-w12495": {
-    "hash": "f528989aa7e76f4d14746e90ba09d3e3",
+    "hash": "2a1514b9339572a6440d1e46afb86ff5",
     "date": "2026-12-14"
   },
   "static:flight-w12496": {
-    "hash": "da99b381983f020185906b45dcd261fd",
+    "hash": "e86654c9f54387d69d73187fe77309fa",
     "date": "2026-12-14"
   },
   "static:event-new-wave-20261212": {
@@ -33635,11 +33635,11 @@
     "date": "2026-12-11"
   },
   "static:flight-w12490": {
-    "hash": "6ae13f60432eaa6b6a64e6e49ba05aed",
+    "hash": "6cf12d13b9b8e11d382cab99aad6230c",
     "date": "2026-12-14"
   },
   "static:flight-w12497": {
-    "hash": "7ccb5f3940d3145d72f441abf406d6f1",
+    "hash": "32a6f02bbceac290f7a330d3c0dab6cb",
     "date": "2026-12-14"
   },
   "static:event-ala-na-wan-festival-20261220": {
@@ -33655,31 +33655,31 @@
     "date": "2026-12-11"
   },
   "static:event-tap-jari-party-20261228": {
-    "hash": "e7c6f26be6354423263ea87a565811fb",
-    "date": "2026-12-11"
+    "hash": "0ddf8f3f63dd415b679a07f293ff4862",
+    "date": "2026-12-14"
   },
   "static:flight-8c2630": {
-    "hash": "fbd37ea708d796a003241bf0818f82bb",
+    "hash": "62c153c8c66df00790eef8a69b700035",
     "date": "2026-12-14"
   },
   "static:flight-kl195": {
-    "hash": "7ea624a65b63b802b04c0b4cce9aa622",
+    "hash": "4fbcc91f42ca735d7d2aa189908c4564",
     "date": "2026-12-14"
   },
   "static:event-baster-20261230": {
-    "hash": "b7bfc45e0b45c9f940c5d3b86f110fdf",
-    "date": "2026-12-11"
+    "hash": "053560fee99500daa4487869a63dc247",
+    "date": "2026-12-14"
   },
   "static:event-kmo-dag-2026-20261209": {
     "hash": "423428f6bb67b9c86b3250b70618ec0c",
     "date": "2026-12-09"
   },
   "static:event-bigi-broki-waka-20270103": {
-    "hash": "c608c662ad17045b7c327d096cccf833",
+    "hash": "56dc4129a43a5d12bcc63a989c5ccfd7",
     "date": "2026-12-14"
   },
   "static:flight-kl268": {
-    "hash": "4f79a934d10cd02a05845326f1d6ad30",
+    "hash": "be7e117fb802696cfa0f5feb184c2d5b",
     "date": "2026-12-14"
   },
   "static:event-melody-travelers-uit-coronie-20261212": {
@@ -33691,8 +33691,8 @@
     "date": "2026-12-13"
   },
   "static:event-tap-yari-streetparty-20261230": {
-    "hash": "1b71a53568741d623f015ff614d3a8fa",
-    "date": "2026-12-11"
+    "hash": "9ec67a2391b04983644cf7d89af75a4d",
+    "date": "2026-12-14"
   },
   "static:event-thursday-tmf-reloaded-20261210": {
     "hash": "3364c1ea32e8bbd63cbe8b432b356eaa",
@@ -33703,8 +33703,8 @@
     "date": "2026-12-13"
   },
   "static:event-coca-cola-happiness-stop-2026-20261218": {
-    "hash": "f2e328d1796f7b79bdaadefb58fd87d1",
-    "date": "2026-12-11"
+    "hash": "6a579bb81c6eeb6462c720c4af1b69ba",
+    "date": "2026-12-14"
   },
   "static:event-d-apai-s-christmas-cup-2026-20261219": {
     "hash": "1dc877d806c1f857d11de7123fb0d4a0",
@@ -33715,12 +33715,12 @@
     "date": "2026-12-13"
   },
   "static:event-moengo-opo-yari-party-20270101": {
-    "hash": "b630a5ebdb4c62c9255cd435a11cb998",
+    "hash": "057634b4580641a79ba1971fa1cbaf32",
     "date": "2026-12-14"
   },
   "static:event-r-b-classics-the-challenge-reunion-20261227": {
-    "hash": "70d493c9e1b3a05d51a184b6806c2b0a",
-    "date": "2026-12-11"
+    "hash": "3337ea86aa6abf0cb95ee2f28d3e4a0b",
+    "date": "2026-12-14"
   },
   "static:event-shlx-family-christmas-fair-enchanted-christm-20261219": {
     "hash": "813e3a0605103c194361abb4ab386591",
@@ -33731,12 +33731,12 @@
     "date": "2026-12-12"
   },
   "static:event-timbamaribo-salsa-bachata-festival-20270102": {
-    "hash": "27a1102df1094d73ed4de36fbb723788",
+    "hash": "8d9e16a1dd177c8583fd766636b8763f",
     "date": "2026-12-14"
   },
   "static:event-welcome-corona-band-20261218": {
-    "hash": "b8354fb7dfc65fff846492a00b00fc6d",
-    "date": "2026-12-11"
+    "hash": "df7674a89c009275ff707036236259f2",
+    "date": "2026-12-14"
   },
   "static:event-welkom-in-su-kankantrie-december-tour-20261220": {
     "hash": "9c3db4a430f541658c07c8d2346ffb12",
@@ -33747,12 +33747,12 @@
     "date": "2026-12-10"
   },
   "static:events-january": {
-    "hash": "e1eb63b963a591fbd02a3711857d0e92",
+    "hash": "b0448f9e71eef8f2d44112acb0a72d61",
     "date": "2026-12-14"
   },
   "static:event-lush-no-limits-20261226": {
-    "hash": "8d32e6950559358638a1dc77d2d6b297",
-    "date": "2026-12-11"
+    "hash": "b01f24bfaaba73b6c3b4f621e3c0bb4c",
+    "date": "2026-12-14"
   },
   "static:artist-andy-safado": {
     "hash": "c0485e417905588ce1fbbd3906e37e6a",
@@ -33795,8 +33795,8 @@
     "date": "2026-12-10"
   },
   "static:artist-konsensi": {
-    "hash": "9fb0aa10696d1d09d42ea6b97a2d31ba",
-    "date": "2026-12-10"
+    "hash": "0434e2b3bb6116310fc1cb93ae3496ed",
+    "date": "2026-12-14"
   },
   "static:artist-mclaco": {
     "hash": "3c1252ecbd9b659e92bd15d8d26f1033",
@@ -33843,7 +33843,7 @@
     "date": "2026-12-10"
   },
   "static:organiser-lien-and-wim": {
-    "hash": "cde2514eb9a4cac3bff331e67a80f0dd",
+    "hash": "416514e2646604593ef10105d4e594f8",
     "date": "2026-12-14"
   },
   "static:organiser-strictly-loyalty-entertainment": {
@@ -33851,11 +33851,11 @@
     "date": "2026-12-10"
   },
   "static:flight-w12491": {
-    "hash": "690af0f320662fe18f1ffd0fe3497ed7",
+    "hash": "2797160058b03aade820fa9e96d89bd4",
     "date": "2026-12-14"
   },
   "static:flight-w12492": {
-    "hash": "2b9adc282499e348572206829de79bd2",
+    "hash": "1b82f790120d0256514029a33c51ff9b",
     "date": "2026-12-14"
   },
   "static:event-a-magical-night-20261211": {
@@ -33883,8 +33883,8 @@
     "date": "2026-12-11"
   },
   "static:event-old-skool-20261230": {
-    "hash": "196bc9fcf03eb04eeee0184b2758bb38",
-    "date": "2026-12-11"
+    "hash": "c8d1e9e88aa8bf67a90ed47078347f75",
+    "date": "2026-12-14"
   },
   "static:artist-faziel": {
     "hash": "ddba1e925536c72a5d15a995de113ba6",
@@ -33895,11 +33895,11 @@
     "date": "2026-12-14"
   },
   "static:event-rock-for-animals-20261228": {
-    "hash": "22e0984c287b39bf96ab9fb1b9d71b15",
-    "date": "2026-12-11"
+    "hash": "823f4b22cbcc14f709295c1a8d84ec63",
+    "date": "2026-12-14"
   },
   "static:flight-tgy442": {
-    "hash": "8dfd932940d68441283991599af022a0",
+    "hash": "cbd6044d26df51a17ac00494fa9e19ee",
     "date": "2026-12-14"
   },
   "teasee-tea-house": {
@@ -33908,8 +33908,8 @@
     "first_seen": "2026-12-11"
   },
   "static:event-last-christmas-20261226": {
-    "hash": "47ce4d41733c9fec53467e36f732bcd0",
-    "date": "2026-12-11"
+    "hash": "1e828c8357b675d366f35e4a87356c34",
+    "date": "2026-12-14"
   },
   "static:event-let-the-holidays-begin-20261219": {
     "hash": "008f120f96468a68f3dd222666d7e084",
@@ -33924,8 +33924,8 @@
     "date": "2026-12-11"
   },
   "static:event-gaza-gives-back-20261226": {
-    "hash": "9bdc50a97d6ec18792a9f76fc531fcb1",
-    "date": "2026-12-12"
+    "hash": "81046b583b4d9954c732437400e0629b",
+    "date": "2026-12-14"
   },
   "static:artist-dj-varo": {
     "hash": "03beeb20d701a0eb8e1f28df14c9f09a",
@@ -33936,11 +33936,11 @@
     "date": "2026-12-11"
   },
   "static:event-roof-off-20261229": {
-    "hash": "e8e1244733bc12547069ef47af13dc61",
-    "date": "2026-12-12"
+    "hash": "1e645a5dca2f88efff295b6d702b72ec",
+    "date": "2026-12-14"
   },
   "static:event-museum-bakkie-dagtrip": {
-    "hash": "473c2a4178047b9224d97d7398922aee",
+    "hash": "49a8d06dcaa4c7abd643fe4c3f5503f2",
     "date": "2026-12-14"
   },
   "static:event-cultural-conscious-violin-edition-20261213": {
@@ -33952,7 +33952,95 @@
     "date": "2026-12-13"
   },
   "static:event-oud-go-20261231": {
-    "hash": "724c771d71f41645bb7eedd9c2667341",
+    "hash": "f6bc6cec59f375cb1b8568650107a959",
+    "date": "2026-12-14"
+  },
+  "static:event-bollywood-kawina-vibes-20261228": {
+    "hash": "ab257e5568dfc20f16ecb4e18dca205a",
+    "date": "2026-12-14"
+  },
+  "static:event-christmas-eve-concert-20261224": {
+    "hash": "be1215559b9edc3b9b78b48bb0a53082",
+    "date": "2026-12-14"
+  },
+  "static:event-christmas-gala": {
+    "hash": "f7685931550093240a957cb8f6b671ca",
+    "date": "2026-12-14"
+  },
+  "static:event-end-of-the-year-blast-2026-20261230": {
+    "hash": "5911b3475b5d9b11af28f1cb9b943d18",
+    "date": "2026-12-14"
+  },
+  "static:event-kaseko-prodo-met-frans-abori-20261217": {
+    "hash": "fdaca96d9b889e11f854b0cd2744d214",
+    "date": "2026-12-14"
+  },
+  "static:event-life-force-20261215": {
+    "hash": "43d230e8a1645756a9b0ad2d7a19daa5",
+    "date": "2026-12-14"
+  },
+  "static:event-new-year-no-sleep": {
+    "hash": "21dc2ef9cdad795c65f6c222b75daec6",
+    "date": "2026-12-14"
+  },
+  "static:event-owru-yari-party-20261231": {
+    "hash": "b8ffb1e6c4ac5eb8f8453834fbb7b5f4",
+    "date": "2026-12-14"
+  },
+  "static:event-parwani-dance-2026": {
+    "hash": "968a8ab77970cba607c2d860f4086100",
+    "date": "2026-12-14"
+  },
+  "static:event-sunday-kids-activities": {
+    "hash": "77affc722fb177bd390f1bfaf4874b70",
+    "date": "2026-12-14"
+  },
+  "static:event-tap-a-yari-20261230": {
+    "hash": "2de60e7383b2dc4d6f7e4422f9d4411d",
+    "date": "2026-12-14"
+  },
+  "static:event-tipsy-tuesday-20261215": {
+    "hash": "47ca3ca57a2526a5b668dd06266ac3e4",
+    "date": "2026-12-14"
+  },
+  "static:artist-corona-band": {
+    "hash": "a20ee53c88c537ec65cb248ee352a780",
+    "date": "2026-12-14"
+  },
+  "static:artist-diamonds-2000": {
+    "hash": "89c7b3c8f5b707dcbecd0ef0bcbc981d",
+    "date": "2026-12-14"
+  },
+  "static:artist-dj-crazy-needle": {
+    "hash": "1e07dd00feb5c7d6609ebeb773380d25",
+    "date": "2026-12-14"
+  },
+  "static:artist-dj-insane": {
+    "hash": "dcccc6619ff3e557e0d84d4a0088d8ed",
+    "date": "2026-12-14"
+  },
+  "static:artist-dj-venom": {
+    "hash": "3761bde1dd879513e684c550d85b28c1",
+    "date": "2026-12-14"
+  },
+  "static:artist-goodvibezz": {
+    "hash": "4f8aa6bc20c20741da07d83c9f48e2bb",
+    "date": "2026-12-14"
+  },
+  "static:artist-lucky-singh": {
+    "hash": "fb4ef10068b510224a4c6af50e201aa2",
+    "date": "2026-12-14"
+  },
+  "static:artist-rhydhun": {
+    "hash": "33401fb4e69f9f920099cda9a2206c79",
+    "date": "2026-12-14"
+  },
+  "static:organiser-hardcore-entertainment": {
+    "hash": "ca7cd18c4f01e41f9d10f6e78be36d99",
+    "date": "2026-12-14"
+  },
+  "static:organiser-triple-r-promotions": {
+    "hash": "7bf6a7df975ae721ffa17e24c49f092e",
     "date": "2026-12-14"
   }
 }

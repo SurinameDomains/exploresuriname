@@ -233,6 +233,17 @@
 "k": "artist",
 "n": "Brassband"
 },
+"artist:carlos-aaron": {
+"e": {
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+]
+},
+"k": "artist",
+"n": "Carlos Aaron"
+},
 "artist:cedric-linders": {
 "e": {
 "last-minute-no-ka-20261219": [
@@ -266,8 +277,24 @@
 "k": "artist",
 "n": "Clifton Braam"
 },
+"artist:cojunto-pomos": {
+"e": {
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+]
+},
+"k": "artist",
+"n": "Cojunto Pomos"
+},
 "artist:corona-band": {
 "e": {
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+],
 "welcome-corona-band-20261218": [
 "Welcome Corona Band",
 "2026-12-18",
@@ -298,6 +325,17 @@
 },
 "k": "artist",
 "n": "The Cosmo Stars"
+},
+"artist:d-angelo-cabenda": {
+"e": {
+"life-force-20261215": [
+"Life Force",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "D'Angelo Cabenda"
 },
 "artist:dagoe": {
 "e": {
@@ -435,6 +473,27 @@
 "k": "artist",
 "n": "Devo"
 },
+"artist:diamonds-2000": {
+"e": {
+"bollywood-kawina-vibes-20261228": [
+"Bollywood Kawina Vibes",
+"2026-12-28",
+"2026-12-28"
+],
+"christmas-gala": [
+"Christmas Gala with Diamonds 2000",
+"2026-12-26",
+"2026-12-26"
+],
+"parwani-dance-2026": [
+"Parwani Dance 2026",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "artist",
+"n": "Diamonds 2000"
+},
 "artist:dico": {
 "e": {
 "sweetlips-20261219": [
@@ -492,6 +551,11 @@
 },
 "artist:dj-crazy-needle": {
 "e": {
+"parwani-dance-2026": [
+"Parwani Dance 2026",
+"2026-12-25",
+"2026-12-25"
+],
 "shaandaar-christmas-edition-20261212": [
 "Shaandaar Christmas Edition",
 "2026-12-12",
@@ -536,6 +600,11 @@
 },
 "artist:dj-insane": {
 "e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+],
 "surya-and-lucky-singh-with-rhydhun-20261219": [
 "Surya and Lucky singh with Rhydhun",
 "2026-12-19",
@@ -673,6 +742,11 @@
 },
 "artist:dj-venom": {
 "e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+],
 "guyanese-chutney-soca-all-white-guyanese-chu": [
 "Guyanese Chutney Soca All White Guyanese Chutney Soca",
 "2026-12-29",
@@ -846,6 +920,17 @@
 "k": "artist",
 "n": "Franck (R&B Brunch)"
 },
+"artist:frans-abori": {
+"e": {
+"kaseko-prodo-met-frans-abori-20261217": [
+"Kaseko Prodo met Frans Abori",
+"2026-12-17",
+"2026-12-17"
+]
+},
+"k": "artist",
+"n": "Frans Abori"
+},
 "artist:frenna": {
 "e": {
 "tuf-26-20261227": [
@@ -894,6 +979,17 @@
 "k": "artist",
 "n": "Gian Dani"
 },
+"artist:gillmore-gisso": {
+"e": {
+"tipsy-tuesday-20261215": [
+"Tipsy Tuesday",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Gillmore Gisso"
+},
 "artist:gilly-gonzales": {
 "e": {
 "viva-la-fiesta-20261211": [
@@ -904,6 +1000,17 @@
 },
 "k": "artist",
 "n": "Gilly Gonzales"
+},
+"artist:gini-grey": {
+"e": {
+"tipsy-tuesday-20261215": [
+"Tipsy Tuesday",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Gini Grey"
 },
 "artist:gio": {
 "e": {
@@ -927,8 +1034,24 @@
 "k": "artist",
 "n": "Goldfish"
 },
+"artist:good-vibez": {
+"e": {
+"bollywood-kawina-vibes-20261228": [
+"Bollywood Kawina Vibes",
+"2026-12-28",
+"2026-12-28"
+]
+},
+"k": "artist",
+"n": "Good Vibez"
+},
 "artist:goodvibezz": {
 "e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+],
 "shaandaar-christmas-edition-20261211": [
 "Shaandaar Christmas Edition",
 "2026-12-11",
@@ -936,7 +1059,7 @@
 ]
 },
 "k": "artist",
-"n": "GOODVIBEZZ"
+"n": "Goodvibezz"
 },
 "artist:gowtu-money": {
 "e": {
@@ -1041,6 +1164,17 @@
 },
 "k": "artist",
 "n": "- Ivar Masé met Chanel Balai en Matthew Wallerlei - Italia Y"
+},
+"artist:ivar-said": {
+"e": {
+"tipsy-tuesday-20261215": [
+"Tipsy Tuesday",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Ivar Said"
 },
 "artist:j-vibes": {
 "e": {
@@ -1272,6 +1406,17 @@
 "k": "artist",
 "n": "Kariñha Melody"
 },
+"artist:kaseko-prodo": {
+"e": {
+"kaseko-prodo-met-frans-abori-20261217": [
+"Kaseko Prodo met Frans Abori",
+"2026-12-17",
+"2026-12-17"
+]
+},
+"k": "artist",
+"n": "Kaseko Prodo"
+},
 "artist:kasimex-houseband": {
 "e": {
 "party-night-with-kasimex-houseband-20261212": [
@@ -1356,6 +1501,11 @@
 "2026-12-28",
 "2026-12-28"
 ],
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+],
 "tap-yari-streetparty-20261230": [
 "Tap Yari Streetparty",
 "2026-12-30",
@@ -1364,6 +1514,17 @@
 },
 "k": "artist",
 "n": "Konsensi"
+},
+"artist:larouge": {
+"e": {
+"bollywood-kawina-vibes-20261228": [
+"Bollywood Kawina Vibes",
+"2026-12-28",
+"2026-12-28"
+]
+},
+"k": "artist",
+"n": "Larouge"
 },
 "artist:lil-kleine": {
 "e": {
@@ -1409,6 +1570,17 @@
 "k": "artist",
 "n": "Loba Lodilikie"
 },
+"artist:lousandro": {
+"e": {
+"tipsy-tuesday-20261215": [
+"Tipsy Tuesday",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Lousandro"
+},
 "artist:lrv": {
 "e": {
 "housecall-club-night-20261221": [
@@ -1419,6 +1591,17 @@
 },
 "k": "artist",
 "n": "LRV"
+},
+"artist:lucas-ooft": {
+"e": {
+"life-force-20261215": [
+"Life Force",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Lucas Ooft"
 },
 "artist:lucky-sinchu": {
 "e": {
@@ -1431,6 +1614,22 @@
 "k": "artist",
 "n": "Lucky Sinchu"
 },
+"artist:lucky-singh": {
+"e": {
+"bollywood-kawina-vibes-20261228": [
+"Bollywood Kawina Vibes",
+"2026-12-28",
+"2026-12-28"
+],
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Lucky Singh"
+},
 "artist:luguber": {
 "e": {
 "rock-for-animals-20261228": [
@@ -1441,6 +1640,17 @@
 },
 "k": "artist",
 "n": "Luguber"
+},
+"artist:madd-asian": {
+"e": {
+"tipsy-tuesday-20261215": [
+"Tipsy Tuesday",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Madd Asian"
 },
 "artist:madstyle": {
 "e": {
@@ -1634,6 +1844,28 @@
 "k": "artist",
 "n": "Miqz Daville"
 },
+"artist:monique-mase": {
+"e": {
+"life-force-20261215": [
+"Life Force",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Monique Masé"
+},
+"artist:naks-kaseko": {
+"e": {
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+]
+},
+"k": "artist",
+"n": "Naks Kaseko"
+},
 "artist:naks-kaseko-loko-met-carlos-aaron": {
 "e": {
 "balin-festival-20270109": [
@@ -1644,6 +1876,17 @@
 },
 "k": "artist",
 "n": "Naks Kaseko Loko met Carlos Aaron"
+},
+"artist:naks-kwanzaa": {
+"e": {
+"tap-a-yari-20261230": [
+"Tap A Yari",
+"2026-12-30",
+"2026-12-30"
+]
+},
+"k": "artist",
+"n": "Naks Kwanzaa"
 },
 "artist:naomi": {
 "e": {
@@ -1778,6 +2021,17 @@
 },
 "k": "artist",
 "n": "Oemar"
+},
+"artist:oemar-and-squadz": {
+"e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Oemar & Squadz"
 },
 "artist:og-krin-ati": {
 "e": {
@@ -1989,6 +2243,11 @@
 },
 "artist:rhydhun": {
 "e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+],
 "surya-and-lucky-singh-with-rhydhun-20261219": [
 "Surya and Lucky singh with Rhydhun",
 "2026-12-19",
@@ -2064,6 +2323,17 @@
 "k": "artist",
 "n": "Ryan Abdoelaziz"
 },
+"artist:sabakoe": {
+"e": {
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+]
+},
+"k": "artist",
+"n": "Sabakoe"
+},
 "artist:saffou": {
 "e": {
 "roof-off-20261229": [
@@ -2134,6 +2404,17 @@
 "k": "artist",
 "n": "The Season Band"
 },
+"artist:sergio-fung-loi": {
+"e": {
+"life-force-20261215": [
+"Life Force",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Sergio Fung Loi"
+},
 "artist:serjay": {
 "e": {
 "celebrate-the-holiday-hits-with-serjay-euten-20261225": [
@@ -2177,6 +2458,28 @@
 },
 "k": "artist",
 "n": "Simon Naidu"
+},
+"artist:sonny-kheoblal": {
+"e": {
+"life-force-20261215": [
+"Life Force",
+"2026-12-15",
+"2026-12-15"
+]
+},
+"k": "artist",
+"n": "Sonny Kheoblal"
+},
+"artist:south-south-west": {
+"e": {
+"christmas-gala": [
+"Christmas Gala with Diamonds 2000",
+"2026-12-26",
+"2026-12-26"
+]
+},
+"k": "artist",
+"n": "South South West"
 },
 "artist:stacy-and-dennis": {
 "e": {
@@ -2233,6 +2536,17 @@
 "k": "artist",
 "n": "Steven"
 },
+"artist:sujal-oemraw": {
+"e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Sujal Oemraw"
+},
 "artist:sukru-tiki": {
 "e": {
 "christmas-madness-party-20261222": [
@@ -2254,6 +2568,17 @@
 },
 "k": "artist",
 "n": "Surilatino"
+},
+"artist:surya": {
+"e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+]
+},
+"k": "artist",
+"n": "Surya"
 },
 "artist:surya-sujal-oemraw": {
 "e": {
@@ -2491,6 +2816,28 @@
 "k": "org",
 "n": "Black & Sexy The Black Affair"
 },
+"org:buitensocieteit-het-park": {
+"e": {
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
+]
+},
+"k": "org",
+"n": "Buitensociëteit Het Park"
+},
+"org:candy-s-bar-and-restaurant": {
+"e": {
+"new-year-no-sleep": [
+"New Year, No Sleep!",
+"2027-01-01",
+"2027-01-01"
+]
+},
+"k": "org",
+"n": "Candy's Bar & Restaurant"
+},
 "org:challenge-reunion": {
 "e": {
 "r-b-classics-the-challenge-reunion-20261227": [
@@ -2695,6 +3042,11 @@
 },
 "org:hardcore-entertainment": {
 "e": {
+"bollywood-kawina-vibes-20261228": [
+"Bollywood Kawina Vibes",
+"2026-12-28",
+"2026-12-28"
+],
 "la-rouge-20261222": [
 "La Rouge",
 "2026-12-22",
@@ -2770,8 +3122,29 @@
 "k": "org",
 "n": "Korps Militaire Politie Suriname"
 },
+"org:lc-parwani-lions-club-paramaribo-wanica": {
+"e": {
+"parwani-dance-2026": [
+"Parwani Dance 2026",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "org",
+"n": "LC Parwani (Lions Club Paramaribo Wanica)"
+},
 "org:lien-and-wim": {
 "e": {
+"kaseko-prodo-met-frans-abori-20261217": [
+"Kaseko Prodo met Frans Abori",
+"2026-12-17",
+"2026-12-17"
+],
+"life-force-20261215": [
+"Life Force",
+"2026-12-15",
+"2026-12-15"
+],
 "melody-travelers-uit-coronie-20261212": [
 "Melody Travelers Uit Coronie",
 "2026-12-12",
@@ -2905,6 +3278,17 @@
 },
 "k": "org",
 "n": "Raisa"
+},
+"org:ramada-rooftop": {
+"e": {
+"end-of-the-year-blast-2026-20261230": [
+"End of the Year Blast 2026",
+"2026-12-30",
+"2026-12-30"
+]
+},
+"k": "org",
+"n": "Ramada Rooftop"
 },
 "org:roseternal-media": {
 "e": {
@@ -3045,6 +3429,11 @@
 },
 "org:triple-r-promotions": {
 "e": {
+"christmas-eve-concert-20261224": [
+"Christmas Eve Concert",
+"2026-12-24",
+"2026-12-24"
+],
 "surya-and-lucky-singh-with-rhydhun-20261219": [
 "Surya and Lucky singh with Rhydhun",
 "2026-12-19",
