@@ -19,9 +19,116 @@
       "district": "",
       "district_src": "",
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD WOENSDAG 16 DECEMBER 2026",
+      "date": "16 December 2026",
+      "date_iso": "2026-12-16",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1684/gepland-onderhoud-woensdag-16-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEDEELTE WILHELMINASTRAAT TUSSEN HOFSTEDE CRULL’LAAN EN KOENAWAROELAAN, GEDEELTE MAHONYLAAN TUSSEN MAURICIUSSTRAAT EN CROMMELINSTRAAT, GEDEELTE GROTE COMBEWEG TUSSEN MAHONYLAAN EN W.L. LOTHLAAN, PRESIDENT DA COSTALAAN, CROMMELINSTRAAT, WICHERSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "WILHELMINASTRAAT",
+        "MAHONYLAAN",
+        "GROTE COMBEWEG",
+        "PRESIDENT DA COSTALAAN",
+        "CROMMELINSTRAAT",
+        "WICHERSTRAAT"
+      ],
+      "cross": [
+        "HOFSTEDE CRULL’LAAN",
+        "KOENAWAROELAAN",
+        "MAURICIUSSTRAAT",
+        "CROMMELINSTRAAT",
+        "W.L. LOTHLAAN"
+      ],
+      "district": "Paramaribo",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.83493,
+          -55.14319
+        ],
+        [
+          5.83366,
+          -55.14348
+        ],
+        [
+          5.83232,
+          -55.14903
+        ],
+        [
+          5.8311,
+          -55.14827
+        ],
+        [
+          5.83183,
+          -55.1464
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eb237bc1b7db4803b6983782721a1b54"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 17 DECEMBER 2026",
+      "date": "17 December 2026",
+      "date_iso": "2026-12-17",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEDEELTE RINGWEG-NOORD TUSSEN NIEUWE CHARLESBURGWEG EN AMAZONESTRAAT, GEDEELTE RINGWEG-ZUID TUSSEN GUARANISTRAAT EN NIEUWE CHARLESBURGWEG, GEDEELTE NIEUWE CHARLESBURGWEG TUSSEN RINGWEG-NOORD EN JAHOERWEG, MOHAMED AJOEBWEG, SIPER JANUSSTRAAT, MARTINUSSTRAAT, HELOUISESTRAAT, CURITIBASTRAAT, RIO NEGROSTRAAT, BOMBAYSTRAAT, MONTEVIDEOSTRAAT, SANTIAGOSTRAAT, LIMASTRAAT, ASUNCIONSTRAAT, BOGOTASTRAAT, BUENOS AIRESSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "RINGWEG-NOORD",
+        "RINGWEG-ZUID",
+        "NIEUWE CHARLESBURGWEG",
+        "MOHAMED AJOEBWEG",
+        "SIPER JANUSSTRAAT",
+        "MARTINUSSTRAAT",
+        "HELOUISESTRAAT",
+        "CURITIBASTRAAT",
+        "RIO NEGROSTRAAT",
+        "BOMBAYSTRAAT",
+        "MONTEVIDEOSTRAAT",
+        "SANTIAGOSTRAAT",
+        "LIMASTRAAT",
+        "ASUNCIONSTRAAT",
+        "BOGOTASTRAAT",
+        "BUENOS AIRESSTRAAT"
+      ],
+      "cross": [
+        "NIEUWE CHARLESBURGWEG",
+        "AMAZONESTRAAT",
+        "GUARANISTRAAT",
+        "JAHOERWEG"
+      ],
+      "district": "Paramaribo",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.85653,
+          -55.1666
+        ],
+        [
+          5.85615,
+          -55.16658
+        ],
+        [
+          5.87446,
+          -55.16638
+        ],
+        [
+          5.86692,
+          -55.17675
+        ],
+        [
+          5.86218,
+          -55.17983
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eabc39c99e0547838953b2049b64a62a"
     }
   ],
-  "last_updated": "2026-12-14T11:07:30.132318+00:00",
+  "last_updated": "2026-12-14T15:07:44.647118+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
