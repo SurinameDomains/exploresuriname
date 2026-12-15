@@ -75,6 +75,25 @@
       "date_iso": "2026-12-17",
       "type": "planned",
       "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
+      "time": "09:00 – 13:00",
+      "area": "PLANTAGE RUST & WERK EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "PLANTAGE RUST & WERK"
+      ],
+      "district": "",
+      "district_src": "",
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=31acbe8b797245cdb322e5de5f1ad89c",
+      "part": [
+        2,
+        2
+      ]
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 17 DECEMBER 2026",
+      "date": "17 December 2026",
+      "date_iso": "2026-12-17",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
       "time": "09:00 – 14:00",
       "area": "GEDEELTE RINGWEG-NOORD TUSSEN NIEUWE CHARLESBURGWEG EN AMAZONESTRAAT, GEDEELTE RINGWEG-ZUID TUSSEN GUARANISTRAAT EN NIEUWE CHARLESBURGWEG, GEDEELTE NIEUWE CHARLESBURGWEG TUSSEN RINGWEG-NOORD EN JAHOERWEG, MOHAMED AJOEBWEG, SIPER JANUSSTRAAT, MARTINUSSTRAAT, HELOUISESTRAAT, CURITIBASTRAAT, RIO NEGROSTRAAT, BOMBAYSTRAAT, MONTEVIDEOSTRAAT, SANTIAGOSTRAAT, LIMASTRAAT, ASUNCIONSTRAAT, BOGOTASTRAAT, BUENOS AIRESSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
       "streets": [
@@ -125,10 +144,14 @@
           -55.17983
         ]
       ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eabc39c99e0547838953b2049b64a62a"
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eabc39c99e0547838953b2049b64a62a",
+      "part": [
+        1,
+        2
+      ]
     }
   ],
-  "last_updated": "2026-12-15T15:07:28.597300+00:00",
+  "last_updated": "2026-12-15T19:07:34.112317+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
