@@ -4,71 +4,71 @@
    {
     "currency": "USD",
     "name": "US Dollar",
-    "buy": "37.225",
-    "sell": "37.790",
+    "buy": "37.261",
+    "sell": "37.919",
     "flag": "🇺🇸"
    },
    {
     "currency": "EUR",
     "name": "Euro",
-    "buy": "40.189",
-    "sell": "40.831",
+    "buy": "40.094",
+    "sell": "40.833",
     "flag": "🇪🇺"
    },
    {
     "currency": "GBP",
     "name": "British Pound",
-    "buy": "47.920",
-    "sell": "48.860",
+    "buy": "47.789",
+    "sell": "48.726",
     "flag": "🇬🇧"
    },
    {
     "currency": "XCG",
     "name": "Curaçao Guilder",
-    "buy": "20.453",
-    "sell": "20.854",
+    "buy": "20.473",
+    "sell": "20.874",
     "flag": "🇨🇼"
    },
    {
     "currency": "AWG",
     "name": "Aruban Florin",
-    "buy": "20.681",
-    "sell": "21.086",
+    "buy": "20.701",
+    "sell": "21.106",
     "flag": "🇦🇼"
    },
    {
     "currency": "BRL",
     "name": "Brazilian Real",
-    "buy": "6.457",
-    "sell": "6.583",
+    "buy": "6.444",
+    "sell": "6.570",
     "flag": "🇧🇷"
    },
    {
     "currency": "TTD",
     "name": "T&T Dollar",
-    "buy": "5.493",
-    "sell": "5.601",
+    "buy": "5.498",
+    "sell": "5.606",
     "flag": "🇹🇹"
    },
    {
     "currency": "BBD",
     "name": "Barbados Dollar",
-    "buy": "18.350",
-    "sell": "18.710",
+    "buy": "18.368",
+    "sell": "18.728",
     "flag": "🇧🇧"
    },
    {
     "currency": "XCD",
     "name": "E. Caribbean Dollar",
-    "buy": "13.787",
-    "sell": "14.057",
+    "buy": "13.800",
+    "sell": "14.071",
     "flag": "🏝️"
    },
    {
     "currency": "GYD",
     "name": "Guyana Dollar",
-    "buy": "0.17688",
-    "sell": "0.18035",
+    "buy": "0.17705",
+    "sell": "0.18052",
     "flag": "🇬🇾"
    },
    {
@@ -79,8 +79,8 @@
     "flag": "🇨🇳"
    }
   ],
-  "updated": "CBVS: 15 december - 10:00u",
-  "fetched_at": "2026-12-15T10:16:25-0300"
+  "updated": "CBVS: 15 december - 12:30u",
+  "fetched_at": "2026-12-15T13:01:46-0300"
  },
  "cme": {
   "rates": [
@@ -99,7 +99,7 @@
     "sell": "40.65"
    }
   ],
-  "updated": "CME: 15 Dec 2026 12:46 SR",
-  "fetched_at": "2026-12-15T12:46:12-0300"
+  "updated": "CME: 15 Dec 2026 13:01 SR",
+  "fetched_at": "2026-12-15T13:01:45-0300"
  }
 }
