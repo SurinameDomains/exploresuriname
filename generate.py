@@ -35389,6 +35389,7 @@ def build_atms_page(atms, meta, ref=None):
         '<div class="relative flex-1">'
         '<svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="m21 21-4.35-4.35"/></svg>'
         '<input id="atm-search" type="search" placeholder="Search by place or address&hellip;" '
+        'data-l10n-placeholder=\'{"nl": "Zoek op plaats of adres…", "es": "Buscar por lugar o dirección…"}\' '
         'class="w-full pl-9 pr-3 py-2.5 rounded-xl border border-gray-200 bg-white text-sm" '
         'autocomplete="off"></div>'
         '<button id="atm-near" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 '
@@ -35601,6 +35602,15 @@ def build_atms_page(atms, meta, ref=None):
   // with CORS enabled, so the page can upgrade the baked status to real-time.
   // Empty string = baked build-time status only (same idea as the LB_API gate).
   var ATM_PROXY = "__ATM_PROXY__";
+  var AT={
+    en:{near:"Nearest to me",loc:"Locating…",nosup:"Not supported",denied:"Permission denied",unav:"Unavailable",cnt:"{s} of {n} ATMs",nf:", nearest first",away:"{d} away",open:"Open",out:"Out of order",fresh:"Green / red status refreshed just now for Cashpnt and DSB; other banks are shown without live status. Cashpnt status is indicative, not guaranteed real-time.",you:"You are here",approx:"approximate, no live status"},
+    nl:{near:"Dichtst bij mij",loc:"Locatie zoeken…",nosup:"Niet ondersteund",denied:"Geen toestemming",unav:"Niet beschikbaar",cnt:"{s} van {n} pinautomaten",nf:", dichtstbijzijnde eerst",away:"{d} verderop",open:"Open",out:"Buiten gebruik",fresh:"Groen/rood is zojuist bijgewerkt voor Cashpnt en DSB; andere banken staan erop zonder live status. De status van Cashpnt is indicatief, niet gegarandeerd realtime.",you:"Je bent hier",approx:"locatie bij benadering, geen live status"},
+    es:{near:"Más cerca de mí",loc:"Localizando…",nosup:"No compatible",denied:"Permiso denegado",unav:"No disponible",cnt:"{s} de {n} cajeros",nf:", el más cercano primero",away:"a {d}",open:"Abierto",out:"Fuera de servicio",fresh:"Estado verde / rojo actualizado ahora mismo para Cashpnt y DSB; los demás bancos se muestran sin estado en vivo. El estado de Cashpnt es indicativo, no garantizado en tiempo real.",you:"Usted está aquí",approx:"ubicación aproximada, sin estado en vivo"},
+    zh:{near:"离我最近",loc:"定位中…",nosup:"不支持",denied:"未获授权",unav:"无法使用",cnt:"显示 {s} / {n} 台ATM",nf:"，由近到远",away:"距离 {d}",open:"可用",out:"故障",fresh:"Cashpnt 和 DSB 的绿色/红色状态刚刚已更新；其他银行不显示实时状态。Cashpnt 的状态仅供参考，不保证实时。",you:"您在这里",approx:"大致位置，无实时状态"},
+    fr:{near:"Les plus proches",loc:"Localisation…",nosup:"Non pris en charge",denied:"Autorisation refusée",unav:"Indisponible",cnt:"{s} sur {n} DAB",nf:", les plus proches d’abord",away:"à {d}",open:"Ouvert",out:"Hors service",fresh:"Statut vert / rouge actualisé à l’instant pour Cashpnt et DSB ; les autres banques sont affichées sans statut en direct. Le statut Cashpnt est indicatif, sans garantie de temps réel.",you:"Vous êtes ici",approx:"emplacement approximatif, sans statut en direct"},
+    pt:{near:"Mais perto de mim",loc:"Localizando…",nosup:"Não suportado",denied:"Permissão negada",unav:"Indisponível",cnt:"{s} de {n} caixas eletrônicos",nf:", mais próximos primeiro",away:"a {d}",open:"Aberto",out:"Fora de serviço",fresh:"Status verde/vermelho atualizado agora para Cashpnt e DSB; os outros bancos aparecem sem status ao vivo. O status da Cashpnt é indicativo, sem garantia de tempo real.",you:"Você está aqui",approx:"localização aproximada, sem status ao vivo"}
+  };
+  var AL=(document.documentElement.lang||'en').slice(0,2).toLowerCase(), A=Object.assign({},AT.en,AT[AL]||{});
 
   var ATMS = __ATM_JSON__;
   var REF  = __REF_JSON__;
@@ -35633,7 +35643,7 @@ def build_atms_page(atms, meta, ref=None):
       cards[i].style.display = ok?"":"none";
       if(ok) shown++;
     }
-    if(countEl) countEl.textContent = shown+" of "+cards.length+" ATMs"+(userLL?", nearest first":"");
+    if(countEl) countEl.textContent = A.cnt.replace("{s}",shown).replace("{n}",cards.length)+(userLL?A.nf:"");
     renderNearest();
     if(emptyEl) emptyEl.classList.toggle('hidden', shown!==0);
     if(window._atmMap) drawMarkers();
@@ -35677,7 +35687,7 @@ def build_atms_page(atms, meta, ref=None):
       if(isNaN(la)||isNaN(ln)){ c._dist=Infinity; var nb=c.querySelector('.atm-dist'); if(nb) nb.textContent=''; return; }
       var d=haversine(userLL[0],userLL[1],la,ln); c._dist=d;
       var badge=c.querySelector('.atm-dist');
-      if(badge) badge.textContent=(d<1?Math.round(d*1000)+' m':d.toFixed(1)+' km')+' away';
+      if(badge) badge.textContent=A.away.replace("{d}",(d<1?Math.round(d*1000)+' m':d.toFixed(1)+' km'));
     });
     cards.sort(function(a,b){return a._dist-b._dist;});
     cards.forEach(function(c){ listEl.appendChild(c); });
@@ -35701,23 +35711,23 @@ def build_atms_page(atms, meta, ref=None):
     }
   }
   if(nearBtn) nearBtn.addEventListener('click', function(){
-    if(!navigator.geolocation){ nearLbl.textContent='Not supported'; return; }
-    nearLbl.textContent='Locating\\u2026';
+    if(!navigator.geolocation){ nearLbl.textContent=A.nosup; return; }
+    nearLbl.textContent=A.loc;
     navigator.geolocation.getCurrentPosition(function(pos){
       userLL=[pos.coords.latitude, pos.coords.longitude];
-      nearLbl.textContent='Nearest to me';
+      nearLbl.textContent=A.near;
       sortByDistance(); apply();
       if(!window._atmMap) initMap();
       var place=function(){ if(!window._atmMap||!window.L) return;
         if(userMarker) window._atmMap.removeLayer(userMarker);
         userMarker=window.L.circleMarker(userLL,{radius:8,color:'#fff',weight:2,fillColor:'#2563eb',fillOpacity:1}).addTo(window._atmMap);
-        userMarker.bindPopup('You are here');
+        userMarker.bindPopup(A.you);
         window._atmMap.setView(userLL, 12);
       };
       if(window._atmMap&&window.L) place(); else window._atmPlaceUser=place;
     }, function(err){
-      nearLbl.textContent = err.code===1 ? 'Permission denied' : 'Unavailable';
-      setTimeout(function(){ nearLbl.textContent='Nearest to me'; }, 2500);
+      nearLbl.textContent = err.code===1 ? A.denied : A.unav;
+      setTimeout(function(){ nearLbl.textContent=A.near; }, 2500);
     }, {enableHighAccuracy:true, timeout:8000, maximumAge:60000});
   });
 
@@ -35743,7 +35753,7 @@ def build_atms_page(atms, meta, ref=None):
       m.bindPopup('<span class="atm-pop-net" style="background:'+netcol+'">'+a.net+'</span>'
         +'<div style="font-weight:700;margin:5px 0 2px">'+a.name+'</div>'
         +'<div style="font-size:.75rem;color:#6b7280;margin-bottom:5px">'+(a.district||'')
-        +' &middot; '+(a.status==="online"?"Open":"Out of order")+'</div>'
+        +' &middot; '+(a.status==="online"?A.open:A.out)+'</div>'
         +'<a class="atm-pop-dir" target="_blank" rel="noopener" translate="no" href="'+g+'">Google Maps &rarr;</a>');
       m.addTo(window._atmMap); markers.push(m);
     });
@@ -35755,7 +35765,7 @@ def build_atms_page(atms, meta, ref=None):
         var g="https://www.google.com/maps/dir/?api=1&destination="+a.lat+","+a.lng;
         m.bindPopup('<span class="atm-pop-net" style="background:'+({"Republic Bank":"#1D4ED8","Hakrinbank":"#0e7490","Finabank":"#b45309","SPSB":"#7c3aed","VCB Bank":"#0f766e","GODO":"#a16207"}[a.net]||"#6b7280")+'">'+a.net+'</span>'
           +'<div style="font-weight:700;margin:5px 0 2px">'+a.name+'</div>'
-          +'<div style="font-size:.72rem;color:#6b7280;margin-bottom:5px">'+a.address+' &middot; approximate, no live status</div>'
+          +'<div style="font-size:.72rem;color:#6b7280;margin-bottom:5px">'+a.address+' &middot; '+A.approx+'</div>'
           +'<a class="atm-pop-dir" target="_blank" rel="noopener" translate="no" href="'+g+'">Google Maps &rarr;</a>');
         m.addTo(window._atmMap); markers.push(m);
       });
@@ -35822,14 +35832,13 @@ def build_atms_page(atms, meta, ref=None):
         c.setAttribute('data-status',a.status);
         var dot=c.querySelector('.atm-dot'), lbl=c.querySelector('.atm-st-lbl');
         if(dot) dot.style.background=a.status==="online"?"#16a34a":"#dc2626";
-        if(lbl) lbl.textContent=a.status==="online"?"Open":"Out of order";
+        if(lbl) lbl.textContent=a.status==="online"?A.open:A.out;
       }
       if(c.getAttribute('data-status')==="online") online++;
     });
     var so=document.getElementById('stat-online'); if(so) so.textContent=online;
     var fr=document.getElementById('atm-fresh');
-    if(fr) fr.innerHTML='Green / red status refreshed just now for Cashpnt and DSB; other banks are shown without live status. '
-      +'Cashpnt status is indicative, not guaranteed real-time.';
+    if(fr) fr.textContent=A.fresh;
     if(window._atmMap) drawMarkers();
     apply();
   }
