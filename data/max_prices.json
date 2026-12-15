@@ -1,7 +1,7 @@
 {
  "show": "srdcheck",
  "srdcheck": {
-  "changed": "2026-12-14",
+  "changed": "2026-12-15",
   "rows": [
    {
     "product": "Aardappelen",
@@ -332,12 +332,84 @@
     "retail_price": "SRD 94,10"
    },
    {
+    "product": "Soja Olie: Merk Habibi",
+    "importer": "Combe Markt",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 891,84",
+    "retail_pack": "1 L",
+    "retail_price": "SRD 92,90"
+   },
+   {
+    "product": "Soja Olie: Merk Habibi",
+    "importer": "Best food supply NV",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 1.118,88",
+    "retail_pack": "1 L",
+    "retail_price": "SRD 116,55"
+   },
+   {
+    "product": "Soja Olie: Merk Unoli",
+    "importer": "B.Bisheshar",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 773,76",
+    "retail_pack": "1 L",
+    "retail_price": "SRD 80,60"
+   },
+   {
+    "product": "Soja Olie: Merk Soya",
+    "importer": "Saf Trade NV",
+    "wholesale_pack": "20 stuks",
+    "wholesale_price": "SRD 1.315,20",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 82,20"
+   },
+   {
+    "product": "Soja Olie: Merk Primor",
+    "importer": "NV Dam Import en Export",
+    "wholesale_pack": "20 stuks",
+    "wholesale_price": "SRD 1.248,80",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 78,05"
+   },
+   {
     "product": "Witte Suiker",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "50 kg",
     "wholesale_price": "SRD 1.800,00",
     "retail_pack": "1 kg",
     "retail_price": "SRD 45,00"
+   },
+   {
+    "product": "Zout",
+    "importer": "NV Dam IMport en Export",
+    "wholesale_pack": "25 kg",
+    "wholesale_price": "SRD 324,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 16,20"
+   },
+   {
+    "product": "Zout",
+    "importer": "Subisco International NV",
+    "wholesale_pack": "25 kg",
+    "wholesale_price": "SRD 358,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 17,90"
+   },
+   {
+    "product": "Zout",
+    "importer": "Best Food Supply NV",
+    "wholesale_pack": "25 kg",
+    "wholesale_price": "SRD 407,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 20,35"
+   },
+   {
+    "product": "Soja Olie: Merk Unoli",
+    "importer": "B.Bisheshar",
+    "wholesale_pack": "20 stuks",
+    "wholesale_price": "SRD 1.382,40",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 86,40"
    },
    {
     "product": "Sardien In Tomatensaus: Merk Vip",
@@ -370,6 +442,14 @@
     "wholesale_price": "SRD 574,56",
     "retail_pack": "800 ml",
     "retail_price": "SRD 59,85"
+   },
+   {
+    "product": "Soja Olie: Merk Siglo De Oro",
+    "importer": "Simpex International NV",
+    "wholesale_pack": "20 stuks",
+    "wholesale_price": "SRD 1.447,20",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 90,45"
    },
    {
     "product": "Zonnebloem Olie: Allnature's",
@@ -410,6 +490,14 @@
     "wholesale_price": "SRD 685,92",
     "retail_pack": "900 ml",
     "retail_price": "SRD 71,45"
+   },
+   {
+    "product": "Soja Olie: Merk Golden Fields",
+    "importer": "Avam Agencies NV",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 443,52",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 46,20"
    },
    {
     "product": "Groene Erwten",
@@ -500,6 +588,14 @@
     "retail_price": "SRD 41,70"
    },
    {
+    "product": "Soja Olie: Merk Belle",
+    "importer": "B. Chotelal NV",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 868,80",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 90,50"
+   },
+   {
     "product": "Uien (Geel)",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "25 kg",
@@ -540,6 +636,14 @@
     "retail_price": "SRD 59,05"
    },
    {
+    "product": "Soja Olie: Merk Golden Fields",
+    "importer": "Avam Agencies NV",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 650,88",
+    "retail_pack": "800 ml",
+    "retail_price": "SRD 67,80"
+   },
+   {
     "product": "Zonnebloem Olie: Merk Bonlife",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "15 stuks",
@@ -570,6 +674,14 @@
     "wholesale_price": "SRD 785,37",
     "retail_pack": "1 L",
     "retail_price": "SRD 65,45"
+   },
+   {
+    "product": "Soja Olie: Salad Special",
+    "importer": "Nv Dam Import en Export",
+    "wholesale_pack": "20 stuks",
+    "wholesale_price": "SRD 1.248,80",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 78,05"
    },
    {
     "product": "Zonnebloem Olie: Pro-Life",
@@ -716,6 +828,14 @@
     "retail_price": "SRD 39,30"
    },
    {
+    "product": "Zout",
+    "importer": "Sosar Express NV",
+    "wholesale_pack": "25 kg",
+    "wholesale_price": "SRD 351,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 17,55"
+   },
+   {
     "product": "Sardien In Tomatensaus: Merk Bisco",
     "importer": "Subisco International NV",
     "wholesale_pack": "24 stuks",
@@ -765,7 +885,7 @@
    }
   ],
   "url": "https://ez.gov.sr/product/index",
-  "checked": "2026-12-14T16:35-03:00",
+  "checked": "2026-12-15T12:29-03:00",
   "error": "",
   "fails": 0
  },
@@ -1537,9 +1657,9 @@
   ],
   "price_lines": 104,
   "fetched": "2026-11-02T16:34-03:00",
-  "checked": "2026-12-14T16:35-03:00",
+  "checked": "2026-12-15T12:29-03:00",
   "error": ""
  },
  "source_page": "https://gov.sr/ministeries/ministerie-van-economische-zaken-ondernemerschap-technologische-innovatie/richtprijzen-basis-en-strategische-goederen/",
- "checked": "2026-12-14T16:35-03:00"
+ "checked": "2026-12-15T12:29-03:00"
 }
