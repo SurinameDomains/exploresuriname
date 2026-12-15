@@ -1313,6 +1313,28 @@
      40.831
     ]
    }
+  },
+  "2026-12-15": {
+   "cme": {
+    "USD": [
+     37.35,
+     37.7
+    ],
+    "EUR": [
+     39.8,
+     40.75
+    ]
+   },
+   "cbvs": {
+    "USD": [
+     37.304,
+     37.926
+    ],
+    "EUR": [
+     40.092,
+     40.831
+    ]
+   }
   }
  },
  "note": "USD/EUR [buy, sell] per Suriname day; cme = CME cash, cbvs = CBvS official."
