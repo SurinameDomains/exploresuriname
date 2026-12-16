@@ -243,9 +243,55 @@
         4,
         5
       ]
+    },
+    {
+      "title": "GEPLAND ONDERHOUD VRIJDAG 18 DECEMBER 2026",
+      "date": "18 December 2026",
+      "date_iso": "2026-12-18",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1687/gepland-onderhoud-vrijdag-18-december-2026",
+      "time": "08:00 – 13:00",
+      "area": "ROMULUSWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "ROMULUSWEG"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.86813,
+          -55.30188
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=dc482a6d177e46e4a6060c884cfade54"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD ZONDAG 20 DECEMBER 2026",
+      "date": "20 December 2026",
+      "date_iso": "2026-12-20",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1688/gepland-onderhoud-zondag-20-december-2026",
+      "time": "08:00 – 16:00",
+      "area": "GEDEELTE MOHAMED RASHID PIERKHANWEG TUSSEN MAGENTA KANAALWEG EN SANTOPOLDERWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "MOHAMED RASHID PIERKHANWEG"
+      ],
+      "cross": [
+        "MAGENTA KANAALWEG",
+        "SANTOPOLDERWEG"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.7997,
+          -55.2491
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c191479a1b4b41a28edaec2085871b59"
     }
   ],
-  "last_updated": "2026-12-16T15:26:54.450103+00:00",
+  "last_updated": "2026-12-16T19:07:30.045495+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
