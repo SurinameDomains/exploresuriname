@@ -1,26 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD DINSDAG 15 DECEMBER 2026",
-      "date": "15 December 2026",
-      "date_iso": "2026-12-15",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1686/gepland-onderhoud-dinsdag-15-december-2026",
-      "time": "08:30 – 14:30",
-      "area": "GEDEELTE COMMISSARIS WEYTHINGWEG TUSSEN KARIMANWEG EN SATHOEWEG, BABOE G. SEWRAJSINGHWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "COMMISSARIS WEYTHINGWEG",
-        "BABOE G. SEWRAJSINGHWEG"
-      ],
-      "cross": [
-        "KARIMANWEG",
-        "SATHOEWEG"
-      ],
-      "district": "",
-      "district_src": "",
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=acb906144b004b80a4007ce4fb0b3795"
-    },
-    {
       "title": "GEPLAND ONDERHOUD WOENSDAG 16 DECEMBER 2026",
       "date": "16 December 2026",
       "date_iso": "2026-12-16",
@@ -75,6 +55,26 @@
       "date_iso": "2026-12-17",
       "type": "planned",
       "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
+      "time": "08:30 – 13:00",
+      "area": "REMINGTONSTRAAT, ROTSCHILDSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "REMINGTONSTRAAT",
+        "ROTSCHILDSTRAAT"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=27117bc05782443eaa8f98147250d857",
+      "part": [
+        3,
+        4
+      ]
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 17 DECEMBER 2026",
+      "date": "17 December 2026",
+      "date_iso": "2026-12-17",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
       "time": "09:00 – 13:00",
       "area": "PLANTAGE RUST & WERK EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
       "streets": [
@@ -85,7 +85,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=31acbe8b797245cdb322e5de5f1ad89c",
       "part": [
         2,
-        2
+        4
       ]
     },
     {
@@ -147,11 +147,51 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eabc39c99e0547838953b2049b64a62a",
       "part": [
         1,
-        2
+        4
+      ]
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 17 DECEMBER 2026",
+      "date": "17 December 2026",
+      "date_iso": "2026-12-17",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
+      "time": "09:00 – 14:00",
+      "area": "GEDEELTE MAGENTA KANAALWEG TUSSEN FREDERIKSHOOPWEG EN HANNA’S LUSTWEG, GEDEELTE KROONENBURGWEG TUSSEN FREDERIKSHOOPWEG EN HARRY NAHARWEG, GEDEELTE MAGENTAWEG TUSSEN MAGENTA KANAAL EN RAMBALIE SOEMAIWEG, GEDEELTE DE VIERKINDERENWEG TUSSEN MAGENTA KANAALWEG EN SAFIOENWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "MAGENTA KANAALWEG",
+        "KROONENBURGWEG",
+        "MAGENTAWEG",
+        "DE VIERKINDERENWEG"
+      ],
+      "cross": [
+        "FREDERIKSHOOPWEG",
+        "HANNA’S LUSTWEG",
+        "HARRY NAHARWEG",
+        "MAGENTA KANAAL",
+        "RAMBALIE SOEMAIWEG",
+        "SAFIOENWEG"
+      ],
+      "district": "Wanica",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.78193,
+          -55.23357
+        ],
+        [
+          5.77545,
+          -55.21753
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=4f2166e3b7094a19accbac8052dc233b",
+      "part": [
+        4,
+        4
       ]
     }
   ],
-  "last_updated": "2026-12-15T23:07:29.321273+00:00",
+  "last_updated": "2026-12-16T03:07:46.128598+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }

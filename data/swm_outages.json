@@ -81,15 +81,11 @@
       "impact": "low_off",
       "bulk_closed": false,
       "bulk_alt": [],
-      "start_iso": "2026-12-15",
+      "start_iso": "2026-12-16",
       "end_iso": "2026-12-23",
       "t_from": "08:00",
       "t_to": "18:00",
       "windows": [
-        [
-          "2026-12-15T08:00",
-          "2026-12-15T18:00"
-        ],
         [
           "2026-12-16T08:00",
           "2026-12-16T18:00"
@@ -147,16 +143,16 @@
     {
       "area": "Coronie",
       "description": "De SWM maakt hierbij bekend dat zij van heden tot en met 23 december 2026 dagelijks van 08.00 uur tot 18.00 uur noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan het waterleidingnet te Johanna Maria en Mary's Hope.",
-      "start": "2026-12-15",
+      "start": "2026-12-16",
       "end": "2026-12-23",
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     }
   ],
   "published": true,
-  "last_notice_seen": "2026-12-15T20:07",
+  "last_notice_seen": "2026-12-16T00:07",
   "cards_on_page": 3,
   "page_ok": true,
-  "last_updated": "2026-12-15T23:07:26.843029+00:00",
+  "last_updated": "2026-12-16T03:07:36.155758+00:00",
   "source": "https://swm.sr/storing-onderhoud/",
   "v": 3
 }
