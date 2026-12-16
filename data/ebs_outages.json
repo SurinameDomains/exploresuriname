@@ -66,7 +66,61 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=27117bc05782443eaa8f98147250d857",
       "part": [
         3,
-        4
+        5
+      ]
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 17 DECEMBER 2026",
+      "date": "17 December 2026",
+      "date_iso": "2026-12-17",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1685/gepland-onderhoud-donderdag-17-december-2026",
+      "time": "08:30 – 13:00",
+      "area": "GEDEELTE COMMISSARIS ROBLESWEG TUSSEN CREEBSBURGWEG EN HOOFDWEG MARIENBURG, KORRIDORAWEG, BOSROKOMANWEG, PISANGRODJOWEG, BAKASROISIWEG, NOSENTONOWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "COMMISSARIS ROBLESWEG",
+        "KORRIDORAWEG",
+        "BOSROKOMANWEG",
+        "PISANGRODJOWEG",
+        "BAKASROISIWEG",
+        "NOSENTONOWEG"
+      ],
+      "cross": [
+        "CREEBSBURGWEG",
+        "HOOFDWEG MARIENBURG"
+      ],
+      "district": "Commewijne",
+      "district_src": "osm",
+      "pts": [
+        [
+          5.88943,
+          -55.08116
+        ],
+        [
+          5.88804,
+          -55.07
+        ],
+        [
+          5.88742,
+          -55.07451
+        ],
+        [
+          5.87991,
+          -55.07035
+        ],
+        [
+          5.89105,
+          -55.08495
+        ],
+        [
+          5.88898,
+          -55.08472
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=bbf7cb4e7b484fcd8870c19800514efc",
+      "part": [
+        5,
+        5
       ]
     },
     {
@@ -85,7 +139,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=31acbe8b797245cdb322e5de5f1ad89c",
       "part": [
         2,
-        4
+        5
       ]
     },
     {
@@ -147,7 +201,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eabc39c99e0547838953b2049b64a62a",
       "part": [
         1,
-        4
+        5
       ]
     },
     {
@@ -187,11 +241,11 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=4f2166e3b7094a19accbac8052dc233b",
       "part": [
         4,
-        4
+        5
       ]
     }
   ],
-  "last_updated": "2026-12-16T07:07:28.330405+00:00",
+  "last_updated": "2026-12-16T11:07:32.193064+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }

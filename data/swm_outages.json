@@ -2,39 +2,6 @@
   "notices": [
     {
       "kind": "planned",
-      "area": "Matta",
-      "station": "",
-      "impact": "off",
-      "bulk_closed": false,
-      "bulk_alt": [],
-      "start_iso": "2026-12-12",
-      "end_iso": "2026-12-15",
-      "t_from": "09:00",
-      "t_to": "17:00",
-      "windows": [
-        [
-          "2026-12-12T09:00",
-          "2026-12-12T17:00"
-        ],
-        [
-          "2026-12-13T09:00",
-          "2026-12-13T17:00"
-        ],
-        [
-          "2026-12-14T09:00",
-          "2026-12-14T17:00"
-        ],
-        [
-          "2026-12-15T09:00",
-          "2026-12-15T17:00"
-        ]
-      ],
-      "end_dt": "2026-12-15T17:00",
-      "text": "De SWM maakt hierbij bekend dat zij van zaterdag 12 december tot en met dinsdag 15 december 2026, dagelijks van 09.00 uur tot 17.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Matta. Bovenstaande gebied zal gedurende de werkzaamheden een tijdelijke. onderbreking van de watervoorziening ervaren.",
-      "link": "https://swm.sr/storing-onderhoud/"
-    },
-    {
-      "kind": "planned",
       "area": "Lust en Rust Serie A met alle zijwegen",
       "station": "",
       "impact": "low",
@@ -127,13 +94,6 @@
   "active": [],
   "planned": [
     {
-      "area": "Matta",
-      "description": "De SWM maakt hierbij bekend dat zij van zaterdag 12 december tot en met dinsdag 15 december 2026, dagelijks van 09.00 uur tot 17.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Matta. Bovenstaande gebied zal gedurende de werkzaamheden een tijdelijke. onderbreking van de watervoorziening ervaren.",
-      "start": "2026-12-12",
-      "end": "2026-12-15",
-      "date": "2026-12-12"
-    },
-    {
       "area": "Lust en Rust Serie A met alle zijwegen",
       "description": "De SWM maakt hierbij bekend dat zij van maandag 14 december tot en met zaterdag 19 december 2026, dagelijks van 08.00 uur tot 19.00 uur, noodzakelijke onderhoudswerkzaamheden zal uitvoeren aan haar waterleidingnet in Lust en Rust, serie A, Commewijne.",
       "start": "2026-12-14",
@@ -149,10 +109,10 @@
     }
   ],
   "published": true,
-  "last_notice_seen": "2026-12-16T04:07",
+  "last_notice_seen": "2026-12-16T08:07",
   "cards_on_page": 3,
   "page_ok": true,
-  "last_updated": "2026-12-16T07:07:26.464959+00:00",
+  "last_updated": "2026-12-16T11:07:23.599013+00:00",
   "source": "https://swm.sr/storing-onderhoud/",
   "v": 3
 }
