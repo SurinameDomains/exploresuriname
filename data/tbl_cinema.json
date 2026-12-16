@@ -1,41 +1,38 @@
 {
-  "last_updated": "2026-12-15T16:00:56.957638+00:00",
+  "last_updated": "2026-12-16T10:00:43.338128+00:00",
   "date_label": "Today",
   "showings": [
     {
-      "time": "05:00 PM",
-      "title": "The Cat in the Hat",
-      "url": "https://www.tblcinemas.com/movie/RS770454163183/the-cat-in-the-hat"
-    },
-    {
-      "time": "05:45 PM",
+      "time": "04:45 PM",
       "title": "Hexed",
       "url": "https://www.tblcinemas.com/movie/RS60227284706/hexed"
     },
     {
-      "time": "06:15 PM",
-      "title": "Ramayana: Rise of a Legend",
-      "url": "https://www.tblcinemas.com/movie/RS480648796990/ramayana-rise-of-a-legend"
-    },
-    {
-      "time": "06:45 PM",
+      "time": "05:45 PM",
       "title": "Eetha",
       "url": "https://www.tblcinemas.com/movie/RS794035943927/eetha"
     },
     {
-      "time": "07:30 PM",
+      "time": "06:15 PM",
       "title": "Maatrubhumi: May War Rest in Peace",
       "url": "https://www.tblcinemas.com/movie/RS76178514095/maatrubhumi-may-war-rest-in-peace"
     },
     {
-      "time": "08:00 PM",
-      "title": "Violent Night 2",
-      "url": "https://www.tblcinemas.com/movie/RS755688229810/violent-night-2"
+      "time": "",
+      "title": "Avengers: Doomsday (3D)",
+      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday",
+      "sold_out": true
     },
     {
-      "time": "08:45 PM",
-      "title": "Focker In-Law",
-      "url": "https://www.tblcinemas.com/movie/RS100964238025/focker-in-law"
+      "time": "07:45 PM",
+      "title": "Dune: Part Three",
+      "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
+    },
+    {
+      "time": "",
+      "title": "Avengers: Doomsday",
+      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday",
+      "sold_out": true
     }
   ],
   "source": "https://www.tblcinemas.com/films/dagschema"
