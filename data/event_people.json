@@ -1540,6 +1540,17 @@
 "k": "artist",
 "n": "Kaseko Prodo"
 },
+"artist:kasimex": {
+"e": {
+"christmas-kasimex-party-at-dolphins-20261219": [
+"CHRISTMAS KASIMEX PARTY AT DOLPHINS!",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Kasimex"
+},
 "artist:kasimex-houseband": {
 "e": {
 "party-night-with-kasimex-houseband-20261212": [
@@ -1659,6 +1670,17 @@
 },
 "k": "artist",
 "n": "Krishwam Chedi"
+},
+"artist:krishwam-chedi-baithak-exprezz": {
+"e": {
+"baithak-exprezz-sunday-20261220": [
+"Baithak Exprezz Sunday",
+"2026-12-20",
+"2026-12-20"
+]
+},
+"k": "artist",
+"n": "Krishwam Chedi - Baithak Exprezz"
 },
 "artist:larouge": {
 "e": {
@@ -2712,6 +2734,17 @@
 "k": "artist",
 "n": "Shivish Somai"
 },
+"artist:showtime": {
+"e": {
+"turn-up-december-20261218": [
+"Turn up December",
+"2026-12-18",
+"2026-12-18"
+]
+},
+"k": "artist",
+"n": "Showtime"
+},
 "artist:simon-naidu": {
 "e": {
 "guyanese-chutney-soca-all-white-guyanese-chu": [
@@ -2780,6 +2813,11 @@
 },
 "artist:starzz": {
 "e": {
+"christmas-night-at-dolphins-cafe-20261225": [
+"Christmas Night at Dolphins Cafe",
+"2026-12-25",
+"2026-12-25"
+],
 "shaandaar-christmas-edition-starzz-20261213": [
 "Shaandaar Christmas Edition - Starzz",
 "2026-12-13",
@@ -2787,7 +2825,7 @@
 ]
 },
 "k": "artist",
-"n": "THE STARZZ"
+"n": "The Starzz"
 },
 "artist:steve-jabini": {
 "e": {
@@ -2854,6 +2892,17 @@
 },
 "k": "artist",
 "n": "Surya"
+},
+"artist:surya-bgg": {
+"e": {
+"christmas-night-at-dolphins-cafe-20261225": [
+"Christmas Night at Dolphins Cafe",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "artist",
+"n": "Surya BGG"
 },
 "artist:surya-sujal-oemraw": {
 "e": {
@@ -3161,6 +3210,17 @@
 "k": "org",
 "n": "The Challenge Reunion"
 },
+"org:cleviapark": {
+"e": {
+"pool-fun-christmas-special-20261216": [
+"Pool Fun Christmas Special",
+"2026-12-16",
+"2026-12-28"
+]
+},
+"k": "org",
+"n": "Cleviapark"
+},
 "org:d-and-g-promotion": {
 "e": {
 "tap-jari-party-20261228": [
@@ -3262,6 +3322,21 @@
 },
 "org:dolphins-cafe": {
 "e": {
+"baithak-exprezz-sunday-20261220": [
+"Baithak Exprezz Sunday",
+"2026-12-20",
+"2026-12-20"
+],
+"christmas-kasimex-party-at-dolphins-20261219": [
+"CHRISTMAS KASIMEX PARTY AT DOLPHINS!",
+"2026-12-19",
+"2026-12-19"
+],
+"christmas-night-at-dolphins-cafe-20261225": [
+"Christmas Night at Dolphins Cafe",
+"2026-12-25",
+"2026-12-25"
+],
 "shaandaar-christmas-edition-20261211": [
 "Shaandaar Christmas Edition",
 "2026-12-11",
@@ -3271,6 +3346,11 @@
 "Shaandaar Christmas Edition",
 "2026-12-12",
 "2026-12-12"
+],
+"turn-up-december-20261218": [
+"Turn up December",
+"2026-12-18",
+"2026-12-18"
 ]
 },
 "k": "org",
