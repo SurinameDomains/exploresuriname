@@ -1,55 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD WOENSDAG 16 DECEMBER 2026",
-      "date": "16 December 2026",
-      "date_iso": "2026-12-16",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1684/gepland-onderhoud-woensdag-16-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEDEELTE WILHELMINASTRAAT TUSSEN HOFSTEDE CRULL’LAAN EN KOENAWAROELAAN, GEDEELTE MAHONYLAAN TUSSEN MAURICIUSSTRAAT EN CROMMELINSTRAAT, GEDEELTE GROTE COMBEWEG TUSSEN MAHONYLAAN EN W.L. LOTHLAAN, PRESIDENT DA COSTALAAN, CROMMELINSTRAAT, WICHERSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "WILHELMINASTRAAT",
-        "MAHONYLAAN",
-        "GROTE COMBEWEG",
-        "PRESIDENT DA COSTALAAN",
-        "CROMMELINSTRAAT",
-        "WICHERSTRAAT"
-      ],
-      "cross": [
-        "HOFSTEDE CRULL’LAAN",
-        "KOENAWAROELAAN",
-        "MAURICIUSSTRAAT",
-        "CROMMELINSTRAAT",
-        "W.L. LOTHLAAN"
-      ],
-      "district": "Paramaribo",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.83493,
-          -55.14319
-        ],
-        [
-          5.83366,
-          -55.14348
-        ],
-        [
-          5.83232,
-          -55.14903
-        ],
-        [
-          5.8311,
-          -55.14827
-        ],
-        [
-          5.83183,
-          -55.1464
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=eb237bc1b7db4803b6983782721a1b54"
-    },
-    {
       "title": "GEPLAND ONDERHOUD DONDERDAG 17 DECEMBER 2026",
       "date": "17 December 2026",
       "date_iso": "2026-12-17",
@@ -291,7 +242,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c191479a1b4b41a28edaec2085871b59"
     }
   ],
-  "last_updated": "2026-12-16T23:06:13.875843+00:00",
+  "last_updated": "2026-12-17T03:07:35.523497+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
