@@ -88,6 +88,11 @@
 "2026-12-19",
 "2026-12-19"
 ],
+"aptijt-20261228": [
+"APTIJT",
+"2026-12-28",
+"2026-12-28"
+],
 "balin-festival-20270109": [
 "Balin Festival",
 "2027-01-09",
@@ -979,6 +984,17 @@
 "k": "artist",
 "n": "Ernesto van Dal"
 },
+"artist:esse": {
+"e": {
+"esse-friends-met-iwan-esseboom-20261226": [
+"Esse & Friends met Iwan Esseboom",
+"2026-12-26",
+"2026-12-26"
+]
+},
+"k": "artist",
+"n": "Esse"
+},
 "artist:esse-and-friends": {
 "e": {
 "balin-festival-20270109": [
@@ -1595,6 +1611,11 @@
 "Tap Yari Streetparty",
 "2026-12-30",
 "2026-12-30"
+],
+"tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": [
+"Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
+"2026-12-30",
+"2026-12-30"
 ]
 },
 "k": "artist",
@@ -1735,6 +1756,11 @@
 ],
 "tap-yari-streetparty-20261230": [
 "Tap Yari Streetparty",
+"2026-12-30",
+"2026-12-30"
+],
+"tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": [
+"Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
 "2026-12-30",
 "2026-12-30"
 ]
@@ -2663,6 +2689,17 @@
 "k": "artist",
 "n": "Robert"
 },
+"artist:rocky": {
+"e": {
+"gowtu-moni-met-rocky-20261227": [
+"Gowtu Moni met Rocky",
+"2026-12-27",
+"2026-12-27"
+]
+},
+"k": "artist",
+"n": "Rocky"
+},
 "artist:rohid-chedie": {
 "e": {
 "guyanese-chutney-soca-all-white-guyanese-chu": [
@@ -2744,6 +2781,11 @@
 "e": {
 "tap-yari-streetparty-20261230": [
 "Tap Yari Streetparty",
+"2026-12-30",
+"2026-12-30"
+],
+"tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": [
+"Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
 "2026-12-30",
 "2026-12-30"
 ],
@@ -3680,6 +3722,16 @@
 },
 "org:lien-and-wim": {
 "e": {
+"aptijt-20261228": [
+"APTIJT",
+"2026-12-28",
+"2026-12-28"
+],
+"gowtu-moni-met-rocky-20261227": [
+"Gowtu Moni met Rocky",
+"2026-12-27",
+"2026-12-27"
+],
 "kaseko-prodo-met-frans-abori-20261217": [
 "Kaseko Prodo met Frans Abori",
 "2026-12-17",
@@ -3709,6 +3761,11 @@
 "Tap Yari Streetparty",
 "2026-12-30",
 "2026-12-30"
+],
+"tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": [
+"Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
+"2026-12-30",
+"2026-12-30"
 ]
 },
 "k": "org",
@@ -3720,10 +3777,15 @@
 "Bigisma Pokoe",
 "2026-12-20",
 "2026-12-20"
+],
+"esse-friends-met-iwan-esseboom-20261226": [
+"Esse & Friends met Iwan Esseboom",
+"2026-12-26",
+"2026-12-26"
 ]
 },
 "k": "org",
-"n": "Lien en Wim Café Restaurant"
+"n": "Lien en Wim Cafe Restaurant"
 },
 "org:lien-and-wim-restaurant": {
 "e": {
