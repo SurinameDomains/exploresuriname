@@ -516,6 +516,17 @@
 "k": "artist",
 "n": "Dennis Sewberath Misser"
 },
+"artist:dennis-sewerath-misser": {
+"e": {
+"let-s-dance-20261218": [
+"Let's Dance!",
+"2026-12-18",
+"2026-12-18"
+]
+},
+"k": "artist",
+"n": "Dennis Sewerath Misser"
+},
 "artist:derril": {
 "e": {
 "celebrate-the-holiday-hits-with-derril-naomi-20261226": [
@@ -700,6 +711,17 @@
 },
 "k": "artist",
 "n": "DJ Jack"
+},
+"artist:dj-jerry-jay": {
+"e": {
+"x-mas-celebrations-20261225": [
+"X-Mas Celebrations",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "artist",
+"n": "DJ Jerry Jay"
 },
 "artist:dj-jerry-jay-on-fire": {
 "e": {
@@ -1934,6 +1956,17 @@
 "k": "artist",
 "n": "Marianne"
 },
+"artist:marianne-cornet": {
+"e": {
+"let-s-dance-20261218": [
+"Let's Dance!",
+"2026-12-18",
+"2026-12-18"
+]
+},
+"k": "artist",
+"n": "Marianne Cornet"
+},
 "artist:mascot": {
 "e": {
 "tequila-all-white-exclusive-20261224": [
@@ -2558,6 +2591,17 @@
 },
 "k": "artist",
 "n": "Radjesh Sewnandan"
+},
+"artist:ramsy": {
+"e": {
+"x-mas-celebrations-20261225": [
+"X-Mas Celebrations",
+"2026-12-25",
+"2026-12-25"
+]
+},
+"k": "artist",
+"n": "Ramsy"
 },
 "artist:re-reve": {
 "e": {
@@ -3732,10 +3776,25 @@
 "2026-12-13",
 "2026-12-13"
 ],
+"karaoke-night-20261217": [
+"Karaoke Night",
+"2026-12-17",
+"2026-12-17"
+],
+"let-s-dance-20261218": [
+"Let's Dance!",
+"2026-12-18",
+"2026-12-18"
+],
 "salsamas-with-surilatino-20261223": [
 "Salsamas with Surilatino",
 "2026-12-23",
 "2026-12-23"
+],
+"x-mas-celebrations-20261225": [
+"X-Mas Celebrations",
+"2026-12-25",
+"2026-12-25"
 ]
 },
 "k": "org",
