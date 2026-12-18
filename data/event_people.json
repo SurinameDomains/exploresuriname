@@ -11,6 +11,17 @@
 "k": "artist",
 "n": "Alsparo"
 },
+"artist:alvin-yorks": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Alvin Yorks"
+},
 "artist:ambro-g": {
 "e": {
 "far-away-20261226": [
@@ -43,6 +54,17 @@
 },
 "k": "artist",
 "n": "Anand Balgobind"
+},
+"artist:anda": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Anda"
 },
 "artist:andrew-park": {
 "e": {
@@ -138,6 +160,17 @@
 },
 "k": "artist",
 "n": "Arifin"
+},
+"artist:armada": {
+"e": {
+"bubbling-dancehall-nation-20261218": [
+"Bubbling & Dancehall Nation",
+"2026-12-18",
+"2026-12-18"
+]
+},
+"k": "artist",
+"n": "Armada"
 },
 "artist:ashton": {
 "e": {
@@ -903,6 +936,17 @@
 "k": "artist",
 "n": "Don & Roze"
 },
+"artist:dovolt": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Dovolt"
+},
 "artist:dr-beat": {
 "e": {
 "70-s-80-s-disco-night-20261212": [
@@ -983,6 +1027,17 @@
 },
 "k": "artist",
 "n": "Effectief"
+},
+"artist:el-padrinho": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "El Padrinho"
 },
 "artist:enver": {
 "e": {
@@ -1076,6 +1131,17 @@
 },
 "k": "artist",
 "n": "Faziel"
+},
+"artist:fernando": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Fernando"
 },
 "artist:ff-anders": {
 "e": {
@@ -2293,6 +2359,33 @@
 "k": "artist",
 "n": "Naomi"
 },
+"artist:nasir": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Nasir"
+},
+"artist:neo": {
+"e": {
+"bubbling-dancehall-nation-20261218": [
+"Bubbling & Dancehall Nation",
+"2026-12-18",
+"2026-12-18"
+],
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Neo"
+},
 "artist:new-stars": {
 "e": {
 "ala-nan-wan-festival-20261219": [
@@ -2535,6 +2628,17 @@
 },
 "k": "artist",
 "n": "Patrick G"
+},
+"artist:phelix-ace": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Phelix Ace"
 },
 "artist:pleasure": {
 "e": {
@@ -2845,6 +2949,17 @@
 },
 "k": "artist",
 "n": "Sangrafu"
+},
+"artist:santio": {
+"e": {
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+]
+},
+"k": "artist",
+"n": "Santio"
 },
 "artist:sara": {
 "e": {
@@ -3472,6 +3587,21 @@
 },
 "org:d-bar": {
 "e": {
+"bubbling-dancehall-nation-20261218": [
+"Bubbling & Dancehall Nation",
+"2026-12-18",
+"2026-12-18"
+],
+"la-vida-es-un-carnaval-20261219": [
+"La Vida es un Carnaval",
+"2026-12-19",
+"2026-12-19"
+],
+"pecado-20261218": [
+"Pecado",
+"2026-12-18",
+"2026-12-18"
+],
 "studentenavond": [
 "Studentenavond",
 "2026-12-17",
@@ -3479,7 +3609,7 @@
 ]
 },
 "k": "org",
-"n": "D'bar"
+"n": "D'BAR"
 },
 "org:d-venue-suriname": {
 "e": {
