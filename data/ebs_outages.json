@@ -5,21 +5,7 @@
       "date": "18 December 2026",
       "date_iso": "2026-12-18",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1687/gepland-onderhoud-vrijdag-18-december-2026",
-      "time": "08:00 – 13:00",
-      "area": "ROMULUSWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "ROMULUSWEG"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.86813,
-          -55.30188
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=dc482a6d177e46e4a6060c884cfade54"
+      "link": "https://nvebs.com/nieuws/1687/gepland-onderhoud-vrijdag-18-december-2026"
     },
     {
       "title": "GEPLAND ONDERHOUD ZONDAG 20 DECEMBER 2026",
@@ -93,7 +79,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=022ed8d2c992492f9b6c4174624d8fa7"
     }
   ],
-  "last_updated": "2026-12-18T15:07:34.274444+00:00",
+  "last_updated": "2026-12-18T18:58:43.174913+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
