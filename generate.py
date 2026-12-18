@@ -6728,33 +6728,70 @@ def _fetch_hakrinbank_rates():
 
 def _fetch_republic_rates():
     # Homepage forex table: ABBR. | BUY (CASH) | BUY (SIGHT) | SELL | MID RATE.
-    raw = _bank_http_get("https://www.republicbanksr.com/")
-    usd = eur = None
-    for tbl in re.findall(r"<table[^>]*>(.*?)</table>", raw, re.DOTALL | re.IGNORECASE):
-        head = re.sub(r"<[^>]+>", " ", tbl).lower()
-        if "abbr" not in head or "sell" not in head:
+    # Since Dec 2026 www.republicbanksr.com answers scripts with a Sucuri JS challenge;
+    # the bank's own Dutch copy (nl.republicbanksr.com, Weglot, linked as hreflang nl)
+    # serves the same table openly (headers TE KOOP (CASH) | KOOP (SIGHT) | VERKOOP).
+    errs = []
+    for url in ("https://www.republicbanksr.com/", "https://nl.republicbanksr.com/"):
+        try:
+            raw = _bank_http_get(url)
+        except Exception as e:
+            errs.append(f"{url}: {e}")
             continue
-        for cells in _bank_table_rows(tbl):
-            if len(cells) < 4:
+        usd = eur = None
+        for tbl in re.findall(r"<table[^>]*>(.*?)</table>", raw, re.DOTALL | re.IGNORECASE):
+            head = re.sub(r"<[^>]+>", " ", tbl).lower()
+            if "abbr" not in head or not ("sell" in head or "verkoop" in head):
                 continue
-            code = cells[0].upper().strip(".")
-            try:
-                buy, sell = float(cells[1]), float(cells[3])
-            except ValueError:
-                continue
-            if code == "USD":
-                usd = (buy, sell)
-            elif code in ("EUR", "EURO"):
-                eur = (buy, sell)
-    if not (usd and eur):
-        raise ValueError("forex table not found")
-    return usd, eur
+            for cells in _bank_table_rows(tbl):
+                if len(cells) < 4:
+                    continue
+                code = cells[0].upper().strip(".").strip()
+                try:
+                    buy, sell = float(cells[1].replace(",", ".")), float(cells[3].replace(",", "."))
+                except ValueError:
+                    continue
+                if not (0 < buy <= sell):
+                    continue
+                if code == "USD":
+                    usd = (buy, sell)
+                elif code in ("EUR", "EURO"):
+                    eur = (buy, sell)
+        if usd and eur:
+            return usd, eur
+        errs.append(f"{url}: forex table not found")
+    raise ValueError("; ".join(errs))
+
+_BANK_LAST_GOOD_PATH = "data/bank_rates_last_good.json"
+BANK_STALE_H = 36   # a bank without a live answer for longer than this is left out
+
+def _bank_last_good_load():
+    try:
+        with open(_BANK_LAST_GOOD_PATH, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+def _bank_last_good_save(d):
+    try:
+        os.makedirs("data", exist_ok=True)
+        tmp = _BANK_LAST_GOOD_PATH + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, _BANK_LAST_GOOD_PATH)
+    except Exception as e:
+        print(f"  !! bank last-good rates not saved: {e}")
 
 def fetch_bank_rates():
     """
     USD/EUR buy-sell from four commercial banks, scraped from each bank's own
     published rates (Finabank GIRAAL text, Hakrinbank and Republic rate tables,
-    DSB JSON endpoint). Falls back per bank to last-known values on failure.
+    DSB JSON endpoint). Every live answer is kept in data/bank_rates_last_good.json.
+    A bank whose fetch fails shows that copy (live False) while it is younger than
+    BANK_STALE_H hours; older or missing = the bank is left out of the list, so the
+    page, converter and app feed never show months-old rates. It returns by itself
+    once the bank's site answers again.
     """
     fetchers = {
         "finabank":   _fetch_finabank_rates,
@@ -6762,6 +6799,9 @@ def fetch_bank_rates():
         "dsb":        _fetch_dsb_rates,
         "republic":   _fetch_republic_rates,
     }
+    now = datetime.now(SR_TZ)
+    lg = _bank_last_good_load()
+    lg_changed = False
     banks = []
     for fb in BANK_RATES_FALLBACK:
         b = dict(fb)
@@ -6771,12 +6811,30 @@ def fetch_bank_rates():
                 if not (5 < pair[0] < 500 and 5 < pair[1] < 500):
                     raise ValueError(f"implausible rates {pair}")
             b["usd"], b["eur"], b["live"] = usd, eur, True
+            lg[b["key"]] = {"usd": list(usd), "eur": list(eur),
+                            "at": now.strftime("%Y-%m-%dT%H:%M:%S%z")}
+            lg_changed = True
             print(f"  {b['name']}: USD {usd[0]:.2f}/{usd[1]:.2f}  EUR {eur[0]:.2f}/{eur[1]:.2f} (live)")
         except Exception as e:
             b["live"] = False
-            print(f"  {b['name']} rates error: {e} (fallback)")
+            prev = lg.get(b["key"]) or {}
+            try:
+                age_h = (now - datetime.strptime(prev["at"], "%Y-%m-%dT%H:%M:%S%z")).total_seconds() / 3600
+                usd, eur = tuple(float(x) for x in prev["usd"]), tuple(float(x) for x in prev["eur"])
+                if len(usd) != 2 or len(eur) != 2:
+                    raise ValueError("bad copy")
+            except Exception:
+                age_h = None
+            if age_h is not None and age_h <= BANK_STALE_H:
+                b["usd"], b["eur"] = usd, eur
+                print(f"  {b['name']} rates error: {e} (last known, {age_h:.0f} h old)")
+            else:
+                print(f"  {b['name']} rates error: {e} (no recent rates, left out)")
+                continue
         banks.append(b)
-    ts = datetime.now(SR_TZ).strftime("%d %b %Y %H:%M SR")
+    if lg_changed:
+        _bank_last_good_save(lg)
+    ts = now.strftime("%d %b %Y %H:%M SR")
     return banks, ts
 
 
