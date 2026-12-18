@@ -1,19 +1,20 @@
 {
-  "last_updated": "2026-12-17T16:00:42.762964+00:00",
+  "last_updated": "2026-12-18T10:00:48.225768+00:00",
   "date_label": "Today",
   "showings": [
     {
       "time": "04:45 PM",
-      "title": "Hexed",
-      "url": "https://www.tblcinemas.com/movie/RS60227284706/hexed"
+      "title": "The Cat in the Hat",
+      "url": "https://www.tblcinemas.com/movie/RS770454163183/the-cat-in-the-hat"
     },
     {
-      "time": "05:00 PM",
+      "time": "",
       "title": "Avengers: Doomsday",
-      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
+      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday",
+      "sold_out": true
     },
     {
-      "time": "05:45 PM",
+      "time": "05:30 PM",
       "title": "Eetha",
       "url": "https://www.tblcinemas.com/movie/RS794035943927/eetha"
     },
@@ -34,10 +35,9 @@
       "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
     },
     {
-      "time": "",
-      "title": "Avengers: Doomsday",
-      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday",
-      "sold_out": true
+      "time": "09:30 PM",
+      "title": "Focker In-Law",
+      "url": "https://www.tblcinemas.com/movie/RS100964238025/focker-in-law"
     }
   ],
   "source": "https://www.tblcinemas.com/films/dagschema"
