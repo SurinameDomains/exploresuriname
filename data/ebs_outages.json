@@ -5,25 +5,7 @@
       "date": "20 December 2026",
       "date_iso": "2026-12-20",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1688/gepland-onderhoud-zondag-20-december-2026",
-      "time": "08:00 – 16:00",
-      "area": "GEDEELTE MOHAMED RASHID PIERKHANWEG TUSSEN MAGENTA KANAALWEG EN SANTOPOLDERWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "MOHAMED RASHID PIERKHANWEG"
-      ],
-      "cross": [
-        "MAGENTA KANAALWEG",
-        "SANTOPOLDERWEG"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.7997,
-          -55.2491
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=c191479a1b4b41a28edaec2085871b59"
+      "link": "https://nvebs.com/nieuws/1688/gepland-onderhoud-zondag-20-december-2026"
     },
     {
       "title": "GEPLAND ONDERHOUD MAANDAG 21 DECEMBER 2026",
@@ -72,7 +54,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=022ed8d2c992492f9b6c4174624d8fa7"
     }
   ],
-  "last_updated": "2026-12-20T15:07:31.973317+00:00",
+  "last_updated": "2026-12-20T18:30:22.106257+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
