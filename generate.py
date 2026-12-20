@@ -464,6 +464,18 @@ _APP_DETAIL: dict = {}
 _EVENT_OWN_PAGES: dict = {"owru-yari": "owru-yari"}
 _EVENT_OWN_FALLBACK: dict = {}
 _OY_EVENTS: list = []   # other events 24 Dec - 2 Jan, listed on the Owru Yari guide
+# SEOGS 2027 Delegate Guide (seogs_pages.py + seogs_content.py; 20 Dec 2026), the Supporting Partner deliverable.
+# While seogs_pages.DRAFT is True it is a noindex review draft for SEOGS: the event keeps its own
+# /event-seogs-2027 page and the guide is left out of the sitemap, search and llms.txt. DRAFT = False
+# makes the guide the event's page (_EVENT_OWN_PAGES) and lists it everywhere.
+try:
+    import seogs_pages as _SEOGS
+except Exception as _e:
+    print(f"  seogs module failed to load: {_e}")
+    _SEOGS = None
+_SEOGS_LIVE = bool(_SEOGS is not None and not getattr(_SEOGS, "DRAFT", True))
+if _SEOGS_LIVE:
+    _EVENT_OWN_PAGES["seogs-2027"] = "seogs-2027"
 
 
 def _evp_path(slug):
@@ -5495,6 +5507,7 @@ _SI_LIST = [
     {"n": "The Basics: Visas, SIMs and Money", "u": "visitor-guide.html", "c": "Guides", "a": "Suriname"},
     {"n": "Events and Festivals Calendar", "u": "events.html", "c": "Guides", "a": "Suriname"},
     {"n": "Owru Yari Fest 2026: Guide, Map & Pagara Estafette", "u": "owru-yari.html", "c": "Guides", "a": "Paramaribo"},
+    *([{"n": "SEOGS 2027 Delegate Guide", "u": "seogs-2027.html", "c": "Guides", "a": "Paramaribo"}] if _SEOGS_LIVE else []),
     {"n": "Market Rates: SRD Exchange", "u": "currency.html", "c": "Guides", "a": "Suriname"},
     {"n": "Live Scores: Natio, SML, Football, NBA, Cricket in Suriname Time", "u": "matches.html", "c": "Guides", "a": "Suriname"},
     {"n": "Sranan Tongo Dictionary and Phrasebook", "u": "sranan-tongo-dictionary.html", "c": "Guides", "a": "Suriname"},
@@ -5587,6 +5600,8 @@ _GUIDE_KW = {
                             "aanvragen vernieuwen kosten psa.gov.sr entry fee visum zonder visum surinamers nederland",
  "visitor-guide.html":      "visa sim card esim money currency simkaart geld visum airport arrival tips basics tourist card toeristenkaart e-visa entry fee inreizen",
  "events.html":             "events festivals calendar agenda evenementen festival holidays feestdagen owru yari",
+ **({"seogs-2027.html": "seogs seogs 2027 suriname energy oil gas summit exhibition energy conference oil and gas conference "
+                          "delegate guide roeli's event venue staatsolie energiecongres olie en gas congres"} if _SEOGS_LIVE else {}),
  "owru-yari.html":          "owru yari owruyari owru yari fest oud jaar oudjaar oudejaarsdag oudejaarsavond pagara pagara estafette "
                             "pagaraestafette new year's eve nye 31 december jaarwisseling vuurwerk fireworks binnenstad straatfeest",
  "currency.html":           "exchange rate rates srd usd euro dollar cambio wisselkoers koers valuta money bank rates",
@@ -33248,6 +33263,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         ("gas-cylinders.html", "0.7", "weekly"),
         ("radio.html",      "0.7", "weekly"),
         ("owru-yari.html",  "0.9", "daily"),
+        *([("seogs-2027.html", "0.8", "weekly")] if _SEOGS_LIVE else []),
         ("kfc.html",        "0.8", "weekly"),
         ("pizza-hut.html",  "0.8", "weekly"),
         ("conditions.html", "0.8", "daily"),
@@ -33361,6 +33377,9 @@ def build_llms_txt():
     Retrieval crawlers for Claude (Anthropic) and Perplexity consult this file to
     prioritise which pages to read. Regenerated on every build."""
     S = SITE_URL
+    _SEOGS_LLMS = (f"\n- [SEOGS 2027 Delegate Guide]({S}/seogs-2027): the Suriname Energy, Oil & Gas Summit & Exhibition, "
+                   "22 to 25 June 2027 at Roeli's Event Venue, Paramaribo: programme, delegate registration, entry rules, "
+                   "flights, money, hotels and getting around.") if _SEOGS_LIVE else ""
     n_rest = len(RESTAURANTS); n_hotel = len(HOTELS)
     n_shop = len(SHOPPING);    n_serv  = len(SERVICES)
     n_nat_act = len(NATURE_SPOTS) + len(SIGHTSEEING) + len(ACTIVITIES) + len(ADVENTURES_BIZ)
@@ -33376,7 +33395,7 @@ def build_llms_txt():
 - [Markets in Suriname]({S}/markets-in-suriname): which market is on which day: the Centrale Markt, the Maroon market, farmers' markets in Kwatta and Wanica and the Sunday markets of Paramaribo.
 - [Local Services]({S}/services.html): {n_serv} banks, pharmacies, salons and other everyday services.
 - [Events and Festivals]({S}/events.html): annual festivals, public holidays and one-off events, with dates.
-- [Owru Yari Fest 2026]({S}/owru-yari): the 31 December street festival in the Paramaribo city centre: festival map, programme, pagara estafette, road closures, rules, aftermovies and FAQ.
+- [Owru Yari Fest 2026]({S}/owru-yari): the 31 December street festival in the Paramaribo city centre: festival map, programme, pagara estafette, road closures, rules, aftermovies and FAQ.{_SEOGS_LLMS}
 
 ## Travel guides
 - [The Basics]({S}/visitor-guide.html): visas, customs, SIM cards, money, ATMs and getting around for first-time visitors.
@@ -37506,6 +37525,25 @@ if __name__ == "__main__":
         _EVENT_PAGE_FILES.update(_EVENT_OWN_FALLBACK)
         for _s, _path in _EVENT_OWN_PAGES.items():
             pages[_path + ".html"] = _own_page_stub("event-" + _s)
+
+    # ── SEOGS 2027 Delegate Guide (seogs_pages.py + seogs_content.py; 20 Dec 2026) ── /seogs-2027.
+    # A failure here only drops the guide; once live (_SEOGS_LIVE) the normal event page comes back and
+    # /seogs-2027 forwards to it, so no link breaks.
+    if _SEOGS is not None:
+        try:
+            pages.update(_SEOGS.build_seogs_pages({
+                "PAGE_HEAD":   PAGE_HEAD,
+                "nav_html":    nav_html,
+                "footer_html": footer_html,
+                "SITE_URL":    SITE_URL,
+                "today":       datetime.now(SR_TZ).date(),
+            }))
+        except Exception as _e:
+            print(f"  seogs guide failed: {_e}")
+            if _SEOGS_LIVE:
+                if "event-seogs-2027.html" in _EVENT_OWN_FALLBACK:
+                    _EVENT_PAGE_FILES["event-seogs-2027.html"] = _EVENT_OWN_FALLBACK["event-seogs-2027.html"]
+                pages["seogs-2027.html"] = _own_page_stub("event-seogs-2027")
 
     # ── Old business-tool URLs (tools moved to surinamebusiness.com 18 Oct 2026) ─
     # Every old business-tool URL is an instant redirect stub to its counterpart

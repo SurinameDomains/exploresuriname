@@ -1208,9 +1208,9 @@ def _build_jobs(ctx, D):
              "OGM aanbestedingen</a> and the ministry vacancies page on gov.sr"),
             ("SEOGS",
              "The Suriname Energy, Oil and Gas Summit, hosted by Staatsolie in Paramaribo, is where most "
-             "supplier contact actually happens. The 2026 edition ran 23 to 26 June. Dates for the next "
-             "edition appear on our <a href='events.html' class='font-semibold' "
-             "style='color:var(--forest2)'>events page</a> when confirmed."),
+             "supplier contact actually happens. The 2027 edition runs from 22 to 25 June at Roeli's Event "
+             "Venue: see <a href='event-seogs-2027.html' class='font-semibold' "
+             "style='color:var(--forest2)'>SEOGS 2027 on our events calendar</a>."),
         ]))
 
     body += _sources_block(D["meta"], extra=[
