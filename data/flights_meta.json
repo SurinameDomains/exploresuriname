@@ -2,7 +2,7 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1797742957
+   "fetched": 1797743938
   },
   "fr24_EAX": {
    "ok": true,
@@ -13,10 +13,10 @@
    "fetched": 1797688002
   },
   "afkl": {
-   "ok": true,
+   "ok": false,
    "fetched": 1797741990,
-   "calls_today": 15,
-   "err": ""
+   "calls_today": 16,
+   "err": "HTTP Error 403: Forbidden"
   },
   "fr24_hist": {
    "ok": true,
