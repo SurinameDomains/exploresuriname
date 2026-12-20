@@ -208,27 +208,21 @@
    "link": "https://gov.sr/bekendmaking/taskforce-corruptiebestrijding-en-preventie-opgericht-van-woorden-naar-daden-in-de-strijd-tegen-corruptie21-oktober-2026/",
    "date": "2026-10-22",
    "tender": false
-  },
-  {
-   "title": "Publicatielijst Basis goederen voor de periode 17 oktober – 30 oktober 2026",
-   "link": "https://gov.sr/bekendmaking/publicatielijst-basis-goederen-voor-de-periode-17-oktober-30-oktober-2026/",
-   "date": "2026-10-20",
-   "tender": false
   }
  ],
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-19T14:10-03:00",
-   "fails": 1,
-   "error": "mismatched tag: line 93, column 2"
+   "ok": "2026-12-20T02:15-03:00",
+   "fails": 0,
+   "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-19T18:28-03:00",
+   "ok": "2026-12-20T02:15-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-19T18:28-03:00"
+ "updated": "2026-12-20T02:15-03:00"
 }
