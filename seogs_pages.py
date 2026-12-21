@@ -21,7 +21,7 @@ import urllib.parse as _up
 
 import seogs_content as C
 
-DRAFT = True
+DRAFT = False   # 21 Dec 2026: approved by SEOGS (Catalina Velasquez), guide public
 
 LANGS = ("en", "nl", "es", "zh", "fr", "pt")
 IN_LANG = {"en": "en", "nl": "nl", "es": "es", "zh": "zh-Hans", "fr": "fr", "pt": "pt-BR"}
