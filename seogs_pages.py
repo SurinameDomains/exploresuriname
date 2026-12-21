@@ -218,7 +218,9 @@ PAGE_CSS = r"""
 .sg-more{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-weight:600}
 .sg-more svg{width:15px;height:15px}
 .sg-dur{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#9C5822;margin-bottom:4px}
-.sg-par{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sg-par{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.sg-par a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.sg-par a:hover{border-bottom-color:currentColor}
 .sg-par div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
 .sg-par h3{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9C5822}
 .sg-par p{margin:0;font-weight:600;color:var(--forest);line-height:1.5}
@@ -233,6 +235,7 @@ PAGE_CSS = r"""
 .sg-faq summary{cursor:pointer;font-weight:700;color:var(--forest);padding:14px 0;list-style-position:outside}
 .sg-faq details p{margin:0 0 14px;line-height:1.6}
 .sg-guide{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;margin:44px 0 0}
+.sg-guide-img{display:block}
 .sg-guide img{width:100%;height:auto;border-radius:6px;display:block}
 .sg-guide h2{font-family:var(--serif);color:var(--forest);font-size:24px;margin:0 0 8px}
 .sg-guide p{margin:0 0 10px}
@@ -459,7 +462,8 @@ def _news_partners():
     par = ('<div class="sg-par">'
            f'<div><h3>{tx(T["par_host"])}</h3><p translate="no">{esc(P["host"])}</p></div>'
            f'<div><h3>{tx(T["par_strat"])}</h3><p translate="no">{esc(P["strategic"])}</p></div>'
-           f'<div><h3>{tx(T["par_prin"])}</h3><p translate="no">{esc(", ".join(P["principal"]))}</p></div></div>')
+           f'<div><h3>{tx(T["par_prin"])}</h3><p translate="no">{esc(", ".join(P["principal"]))}</p></div>'
+           f'<div><h3>{tx(T["par_sup"])}</h3><p translate="no">{ext("our_partner", "Explore Suriname")}</p></div></div>')
     return ('<section class="sg-sec" id="news">' + f'<h2 class="sg-h2">{tx(T["news_h"])}</h2>' + gp(T["news_p"], "p", "sg-sub")
             + links + "</section>"
             + '<section class="sg-sec" id="partners">' + f'<h2 class="sg-h2">{tx(T["par_h"])}</h2>' + par
@@ -482,7 +486,7 @@ def _faq():
 def _guide_note():
     img = (f'<img src="{IMG}seogs-2027-supporting-partner-480.webp" width="480" height="600" loading="lazy" decoding="async"'
            + attr("alt", T["partner_alt"]) + ">")
-    return ('<div class="sg-guide">' + img + "<div>"
+    return ('<div class="sg-guide">' + ext("our_partner", img, "sg-guide-img") + "<div>"
             + f'<h2>{tx(T["about_guide_h"])}</h2>' + gp(T["about_guide_p"])
             + '<ul class="sg-links">'
             + f'<li>{ext("home", "suriname-energy.com" )}</li>'

@@ -32,6 +32,7 @@ URL = {
     "cfs": SE + "/technical-conference-stc/call-speakers", "news": SE + "/event-industry-news",
     "highlights": SE + "/seogs-higlights", "venue": SE + "/venue", "contact": SE + "/contact",
     "partners": SE + "/partners-2027",
+    "our_partner": SE + "/supporting-partners/explore-suriname",
 }
 MAP = "https://maps.app.goo.gl/x8T4gJF2e6X2H1tL7"   # SEOGS's own venue map link
 
@@ -574,6 +575,8 @@ T = {
                   "fr": "Strategic Partner", "pt": "Strategic Partner"},
     "par_prin": {"en": "Principal Partners", "nl": "Principal Partners", "es": "Principal Partners", "zh": "主要合作伙伴",
                  "fr": "Principal Partners", "pt": "Principal Partners"},
+    "par_sup": {"en": "Supporting Partner", "nl": "Supporting Partner", "es": "Supporting Partner", "zh": "支持合作伙伴",
+                "fr": "Supporting Partner", "pt": "Supporting Partner"},
     "par_all": {"en": "All sponsors and partners", "nl": "Alle sponsors en partners", "es": "Todos los patrocinadores y socios",
                 "zh": "全部赞助商与合作伙伴", "fr": "Tous les sponsors et partenaires", "pt": "Todos os patrocinadores e parceiros"},
 
