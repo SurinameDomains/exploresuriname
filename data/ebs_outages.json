@@ -5,21 +5,7 @@
       "date": "21 December 2026",
       "date_iso": "2026-12-21",
       "type": "planned",
-      "link": "https://nvebs.com/nieuws/1690/gepland-onderhoud-maandag-21-december-2026",
-      "time": "09:00 – 14:00",
-      "area": "GEHEEL WARNERWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "WARNERWEG"
-      ],
-      "district": "Wanica",
-      "district_src": "ebs",
-      "pts": [
-        [
-          5.76746,
-          -55.34289
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=d717a46426004e84b40b66f4534c73a4"
+      "link": "https://nvebs.com/nieuws/1690/gepland-onderhoud-maandag-21-december-2026"
     },
     {
       "title": "GEPLAND ONDERHOUD DINSDAG 22 DECEMBER 2026",
@@ -47,7 +33,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=022ed8d2c992492f9b6c4174624d8fa7"
     }
   ],
-  "last_updated": "2026-12-21T15:07:33.518434+00:00",
+  "last_updated": "2026-12-21T19:07:36.147831+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
