@@ -41,13 +41,15 @@ def C(i, en, nl, es, zh, fr, pt, terms, sub="", rx="", scope="VH", neg="", r="",
     })
 
 # ── Home, building and technical trades ─────────────────────────────────────
+# "air-conditioned" (a room, studio, bus) is an amenity, never an airco business: the rx
+# skips it with (?!ed). Dansclub DanzSon's "fully air-conditioned studio" was tagged airco (21 Dec 2026).
 C("airco", "Air conditioning", "Airco & koeltechniek", "Aire acondicionado", "空调", "Climatisation", "Ar-condicionado",
   "airco, aircos, airco's, aircoman, airco man, aircoboy, airco boy, airco monteur, aircomonteur, airco service, "
   "aircoservice, airco installatie, airco installeren, airco reparatie, airco repareren, airco onderhoud, airco schoonmaken, "
   "airconditioning, airconditioner, airconditioners, air conditioning, air conditioner, aircondition, aircon, ac, ac repair, "
   "ac service, hvac, koeltechniek, koeltechnicus, koeltecniek, koeltechnisch, koelservice, koelman, koelgas, split unit, "
   "inverter airco, auto airco, car ac",
-  rx=r"\bairco|air[- ]?condition|koeltechn|\bhvac\b|refrigeration|koelinstallat|aircon\b", scope="VH",
+  rx=r"\bairco|air[- ]?condition(?!ed)|koeltechn|\bhvac\b|refrigeration|koelinstallat|aircon\b", scope="VH",
   neg=r"air-?conditioned (room|suite|apartment|unit)", r="appliance-repair electrician")
 C("appliance-repair", "Appliance repair", "Reparatie witgoed", "Reparación de electrodomésticos", "家电维修", "Réparation d'électroménager", "Conserto de eletrodomésticos",
   "witgoed reparatie, koelkast reparatie, koelkast repareren, wasmachine reparatie, wasmachine repareren, freezer reparatie, "
