@@ -307,11 +307,12 @@ C("braids", "Braids", "Vlechten", "Trenzas", "编发", "Tresses", "Tranças",
   "vlechten, vlechtjes, vlecht, braids, braid, braiding, braider, braidz, knotless, knotless braids, box braids, cornrows, "
   "twists, haar vlechten",
   rx=r"braid|vlecht|cornrow|twists", scope="V", r="hair")
+# An employee "wellness program" (a dance club's, an employer's) is not a spa service: (?! ?program).
 C("spa", "Spa & massage", "Spa & massage", "Spa y masajes", "水疗与按摩", "Spa & massage", "Spa e massagem",
   "massage, massages, masseur, masseuse, massagesalon, spa, spas, dayspa, day spa, wellness, wellnesscentrum, sauna, "
   "facial, facials, gezichtsbehandeling, huidverzorging, huidtherapeut, skincare, skin care, waxing, harsen, ontharen, "
   "laser ontharing, body treatment, lichaamsbehandeling, ontspanning",
-  rx=r"massage|\bspas?\b|wellness|sauna|facial|gezichtsbehandel|skin ?care|huidverzorg|waxing|harsen|ontharing", scope="V",
+  rx=r"massage|\bspas?\b|wellness(?! ?program)|sauna|facial|gezichtsbehandel|skin ?care|huidverzorg|waxing|harsen|ontharing", scope="V",
   r="beauty", neg=r"\bgym\b|fitness|crossfit|yoga studio|pilates studio|boxing")
 C("beauty", "Beauty salons", "Schoonheidssalons", "Salones de belleza", "美容院", "Instituts de beauté", "Salões de beleza",
   "salao de beleza, salon de belleza, salon de beaute, institut de beaute, estetica, schoonheidssalon, schoonheidssalons, schoonheidsspecialiste, beauty salon, beauty salons, beautysalon, beauty, beauty studio, "
