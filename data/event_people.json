@@ -2,10 +2,20 @@
 "p": {
 "artist:alsparo": {
 "e": {
+"let-s-start-the-countdown-20261221": [
+"Let's Start the Countdown",
+"2026-12-21",
+"2026-12-21"
+],
 "new-wave-20261212": [
 "New Wave",
 "2026-12-12",
 "2026-12-12"
+],
+"tequila-temptation-20261222": [
+"Tequila & Temptation",
+"2026-12-22",
+"2026-12-22"
 ]
 },
 "k": "artist",
@@ -556,6 +566,17 @@
 },
 "k": "artist",
 "n": "Cowboy"
+},
+"artist:cry-freedom-band": {
+"e": {
+"reggae-pulse-20261223": [
+"Reggae Pulse",
+"2026-12-23",
+"2026-12-23"
+]
+},
+"k": "artist",
+"n": "The Cry Freedom Band"
 },
 "artist:d-angelo-cabenda": {
 "e": {
@@ -1181,6 +1202,17 @@
 "k": "artist",
 "n": "DJJRM-E"
 },
+"artist:djs-andy-d-and-neo": {
+"e": {
+"reggae-pulse-20261223": [
+"Reggae Pulse",
+"2026-12-23",
+"2026-12-23"
+]
+},
+"k": "artist",
+"n": "DJs Andy D & Neo"
+},
 "artist:don-and-roze": {
 "e": {
 "golden-noel-velvet-vibes-20261219": [
@@ -1414,6 +1446,11 @@
 "La Vida es un Carnaval",
 "2026-12-19",
 "2026-12-19"
+],
+"tequila-temptation-20261222": [
+"Tequila & Temptation",
+"2026-12-22",
+"2026-12-22"
 ]
 },
 "k": "artist",
@@ -1869,10 +1906,20 @@
 },
 "artist:javier": {
 "e": {
+"let-s-start-the-countdown-20261221": [
+"Let's Start the Countdown",
+"2026-12-21",
+"2026-12-21"
+],
 "lush-no-limits-20261226": [
 "Lush No Limits",
 "2026-12-26",
 "2026-12-26"
+],
+"tequila-temptation-20261222": [
+"Tequila & Temptation",
+"2026-12-22",
+"2026-12-22"
 ]
 },
 "k": "artist",
@@ -1990,6 +2037,11 @@
 },
 "artist:jessy": {
 "e": {
+"let-s-start-the-countdown-20261221": [
+"Let's Start the Countdown",
+"2026-12-21",
+"2026-12-21"
+],
 "lush-no-limits-20261226": [
 "Lush No Limits",
 "2026-12-26",
@@ -3091,6 +3143,11 @@
 "La Vida es un Carnaval",
 "2026-12-19",
 "2026-12-19"
+],
+"tequila-temptation-20261222": [
+"Tequila & Temptation",
+"2026-12-22",
+"2026-12-22"
 ]
 },
 "k": "artist",
@@ -4838,19 +4895,34 @@
 "2026-12-19",
 "2026-12-19"
 ],
+"let-s-start-the-countdown-20261221": [
+"Let's Start the Countdown",
+"2026-12-21",
+"2026-12-21"
+],
 "pecado-20261218": [
 "Pecado",
 "2026-12-18",
 "2026-12-18"
 ],
+"reggae-pulse-20261223": [
+"Reggae Pulse",
+"2026-12-23",
+"2026-12-23"
+],
 "studentenavond": [
 "Studentenavond",
 "2026-12-17",
 "2026-12-17"
+],
+"tequila-temptation-20261222": [
+"Tequila & Temptation",
+"2026-12-22",
+"2026-12-22"
 ]
 },
 "k": "org",
-"n": "D'BAR"
+"n": "D'Bar"
 },
 "org:d-venue-suriname": {
 "e": {
