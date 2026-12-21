@@ -1,22 +1,11 @@
 {
-  "last_updated": "2026-12-20T16:00:47.547670+00:00",
+  "last_updated": "2026-12-21T10:01:00.238354+00:00",
   "date_label": "Today",
   "showings": [
     {
-      "time": "02:15 PM",
-      "title": "The Cat in the Hat",
-      "url": "https://www.tblcinemas.com/movie/RS770454163183/the-cat-in-the-hat"
-    },
-    {
-      "time": "",
-      "title": "Avengers: Doomsday (3D)",
-      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday",
-      "sold_out": true
-    },
-    {
-      "time": "03:15 PM",
-      "title": "Dune: Part Three",
-      "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
+      "time": "04:45 PM",
+      "title": "Hexed",
+      "url": "https://www.tblcinemas.com/movie/RS60227284706/hexed"
     },
     {
       "time": "",
@@ -25,19 +14,25 @@
       "sold_out": true
     },
     {
-      "time": "04:45 PM",
+      "time": "05:45 PM",
       "title": "Maatrubhumi: May War Rest in Peace",
       "url": "https://www.tblcinemas.com/movie/RS76178514095/maatrubhumi-may-war-rest-in-peace"
     },
     {
-      "time": "06:45 PM",
-      "title": "Dune: Part Three",
-      "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
+      "time": "06:15 PM",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "url": "https://www.tblcinemas.com/movie/RS420074646293/the-hunger-games-sunrise-on-the-reaping"
     },
     {
-      "time": "08:30 PM",
-      "title": "Focker In-Law",
-      "url": "https://www.tblcinemas.com/movie/RS100964238025/focker-in-law"
+      "time": "",
+      "title": "Avengers: Doomsday (3D)",
+      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday",
+      "sold_out": true
+    },
+    {
+      "time": "07:45 PM",
+      "title": "Dune: Part Three",
+      "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
     }
   ],
   "source": "https://www.tblcinemas.com/films/dagschema"
