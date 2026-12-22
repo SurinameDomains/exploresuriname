@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "534b5a9ff0ba4f833acbd67f30841565",
+    "hash": "7850abdd7ba73f21e2b59cd9dae49ff9",
     "date": "2026-12-22"
   },
   "static:restaurants.html": {
@@ -28,15 +28,15 @@
     "date": "2026-12-21"
   },
   "static:currency.html": {
-    "hash": "6bf8ca5dc043686c43126b751c445c3e",
+    "hash": "e2f175f0711f25518202bcea6fe7880e",
     "date": "2026-12-22"
   },
   "static:flights.html": {
-    "hash": "f4d77ad801c68b975ee21b4089f5b6ef",
+    "hash": "4e6e4c7f0428f635f25b02ed0d0c039f",
     "date": "2026-12-22"
   },
   "static:conditions.html": {
-    "hash": "c8e7c4705577fc31b1f1d5e86e4bfe81",
+    "hash": "9a4946b1e1e7636f9dee0d12e80d993e",
     "date": "2026-12-22"
   },
   "static:visitor-guide.html": {
@@ -52,7 +52,7 @@
     "date": "2026-12-22"
   },
   "static:news.html": {
-    "hash": "c6f1e2b3c9bf7be96dc16f6bc3f5a898",
+    "hash": "eb63bb14b95ce06fd215f1324a926987",
     "date": "2026-12-22"
   },
   "static:about.html": {
@@ -3040,7 +3040,7 @@
     "date": "2026-12-03"
   },
   "static:matches.html": {
-    "hash": "759b56eaec067031fc2d45c14d541796",
+    "hash": "3756ebd38b34ee4b733e262e78eb66d5",
     "date": "2026-12-22"
   },
   "static:suriname-time.html": {
@@ -3072,7 +3072,7 @@
     "date": "2026-12-03"
   },
   "static:oil-and-gas.html": {
-    "hash": "15f6fc8c813793116f28c281d22df8fa",
+    "hash": "0fd5721b2902a6426678872adbb73718",
     "date": "2026-12-22"
   },
   "static:suriname-oil-blocks.html": {
@@ -32397,91 +32397,91 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "8c4fbf473c50b811a7d895d5acfc5407",
+    "hash": "eea6298b02de1182f2e95a6b9da3399f",
     "date": "2026-12-22"
   },
   "static:flight-cm319": {
-    "hash": "69170bc52f4c676a391fc6dc9c9150d9",
+    "hash": "b4ef2df8d1841d4df1a8dfeee4fe7e29",
     "date": "2026-12-22"
   },
   "static:flight-g37472": {
-    "hash": "cf6b3454ea629f23fe5aac2149a41132",
+    "hash": "6b0331ea6bf743953a574b1eb9273007",
     "date": "2026-12-22"
   },
   "static:flight-g37473": {
-    "hash": "5254db750b7f7d9dfd22a0747748deb0",
+    "hash": "16e08a8fe0e36e2e6197e5a6087659dd",
     "date": "2026-12-22"
   },
   "static:flight-gum41": {
-    "hash": "395ab9d6cabda95a80cbd5e2e3fc773b",
+    "hash": "8321fd01ee2e37d89f8c37d45764b022",
     "date": "2026-12-22"
   },
   "static:flight-gum42": {
-    "hash": "fb23eeddf6055cff40e49d891eb6cef7",
+    "hash": "3ed449071cf9da9e064dc894808c974e",
     "date": "2026-12-22"
   },
   "static:flight-gum43": {
-    "hash": "e2e3bc5c729d2676046b6281efd316f5",
+    "hash": "ff3e0b99899d98dded24a733c18e5b40",
     "date": "2026-12-22"
   },
   "static:flight-gum44": {
-    "hash": "d6295bfba434bd1c74e08470073300f4",
+    "hash": "5b726928c39242b8c9ec1cfd30f00405",
     "date": "2026-12-22"
   },
   "static:flight-kl713": {
-    "hash": "ea6fc9cb561509bd0ac235f109ea9d74",
+    "hash": "ce2bc72f5c3d1d78e9653e7445bc8fd1",
     "date": "2026-12-22"
   },
   "static:flight-kl714": {
-    "hash": "1b49bb443e1d1456c4e2ec72fe0f2458",
+    "hash": "4c4a74925e443ebbc3b704a10fd8aa26",
     "date": "2026-12-22"
   },
   "static:flight-py431": {
-    "hash": "e52362dfa8d9358e1f549b5f5c51fee3",
+    "hash": "0f144be5ee755ffb03f61e53dc651e9e",
     "date": "2026-12-22"
   },
   "static:flight-tgy431": {
-    "hash": "10e35a3ddd29211965761486c05924b5",
+    "hash": "94db8a765ade6e18030e92858061a754",
     "date": "2026-12-22"
   },
   "static:flight-tgy441": {
-    "hash": "f73c8b07c3abf404cb56a73441f69c22",
+    "hash": "b41931a9db71f470cf2849e81ce8e3c0",
     "date": "2026-12-22"
   },
   "static:flight-py421": {
-    "hash": "8d9beca0b265292f5cd90e2bdd3e6fc4",
+    "hash": "69e8612c34ae901efd1827e5257cb556",
     "date": "2026-12-22"
   },
   "static:flight-bw883": {
-    "hash": "c576ff082077e9352e924866abea8a33",
+    "hash": "19fd25b56427fef93bff9986d2f32012",
     "date": "2026-12-22"
   },
   "static:flight-py422": {
-    "hash": "10db76f59d23b5164abeae098561d830",
+    "hash": "62bfe545d3938379e8f52d4f82fb165a",
     "date": "2026-12-22"
   },
   "static:flight-bw884": {
-    "hash": "61ef6f2e0c1bd9b25ab48357c8afa998",
+    "hash": "aa0246bc51ed6903a83388e56b565cb7",
     "date": "2026-12-22"
   },
   "static:flight-py9913": {
-    "hash": "dfc29be4e83758b1468729b075c65534",
+    "hash": "f61aa079de172748eb0a601449232b8e",
     "date": "2026-12-22"
   },
   "static:flight-py9914": {
-    "hash": "596a72ebff22778d67cc51f71b484131",
+    "hash": "fa3e2439c698101643d4377ca9cb05eb",
     "date": "2026-12-22"
   },
   "static:flight-py993": {
-    "hash": "e58996a1ad1487408de67b6274c2b075",
+    "hash": "3f52ca37a1e28f9b752e4a21c3f379b4",
     "date": "2026-12-22"
   },
   "static:flight-py994": {
-    "hash": "945392fbef46fec32b6347080a398653",
+    "hash": "050702c79778bab7ba4793391d94f8e3",
     "date": "2026-12-22"
   },
   "static:flight-do649": {
-    "hash": "f54fd9b7ee541a004147113b7f34df97",
+    "hash": "afcc224730c4aebbacef9089b1030e3b",
     "date": "2026-12-22"
   },
   "royalry-s-beauty-boutique": {
@@ -32510,7 +32510,7 @@
     "date": "2026-10-26"
   },
   "static:flight-8w725": {
-    "hash": "88e2e1d42ba75011ab3aecbaacf79e0b",
+    "hash": "456e415085b10962b014325d239e77dd",
     "date": "2026-12-22"
   },
   "static:event-club-vibes-20261024": {
@@ -32518,11 +32518,11 @@
     "date": "2026-10-24"
   },
   "static:flight-8w726": {
-    "hash": "b680b2d64f8ae1743f1fe01b1e0ce61e",
+    "hash": "a6d34c07ae6509d916bc74c1dbcf1cb1",
     "date": "2026-12-22"
   },
   "static:flight-8w629": {
-    "hash": "67da52a02b39d61f645312c2b3302855",
+    "hash": "8b618b13c42cc290ee5de1fbf8860b5a",
     "date": "2026-12-22"
   },
   "static:event-full-sranang-pokoe-halloween-editionsranang-20261023": {
@@ -32534,11 +32534,11 @@
     "date": "2026-10-25"
   },
   "static:flight-py9916": {
-    "hash": "310bbbae785bfa5b6df3a0bb27e2cef6",
+    "hash": "7b99198c4e70219c859a1cfb74d5fbbf",
     "date": "2026-12-22"
   },
   "static:flight-py9915": {
-    "hash": "9902c4e374d5a865df30fd42efa7d6c2",
+    "hash": "123af13c21bd1c22ae362b247d479209",
     "date": "2026-12-22"
   },
   "static:event-freaky-friday-20261023": {
@@ -32559,7 +32559,7 @@
     "first_seen": "2026-10-23"
   },
   "static:flight-8w630": {
-    "hash": "e5b4132639fbeac1dc3a4332129584dc",
+    "hash": "0a0a87b4a313c65a9732d53d483e4c91",
     "date": "2026-12-22"
   },
   "static:suriname-entry-requirements.html": {
@@ -33599,11 +33599,11 @@
     "date": "2026-12-13"
   },
   "static:flight-w12495": {
-    "hash": "790cc2d67238fd27e117d15f993935c4",
+    "hash": "0fc50976005e2b8df82514ad268327e1",
     "date": "2026-12-22"
   },
   "static:flight-w12496": {
-    "hash": "23fa00854e5236d9af4bae593ce2143a",
+    "hash": "c4a1b4cfe35a868f9d25011a7d50ea5e",
     "date": "2026-12-22"
   },
   "static:event-new-wave-20261212": {
@@ -33635,11 +33635,11 @@
     "date": "2026-12-19"
   },
   "static:flight-w12490": {
-    "hash": "c6ce78ab7c7d884903f376d4cfcf83c2",
+    "hash": "4f40045d1ad608678c1d6ea81ee04fc9",
     "date": "2026-12-22"
   },
   "static:flight-w12497": {
-    "hash": "cae7448143bbbaf0d9bfd3d009d4b1fe",
+    "hash": "55813aed95ce439115f039be75890f1e",
     "date": "2026-12-22"
   },
   "static:event-ala-na-wan-festival-20261220": {
@@ -33659,11 +33659,11 @@
     "date": "2026-12-21"
   },
   "static:flight-8c2630": {
-    "hash": "3b71609dc62677e20036cb890c3c91d9",
+    "hash": "f1c14fd0758e004adde56810f8cdd1ee",
     "date": "2026-12-22"
   },
   "static:flight-kl195": {
-    "hash": "250bfe1ad12ed13628a7b8c0e37a4978",
+    "hash": "c65963298f3d9f39133e4bf5625d8ee5",
     "date": "2026-12-22"
   },
   "static:event-baster-20261230": {
@@ -33679,7 +33679,7 @@
     "date": "2026-12-21"
   },
   "static:flight-kl268": {
-    "hash": "8d0416efc2c58afcae5162b013ef20f7",
+    "hash": "ca024750437f82a22680198a5ab2dabd",
     "date": "2026-12-22"
   },
   "static:event-melody-travelers-uit-coronie-20261212": {
@@ -33851,11 +33851,11 @@
     "date": "2026-12-20"
   },
   "static:flight-w12491": {
-    "hash": "4a83a2ed44345717e87f10ea1fb3a76c",
+    "hash": "3967bc23e4e9940a78e383eed8bb7239",
     "date": "2026-12-22"
   },
   "static:flight-w12492": {
-    "hash": "6466dc909f1d8c2b093df2381758890c",
+    "hash": "cf39cbbec17d582bfa37eebd7d44828a",
     "date": "2026-12-22"
   },
   "static:event-a-magical-night-20261211": {
@@ -33899,7 +33899,7 @@
     "date": "2026-12-21"
   },
   "static:flight-tgy442": {
-    "hash": "2b571548ca17ef6adf810defd43eabe8",
+    "hash": "fd74673405ac25281a19e4d78f034d64",
     "date": "2026-12-22"
   },
   "teasee-tea-house": {
@@ -34148,7 +34148,7 @@
     "date": "2026-12-20"
   },
   "static:flight-py3001": {
-    "hash": "65ea703f1c4ebfbef1074559ac90b381",
+    "hash": "ea07d3f7f537e0b3ad677cfe8e27fb89",
     "date": "2026-12-22"
   },
   "static:event-a-royal-christmas-breakfast-20261225": {
