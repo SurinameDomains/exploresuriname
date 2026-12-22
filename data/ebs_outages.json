@@ -1,31 +1,6 @@
 {
   "outages": [
     {
-      "title": "GEPLAND ONDERHOUD DINSDAG 22 DECEMBER 2026",
-      "date": "22 December 2026",
-      "date_iso": "2026-12-22",
-      "type": "planned",
-      "link": "https://nvebs.com/nieuws/1689/gepland-onderhoud-dinsdag-22-december-2026",
-      "time": "08:00 – 16:00",
-      "area": "GEDEELTE OOST-WEST VERBINDING SARAMACCA TUSSEN DE COPPENAMEBRUG EN CALCUTTAWEG EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
-      "streets": [
-        "OOST-WEST VERBINDING SARAMACCA"
-      ],
-      "cross": [
-        "DE COPPENAMEBRUG",
-        "CALCUTTAWEG"
-      ],
-      "district": "Saramacca",
-      "district_src": "osm",
-      "pts": [
-        [
-          5.84599,
-          -55.65257
-        ]
-      ],
-      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=022ed8d2c992492f9b6c4174624d8fa7"
-    },
-    {
       "title": "GEPLAND ONDERHOUD DONDERDAG 24 DECEMBER 2026",
       "date": "24 December 2026",
       "date_iso": "2026-12-24",
@@ -72,7 +47,7 @@
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=02edc809d2184ba8ba3969b5d29f5181"
     }
   ],
-  "last_updated": "2026-12-22T15:55:50.668876+00:00",
+  "last_updated": "2026-12-22T23:07:34.753687+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
