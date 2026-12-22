@@ -24,9 +24,55 @@
         ]
       ],
       "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=022ed8d2c992492f9b6c4174624d8fa7"
+    },
+    {
+      "title": "GEPLAND ONDERHOUD DONDERDAG 24 DECEMBER 2026",
+      "date": "24 December 2026",
+      "date_iso": "2026-12-24",
+      "type": "planned",
+      "link": "https://nvebs.com/nieuws/1691/gepland-onderhoud-donderdag-24-december-2026",
+      "time": "08:30 – 14:00",
+      "area": "GEDEELTE SIR WINSTON CHURCHILLWEG TUSSEN MANJADAM EN LA VIGILATIA, GEDEELTE LATERIETWEG TUSSEN WALTER READWEG EN GRANMORGOELAAN, GEDEELTE LA VIGILANTIA TUSSEN DS. MARTIN LUTHER KINGWEG EN SIR WINSTON CHURCHILLWEG, NIEUWEWEG, BANANENSTEEG, ZUIDSTRAAT, NOORDSTRAAT EN ALLE ZIJWEGEN DIE VOORKOMEN IN DIT GEBIED",
+      "streets": [
+        "SIR WINSTON CHURCHILLWEG",
+        "LATERIETWEG",
+        "LA VIGILANTIA",
+        "NIEUWEWEG",
+        "BANANENSTEEG",
+        "ZUIDSTRAAT",
+        "NOORDSTRAAT"
+      ],
+      "cross": [
+        "MANJADAM",
+        "LA VIGILATIA",
+        "WALTER READWEG",
+        "GRANMORGOELAAN",
+        "DS. MARTIN LUTHER KINGWEG"
+      ],
+      "district": "Para",
+      "district_src": "ebs",
+      "pts": [
+        [
+          5.61541,
+          -55.09548
+        ],
+        [
+          5.61794,
+          -55.09214
+        ],
+        [
+          5.62718,
+          -55.09386
+        ],
+        [
+          5.62048,
+          -55.09526
+        ]
+      ],
+      "map": "https://gisenterprise.ebs.sr/portal/apps/experiencebuilder/experience/?id=02edc809d2184ba8ba3969b5d29f5181"
     }
   ],
-  "last_updated": "2026-12-22T11:07:36.084121+00:00",
+  "last_updated": "2026-12-22T15:08:01.151555+00:00",
   "source": "https://nvebs.com/elektriciteit/stroom-onderbrekingen",
   "v": 2
 }
