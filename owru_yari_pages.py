@@ -245,6 +245,7 @@ PAGE_CSS = FONT_FACE + r"""
 .oy-prog li b{font-weight:700;display:flex;align-items:center;gap:9px}
 .oy-prog .sw{width:14px;height:14px;border-radius:3px;flex:0 0 14px}
 .oy-prog li span{color:var(--soft);font-weight:600;font-size:14.5px;text-align:right}
+@media(max-width:620px){.oy-prog li{grid-template-columns:minmax(0,1fr);gap:3px}.oy-prog li>span{text-align:left;padding-left:23px}}
 .oy-prog li ol{grid-column:1/-1;list-style:none;margin:2px 0 0;padding:0}
 .oy-prog li ol li{border:0;padding:2px 0;display:block;font-size:15px}
 /* pagara band */
@@ -478,7 +479,7 @@ def _map():
                   f'<i style="background:{a["c"]}"></i>{name_html}</button></li>')
         lu = C.LINEUP.get(a["k"]) or []
         lu_html = ("<ul>" + "".join(f'<li translate="no"><b>{esc(t)}</b> {esc(n)}</li>' for t, n in lu) + "</ul>") if lu else ""
-        body = tx(T["food_txt"] if food else T["stage_txt"], "p") if not lu else lu_html
+        body = tx(T["food_txt"] if food else _fmt(T["stage_txt"], h=a["host"]), "p") if not lu else lu_html
         h3 = (tx(nm, "h3") if isinstance(a["name"], dict) else f'<h3 translate="no">{esc(label)}</h3>')
         panels += (f'<div class="oy-panel" data-panel="{a["k"]}"{"" if a["k"] == first else " hidden"}>'
                    + tx(T["kind_food" if food else "kind_stage"], "p", "k") + h3 + body
@@ -502,7 +503,7 @@ def _programme():
         lu = C.LINEUP.get(a["k"]) or []
         inner = ("<ol>" + "".join(f'<li translate="no"><b>{esc(t)}</b> {esc(n)}</li>' for t, n in lu) + "</ol>") if lu else ""
         lis += (f'<li><b translate="no"><i class="sw" style="background:{a["c"]}"></i>{esc(a["name"])}</b>'
-                + ("" if lu else tx(T["lineup_tba"])) + inner + "</li>")
+                + ("" if lu else tx(_fmt(T["lineup_tba"], h=a["host"]))) + inner + "</li>")
     return ('<section class="oy-sec" id="programme">'
             f'<h2 class="oy-h2">{tx(T["prog_h"])}</h2>' + gp("prog_txt", ig=C.ORG["ig"], fb=C.ORG["fb"])
             + f'<ul class="oy-prog">{lis}</ul></section>')
