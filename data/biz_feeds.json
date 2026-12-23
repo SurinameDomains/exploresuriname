@@ -1,6 +1,11 @@
 {
  "belastingdienst": [
   {
+   "title": "Herziene Bekendmaking",
+   "link": "https://belastingdienst.sr/herziene-bekendmaking/",
+   "date": "2026-12-23"
+  },
+  {
    "title": "34 aspirant-kommiezen ronden opleiding Kommies 3 succesvol af",
    "link": "https://belastingdienst.sr/34-aspirant-kommiezen-ronden-opleiding-kommies-3-succesvol-af/",
    "date": "2026-12-08"
@@ -195,16 +200,16 @@
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-22T22:28-03:00",
-   "fails": 1,
-   "error": "mismatched tag: line 93, column 2"
+   "ok": "2026-12-23T16:06-03:00",
+   "fails": 0,
+   "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-23T07:23-03:00",
+   "ok": "2026-12-23T16:06-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-23T07:23-03:00"
+ "updated": "2026-12-23T16:06-03:00"
 }
