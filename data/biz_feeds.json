@@ -190,33 +190,21 @@
    "link": "https://gov.sr/bekendmaking/ekendmaking-verstrekking-van-nieuwe-szf-kaarten-voor-gepensioneerde-militairen-nabestaanden-en-actief-dienende-militairen/",
    "date": "2026-10-28",
    "tender": false
-  },
-  {
-   "title": "AANBESTEDING VOOR HET LEVEREN VAN DIVERSE VOERTUIGEN IN A1 CONDITIE",
-   "link": "https://gov.sr/bekendmaking/aanbesteding-voor-het-leveren-van-diverse-voertuigen-in-a1-conditie/",
-   "date": "2026-10-23",
-   "tender": true
-  },
-  {
-   "title": "Uitnodiging voor Publieke Consulatie: “Project Uitvoering en de Relatie met U”",
-   "link": "https://gov.sr/bekendmaking/uitnodiging-voor-publieke-consulatie-project-uitvoering-en-de-relatie-met-u/",
-   "date": "2026-10-23",
-   "tender": false
   }
  ],
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
    "ok": "2026-12-22T22:28-03:00",
-   "fails": 0,
-   "error": ""
+   "fails": 1,
+   "error": "mismatched tag: line 93, column 2"
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-22T22:28-03:00",
+   "ok": "2026-12-23T07:23-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-22T22:28-03:00"
+ "updated": "2026-12-23T07:23-03:00"
 }
