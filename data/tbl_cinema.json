@@ -1,38 +1,36 @@
 {
-  "last_updated": "2026-12-23T16:00:55.162293+00:00",
+  "last_updated": "2026-12-24T10:00:55.656962+00:00",
   "date_label": "Today",
   "showings": [
     {
       "time": "04:45 PM",
-      "title": "Hexed",
-      "url": "https://www.tblcinemas.com/movie/RS60227284706/hexed"
-    },
-    {
-      "time": "",
       "title": "Avengers: Doomsday",
-      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday",
-      "sold_out": true
+      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
     },
     {
-      "time": "05:45 PM",
+      "time": "05:00 PM",
       "title": "The Angry Birds Movie 3",
       "url": "https://www.tblcinemas.com/movie/RS735402266419/the-angry-birds-movie-3"
     },
     {
-      "time": "06:15 PM",
-      "title": "Maatrubhumi: May War Rest in Peace",
-      "url": "https://www.tblcinemas.com/movie/RS76178514095/maatrubhumi-may-war-rest-in-peace"
-    },
-    {
-      "time": "",
+      "time": "06:00 PM",
       "title": "Avengers: Doomsday (3D)",
-      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday",
-      "sold_out": true
+      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday"
     },
     {
-      "time": "07:45 PM",
+      "time": "06:45 PM",
+      "title": "King",
+      "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
+    },
+    {
+      "time": "07:30 PM",
       "title": "Dune: Part Three",
       "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
+    },
+    {
+      "time": "08:15 PM",
+      "title": "Avengers: Doomsday",
+      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
     }
   ],
   "source": "https://www.tblcinemas.com/films/dagschema"
