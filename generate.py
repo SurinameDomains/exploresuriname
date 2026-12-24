@@ -18376,7 +18376,8 @@ def build_events_page():
         title, meta = _t["en"], _m["en"]
         _mnl = ' data-l10n-content="' + _esc(_json.dumps({lg: v for lg, v in _m.items() if lg != "en"}, ensure_ascii=False)) + '"'
         _tl = _esc(_json.dumps({lg: v for lg, v in _t.items() if lg != "en"}, ensure_ascii=False))
-        robots = '' if up else '\n  <meta name="robots" content="noindex,follow">'
+        # noindex for all line-up/organiser pages since 24 Dec 2026 (thin, 0 clicks in 3 months; core update cleanup)
+        robots = '\n  <meta name="robots" content="noindex,follow">'
         up_html = (('<div class="evp-grid">' + "".join(_evp_card(r) for r in up) + '</div>') if up else
                    ('<p class="evp-empty" ' + _evx_l10n("p_none") + '</p>'))
         past_html = ""
@@ -18454,8 +18455,7 @@ def build_events_page():
                 _stem, _idx, _ph = _evp_person(_k, _pp)
                 _EVENT_PAGE_FILES[_stem + ".html"] = _ph
                 _ppl_link[_k] = _stem
-                if _idx:
-                    _EVENT_PEOPLE_PAGES.append(_stem)
+                # not in the sitemap any more (noindex since 24 Dec 2026); _EVENT_PEOPLE_PAGES stays empty
             except Exception as _ppe:
                 print(f"  Warning: page for {_k} skipped — {_ppe}")
         if _ppl_link:
