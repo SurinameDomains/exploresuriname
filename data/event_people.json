@@ -3327,6 +3327,11 @@
 "I Love Oldschool R&B",
 "2026-12-19",
 "2026-12-19"
+],
+"red-affair-christmas-edition-20261226": [
+"Red Affair Christmas Edition",
+"2026-12-26",
+"2026-12-26"
 ]
 },
 "k": "artist",
@@ -6036,6 +6041,17 @@
 },
 "k": "org",
 "n": "Cleviapark"
+},
+"org:club-cosy": {
+"e": {
+"red-affair-christmas-edition-20261226": [
+"Red Affair Christmas Edition",
+"2026-12-26",
+"2026-12-26"
+]
+},
+"k": "org",
+"n": "CLUB COSY"
 },
 "org:corner-spot": {
 "e": {
