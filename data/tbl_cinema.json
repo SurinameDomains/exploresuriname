@@ -1,26 +1,41 @@
 {
-  "last_updated": "2026-12-24T16:00:52.745854+00:00",
-  "date_label": "Today",
+  "last_updated": "2026-12-25T10:00:48.088243+00:00",
+  "date_label": "Sat 26 Dec 2026",
   "showings": [
     {
-      "time": "04:45 PM",
+      "time": "02:00 PM",
+      "title": "Dune: Part Three",
+      "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
+    },
+    {
+      "time": "02:45 PM",
+      "title": "Avengers: Doomsday (3D)",
+      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday"
+    },
+    {
+      "time": "03:30 PM",
+      "title": "King",
+      "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
+    },
+    {
+      "time": "04:00 PM",
       "title": "Avengers: Doomsday",
       "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
     },
     {
-      "time": "05:00 PM",
+      "time": "04:45 PM",
       "title": "The Angry Birds Movie 3",
       "url": "https://www.tblcinemas.com/movie/RS735402266419/the-angry-birds-movie-3"
     },
     {
       "time": "06:00 PM",
-      "title": "Avengers: Doomsday (3D)",
-      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday"
+      "title": "King",
+      "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
     },
     {
       "time": "06:45 PM",
-      "title": "King",
-      "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
+      "title": "Avengers: Doomsday (3D)",
+      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday"
     },
     {
       "time": "07:30 PM",
@@ -31,6 +46,11 @@
       "time": "08:15 PM",
       "title": "Avengers: Doomsday",
       "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
+    },
+    {
+      "time": "09:00 PM",
+      "title": "Violent Night 2",
+      "url": "https://www.tblcinemas.com/movie/RS755688229810/violent-night-2"
     }
   ],
   "source": "https://www.tblcinemas.com/films/dagschema"
