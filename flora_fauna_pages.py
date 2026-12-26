@@ -367,6 +367,52 @@ def sp_thin(data, sp):
     return not data.text.get(sp["p"])
 
 
+# Species profiles that earned at least one Google click between 18 Sep and 24 Dec 2026
+# (Search Console). They stay in the index, see sp_noindex().
+_CLICKED = frozenset("""
+    aedes-serratus afzels-script-lichen agati air-plant alouatta-macconnelli alumassee amazonian-horned-frog
+    amazonian-mata-mata ancylostoma-braziliense anisoneura-salebrosa annona-sericea areca-palm
+    atlantic-crevalle-jack atlantic-forest-water-rat atlantic-sailfin-flyingfish atlantic-seabob atlantic-tarpon
+    azochis-gripusalis barbados-nut bay-rum-tree bertholds-monkey-lizard betel-leaf blue-eranthemum blue-pea
+    boarwood brazilian-barracuda brazilian-pygmy-gecko brown-sea-catfish brown-violetear bullet-ant button-fern
+    candelabra-bush cane-toad cannonball-tree carolina-sphinx central-american-halfbeak
+    central-american-paper-wasp chestnut-crowned-foliage-gleaner chili-pepper citron climbing-cactus
+    cloudy-snail-eating-snake coco-sea-catfish common-lancehead common-lantana common-melwhite common-pawpaw
+    common-purslane common-scale-backed-antbird common-squirrel-monkey common-water-hyacinth crab-eating-fox
+    crab-eating-raccoon crabwood creeping-woodsorrel cricketvine crucifix-sea-catfish dark-volcano-sponge
+    desmia-odontoplaga diurnal-horny-sponge domestic-water-buffalo ello-sphinx flame-lily gale-of-the-wind
+    garcinia-sessilis giant-anteater giant-isopod giant-jawed-sawyer giant-wolffish gold-tegu gold-wolf-fish
+    goliath-conch gray-winged-trumpeter gray-wolf great-southern-white green-tailed-jacamar greenheart
+    harpy-eagle heavenly-sponge herb-of-grace horsehair-eel indian-mango jacaranda-copaia jaguar jaguarundi
+    java-plum jicama knobnose-whiptail-catfish-pinocchio-whiptail-catfish large-billed-seed-finch lemon-grass
+    lesser-balloon-vine mandarin-orange maripa-palm mecistogaster-lucretia menelaus-morpho military-ground-snake
+    military-macaw monkey-jack mourning-gecko noni northern-turniptail-gecko oceanic-two-wing-flying-fish
+    opal-rumped-tanager ormosia-coccinea ornate-blue-crab packoo pacora panama-rubber-tree parkia-pendula
+    pied-plover pigeon-pea pink-shower-tree piper-peltatum piraiba plain-breasted-ground-dove podium-rufipes
+    polka-dot-tree-frog popping-pod purple-yam queen rangoon-creeper red-knot rock-bacu rosary-pea roselle
+    rothschildia-erycina roughbark-lignum-vitae roupala-montana royal-palm ruff ryania-speciosa sacred-lotus
+    sandbox-tree scarlet-gamba-prawn scratchbush semiotus-ligneus shrimp-eel simarouba-amara simarouba-glauca
+    skeleton-fork-fern slate-colored-seedeater slender-cyperus south-american-bushmaster south-american-tapir
+    southern-house-wren southern-sword-fern spectral-bat spinyhead-sida spotted-porcupinefish
+    spreading-liverseed-grass tamarind taro taylors-glass-frog tayra tersa-sphinx tigerwood trigona-crassipes
+    tropical-house-gecko tucuxi turkey-berry twist-neck-turtle umbrella-slug vanuatu-fan-palm
+    variegated-flycatcher vetiver violet-winged-grasshopper walking-palm white-faced-saki white-lipped-peccary
+    white-witch wineflower woolly-mouse-opossum yellow-alder yellow-poui yellow-trumpet-flower yellowfin-tuna
+    yellowtail-moth zigzag-coral
+""".split())
+
+
+def sp_noindex(data, sp):
+    """True for a profile that Google should not index (not in the sitemap; thin profiles are
+    noindex for every search engine, the rest only for Google via <meta name="googlebot">).
+    Since 26 Dec 2026 (December core update cleanup) a profile is only indexed when it has its
+    own text (sp_thin) AND either a hand-collected local name (Sranan / Surinamese Dutch, "ln")
+    or at least one past click from Google. The other profiles are a short Wikipedia intro plus
+    data: useful for visitors, unoriginal for search. They stay online and linked. A profile
+    that gets a local name (local_names.json + data refresh) returns to the index by itself."""
+    return sp_thin(data, sp) or not (sp.get("ln") or sp["p"] in _CLICKED)
+
+
 def sp_langs(sp):
     """Trees this species page exists in: English + STATIC_LANGS with an official name."""
     n = sp.get("n") or {}
@@ -520,7 +566,10 @@ class Shell:
             ld = ('<script type="application/ld+json">'
                   + _json.dumps(jsonld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
                   + '</script>')
-        robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'
+        robots = ('<meta name="robots" content="noindex,follow">' if noindex is True
+                  else '<meta name="robots" content="max-image-preview:large">')
+        if noindex == "google":      # Google only: Bing, DuckDuckGo etc. keep the page
+            robots += '\n<meta name="googlebot" content="noindex,follow">'
         return (
             '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
@@ -1249,7 +1298,8 @@ def build_species(data, shell, sp):
     ld = _ld(page, taxon, bc_ld)
     og = _photo(sp, "l") if img else None
     langs = sp_langs(sp)
-    return (shell.head(path, title, desc, og_image=og, jsonld=ld, langs=langs, noindex=sp_thin(data, sp))
+    return (shell.head(path, title, desc, og_image=og, jsonld=ld, langs=langs,
+                       noindex=True if sp_thin(data, sp) else ("google" if sp_noindex(data, sp) else False))
             + shell.header(path, g, chips_bar=False, langs=langs) + body + shell.footer(path, data))
 
 
@@ -1429,7 +1479,7 @@ def sitemap_entries():
     except Exception:
         return []
     out = []
-    thin = {f"{BASE}/{s['p']}/" for s in data.profiles if sp_thin(data, s)}
+    thin = {f"{BASE}/{s['p']}/" for s in data.profiles if sp_noindex(data, s)}
     for p in all_page_paths(data):
         if p in thin:
             continue
