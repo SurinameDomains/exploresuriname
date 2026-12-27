@@ -44,11 +44,6 @@
    "title": "Bekendmaking Onvangkantoor der IA",
    "link": "https://belastingdienst.sr/bekendmaking-onvangkantoor-der-ia/",
    "date": "2026-11-05"
-  },
-  {
-   "title": "Technische Storing oktober 2026",
-   "link": "https://belastingdienst.sr/technische-storing-oktober-2026/",
-   "date": "2026-10-27"
   }
  ],
  "bekendmakingen": [
@@ -74,6 +69,12 @@
    "title": "Bekendmaking",
    "link": "https://gov.sr/bekendmaking/bekendmaking-75/",
    "date": "2026-12-09",
+   "tender": false
+  },
+  {
+   "title": "Biza Magazine november editie 2026",
+   "link": "https://gov.sr/bekendmaking/biza-magazine-november-editie-2026/",
+   "date": "2026-12-08",
    "tender": false
   },
   {
@@ -200,16 +201,16 @@
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2026-12-26T19:00-03:00",
+   "ok": "2026-12-27T02:58-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2026-12-26T19:00-03:00",
+   "ok": "2026-12-27T02:58-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2026-12-26T19:00-03:00"
+ "updated": "2026-12-27T02:58-03:00"
 }
