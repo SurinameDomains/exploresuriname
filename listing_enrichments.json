@@ -14,16 +14,6 @@
     "lat": 5.8279722,
     "lon": -55.188582
   },
-  "a-la-john": {
-    "slug": "a-la-john",
-    "found": true,
-    "osm_name": "A La John",
-    "opening_hours": "24/7",
-    "phone": "+5978845884",
-    "address": "Johannes S. Mungrastraat, Paramaribo",
-    "lat": 5.8322775,
-    "lon": -55.1881605
-  },
   "aaras-cafe": {
     "slug": "aaras-cafe",
     "found": true,
@@ -1379,6 +1369,7 @@
     "slug": "dim-sum-cuisine",
     "found": true,
     "osm_name": "Dim Sum Cuisine",
+    "phone": "+5978920242",
     "address": "Johannes S. Mungrastraat, Paramaribo",
     "lat": 5.832311,
     "lon": -55.1962291
@@ -1476,6 +1467,13 @@
     "address": "49, Van Idsingastraat, Paramaribo",
     "lat": 5.8318656,
     "lon": -55.1729808
+  },
+  "el-patron-latin-grill": {
+    "slug": "el-patron-latin-grill",
+    "found": true,
+    "osm_name": "El Patron",
+    "lat": 5.8350388,
+    "lon": -55.181971
   },
   "elan-trading-nv": {
     "slug": "elan-trading-nv",
@@ -2412,9 +2410,10 @@
   "julias-food": {
     "slug": "julias-food",
     "found": true,
-    "osm_name": "Julia",
-    "lat": 5.8242889,
-    "lon": -55.1583985
+    "osm_name": "Julia's food",
+    "address": "Johannes S. Mungrastraat, Paramaribo",
+    "lat": 5.8323941,
+    "lon": -55.1882569
   },
   "jungle-lodge-palumeu": {
     "slug": "jungle-lodge-palumeu",
@@ -3138,6 +3137,13 @@
     "lat": 5.839133,
     "lon": -55.1403836
   },
+  "morevans-outlet": {
+    "slug": "morevans-outlet",
+    "found": true,
+    "osm_name": "Morevans Outlet",
+    "lat": 5.7746083,
+    "lon": -55.1772646
+  },
   "muntjes-take-out-juniors-place": {
     "slug": "muntjes-take-out-juniors-place",
     "found": true,
@@ -3426,13 +3432,19 @@
     "lat": 5.802998,
     "lon": -55.1212647
   },
+  "ochama-amazing": {
+    "slug": "ochama-amazing",
+    "found": true,
+    "osm_name": "Ochama",
+    "lat": 5.8320149,
+    "lon": -55.1987953
+  },
   "ochama-hermitage-mall": {
     "slug": "ochama-hermitage-mall",
     "found": true,
-    "osm_name": "Hermitage Mall",
-    "address": "73, Lalla Rookhweg, Paramaribo",
-    "lat": 5.8190351,
-    "lon": -55.2049414
+    "osm_name": "Ochama",
+    "lat": 5.8320149,
+    "lon": -55.1987953
   },
   "octopus-resort-suriname": {
     "slug": "octopus-resort-suriname",
@@ -3498,33 +3510,33 @@
     "slug": "optica-johannes-mungrastraat",
     "found": true,
     "osm_name": "Optica",
-    "address": "17, Johannes S. Mungrastraat, Paramaribo",
-    "lat": 5.8319954,
-    "lon": -55.1903561
+    "address": "Wilhelminastraat, Paramaribo",
+    "lat": 5.8339663,
+    "lon": -55.1438806
   },
   "optica-lalla-rookhweg": {
     "slug": "optica-lalla-rookhweg",
     "found": true,
     "osm_name": "Optica",
-    "address": "17, Johannes S. Mungrastraat, Paramaribo",
-    "lat": 5.8319954,
-    "lon": -55.1903561
+    "address": "Wilhelminastraat, Paramaribo",
+    "lat": 5.8339663,
+    "lon": -55.1438806
   },
   "optica-verlengde-gemenelandsweg": {
     "slug": "optica-verlengde-gemenelandsweg",
     "found": true,
     "osm_name": "Optica",
-    "address": "17, Johannes S. Mungrastraat, Paramaribo",
-    "lat": 5.8319954,
-    "lon": -55.1903561
+    "address": "Wilhelminastraat, Paramaribo",
+    "lat": 5.8339663,
+    "lon": -55.1438806
   },
   "optica-wilhelminastraat": {
     "slug": "optica-wilhelminastraat",
     "found": true,
     "osm_name": "Optica",
-    "address": "17, Johannes S. Mungrastraat, Paramaribo",
-    "lat": 5.8319954,
-    "lon": -55.1903561
+    "address": "Wilhelminastraat, Paramaribo",
+    "lat": 5.8339663,
+    "lon": -55.1438806
   },
   "optiek-all-vision": {
     "slug": "optiek-all-vision",
@@ -3680,10 +3692,9 @@
   "paradise-city-casino": {
     "slug": "paradise-city-casino",
     "found": true,
-    "osm_name": "Paradise City",
-    "address": "56, Estreliastraat, Paramaribo",
-    "lat": 5.8177031,
-    "lon": -55.2049466
+    "osm_name": "Para",
+    "lat": 5.5925953,
+    "lon": -55.194591
   },
   "paramaribo-cargo": {
     "slug": "paramaribo-cargo",
@@ -4179,6 +4190,14 @@
     "lat": 5.8281264,
     "lon": -55.1979669
   },
+  "restoran-bibit": {
+    "slug": "restoran-bibit",
+    "found": true,
+    "osm_name": "Bibit",
+    "address": "15, Johannes S. Mungrastraat, Paramaribo",
+    "lat": 5.8319926,
+    "lon": -55.1896333
+  },
   "revasur-zorgwinkel": {
     "slug": "revasur-zorgwinkel",
     "found": true,
@@ -4492,10 +4511,16 @@
   "sizzler-midnight-grill": {
     "slug": "sizzler-midnight-grill",
     "found": true,
-    "osm_name": "Midnight",
-    "address": "78, Zwartenhovenbrugstraat, Paramaribo",
-    "lat": 5.8257731,
-    "lon": -55.1626356
+    "osm_name": "Sizzler",
+    "lat": 5.8318238,
+    "lon": -55.1932906
+  },
+  "sizzlers-signature": {
+    "slug": "sizzlers-signature",
+    "found": true,
+    "osm_name": "Sizzler",
+    "lat": 5.8318238,
+    "lon": -55.1932906
   },
   "ska-solution": {
     "slug": "ska-solution",
@@ -5198,6 +5223,13 @@
     "lat": 5.8303988,
     "lon": -55.1599989
   },
+  "tian-you-paranam": {
+    "slug": "tian-you-paranam",
+    "found": true,
+    "osm_name": "Para",
+    "lat": 5.5925953,
+    "lon": -55.194591
+  },
   "timeless-barber-and-nail-shop": {
     "slug": "timeless-barber-and-nail-shop",
     "found": true,
@@ -5306,6 +5338,13 @@
     "lat": 5.8331931,
     "lon": -55.1528107
   },
+  "tranquil-at-mamba-republiek": {
+    "slug": "tranquil-at-mamba-republiek",
+    "found": true,
+    "osm_name": "Republiek",
+    "lat": 5.490057,
+    "lon": -55.1844469
+  },
   "transolution-cargo-caribbean-nv": {
     "slug": "transolution-cargo-caribbean-nv",
     "found": true,
@@ -5324,6 +5363,13 @@
     "address": "40, Parijsstraat, Paramaribo",
     "lat": 5.8501592,
     "lon": -55.1809531
+  },
+  "traverco-truck-tire-service-nv": {
+    "slug": "traverco-truck-tire-service-nv",
+    "found": true,
+    "osm_name": "Traverco",
+    "lat": 5.7997262,
+    "lon": -55.1764111
   },
   "triple-security-unit": {
     "slug": "triple-security-unit",
@@ -5787,12 +5833,42 @@
     "lat": 4.9493914,
     "lon": -55.1802633
   },
+  "advanced-makelaar-taxatie-bureau": {
+    "slug": "advanced-makelaar-taxatie-bureau",
+    "found": true,
+    "osm_name": "AX",
+    "address": "98, Hermitage Mall, Paramaribo",
+    "lat": 5.8199407,
+    "lon": -55.2047247
+  },
   "advocaten-kantoor-chocolaad-law-firm-chocolaad-trademark-bur": {
     "slug": "advocaten-kantoor-chocolaad-law-firm-chocolaad-trademark-bur",
     "found": true,
     "osm_name": "Ark",
     "lat": 4.9487968,
     "lon": -55.1807796
+  },
+  "apotheek-pharmacare": {
+    "slug": "apotheek-pharmacare",
+    "found": true,
+    "osm_name": "Apotheek",
+    "lat": 5.8320662,
+    "lon": -55.1985052
+  },
+  "artko-lelydorp": {
+    "slug": "artko-lelydorp",
+    "found": true,
+    "osm_name": "Lelydorp",
+    "address": "van drimmelen weg",
+    "lat": 5.6962534,
+    "lon": -55.2175832
+  },
+  "beauty-haven-paradise": {
+    "slug": "beauty-haven-paradise",
+    "found": true,
+    "osm_name": "Para",
+    "lat": 5.5925953,
+    "lon": -55.194591
   },
   "bordeaux-hills": {
     "slug": "bordeaux-hills",
@@ -5802,12 +5878,26 @@
     "lat": 5.8290964,
     "lon": -55.1495549
   },
+  "buildrent-solutioms-nv": {
+    "slug": "buildrent-solutioms-nv",
+    "found": true,
+    "osm_name": "Sol",
+    "lat": 5.8130387,
+    "lon": -55.2051013
+  },
   "cosy-home-suriname": {
     "slug": "cosy-home-suriname",
     "found": true,
     "osm_name": "Cosy",
     "lat": 5.831494,
     "lon": -55.161317
+  },
+  "de-hoeksteen-basisschool-college": {
+    "slug": "de-hoeksteen-basisschool-college",
+    "found": true,
+    "osm_name": "School",
+    "lat": 5.8786196,
+    "lon": -56.3335819
   },
   "guesthouse-la-ressource": {
     "slug": "guesthouse-la-ressource",
@@ -5868,6 +5958,13 @@
     "osm_name": "Sol",
     "lat": 5.8130387,
     "lon": -55.2051013
+  },
+  "traverco-track-service-nv": {
+    "slug": "traverco-track-service-nv",
+    "found": true,
+    "osm_name": "Traverco",
+    "lat": 5.7997262,
+    "lon": -55.1764111
   },
   "van-axel-dongen-revalidatie-service": {
     "slug": "van-axel-dongen-revalidatie-service",
