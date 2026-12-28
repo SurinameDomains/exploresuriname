@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-10-26",
+  "updated": "2026-12-28",
   "note": "Reference data for the Explore Suriname oil & gas section. Every figure below is sourced from operator, government or trade-press statements. Update the 'updated' field whenever rows change.",
   "sources": [
    {
@@ -41,7 +41,15 @@
    },
    {
     "label": "Staatsolie Annual Report 2025",
-    "url": "https://www.staatsolie.com/media/jyijfnix/staatsolie-annual-report-2025-web.pdf"
+    "url": "https://www.staatsolie.com/media/vdhpcuwm/staatsolie-annual-report-2025-web.pdf"
+   },
+   {
+    "label": "Staatsolie: KrakaWi investment decision (Nov 2026)",
+    "url": "https://www.staatsolie.com/en/news-media/news/petronas-and-staatsolie-take-final-investment-decision-on-suriname-s-first-offshore-gas-development/"
+   },
+   {
+    "label": "Government of Suriname: final draft of the Local Content Act (Dec 2026)",
+    "url": "https://gov.sr/local-content-board-overhandigt-finaal-concept-local-content-wet-aan-president-simons/"
    }
   ]
  },
@@ -101,8 +109,8 @@
    "water": "Deepwater",
    "operator": "PETRONAS (80%)",
    "partners": "Staatsolie 20%",
-   "status": "Pre-FID",
-   "note": "4,749 km2. Sloanea gas field declared commercial in November 2025; a floating LNG development is the leading concept, first gas around 2030, but the investment decision targeted for 2026 had not been taken by late October. The Roystonea and Fusaea oil finds and the more recent Caiman-1 and SAC-1 finds are under evaluation."
+   "status": "Development",
+   "note": "4,749 km2. The Sloanea gas field is being developed as the KrakaWi project: investment decision taken on 26 November 2026, four wells, a floating facility for about 1.5 million tonnes of LNG a year, first gas in mid-2030. The Roystonea and Fusaea oil finds and the more recent Caiman-1 and SAC-1 finds are under evaluation."
   },
   {
    "block": "Block 53",
@@ -212,7 +220,7 @@
    "block": "52",
    "year": "2020",
    "operator": "PETRONAS",
-   "result": "Gas. Declared commercial in November 2025; anchor for a possible FLNG project."
+   "result": "Gas. Declared commercial in November 2025; now being developed as the KrakaWi project."
   },
   {
    "name": "Sapakara South-1",
@@ -461,16 +469,22 @@
    "k": "past"
   },
   {
+   "y": "Nov 2026",
+   "t": "KrakaWi gas project approved",
+   "d": "PETRONAS (80%) and Staatsolie (20%) take the final investment decision on the Sloanea gas field in Block 52, Suriname's first offshore gas project: four wells and a floating LNG facility, about US$1.6 billion.",
+   "k": "past"
+  },
+  {
+   "y": "Dec 2026",
+   "t": "Local content act drafted",
+   "d": "The Local Content Board hands President Simons the final draft of a Local Content Act, with 64 articles. The government aims to send it to parliament in the first quarter of 2027.",
+   "k": "past"
+  },
+  {
    "y": "2026",
    "t": "The oil fund still has to be set up",
    "d": "Mineral revenue is meant to flow into the Savings and Stabilisation Fund. In September 2026 the President said it is not yet operational and its law must be amended again; the aim is to have it running before first oil revenue.",
    "k": "now"
-  },
-  {
-   "y": "Late 2026 or later",
-   "t": "Sloanea gas decision expected",
-   "d": "PETRONAS targeted an FID on a floating LNG development in Block 52 for 2026; by late October 2026 it had not been announced.",
-   "k": "future"
   },
   {
    "y": "Early 2027",
@@ -491,9 +505,9 @@
    "k": "future"
   },
   {
-   "y": "~2030",
+   "y": "Mid-2030",
    "t": "First gas",
-   "d": "If Sloanea is sanctioned, Suriname could export LNG for the first time. The IMF sees crude output peaking around 73 million barrels in 2030 and 2031.",
+   "d": "KrakaWi is expected to deliver Suriname's first offshore gas and its first LNG exports. The IMF sees crude output peaking around 73 million barrels in 2030 and 2031.",
    "k": "future"
   }
  ],
@@ -532,7 +546,7 @@
   },
   {
    "t": "FLNG",
-   "d": "Floating Liquefied Natural Gas. A vessel that chills gas to liquid at sea so it can be shipped. The leading concept for Sloanea."
+   "d": "Floating Liquefied Natural Gas. A vessel that chills gas to liquid at sea so it can be shipped. The KrakaWi project in Block 52 will use one."
   },
   {
    "t": "Cost oil / profit oil",
