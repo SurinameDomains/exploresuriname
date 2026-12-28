@@ -297,6 +297,9 @@ _SUB_FIXES = {
     "jobpower-group-n-v": {"facebook": "https://www.facebook.com/JobPowerGroupOfficial/"},
     "sana-budaya":        {"facebook": "https://www.facebook.com/sanabudaya/",
                            "drop_website": "https://www.vhji.sr"},                  # domain no longer resolves
+    "van-axel-dongen-revalidatie-service": {"drop_website": "https://www.axeldongen@gmail.com"},  # an e-mail address
+    "kwarts-appartementen": {"drop_website": "https://www,kwartsappartementen.com",          # typo: comma for a dot
+                             "website": "https://kwartsappartementen.com/"},
     "suundergrnd":        {"facebook": "https://www.facebook.com/suundergrnd/"},
     "rbl-stroop":         {"facebook": "https://www.facebook.com/RBLStroop/",
                            "drop_website": "https://www.facebook.com/share/14sNzZQ7WDS/",  # share link, not a site
@@ -333,7 +336,7 @@ try:
         if _fx.get("facebook") and not _BIZ[_sslug].get("facebook"):
             _BIZ[_sslug]["facebook"] = _fx["facebook"]
         if _fx.get("drop_website") and (_BIZ[_sslug].get("website") or "").strip().rstrip("/") == _fx["drop_website"].rstrip("/"):
-            _BIZ[_sslug]["website"] = ""
+            _BIZ[_sslug]["website"] = _fx.get("website", "")
         if _s.get("image"):  _SUB_IMGS[_sslug]   = _s["image"]
         if _s.get("subcat"): _SUB_SUBCAT[_sslug] = _s["subcat"]
         if _fx.get("subcat"): _SUB_SUBCAT[_sslug] = _fx["subcat"]   # repo-side type correction
@@ -6715,7 +6718,7 @@ def fetch_cbvs_rates():
 # Each bank carries a live flag; on failure we fall back to last-known values.
 
 BANK_RATES_FALLBACK = [
-    {"key": "finabank",   "name": "Finabank",      "site": "https://www.finabanknv.com/service-desk/koersen-rates/", "domain": "finabanknv.com",
+    {"key": "finabank",   "name": "Finabank",      "site": "https://www.finabanknv.com/wisselkoersen/", "domain": "finabanknv.com",
      "usd": (37.46, 37.82), "eur": (42.76, 43.19)},
     {"key": "hakrinbank", "name": "Hakrinbank",    "site": "https://www.hakrinbank.com/en/private/foreign-exchange/", "domain": "hakrinbank.com",
      "usd": (37.40, 37.82), "eur": (42.65, 43.16)},
@@ -6741,13 +6744,14 @@ def _bank_table_rows(tbl_html):
                for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.DOTALL | re.IGNORECASE)]
 
 def _fetch_finabank_rates():
-    # Rates page publishes a small table with "USD GIRAAL <aankoop> <verkoop>" rows.
-    raw  = _bank_http_get("https://www.finabanknv.com/service-desk/koersen-rates/")
+    # Rates page (new site, Dec 2026) has a table with "USD-giro <bank koopt> <bank verkoopt>"
+    # rows; the old site wrote "USD GIRAAL". A second table with EUR/USD cross rates is ignored.
+    raw  = _bank_http_get("https://www.finabanknv.com/wisselkoersen/")
     text = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", raw)))
-    usd  = re.search(r"USD\s+GIRAAL\s+([\d.,]+)\s+([\d.,]+)", text, re.IGNORECASE)
-    eur  = re.search(r"EUR\s+GIRAAL\s+([\d.,]+)\s+([\d.,]+)", text, re.IGNORECASE)
+    usd  = re.search(r"USD[\s-]+GIRO?(?:AAL)?\s+([\d.,]+)\s+([\d.,]+)", text, re.IGNORECASE)
+    eur  = re.search(r"EUR[\s-]+GIRO?(?:AAL)?\s+([\d.,]+)\s+([\d.,]+)", text, re.IGNORECASE)
     if not (usd and eur):
-        raise ValueError("GIRAAL rows not found")
+        raise ValueError("giro rows not found")
     _n = lambda s: float(s.replace(",", "."))
     return (_n(usd.group(1)), _n(usd.group(2))), (_n(eur.group(1)), _n(eur.group(2)))
 
@@ -6843,7 +6847,7 @@ def _bank_last_good_save(d):
 def fetch_bank_rates():
     """
     USD/EUR buy-sell from four commercial banks, scraped from each bank's own
-    published rates (Finabank GIRAAL text, Hakrinbank and Republic rate tables,
+    published rates (Finabank giro table, Hakrinbank and Republic rate tables,
     DSB JSON endpoint). Every live answer is kept in data/bank_rates_last_good.json.
     A bank whose fetch fails shows that copy (live False) while it is younger than
     BANK_STALE_H hours; older or missing = the bank is left out of the list, so the
@@ -17224,7 +17228,8 @@ def build_events_page():
             "blurb": _cs.get("blurb", ""),
             "more": _cs.get("more", ""),
             "tip": " ".join(_know),
-            "website": _cs.get("website", ""),
+            # an e-mail address typed as a website ("https://name@host") is no link
+            "website": "" if "@" in (_cs.get("website") or "").split("//")[-1].split("/")[0] else (_cs.get("website") or ""),
             "organizer": _cs.get("organizer", ""),
             "free": bool(_cs.get("free")),
             "price": (_cs.get("price") or "").strip(),

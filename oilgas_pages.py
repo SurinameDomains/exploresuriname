@@ -286,9 +286,7 @@ def _build_hub(ctx, D):
             ["Flagship project", "GranMorgu. Two fields, Sapakara South and Krabdagu, 150 km offshore, "
              "developed with subsea wells feeding one FPSO rated at 220,000 barrels a day."],
             ["Who runs it", "TotalEnergies operates with 40%. APA Corporation holds 40%, Staatsolie 20%."],
-            ["The gas story", "PETRONAS declared the Sloanea field in Block 52 commercial in late 2025. "
-             "A floating LNG development is the leading concept; the investment decision, targeted for "
-             "2026, had not been taken by late October. First gas around 2030."],
+            ["The gas story", "PETRONAS and Staatsolie approved KrakaWi on 26 November 2026: the development of the Sloanea gas field in Block 52, with four wells and a floating LNG facility, for about US$1.6 billion. First gas is expected in mid-2030."],
             ["Who governs it", "Ministry of Oil, Gas and Environment for policy, Staatsolie for the "
              "acreage and contracts, the National Environment Authority for permits."],
             ["Where the money goes", "Royalty, profit oil, 36% income tax and Staatsolie dividends, "
@@ -420,8 +418,7 @@ def _build_blocks(ctx, D):
          "Block 58, operated by TotalEnergies. The Sapakara South and Krabdagu fields inside it are the "
          "basis of the GranMorgu development, holding more than 750 million barrels."),
         ("Which block has the gas?",
-         "Block 52, operated by PETRONAS. The Sloanea field was declared commercial in late 2025, and "
-         "cumulative discoveries in the block exceed one billion barrels of oil equivalent."),
+         "Block 52, operated by PETRONAS (80%) with Staatsolie (20%). Its Sloanea gas field is being developed as the KrakaWi project, approved on 26 November 2026. Cumulative discoveries in the block exceed one billion barrels of oil equivalent."),
         ("Is ExxonMobil in Suriname?",
          "ExxonMobil has held interests in Suriname acreage, including a past position in Block 52, but "
          "it is not the operator of any of the blocks now heading toward development. The operators "
@@ -673,8 +670,7 @@ def _build_timeline(ctx, D):
          "2028 is the target for GranMorgu, the first offshore development. There is no published date "
          "within that year. Onshore production has been running continuously since 1982."),
         ("When will Suriname produce gas?",
-         "Around 2030, if PETRONAS sanctions the Sloanea development in Block 52. A final investment "
-         "decision was targeted for the second half of 2026, with floating LNG the leading concept."),
+         "Mid-2030, according to PETRONAS and Staatsolie. On 26 November 2026 they took the final investment decision on KrakaWi, which develops the Sloanea field in Block 52 with four wells and a floating LNG facility."),
         ("What happens after first oil?",
          "GranMorgu ramps toward 220,000 barrels a day, and the IMF projects Suriname&#8217;s crude output "
          "peaking around 73 million barrels in 2030 and 2031. Beyond that depends on new final investment "
@@ -730,7 +726,7 @@ def _build_timeline(ctx, D):
         _table(["Risk", "Effect"], [
             ["Yard or commissioning delay", "The single most common cause of FPSO slippage. Pushes first oil directly."],
             ["Development drilling pace", "Fewer wells ready at start-up means a slower ramp rather than a later start."],
-            ["Sloanea FID timing", "The Block 52 gas decision, targeted for 2026, had not been taken by late October; further slippage moves first gas out from around 2030."],
+            ["KrakaWi schedule", "The Block 52 gas project was approved in November 2026. Any delay in building the floating LNG facility would push first gas back from mid-2030."],
             ["Oil price", "A sustained fall changes appetite for the next final investment decision, not GranMorgu itself, which is already sanctioned."],
             ["Institutional readiness", "Does not delay production, but the IMF has argued it determines whether the revenue is handled well."],
         ]))
@@ -893,7 +889,7 @@ def _build_contracts(ctx, D):
 
     body += _sources_block(D["meta"], extra=[
         {"label": "Staatsolie: bidding and fiscal terms",
-         "url": "https://www.staatsolie.com/en/shi/"},
+         "url": "https://www.staatsolie.com/en/investors/investing-offshore/"},
     ])
 
     return _page(
@@ -1089,11 +1085,7 @@ def _build_jobs(ctx, D):
          "asked about safety management, insurance, financial standing and quality certification long "
          "before anyone discusses price."),
         ("Does Suriname have a local content law?",
-         "No. As of 2026 preference for local suppliers and workers is written into the petroleum law and "
-         "into production sharing contracts, and a national local content programme started in 2026, but "
-         "there is no dedicated local content act with mandatory targets and enforcement yet. The Local "
-         "Content Board has drafted a preliminary bill, and the government plans to send it to parliament "
-         "in 2027. This is the sector&#8217;s most-argued gap, particularly compared with Guyana."),
+         "No. As of 2026 preference for local suppliers and workers is written into the petroleum law and into production sharing contracts, and a national local content programme started in 2026, but there is no dedicated local content act with mandatory targets and enforcement yet. The Local Content Board handed the President a final draft in December 2026, and the government aims to send it to parliament in early 2027. This is the sector&#8217;s most-argued gap, particularly compared with Guyana."),
         ("What is the NATIN Oil and Gas programme?",
          "A technical education track at the Natuur Technisch Instituut Suriname, created with Staatsolie, "
          "the Ministry of Education and international operators. The first cohort ran from October 2022 to "
@@ -1183,11 +1175,7 @@ def _build_jobs(ctx, D):
         'of a national local content programme, with the ambition that Surinamese firms and workers hold '
         'materially bigger roles by 2029, and its 2026 budget carries a line for developing the policy.</p>'
         '<p class="text-gray-700 text-sm leading-relaxed mb-3">'
-        'What does not exist is a local content act: binding percentage targets, a dedicated enforcement '
-        'office and penalties. The Local Content Board has written a preliminary bill and will advise on a '
-        'Local Content Authority; the government plans to send the act to parliament in 2027, before first '
-        'oil. Until then Suriname works without the instrument Guyana used, which is the criticism most '
-        'often made by local business organisations.</p>'
+        'What does not exist is a local content act: binding percentage targets, a dedicated enforcement office and penalties. On 8 December 2026 the Local Content Board handed the President its final draft, 64 articles that also provide for a supervisory authority; the government aims to send it to parliament in early 2027. Until it is adopted Suriname works without the instrument Guyana used, which is the criticism most often made by local business organisations.</p>'
         '<p class="text-gray-700 text-sm leading-relaxed">'
         'Practically, that means a Surinamese company cannot rely on a quota. It has to be genuinely '
         'competitive on safety, certification and delivery, and it has to be registered before the tender '
@@ -1196,12 +1184,12 @@ def _build_jobs(ctx, D):
     body += card("Where to look", "Useful links",
         _defs([
             ("Staatsolie local content",
-             "<a href='https://www.staatsolie.com/en/local-content/' rel='nofollow noopener' target='_blank' "
-             "class='font-semibold' style='color:var(--forest2)'>staatsolie.com/en/local-content</a>, "
+             "<a href='https://www.staatsolie.com/en/for-suppliers/' rel='nofollow noopener' target='_blank' "
+             "class='font-semibold' style='color:var(--forest2)'>staatsolie.com/en/for-suppliers</a>, "
              "including supplier registration and workforce development"),
             ("Staatsolie careers",
-             "<a href='https://www.staatsolie.com/en/career/' rel='nofollow noopener' target='_blank' "
-             "class='font-semibold' style='color:var(--forest2)'>staatsolie.com/en/career</a>"),
+             "<a href='https://www.staatsolie.com/en/careers/' rel='nofollow noopener' target='_blank' "
+             "class='font-semibold' style='color:var(--forest2)'>staatsolie.com/en/careers</a>"),
             ("Ministry vacancies and tenders",
              "<a href='https://gov.sr/ministeries/ministerie-van-olie-gas-en-milieu/aanbestedingen/' "
              "rel='nofollow noopener' target='_blank' class='font-semibold' style='color:var(--forest2)'>"
@@ -1215,7 +1203,7 @@ def _build_jobs(ctx, D):
 
     body += _sources_block(D["meta"], extra=[
         {"label": "Staatsolie: local content and supplier registration",
-         "url": "https://www.staatsolie.com/en/local-content/"},
+         "url": "https://www.staatsolie.com/en/for-suppliers/"},
     ])
 
     return _page(
