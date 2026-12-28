@@ -41,6 +41,9 @@
   if (LANG === "en" && QL && HREFLANG[QL]) {
     var alt = doc.querySelector('link[rel="alternate"][hreflang="' + HREFLANG[QL] + '"]');
     if (alt) { location.replace(alt.href + (HL ? "" : location.hash)); return; }
+    /* old ?lang=xx link: forward to #lang=xx, so the ?lang= URL is a redirect and
+       never a second, translated copy of this page in Google (28 Dec 2026) */
+    if (!HL) { location.replace(location.pathname + "#lang=" + QL); return; }
     LANG = QL;
     html.setAttribute("lang", HTML_LANG[QL] || QL);
     doc.querySelectorAll("[data-k]").forEach(function (el) {
