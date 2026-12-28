@@ -600,7 +600,7 @@ C("furniture", "Furniture & home", "Meubels & wonen", "Muebles y hogar", "家具
   "meubels, meubel, meubelzaak, meubelwinkel, woninginrichting, interieur, wonen, furniture, home furniture, sofa, "
   "zitbank, bed, bedden, matras, matrassen, mattress, kast, kasten, klerenkast, tafel, stoelen, eettafel, keuken, "
   "keukens, kitchen, gordijnen, curtains, rotan, rattan, decoratie, home decor, woonaccessoires",
-  sub="home-furniture", rx=r"furnitur|meubel|\bsofas?\b|mattress|matras|\bbeds?\b(?! and breakfast)|curtain|gordijn|home decor|kitchen (cabinets|furniture|design)|keukens\b",
+  sub="home-furniture", rx=r"furnitur|meubel|\bsofas?\b|mattress|matras|(?<!hospital )\bbeds?\b(?! and breakfast)|curtain|gordijn|home decor|kitchen (cabinets|furniture|design)|keukens\b",
   scope="HV", r="carpenter electronics", fx="carpenter")
 C("electronics", "Electronics & appliances", "Elektronica & witgoed", "Electrónica y electrodomésticos", "电子产品与家电", "Électronique & électroménager", "Eletrônicos e eletrodomésticos",
   "elektronica, electronica, electronics, witgoed, apparaten, huishoudelijke apparaten, appliances, home appliances, koelkast, "

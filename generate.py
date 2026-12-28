@@ -352,6 +352,25 @@ for _sslug in [_x for _v in _SUB_BY_CAT.values() for _x in _v]:
     if isinstance(_o, dict) and _sslug in _BIZ:
         _ovr_apply(_sslug, _o)
 
+# Owners often send their text in Dutch, so the English page showed Dutch (28 Dec
+# 2026). data/listing_texts.json holds an English version per slug, used only while
+# the listing still carries exactly the text it was made from ("src" = md5): a newer
+# text from the owner or the admin panel always wins. Dutch is in translations.json.
+try:
+    import hashlib as _lth
+    _lt_n = 0
+    for _ls, _lt in json.loads((Path(__file__).parent / "data" / "listing_texts.json")
+                               .read_text(encoding="utf-8")).items():
+        _lb = _BIZ.get(_ls)
+        if _lb and _lt.get("en") and _lth.md5((_lb.get("description") or "").strip()
+                                             .encode("utf-8")).hexdigest() == _lt.get("src"):
+            _lb["description"] = _lt["en"]
+            _JSON_DESCS[_ls] = _lt["en"]
+            _lt_n += 1
+    print(f"  English text for {_lt_n} listings written in another language")
+except Exception as _err:
+    print(f"  Warning: data/listing_texts.json not used ({_err})")
+
 # ── Approved public event submissions (Submit your event form) ────────────────
 # Anyone can propose an event at /submit-event.html. Nothing is published until
 # it is approved in the admin panel. Approved rows arrive here and are appended
@@ -5756,6 +5775,29 @@ def _admin_extra(slug, b):
         if _e.get("lat") is not None and _e.get("lon") is not None:
             _g, _gs = f'{float(_e["lat"]):.5f},{float(_e["lon"]):.5f}', "osm"
     return {"hours": _h, "hours_src": _hs, "geo": _g, "geo_src": _gs}
+
+
+_G_BARE: set = set()      # listings with nothing to act on, filled by main()
+
+def _listing_bare(slug, b):
+    """No phone, website, e-mail or Facebook, no street address, no hours and no map
+    pin: nothing a visitor from Google could use. The page stays up but is kept out of
+    Google and the sitemap (28 Dec 2026); it returns by itself once one fact is added."""
+    if slug in _CHAIN_OF or slug in _ADMIN_FEATURED:
+        return False
+    _x = _admin_extra(slug, _BIZ.get(slug) or b)
+    if _x["hours"] or _x["geo"]:
+        return False
+    for _d in (b, _BIZ.get(slug) or {}):
+        if any((_d.get(_k) or "").strip() for _k in ("phone", "website", "email", "facebook")):
+            return False
+        # anything more precise than a town or district name counts as an address
+        if re.sub(r"(?i)\b(?:paramaribo|suriname|nieuw|nickerie|wanica|commewijne|para|lelydorp|saramacca|"
+                  r"marowijne|moengo|noord|zuid|centrum|district)\b|[\s,.-]", "", _d.get("address") or ""):
+            return False
+        if re.search(r"(?i)\w+(?:straat|weg|laan)\s+(?:no\.?\s*)?\d|\+597", _d.get("description") or ""):
+            return False
+    return True
 
 
 with open("data/admin_listings.json", "w", encoding="utf-8") as _al_f:
@@ -33357,6 +33399,8 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
     for slug in biz_slugs:
         if slug in _act_nat_set:
             continue  # already included in act/nat loop below — prevents duplicates
+        if slug in _G_BARE:
+            continue  # kept out of Google, see _listing_bare()
         loc = SITE_URL + "/listing/" + slug + "/"
         urls.append(
             f"  <url>\n"
@@ -33368,6 +33412,8 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         )
 
     for slug in act_slugs + nat_slugs:
+        if slug in _G_BARE:
+            continue
         loc = SITE_URL + "/listing/" + slug + "/"
         urls.append(
             f"  <url>\n"
@@ -37676,6 +37722,11 @@ if __name__ == "__main__":
         if not b:
             continue
         html    = _og_swap(_wide_scale_units(build_listing_page(slug, b)), _og_listing_card_key(slug))
+        if _listing_bare(slug, b):
+            _G_BARE.add(slug)
+            html = html.replace('<meta name="robots" content="max-image-preview:large">',
+                                '<meta name="robots" content="max-image-preview:large">\n'
+                                '  <meta name="googlebot" content="noindex,follow">', 1)
         out_dir = Path("listing") / slug
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "index.html").write_text(html, encoding="utf-8")
