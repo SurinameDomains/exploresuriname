@@ -11660,6 +11660,7 @@ window.addEventListener('click',function(ev){
       "sameAs": "https://en.wikipedia.org/wiki/Suriname"
     }},
     "knowsAbout": ["Suriname", "Paramaribo", "Travel", "Restaurants", "Hotels", "Tourism"],
+    "founder": {{"@type": "Person", "name": "Aman Bhulai"}},
     "email": "{CONTACT_EMAIL}",
     "telephone": "{CONTACT_TEL}",
     "contactPoint": {{
@@ -20270,7 +20271,7 @@ def build_visitor_guide_page():
 
 <main class="max-w-5xl mx-auto px-5 py-12 pb-24">
 
-  <!-- SURINAME AT A GLANCE: quick-facts table (high-extraction summary for search and AI answers) -->
+  <!-- At a glance -->
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-6">
     <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color:var(--forest2)">Suriname at a Glance</p>
     <h2 class="serif text-xl font-bold text-gray-900 mb-3">Suriname travel facts</h2>
@@ -29957,7 +29958,7 @@ def build_itinerary_page():
             'Before you book anything, read ' + _ilink("visitor-guide.html", "The Basics")
             + ' for visas, SIM cards and money, and check ' + _ilink("is-suriname-safe.html", "our safety guide") + '.</p>')
 
-    body += ('<!-- SURINAME ITINERARY: at-a-glance summary (high-extraction for search and AI answers) -->'
+    body += ('<!-- At a glance -->'
              '<section class="it-plan" id="plan">'
              '<p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color:var(--forest2)">How Long Do You Need</p>'
              '<h2 class="serif text-xl font-bold text-gray-900 mb-3">5, 7 or 10 days in Suriname</h2>'
@@ -30178,7 +30179,7 @@ def build_safety_page():
             'theft in busy city areas, road conditions after dark and the usual tropical health planning. '
             'None of them should stop you coming; all of them are manageable with the advice below.</p></div>')
 
-    body += '<!-- IS SURINAME SAFE: at-a-glance summary (high-extraction for search and AI answers) --><div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-6"><p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color:var(--forest2)">Safety at a Glance</p><h2 class="serif text-xl font-bold text-gray-900 mb-3">Is Suriname safe? Quick summary</h2><p class="text-gray-700 text-sm leading-relaxed mb-5">Yes, with normal precautions. Suriname is one of the quieter parts of South America and most visits are trouble free. The table below summarises the practical points covered on this page.</p><div class="overflow-x-auto"><table class="w-full text-sm"><tbody><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Overall</th><td class="py-3 text-gray-700 align-top">Generally safe. One of the quieter parts of South America, and most visits are trouble free.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Main risk</th><td class="py-3 text-gray-700 align-top">Petty theft (pickpocketing and bag snatching) in busy city spots such as the Central Market and bus stops.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Paramaribo at night</th><td class="py-3 text-gray-700 align-top">Busy hotel and restaurant strips are fine. Use a registered taxi or ride-hailing app rather than walking quiet, unlit streets.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Solo female travellers</th><td class="py-3 text-gray-700 align-top">Many travel without problems. Arrange airport pickup, prefer registered taxis at night and book interior trips with licensed operators.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Driving</th><td class="py-3 text-gray-700 align-top">Suriname drives on the left. Roads outside the city are unlit, so drive long routes such as Albina or Nickerie in daylight.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">The interior</th><td class="py-3 text-gray-700 align-top">Remote rather than dangerous. Phone coverage is patchy, so travel with licensed local operators.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Tap water</th><td class="py-3 text-gray-700 align-top">Generally drinkable in central Paramaribo. Use bottled or purified water elsewhere and in the interior.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Health</th><td class="py-3 text-gray-700 align-top">Yellow fever vaccination recommended, and a certificate required if arriving from a risk country. Malaria-free since 2025, but dengue and chikungunya circulate: use repellent day and night.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Money</th><td class="py-3 text-gray-700 align-top">Cash based. Exchange at licensed cambios or banks, and use ATMs in daylight, preferably inside bank branches.</td></tr><tr><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Emergencies</th><td class="py-3 text-gray-700 align-top">Police 115, Ambulance 113, Fire 110.</td></tr></tbody></table></div></div>'
+    body += '<!-- At a glance --><div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 mb-6"><p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color:var(--forest2)">Safety at a Glance</p><h2 class="serif text-xl font-bold text-gray-900 mb-3">Is Suriname safe? Quick summary</h2><p class="text-gray-700 text-sm leading-relaxed mb-5">Yes, with normal precautions. Suriname is one of the quieter parts of South America and most visits are trouble free. The table below summarises the practical points covered on this page.</p><div class="overflow-x-auto"><table class="w-full text-sm"><tbody><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Overall</th><td class="py-3 text-gray-700 align-top">Generally safe. One of the quieter parts of South America, and most visits are trouble free.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Main risk</th><td class="py-3 text-gray-700 align-top">Petty theft (pickpocketing and bag snatching) in busy city spots such as the Central Market and bus stops.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Paramaribo at night</th><td class="py-3 text-gray-700 align-top">Busy hotel and restaurant strips are fine. Use a registered taxi or ride-hailing app rather than walking quiet, unlit streets.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Solo female travellers</th><td class="py-3 text-gray-700 align-top">Many travel without problems. Arrange airport pickup, prefer registered taxis at night and book interior trips with licensed operators.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Driving</th><td class="py-3 text-gray-700 align-top">Suriname drives on the left. Roads outside the city are unlit, so drive long routes such as Albina or Nickerie in daylight.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">The interior</th><td class="py-3 text-gray-700 align-top">Remote rather than dangerous. Phone coverage is patchy, so travel with licensed local operators.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Tap water</th><td class="py-3 text-gray-700 align-top">Generally drinkable in central Paramaribo. Use bottled or purified water elsewhere and in the interior.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Health</th><td class="py-3 text-gray-700 align-top">Yellow fever vaccination recommended, and a certificate required if arriving from a risk country. Malaria-free since 2025, but dengue and chikungunya circulate: use repellent day and night.</td></tr><tr class="border-b border-gray-100"><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Money</th><td class="py-3 text-gray-700 align-top">Cash based. Exchange at licensed cambios or banks, and use ATMs in daylight, preferably inside bank branches.</td></tr><tr><th class="py-3 pr-4 text-left font-semibold text-gray-900 align-top w-2/5">Emergencies</th><td class="py-3 text-gray-700 align-top">Police 115, Ambulance 113, Fire 110.</td></tr></tbody></table></div></div>'
 
     body += _hub_card("In the City", "Paramaribo by Day and Night",
         '<p class="text-gray-700 text-sm leading-relaxed mb-3">'
@@ -31175,20 +31176,20 @@ def build_about_page():
     """Static About page — establishes site identity for Google AdSense review."""
     return f"""{PAGE_HEAD}
   <title>About Explore Suriname | Independent Local Guide</title>
-  <meta name="description" content="Explore Suriname is an independent travel and lifestyle guide to Suriname, covering restaurants, hotels, nature, activities, currency rates and local news.">
+  <meta name="description" content="Who runs Explore Suriname, the independent guide founded by Aman Bhulai, and how its listings, events and live information are collected and checked.">
   <link rel="canonical" href="{SITE_URL}/about.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Explore Suriname">
   <meta property="og:url" content="{SITE_URL}/about.html">
   <meta property="og:title" content="About Explore Suriname | Independent Local Guide">
-  <meta property="og:description" content="Explore Suriname is an independent travel and lifestyle guide to Suriname.">
+  <meta property="og:description" content="Who runs Explore Suriname, the independent guide founded by Aman Bhulai, and how its listings, events and live information are collected and checked.">
   <meta property="og:image" content="{SITE_URL}/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About Explore Suriname | Independent Local Guide">
-  <meta name="twitter:description" content="Explore Suriname is an independent travel and lifestyle guide to Suriname, covering restaurants, hotels, nature, activities, currency rates and local news.">
+  <meta name="twitter:description" content="Who runs Explore Suriname, the independent guide founded by Aman Bhulai, and how its listings, events and live information are collected and checked.">
   <meta name="twitter:image" content="{SITE_URL}/og-image.jpg">
   <script type="application/ld+json">
-  {{"@context":"https://schema.org","@type":"AboutPage","name":"About Explore Suriname","url":"{SITE_URL}/about.html","description":"Explore Suriname is an independent travel and lifestyle guide to Suriname.","isPartOf":{{"@type":"WebSite","name":"Explore Suriname","url":"{SITE_URL}/"}}}}
+  {{"@context":"https://schema.org","@type":"AboutPage","name":"About Explore Suriname","url":"{SITE_URL}/about.html","description":"Who runs Explore Suriname, the independent guide founded by Aman Bhulai, and how its listings, events and live information are collected and checked.","mainEntity":{{"@type":"Organization","name":"Explore Suriname","url":"{SITE_URL}/","founder":{{"@type":"Person","name":"Aman Bhulai"}}}},"isPartOf":{{"@type":"WebSite","name":"Explore Suriname","url":"{SITE_URL}/"}}}}
   </script>
   <script type="application/ld+json">
   {{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Home","item":"{SITE_URL}/"}},{{"@type":"ListItem","position":2,"name":"About","item":"{SITE_URL}/about.html"}}]}}
@@ -31221,6 +31222,29 @@ def build_about_page():
       Portuguese. If you have a listing to add or a correction to suggest, please
       <a href="contact.html" style="color:var(--forest2)">get in touch</a>.
     </p>
+  </div>
+
+  <div id="founder" class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-6">
+    <h2 class="serif text-2xl font-bold text-gray-900 mb-4">Who runs Explore Suriname</h2>
+    <p class="text-gray-700 leading-relaxed mb-4">Explore Suriname was founded by Aman Bhulai, who also runs it. He started it to bring useful information about Suriname together in one place, for the people who live here and for everyone who visits.</p>
+    <p class="text-gray-700 leading-relaxed">It is an independent guide. It is not a government website or a tour operator, and it carries no advertising. Adding a business or an event is free.</p>
+  </div>
+
+  <div id="how-we-work" class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-6">
+    <h2 class="serif text-2xl font-bold text-gray-900 mb-4">How we collect and check information</h2>
+    <h3 class="font-semibold text-gray-900 mb-1" translate="no" data-l10n='{{"nl": "Bedrijven en plekken", "es": "Negocios y lugares", "zh": "商家与地点", "fr": "Entreprises et lieux", "pt": "Empresas e lugares"}}'>Listings</h3>
+    <p class="text-gray-700 leading-relaxed mb-4">We add most places ourselves, using public information such as a business&rsquo;s own website and social media pages, official lists and maps. Businesses can also add their own listing, and we review every submission before it is published.</p>
+    <h3 class="font-semibold text-gray-900 mb-1" translate="no" data-l10n='{{"nl": "Evenementen", "es": "Eventos", "zh": "活动", "fr": "Événements", "pt": "Eventos"}}'>Events</h3>
+    <p class="text-gray-700 leading-relaxed mb-4">Events come from the organisers and from public announcements. We review them before they appear on the calendar.</p>
+    <h3 class="font-semibold text-gray-900 mb-1">Rates, flights, weather and notices</h3>
+    <p class="text-gray-700 leading-relaxed mb-4">This information comes from the sources named on each page, such as the Central Bank of Suriname for exchange rates.</p>
+    <h3 class="font-semibold text-gray-900 mb-1" translate="no" data-l10n='{{"nl": "Correcties", "es": "Correcciones", "zh": "更正", "fr": "Corrections", "pt": "Correções"}}'>Corrections</h3>
+    <p class="text-gray-700 leading-relaxed">Opening hours, prices and phone numbers can change, so check with the business before you make a special trip. See something that is wrong or out of date? Tell us and we will look into it.</p>
+    <div class="flex flex-wrap gap-x-6 gap-y-2 mt-4 text-sm font-semibold">
+      <a href="submit-business.html" style="color:var(--forest2)">Add your business</a>
+      <a href="submit-event.html" style="color:var(--forest2)">Submit your event</a>
+      <a href="contact.html" style="color:var(--forest2)">Report a correction</a>
+    </div>
   </div>
 
   <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-6">
