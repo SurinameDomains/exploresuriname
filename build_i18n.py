@@ -2244,6 +2244,44 @@ KNOWN = {}   # build cache of the last run (set in main before the workers fork)
 _MOVED_RE = re.compile(r'<meta name="esr-moved" content="([^"|]+)\|([^"]+)">')
 
 
+# ── Copies hidden from Google only (28 Dec 2026, after the 18 Dec traffic drop) ─
+# The es/zh/fr/pt copies of business listings and of community events (their text
+# is English on purpose) get <meta name="googlebot" content="noindex,follow"> and
+# stay out of the sitemap. Visitors, Bing and the language menu are unaffected.
+# English, Dutch, the holiday/annual events of events.json (hand translated) and
+# every other section stay in Google. To undo: make G_HIDE_LANGS an empty tuple.
+G_HIDE_LANGS = ("es", "zh", "fr", "pt")
+try:
+    _G_OWN_EVENTS = {str(e.get("id")) for e in
+                     json.load(open(ROOT / "events.json", encoding="utf-8")).get("events", []) if e.get("id")}
+except Exception:
+    _G_OWN_EVENTS = None        # unreadable: hide no event page
+
+def google_hidden(path: str, lang: str) -> bool:
+    """path = English file or URL path, e.g. listing/x/index.html, /event-y"""
+    if lang not in G_HIDE_LANGS:
+        return False
+    p = path.lstrip("/")
+    if p.startswith("listing/"):
+        return True
+    if p.startswith("event-") and _G_OWN_EVENTS:
+        return re.sub(r"\.html$", "", p)[len("event-"):] not in _G_OWN_EVENTS
+    return False
+
+def inject_google_hidden(soup, rel: str, lang: str):
+    head = soup.head
+    if head is None or not google_hidden(rel, lang):
+        return
+    if head.select_one("meta[http-equiv='refresh'], meta[name='googlebot']"):
+        return
+    rb = head.select_one("meta[name='robots']")
+    if rb is not None and "noindex" in (rb.get("content") or ""):
+        return
+    tag = soup.new_tag("meta")
+    tag["name"] = "googlebot"
+    tag["content"] = "noindex,follow"
+    (rb.insert_after if rb is not None else head.append)(tag)
+
 def process_page(job):
     """One English page: always re-finalize EN, emit nl/es only when stale.
 
@@ -2351,6 +2389,7 @@ def process_page(job):
             for lang in targets:
                 soup = BeautifulSoup(src_html, "lxml")
                 localize(soup, lang, rel, langs)
+                inject_google_hidden(soup, rel, lang)
                 out = ROOT / lang / rel
                 out.parent.mkdir(parents=True, exist_ok=True)
                 out.write_text(serialize(soup), encoding="utf-8")
@@ -2622,6 +2661,8 @@ def localize_sitemap(partial_langs=None):
         _lm = _tag(blk, "lastmod") or ""
         _bk = _bucket(path)
         for code in partial_langs.get(path, ALL_LANGS):
+            if google_hidden(path, code):
+                continue
             pre = "" if code == "en" else f"/{code}"
             _name = f"{_bk}-{code}"
             parts.setdefault(_name, []).append(

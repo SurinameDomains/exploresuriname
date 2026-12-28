@@ -33175,6 +33175,18 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
     except Exception:
         _lastmod_cache = {}
 
+    def _lm_content(html):
+        """What a lastmod may depend on: title, meta description and <main>.
+        Menu, footer, CSS and script versions are left out (28 Dec 2026): a new
+        menu item used to move the date of ~9,000 URLs whose content had not
+        changed. "v": 2 marks cache entries hashed this way; older entries keep
+        their date the first time they are re-hashed."""
+        _m = _re.search(r"<main\b.*</main>", html, _re.S)
+        if not _m:
+            return html
+        _hd = _re.findall(r"<title>.*?</title>|<meta name=\"description\"[^>]*>", html[:_m.start()], _re.S)
+        return "".join(_hd) + _m.group(0)
+
     def _listing_lastmod(slug):
         """Return lastmod date for a listing — only updates when HTML changes."""
         html_path = Path("listing") / slug / "index.html"
@@ -33185,7 +33197,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
             # the utility rail (date, USD rate, temperature) and a versioned
             # tailwind.css link, so hashing the raw file moved every lastmod to
             # "today" on every build.
-            _norm = html_path.read_text(encoding="utf-8", errors="ignore")
+            _norm = _lm_content(html_path.read_text(encoding="utf-8", errors="ignore"))
             for _patt in _VOLATILE_PATTS:
                 _norm = _patt.sub("", _norm)
             h = _hl.md5(_norm.encode("utf-8")).hexdigest()
@@ -33194,7 +33206,10 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         _prev = _lastmod_cache.get(slug) or {}
         if _prev.get("hash") == h:
             return _prev["date"]
-        _entry = {"hash": h, "date": today}
+        if _prev.get("date") and _prev.get("v") != 2:      # hash method changed, not the page
+            _prev.update(hash=h, v=2)
+            return _prev["date"]
+        _entry = {"hash": h, "date": today, "v": 2}
         # first_seen: the build date a slug first entered this cache (added
         # 14 Oct 2026 for the homepage "new listings" rail). Entries older
         # than that carry no first_seen on purpose: "unknown" beats "today".
@@ -33241,13 +33256,21 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
             norm = _p.read_text(encoding="utf-8", errors="ignore")
         except Exception:
             return today
+        # a finished Flora & Fauna page (kept from the last build) = unchanged source
+        if 'name="ff-built"' in norm[:8192] and _lastmod_cache.get("static:" + fname, {}).get("date"):
+            return _lastmod_cache["static:" + fname]["date"]
+        norm = _lm_content(norm)
         for _patt in _VOLATILE_PATTS:
             norm = _patt.sub("", norm)
         _h = _hl.md5(norm.encode("utf-8")).hexdigest()
         _key = "static:" + fname
-        if _lastmod_cache.get(_key, {}).get("hash") == _h:
-            return _lastmod_cache[_key]["date"]
-        _lastmod_cache[_key] = {"hash": _h, "date": today}
+        _prev = _lastmod_cache.get(_key) or {}
+        if _prev.get("hash") == _h:
+            return _prev["date"]
+        if _prev.get("date") and _prev.get("v") != 2:      # hash method changed, not the page
+            _prev.update(hash=_h, v=2)
+            return _prev["date"]
+        _lastmod_cache[_key] = {"hash": _h, "date": today, "v": 2}
         return today
 
     static_pages = [
@@ -33364,11 +33387,10 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
 
 def build_robots():
     """Return robots.txt content."""
-    # Disallow ?lang=: old Flora & Fauna language links (replaced by #lang= on
-    # 19 Oct 2026). Google kept re-crawling ~28k of them (GSC 4 Dec 2026: 2/3 of
-    # "Crawled - currently not indexed" examples), spending crawl on URLs that are
-    # never indexed while real pages waited in "Discovered". No page uses ?lang=.
-    return (f"User-agent: *\nAllow: /\nDisallow: /*?lang=\n"
+    # Never block ?lang= here (it was, 4-28 Dec 2026). Google had thousands of the
+    # old Flora & Fauna ?lang= copies in its index, and a blocked URL cannot be
+    # dropped: Google never gets to see its noindex or its redirect (ff.js).
+    return (f"User-agent: *\nAllow: /\n"
             f"Sitemap: {SITE_URL}/sitemap.xml\n")
 
 
