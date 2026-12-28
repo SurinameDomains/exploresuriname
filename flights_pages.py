@@ -386,7 +386,11 @@ def _row_html(r, now):
         f'<span class="fr-mid"><span class="fr-city" translate="no">{city}<small>{esc(r.get("oi") or "")}</small></span>'
         f'<span class="fr-fn" translate="no">{esc(r["fn"])} · {esc(r.get("al") or "")}{esc(cs)}</span>{via}</span>'
         f'<span class="fr-st"><span class="pill p-{st}">{esc(pill)}</span></span></button>'
-        f'<div class="fr-det" hidden><a class="fbtn" href="{F.slug_of(r["fn"])}.html" translate="no">{esc(r["fn"])}</a></div></li>'
+        '<div class="fr-det" hidden>'
+        # cargo and one-off flights have no page of their own
+        + (f'<a class="fbtn" href="{F.slug_of(r["fn"])}.html" translate="no">{esc(r["fn"])}</a>'
+           if F.slug_of(r["fn"]) in F.PAGE_SLUGS else f'<span translate="no">{esc(r["fn"])}</span>')
+        + '</div></li>'
     )
 
 

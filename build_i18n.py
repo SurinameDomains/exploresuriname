@@ -2264,6 +2264,14 @@ try:
                      json.load(open(ROOT / "events.json", encoding="utf-8")).get("events", []) if e.get("id")}
 except Exception:
     _G_OWN_EVENTS = None        # unreadable: hide no event page
+# Things to Do guides share the /listing/ address but are hand translated in every
+# language: they stay in Google (activity-*, nature-* and the listings with their own
+# text in things_to_do.json, such as Jodensavanne and Fort Zeelandia).
+try:
+    _G_GUIDES = {k for k in json.load(open(ROOT / "data" / "things_to_do.json", encoding="utf-8"))
+                 if not k.startswith("_")}
+except Exception:
+    _G_GUIDES = set()
 
 def google_hidden(path: str, lang: str) -> bool:
     """path = English file or URL path, e.g. listing/x/index.html, /event-y"""
@@ -2271,7 +2279,8 @@ def google_hidden(path: str, lang: str) -> bool:
         return False
     p = path.lstrip("/")
     if p.startswith("listing/"):
-        return True
+        slug = p.split("/")[1]
+        return not (slug.startswith(("activity-", "nature-")) or slug in _G_GUIDES)
     if p.startswith("event-") and _G_OWN_EVENTS:
         return re.sub(r"\.html$", "", p)[len("event-"):] not in _G_OWN_EVENTS
     return False

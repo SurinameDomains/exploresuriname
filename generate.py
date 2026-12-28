@@ -30749,7 +30749,7 @@ def build_about_suriname_page():
     """about-suriname.html: the country fact file (Sep 2026).
     Long-form, fact-dense reference page aimed at the "about Suriname" /
     "Suriname facts" queries. Every section opens with a scannable table or
-    stat grid (high extraction for search snippets and AI answers), then short
+    stat grid that is easy to scan, then short
     prose, then links into the deeper pages (history, dictionary, events,
     currency, oil & gas). Figures carry their source year; refresh the
     population block when the ABS publishes the 2024-25 census results."""
@@ -31231,7 +31231,7 @@ def build_about_page():
   <div id="founder" class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-6">
     <h2 class="serif text-2xl font-bold text-gray-900 mb-4">Who runs Explore Suriname</h2>
     <p class="text-gray-700 leading-relaxed mb-4">Explore Suriname was founded by Aman Bhulai, who also runs it. He started it to bring useful information about Suriname together in one place, for the people who live here and for everyone who visits.</p>
-    <p class="text-gray-700 leading-relaxed">It is an independent guide. It is not a government website or a tour operator, and it carries no advertising. Adding a business or an event is free.</p>
+    <p class="text-gray-700 leading-relaxed">It is an independent guide, not a government website or a tour operator. Adding a business or an event is free.</p>
   </div>
 
   <div id="how-we-work" class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 mb-6">

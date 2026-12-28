@@ -89,6 +89,21 @@ def load_sitemap(sitemap_path: str) -> dict[str, str]:
     return out
 
 
+def _still_live(url: str) -> bool:
+    """True when the page behind a URL that left the sitemap still exists and is not
+    a redirect stub: a page kept out of Google only (28 Dec 2026). Other search
+    engines keep it, so it is not reported as removed."""
+    path = url[len(SITE_URL):].split("?")[0].split("#")[0].lstrip("/")
+    for name in ((path or "index.html"), path + ".html", path.rstrip("/") + "/index.html"):
+        f = Path(name)
+        if f.is_file():
+            try:
+                return 'http-equiv="refresh"' not in f.read_text(encoding="utf-8", errors="ignore")[:4000]
+            except OSError:
+                return False
+    return False
+
+
 def load_state() -> tuple[dict[str, str], dict[str, str]]:
     """Return (urls {url: lastmod}, missing_since {url: ISO time}).
     Reads both the v2 format and the old flat {url: lastmod} file."""
@@ -208,14 +223,18 @@ def main(now: datetime | None = None) -> None:
             next_urls[u] = previous[u]
     next_missing = {u: ts for u, ts in new_missing.items() if u not in removed}
 
-    to_submit = changed + removed
+    kept = [u for u in removed if _still_live(u)]
+    if kept:
+        print(f"[IndexNow] {len(kept)} URLs left the sitemap but still exist: not reported.")
+    gone = set(removed) - set(kept)
+    to_submit = changed + sorted(gone)
     if not to_submit:
         if next_missing != missing_since or next_urls != previous:
             save_state(next_urls, next_missing)
         print("[IndexNow] Nothing changed since last run — no submission.")
         return
 
-    print(f"[IndexNow] {len(changed)} changed, {len(removed)} removed -> submitting {len(to_submit)}")
+    print(f"[IndexNow] {len(changed)} changed, {len(gone)} removed -> submitting {len(to_submit)}")
     for u in to_submit[:10]:
         print(f"[IndexNow]   {u}")
     if len(to_submit) > 10:
