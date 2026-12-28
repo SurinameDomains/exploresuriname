@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "5f59548d9e608851987f4f93f178601b",
+    "hash": "ceff45bfae7ebad91ea97e1b51b6f7fa",
     "date": "2026-12-28",
     "v": 2
   },
@@ -29,22 +29,22 @@
     "v": 2
   },
   "static:services.html": {
-    "hash": "962f68194f026e3b28408e43b8c87a06",
+    "hash": "8a999fcb1e899202c629a29991c7f603",
     "date": "2026-12-28",
     "v": 2
   },
   "static:currency.html": {
-    "hash": "ccfb931c90491f5bc376f78b5c303805",
+    "hash": "2d5287a8cf6c3317ce2fd65f84eaf1e9",
     "date": "2026-12-28",
     "v": 2
   },
   "static:flights.html": {
-    "hash": "2c2023c326d6e00434f956b3fc30a469",
+    "hash": "443613fbbce054113aa99533ac02b89c",
     "date": "2026-12-28",
     "v": 2
   },
   "static:conditions.html": {
-    "hash": "210f21a10e355deb912c878713f14682",
+    "hash": "63d417e69569e1a884105b9866a3f288",
     "date": "2026-12-28",
     "v": 2
   },
@@ -64,7 +64,7 @@
     "v": 2
   },
   "static:news.html": {
-    "hash": "044d5a39a57265500339347fdc7c9a67",
+    "hash": "0b3bddd778a2d1adce57b510088d6566",
     "date": "2026-12-28",
     "v": 2
   },
@@ -3806,7 +3806,7 @@
     "v": 2
   },
   "static:atms.html": {
-    "hash": "f70354b33e92aebbb1ff00a3436205cc",
+    "hash": "afb660f28c95e071b46d346a81ff065f",
     "date": "2026-12-28",
     "v": 2
   },
@@ -3816,7 +3816,7 @@
     "v": 2
   },
   "static:oil-and-gas.html": {
-    "hash": "53e220bbcb84d04056da3d3d1bc40b20",
+    "hash": "87e82169a8f15180e2605edb8dedae0f",
     "date": "2026-12-28",
     "v": 2
   },
@@ -34502,7 +34502,7 @@
     "v": 2
   },
   "static:flight-py431": {
-    "hash": "f6571fe3ed7108d95e06b499b0739f79",
+    "hash": "437319d093d6cbe941739d0f588413b8",
     "date": "2026-12-28",
     "v": 2
   },
@@ -37190,6 +37190,12 @@
   },
   "dr-health-drugstore": {
     "hash": "2e84594befd5626c59d7718eeba8ad26",
+    "date": "2026-12-28",
+    "v": 2,
+    "first_seen": "2026-12-28"
+  },
+  "ingas-nv": {
+    "hash": "6c65b550adea64a5ee01e0ae605ebe9b",
     "date": "2026-12-28",
     "v": 2,
     "first_seen": "2026-12-28"
