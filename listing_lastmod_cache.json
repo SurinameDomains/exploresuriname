@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "673b6c314494edf523d9e6c1f71f736c",
+    "hash": "fc20a7a16d7b95fa47a067b328d1b0c2",
     "date": "2026-12-28",
     "v": 2
   },
   "static:restaurants.html": {
-    "hash": "eeb0c5bd83dac5ba321bfab4a8f72661",
+    "hash": "d19b32d7f0cad286306bb2cb03e00e4f",
     "date": "2026-12-28",
     "v": 2
   },
@@ -24,27 +24,27 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "baebd3780d5bc72f26a6a301dafed54e",
+    "hash": "479efaee597ac320cc0c8bea5c0f5798",
     "date": "2026-12-28",
     "v": 2
   },
   "static:services.html": {
-    "hash": "8a999fcb1e899202c629a29991c7f603",
+    "hash": "b708e839c3623bd4d2c49d66dee808e1",
     "date": "2026-12-28",
     "v": 2
   },
   "static:currency.html": {
-    "hash": "41dfba38aa2a39dd812f7fd7ad842ae9",
+    "hash": "116292087a7fd9de0bf0a45049a26e02",
     "date": "2026-12-28",
     "v": 2
   },
   "static:flights.html": {
-    "hash": "01185e19f8d49550e153b4235ee7c9a9",
+    "hash": "4e2ebbc016985fcf06dafb41f9ce4f39",
     "date": "2026-12-28",
     "v": 2
   },
   "static:conditions.html": {
-    "hash": "df909118caa562ba75df9208a9e38e01",
+    "hash": "0cfc0720f0bf67a8dff9b8147559d61d",
     "date": "2026-12-28",
     "v": 2
   },
@@ -64,12 +64,12 @@
     "v": 2
   },
   "static:news.html": {
-    "hash": "cd90a35092e0529eac673eb761a4e721",
+    "hash": "e55e2fb16102f846a3d3ab3cd4d7b356",
     "date": "2026-12-28",
     "v": 2
   },
   "static:about.html": {
-    "hash": "f80e604070b9cd1ca3dcdc26bba782f2",
+    "hash": "731edffa2aa2b77fee603fcb284388d3",
     "date": "2026-12-28",
     "v": 2
   },
@@ -3806,7 +3806,7 @@
     "v": 2
   },
   "static:atms.html": {
-    "hash": "972ffc98ceb985c7c508c209186f6c27",
+    "hash": "d8276c6bd9c1f4e9633ba00d062d95c1",
     "date": "2026-12-28",
     "v": 2
   },
@@ -3816,7 +3816,7 @@
     "v": 2
   },
   "static:oil-and-gas.html": {
-    "hash": "a19ff23599a0e9d45466d69484be21e5",
+    "hash": "9163038be1a85fbebc9bbd971a8b869a",
     "date": "2026-12-28",
     "v": 2
   },
@@ -5134,8 +5134,8 @@
     "v": 2
   },
   "beauty-haven-paradise": {
-    "hash": "266e9451a0fd3d07c3f1c3a982f69657",
-    "date": "2026-12-03",
+    "hash": "3778eef27a9d31294e3aed3938bb6cdd",
+    "date": "2026-12-28",
     "v": 2
   },
   "fast-fresh-centrum": {
@@ -34462,7 +34462,7 @@
     "v": 2
   },
   "static:flight-g37472": {
-    "hash": "a9503c362c0cd43c0afb3d0bca3ae9a8",
+    "hash": "09c931ba7569fdd9a98072317bacda9f",
     "date": "2026-12-28",
     "v": 2
   },
@@ -34487,7 +34487,7 @@
     "v": 2
   },
   "static:flight-gum44": {
-    "hash": "5f2fd33a62fe1cc2c92986070597083b",
+    "hash": "714ceb84d09d8abe84c8f6f578c4b9f3",
     "date": "2026-12-28",
     "v": 2
   },
@@ -34502,7 +34502,7 @@
     "v": 2
   },
   "static:flight-py431": {
-    "hash": "f4a5eaa107e571cf55edf3a47f4587c7",
+    "hash": "74f395966150c64ec2a2fd342389fdbf",
     "date": "2026-12-28",
     "v": 2
   },
@@ -34615,7 +34615,7 @@
     "date": "2026-10-25"
   },
   "static:flight-py9916": {
-    "hash": "5677d563ddae1e0f8e230fabc0af7c50",
+    "hash": "3146ff7fb2e90ce56bbcc5c500b71932",
     "date": "2026-12-28",
     "v": 2
   },
@@ -34637,7 +34637,7 @@
     "date": "2026-10-24"
   },
   "beauty-blooms": {
-    "hash": "7aa386286df5b3db94f68b4f17dbb03e",
+    "hash": "62fd04a0033fd1570fe2b71a28cedbb2",
     "date": "2026-12-28",
     "v": 2,
     "first_seen": "2026-10-23"
@@ -35472,7 +35472,7 @@
     "date": "2026-11-28"
   },
   "d-bar": {
-    "hash": "2c64cbf0585629ca6b179b7e7d3aab1a",
+    "hash": "f230a50c2aae6d70548b7d493c515376",
     "date": "2026-12-28",
     "v": 2,
     "first_seen": "2026-11-25"
@@ -35873,7 +35873,7 @@
     "v": 2
   },
   "static:flight-kl195": {
-    "hash": "92165361920ffcdd5f058f0ae46b2327",
+    "hash": "2a4dbd2c21cd5d3fb60214e8a5529d11",
     "date": "2026-12-28",
     "v": 2
   },
