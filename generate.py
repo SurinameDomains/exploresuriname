@@ -19118,13 +19118,18 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
     ld_faq = _ld_safe(_json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _faqs
     ]}, ensure_ascii=False))
+    # Year in the title: from 27 December (last public holiday behind us, half of the
+    # calendar already in the new year) both years, "2026/2027"; from 1 January the new one.
+    _yend = (today.month, today.day) >= (12, 27)
+    _yr = f"{today.year}/{today.year + 1}" if _yend else str(today.year)
+    _hy = str(today.year + 1) if _yend else str(today.year)
     ld_page = _ld_safe(_json.dumps({
         "@context": "https://schema.org", "@type": "CollectionPage",
         "name": "Events in Suriname",
         "url": SITE_URL + "/events.html",
         "inLanguage": "en",
         "description": "What's on in Suriname this week: parties, concerts, markets and festivals in "
-                       "Paramaribo and beyond, plus every public holiday in " + str(today.year)
+                       "Paramaribo and beyond, plus every public holiday in " + _hy
                        + ". Listing your event is free.",
         "dateModified": today.isoformat(),
         "about": {"@type": "Place", "name": "Suriname", "addressCountry": "SR"},
@@ -19537,7 +19542,6 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
         'fromHash();window.addEventListener("hashchange",fromHash);'
         '})();'
         '</script>')
-    _yr = str(today.year)
     _upd = _fmt(today)
     # Hero intro (1 Dec 2026): short, every language baked in with data-l10n.
     # The old "Coming up" link line was dropped: it repeated the filter bar and
@@ -19547,7 +19551,7 @@ if(o){if(o.hasAttribute("data-when"))st.when=o.getAttribute("data-when");else if
                   + _esc(_EVB_TX["intro"]["en"]) + '</p>')
     return f"""{PAGE_HEAD}
   <title>Events in Suriname {_yr}: What's On in Paramaribo This Week</title>
-  <meta name="description" content="What's on in Suriname this week: parties, concerts, markets and festivals in Paramaribo and beyond, plus every public holiday in {_yr}. Listing your event is free.">
+  <meta name="description" content="What's on in Suriname this week: parties, concerts, markets and festivals in Paramaribo and beyond, plus every public holiday in {_hy}. Listing your event is free.">
   <link rel="canonical" href="{SITE_URL}/events.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Explore Suriname">
@@ -33465,9 +33469,8 @@ def build_robots():
 
 
 def build_llms_txt():
-    """Return /llms.txt: a curated, LLM-readable map of the site (llmstxt.org spec).
-    Retrieval crawlers for Claude (Anthropic) and Perplexity consult this file to
-    prioritise which pages to read. Regenerated on every build."""
+    """Return /llms.txt: a short, curated map of the site's main pages.
+    Regenerated on every build."""
     S = SITE_URL
     _SEOGS_LLMS = (f"\n- [SEOGS 2027 Delegate Guide]({S}/seogs-2027): the Suriname Energy, Oil & Gas Summit & Exhibition, "
                    "22 to 25 June 2027 at Roeli's Event Venue, Paramaribo: programme, delegate registration, entry rules, "

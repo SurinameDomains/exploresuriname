@@ -18,7 +18,7 @@ FILLER    words that never have to match ("laten", "repareren", "openingstijden"
 
 Sources for local words: surodeals.com, surinamemarktplaats.com, socialsuriname.com,
 surinamyp.com, Facebook page names, nl.wikipedia Surinaams-Nederlands, Sranan
-word lists (suriname.nu, IVDNT, Wortubuku). Research notes: CLAUDE.md "Search v2".
+word lists (suriname.nu, IVDNT, Wortubuku). Notes: "Search v2".
 Words marked unverified in the research are kept only when cheap and harmless.
 
 Scope letters: E Eat & Drink, S Stay, N Nature, A Activities, H Shopping,

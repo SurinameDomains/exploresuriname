@@ -187,6 +187,14 @@ _EVENT_PAGE_I18N = {
         "pt": "O que fazer no Suriname esta semana: festas, shows, feiras e festivais em Paramaribo e arredores, além de todos os feriados de {#}. Divulgar seu evento é grátis."},
     # 1 Dec 2026: English title names Paramaribo; other languages keep their
     # current (ranking) titles word for word.
+    # 27 to 31 December: both years ("2026/2027")
+    "Events in Suriname {#}/{#}: What's On in Paramaribo This Week": {
+        "nl": "Evenementen in Suriname {#}/{#}: agenda en wat te doen deze week",
+        "es": "Eventos en Surinam {#}/{#}: qué hacer esta semana | Explore Suriname",
+        "zh": "{#}/{#} 年苏里南活动：本周看点 | Explore Suriname",
+        "fr": "Événements au Suriname en {#}/{#}\u00a0: que faire cette semaine | Explore Suriname",
+        "pt": "Eventos no Suriname em {#}/{#}: o que fazer esta semana | Explore Suriname",
+    },
     "Events in Suriname {#}: What's On in Paramaribo This Week": {
         "nl": "Evenementen in Suriname {#}: agenda en wat te doen deze week",
         "es": "Eventos en Surinam {#}: qué hacer esta semana | Explore Suriname",
