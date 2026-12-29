@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "e5969ba52f40675787aacb961d588329",
+    "hash": "dd246eb878caca408531e6fa2600b98f",
     "date": "2026-12-29",
     "v": 3
   },
@@ -29,22 +29,22 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "42d4fff3ffe2f2034a28e10c698b2a9e",
+    "hash": "e26cba4488cc32f1866fa3fd0e81a7ad",
     "date": "2026-12-29",
     "v": 3
   },
   "static:currency.html": {
-    "hash": "0eb1992d3e9f1ccb19f663e57be43188",
+    "hash": "2994ff1d5fa961d1155830a2115edffe",
     "date": "2026-12-29",
     "v": 3
   },
   "static:flights.html": {
-    "hash": "52905df1aa3b5c296ef7db4c0b4d18c5",
+    "hash": "4a5bb13cc02493392912eada0c23d08c",
     "date": "2026-12-29",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "7be40b557985908a2063712223113665",
+    "hash": "ed7800697469ac788268c59a66ca208e",
     "date": "2026-12-29",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "294b5074cc720aeab7d92ded50cb5003",
+    "hash": "e74e27c5fc5e22a6a6b94d967d6bb77b",
     "date": "2026-12-29",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "3321ffbebafaa3d30089a5840a3cc36b",
+    "hash": "c489eba4295bd446aa3f85b73fe9f921",
     "date": "2026-12-29",
     "v": 3
   },
@@ -34452,7 +34452,7 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "3430fbde755d6b579ab6cb3a2f496950",
+    "hash": "e203aeccf47d47c966e38f6e21a63ac7",
     "date": "2026-12-29",
     "v": 3
   },
@@ -34507,12 +34507,12 @@
     "v": 3
   },
   "static:flight-tgy431": {
-    "hash": "c53dc86473111097b1827d1e67948fb6",
+    "hash": "4e58452abae0e577fe452cf13d76d323",
     "date": "2026-12-29",
     "v": 3
   },
   "static:flight-tgy441": {
-    "hash": "3570f9cbcc7ea592a32a1d225e011872",
+    "hash": "2c528d7edbd0ce3da3f863c0572f6ac0",
     "date": "2026-12-29",
     "v": 3
   },
@@ -37204,5 +37204,11 @@
     "hash": "7194699175e897e57d2964691bea2912",
     "date": "2026-12-29",
     "v": 3
+  },
+  "kokai-business-centre": {
+    "hash": "dabe7745f97929071bdf3a2329eab290",
+    "date": "2026-12-29",
+    "v": 3,
+    "first_seen": "2026-12-29"
   }
 }
