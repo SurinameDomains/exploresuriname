@@ -87,6 +87,8 @@ if _enrich_path.exists():
         for _k in ('jenny-tours', 'djinipi-copy-center'):
             if _k in _ENRICHMENTS:
                 _ENRICHMENTS[_k] = {**_ENRICHMENTS[_k], 'opening_hours': ''}
+        # OSM pin of another branch, far outside the city: the listing is the Heerenstraat head office.
+        _ENRICHMENTS.pop('self-reliance', None)
         print(f"  Loaded {len(_ENRICHMENTS)} of {_n_osm} OSM enrichments (name-checked) from listing_enrichments.json")
     except Exception as _err:
         print(f"  Warning: could not load listing_enrichments.json — {_err}")

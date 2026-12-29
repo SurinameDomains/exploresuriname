@@ -958,12 +958,13 @@
     "description": "Apotheek Rafeka is a pharmacy located in Hermitage Mall on Estreliastraat in Paramaribo. It provides prescription medicines, over-the-counter remedies, homeopathic products and dietary supplements, and its pharmacists offer pharmaceutical advice to customers.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Estreliastraat, Paramaribo",
-    "phone": "+597493775",
+    "address": "Hermitage Mall, Unit 222, Lalla Rookhweg, Paramaribo",
+    "phone": "+597 850-7598",
     "website": "",
-    "email": "",
+    "email": "rafekasur@gmail.com",
     "main_image": "",
-    "facebook": "https://www.facebook.com/p/Apotheek-Raf%C3%A9ka-61567119472974/"
+    "facebook": "https://www.facebook.com/p/Apotheek-Raf%C3%A9ka-61567119472974/",
+    "hours": "Mo-Fr 07:30-20:30; Sa 08:30-20:00; Su 10:00-14:00,17:00-20:00"
   },
   {
     "slug": "apotheek-sibilo",
@@ -1161,14 +1162,15 @@
   {
     "slug": "assuria-hermitage-high-rise",
     "name": "Assuria Hermitage High Rise",
-    "description": "Assuria N.V. is Suriname's largest insurance group, offering life and non-life insurance products. The Hermitage High Rise office provides the full range of Assuria's insurance and financial services.",
+    "description": "Assuria Hermitage High Rise at Recolaan 17 in Paramaribo is an office of Assuria, Suriname's largest insurance group, for life, health, car, home, travel and business insurance. On the first and last Saturday of the month it is also open, from 09:00 to 13:00.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Lala Rookhweg, Paramaribo",
+    "address": "Recolaan 17, Paramaribo",
     "phone": "+597 473400",
     "website": "https://www.assuria.sr",
-    "email": "",
-    "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg"
+    "email": "aiwihighrise@assuria.sr",
+    "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg",
+    "hours": "Mo-Fr 07:30-15:30"
   },
   {
     "slug": "assuria-insurance-walk-in-city",
@@ -1176,12 +1178,13 @@
     "description": "Assuria Insurance Walk-in City is a convenient walk-in branch of Suriname's largest insurer in central Paramaribo, offering quick access to life and non-life insurance products and claims services.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Centrum, Paramaribo",
+    "address": "Grote Combéweg 37, Paramaribo",
     "phone": "+597 473400",
     "website": "https://www.assuria.sr",
-    "email": "",
+    "email": "aiwicity@assuria.sr",
     "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg",
-    "facebook": "https://www.facebook.com/AssuriaSR/"
+    "facebook": "https://www.facebook.com/AssuriaSR/",
+    "hours": "Mo-Fr 07:30-14:30"
   },
   {
     "slug": "assuria-insurance-walk-in-commewijne",
@@ -1189,25 +1192,27 @@
     "description": "Assuria Walk-in Commewijne is an Assuria insurance office at Oost-Westverbinding BR 152 in Meerzorg, Commewijne. At this walk-in branch customers can arrange life, health, car, home, travel, accident and business insurance from the Assuria group.",
     "category": "",
     "location": "Commewijne",
-    "address": "Commewijne, Suriname",
+    "address": "Oost-Westverbinding BR 152, Meerzorg, Commewijne",
     "phone": "+597 473400",
     "website": "https://www.assuria.sr",
-    "email": "",
+    "email": "aiwicommewijne@assuria.sr",
     "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg",
-    "facebook": "https://www.facebook.com/AssuriaSR/"
+    "facebook": "https://www.facebook.com/AssuriaSR/",
+    "hours": "Mo-Fr 07:30-14:30"
   },
   {
     "slug": "assuria-insurance-walk-in-lelydorp",
     "name": "Assuria Walk-in Lelydorp",
-    "description": "Assuria Walk-in Lelydorp is an Assuria insurance office at De Craneweg 2 in Lelydorp, Wanica. At this walk-in branch customers can arrange life, health, car, home, travel, accident and business insurance from the Assuria group.",
+    "description": "Assuria Walk-in Lelydorp is an Assuria insurance office at De Craneweg 2 in Lelydorp, Wanica, for life, health, car, home, travel, accident and business insurance. On the first and last Saturday of the month it is also open, from 09:00 to 13:00.",
     "category": "",
     "location": "Wanica",
-    "address": "Lelydorp, Wanica",
+    "address": "De Craneweg 2, Lelydorp, Wanica",
     "phone": "+597 473400",
     "website": "https://www.assuria.sr",
-    "email": "",
+    "email": "aiwilelydorp@assuria.sr",
     "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg",
-    "facebook": "https://www.facebook.com/AssuriaSR/"
+    "facebook": "https://www.facebook.com/AssuriaSR/",
+    "hours": "Mo-Fr 08:30-15:30"
   },
   {
     "slug": "assuria-insurance-walk-in-nickerie",
@@ -1215,25 +1220,27 @@
     "description": "Assuria Walk-in Nickerie is an Assuria insurance office at R.P. Bharosstraat 68 in Nickerie. At this walk-in branch customers can arrange life, health, car, home, travel, accident and business insurance from the Assuria group.",
     "category": "",
     "location": "Nickerie",
-    "address": "Nickerie, Suriname",
+    "address": "R.P. Bharosstraat 68, Nieuw Nickerie",
     "phone": "+597 473400",
     "website": "https://www.assuria.sr",
-    "email": "",
+    "email": "nickeriegroup@assuria.sr",
     "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg",
-    "facebook": "https://www.facebook.com/AssuriaSR/"
+    "facebook": "https://www.facebook.com/AssuriaSR/",
+    "hours": "Mo-Fr 07:00-15:00"
   },
   {
     "slug": "assuria-insurance-walk-in-noord",
     "name": "Assuria Walk-in Noord",
-    "description": "Assuria Walk-in Noord is an Assuria insurance office at Jozef Israëlstraat 35 in northern Paramaribo. At this walk-in branch customers can arrange life, health, car, home, travel, accident and business insurance from the Assuria group.",
+    "description": "Assuria Walk-in Noord is an Assuria insurance office at Jozef Israëlstraat 35 in northern Paramaribo, for life, health, car, home, travel, accident and business insurance. On the first and last Saturday of the month it is also open, from 09:00 to 13:00.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Noord, Paramaribo",
+    "address": "Jozef Israëlstraat 35, Unit 8-10, Paramaribo",
     "phone": "+597 473400",
     "website": "https://www.assuria.sr",
-    "email": "",
+    "email": "aiwinoord@assuria.sr",
     "main_image": "https://www.assuria.sr/assets/globals/highrise.jpg",
-    "facebook": "https://www.facebook.com/AssuriaSR/"
+    "facebook": "https://www.facebook.com/AssuriaSR/",
+    "hours": "Mo-Fr 08:30-15:30"
   },
   {
     "slug": "atlantis-hotel-casino",
@@ -1256,12 +1263,13 @@
     "description": "Atlas Fitness Center is a fitness and wellness centre in Paramaribo, Suriname, offering training courses, gym facilities and martial arts training. Located at Aquariusstraat 200.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Aquariusstraat 200, Paramaribo, Paramaribo, Suriname",
+    "address": "Aquariusstraat 200A, Paramaribo",
     "phone": "+597 8433130",
     "website": "",
     "email": "",
     "main_image": "https://exploresuriname.com/images/atlas-fitness-center.webp",
-    "facebook": "https://www.facebook.com/atlasfitnesssr/"
+    "facebook": "https://www.facebook.com/atlasfitnesssr/",
+    "hours": "Mo-Fr 05:00-24:00; Sa 07:00-22:00; Su 08:00-21:00"
   },
   {
     "slug": "atv-suriname",
@@ -2330,7 +2338,8 @@
     "website": "",
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/boss-burgers-01.webp",
-    "facebook": "https://www.facebook.com/bossburgerssuriname/"
+    "facebook": "https://www.facebook.com/bossburgerssuriname/",
+    "hours": "Tu-Th 18:00-24:00; Fr-Sa 18:00-02:00; Su 18:00-24:00"
   },
   {
     "slug": "bouwbedrijf-ramlal",
@@ -2612,8 +2621,8 @@
     "description": "Burger King Centrum is the flagship Paramaribo branch of the global fast food chain, serving the iconic Whopper, flame-grilled burgers, chicken sandwiches and sides in a central city location.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Centrum, Paramaribo",
-    "phone": "",
+    "address": "Kerkplein, Grote Kerkstraat, Paramaribo",
+    "phone": "+597 520982",
     "website": "",
     "email": "",
     "main_image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbCjvHfbGdFlhB6LJQjbLq-GipEldY9BP1w&s",
@@ -3230,12 +3239,13 @@
     "description": "CHM Centrum is the central Paramaribo branch of CHM Suriname, a retail chain selling household appliances, electronics, furniture and mattresses.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
+    "address": "Steenbakkerijstraat 9-13, Paramaribo",
     "phone": "+597 471166",
     "website": "https://www.chmsuriname.com",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/chmsuri/"
+    "facebook": "https://www.facebook.com/chmsuri/",
+    "hours": "Mo-Fr 07:30-16:00; Sa 07:30-13:00"
   },
   {
     "slug": "chm-commewijne",
@@ -3244,11 +3254,12 @@
     "category": "",
     "location": "Commewijne",
     "address": "Oost-Westverbinding 171, Commewijne",
-    "phone": "+597 471166",
+    "phone": "+597 354515",
     "website": "https://www.chmsuriname.com",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/chmsuri/"
+    "facebook": "https://www.facebook.com/chmsuri/",
+    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-14:00"
   },
   {
     "slug": "chm-kernkampweg",
@@ -3256,12 +3267,13 @@
     "description": "CHM Kernkampweg is the Kernkampweg branch of CHM Suriname in Paramaribo, a retail chain selling household appliances, electronics, furniture and mattresses.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "+597 471166",
+    "address": "Kernkampweg 52, Paramaribo",
+    "phone": "+597 433503",
     "website": "https://www.chmsuriname.com",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/chmsuri/"
+    "facebook": "https://www.facebook.com/chmsuri/",
+    "hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00"
   },
   {
     "slug": "chm-nickerie",
@@ -3269,13 +3281,13 @@
     "description": "CHM Nickerie is the Nieuw Nickerie branch of CHM Suriname, a retailer of household appliances, electronics, furniture and mattresses, on Gouverneurstraat.",
     "category": "",
     "location": "Nickerie",
-    "address": "Paramaribo, Suriname",
-    "phone": "+597 471166",
+    "address": "Mohamed Jasin Nasrullahstraat 98-100 (Gouverneurstraat), Nieuw Nickerie",
+    "phone": "+597 231312",
     "website": "https://www.chmsuriname.com",
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/p/CHM-Suriname-100089699651455/",
-    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-13:30",
+    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-12:30",
     "geo": "5.93389,-56.98650"
   },
   {
@@ -3296,13 +3308,14 @@
     "name": "CHM Wanica",
     "description": "CHM Wanica is a branch of the retail chain CHM Suriname on Indira Gandhiweg at De Nieuwe Grond, selling household appliances, electronics, furniture and mattresses.",
     "category": "",
-    "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "+597 471166",
+    "location": "Wanica",
+    "address": "Indira Gandhiweg 112-118, Wanica",
+    "phone": "+597 581722",
     "website": "https://www.chmsuriname.com",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/chmsuri/"
+    "facebook": "https://www.facebook.com/chmsuri/",
+    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-13:00"
   },
   {
     "slug": "chm-wilhelminastraat",
@@ -3315,7 +3328,8 @@
     "website": "https://www.chmsuriname.com",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/chmsuri/"
+    "facebook": "https://www.facebook.com/chmsuri/",
+    "hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00"
   },
   {
     "slug": "chois-supermarkt",
@@ -4533,15 +4547,16 @@
   {
     "slug": "de-surinaamsche-bank-hermitage-mall",
     "name": "DSB Hermitage Mall",
-    "description": "De Surinaamsche Bank (DSB) at Hermitage Mall offers banking services from Suriname's largest commercial bank in a convenient mall location. DSB provides accounts, loans and digital banking to retail and business customers.",
+    "description": "DSB Hermitage Mall is the office of De Surinaamsche Bank in units 27-28 of the Hermitage Mall in Paramaribo. The bank lists its mortgage unit at this address and also has an ATM at the mall.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Lala Rookhweg, Paramaribo",
+    "address": "Hermitage Mall, Unit 27-28, Lalla Rookhweg, Paramaribo",
     "phone": "+597 471100",
     "website": "https://www.dsb.sr",
     "email": "",
     "main_image": "https://www.dsb.sr/assets/og-dsb.png",
-    "facebook": "https://www.facebook.com/DeSurinaamscheBank/"
+    "facebook": "https://www.facebook.com/DeSurinaamscheBank/",
+    "hours": "Mo-Fr 08:15-15:30"
   },
   {
     "slug": "de-surinaamsche-bank-hoofdkantoor",
@@ -4555,7 +4570,8 @@
     "email": "",
     "main_image": "https://www.dsb.sr/assets/og-dsb.png",
     "facebook": "https://www.facebook.com/DeSurinaamscheBank/",
-    "geo": "5.82866,-55.15449"
+    "geo": "5.82866,-55.15449",
+    "hours": "Mo-Fr 07:30-14:00"
   },
   {
     "slug": "de-surinaamsche-bank-lelydorp",
@@ -4563,12 +4579,13 @@
     "description": "DSB Lelydorp is a branch of Suriname's oldest commercial bank in the Wanica district, offering everyday banking services to the Lelydorp community.",
     "category": "",
     "location": "Wanica",
-    "address": "Lelydorp, Wanica",
+    "address": "Indira Gandhiweg 506, Lelydorp, Wanica",
     "phone": "+597 471100",
     "website": "https://www.dsb.sr",
     "email": "",
     "main_image": "https://www.dsb.sr/assets/og-dsb.png",
-    "facebook": "https://www.facebook.com/DeSurinaamscheBank/"
+    "facebook": "https://www.facebook.com/DeSurinaamscheBank/",
+    "hours": "Mo-Fr 09:30-16:00"
   },
   {
     "slug": "de-surinaamsche-bank-ma-retraite",
@@ -4581,7 +4598,8 @@
     "website": "https://www.dsb.sr",
     "email": "",
     "main_image": "https://www.dsb.sr/assets/og-dsb.png",
-    "facebook": "https://www.facebook.com/DeSurinaamscheBank/"
+    "facebook": "https://www.facebook.com/DeSurinaamscheBank/",
+    "hours": "Mo-Fr 07:30-14:00"
   },
   {
     "slug": "de-surinaamsche-bank-nickerie",
@@ -4594,7 +4612,8 @@
     "website": "https://www.dsb.sr",
     "email": "",
     "main_image": "https://www.dsb.sr/assets/og-dsb.png",
-    "facebook": "https://www.facebook.com/DeSurinaamscheBank/"
+    "facebook": "https://www.facebook.com/DeSurinaamscheBank/",
+    "hours": "Mo-Fr 07:30-14:00"
   },
   {
     "slug": "de-surinaamsche-bank-nieuwe-haven",
@@ -4602,12 +4621,13 @@
     "description": "DSB Nieuwe Haven is a De Surinaamsche Bank branch in the Nieuwe Haven area of Paramaribo, offering personal and business banking, covering accounts, transfers, loans and everyday transactions. Convenient for clients working or living in the harbour district.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Nieuwe Haven, Paramaribo",
+    "address": "Van 't Hogerhuysstraat 62, Paramaribo",
     "phone": "+597 471100",
     "website": "https://www.dsb.sr",
     "email": "",
     "main_image": "https://www.dsb.sr/assets/og-dsb.png",
-    "facebook": "https://www.facebook.com/DeSurinaamscheBank/"
+    "facebook": "https://www.facebook.com/DeSurinaamscheBank/",
+    "hours": "Mo-Fr 07:30-14:00"
   },
   {
     "slug": "de-verdieping",
@@ -6373,16 +6393,16 @@
   {
     "slug": "flex-phones",
     "name": "Flex Phones",
-    "description": "Flex Phones is a mobile phone retailer in Paramaribo offering smartphones, SIM cards, accessories and repair services. A go-to stop for mobile device needs.",
+    "description": "Flex Phones sells smartphones, tablets, laptops, TVs, game consoles and accessories from brands such as Samsung, Apple and Xiaomi. Its new store at Tourtonnelaan 238 in Paramaribo opened in December 2026.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "+597 497-992",
-    "website": "",
-    "email": "",
+    "address": "Tourtonnelaan 238, Paramaribo",
+    "phone": "+597 833-3393",
+    "website": "https://www.flexphones.sr",
+    "email": "info@flexphones.sr",
     "main_image": "https://www.surinamyp.com/img/sr/e/1683543969-41-flex-phones.jpg",
     "facebook": "https://www.facebook.com/FlexPhones/",
-    "geo": "5.81401,-55.18775"
+    "hours": "Mo-Su 08:30-20:00"
   },
   {
     "slug": "flora-fauna-tours",
@@ -6785,9 +6805,9 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Mr. Jaggernath Lachmonstraat 181, Paramaribo, Suriname",
-    "phone": "+597  434-316",
+    "phone": "+597 434331",
     "website": "",
-    "email": "gmd_minnh@hotmail.com",
+    "email": "secgmd.nh@gov.sr",
     "main_image": "https://exploresuriname.com/images/geologisch-mijnbouwkundige-dienst-gmd.webp",
     "facebook": "https://www.facebook.com/p/Geologisch-Mijnbouwkundige-Dienst-GMD-61587820957304/"
   },
@@ -8956,7 +8976,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "International Mall of Suriname unit G1, Ringweg-Zuid 245, Paramaribo",
-    "phone": "+597 826 0067",
+    "phone": "+597 717-5373",
     "website": "",
     "email": "",
     "main_image": "https://ims.sr/wp-content/uploads/2025/02/jage-2.png",
@@ -11584,12 +11604,13 @@
     "description": "Moka Coffee Bar is a speciality coffee shop in Paramaribo focused on quality espresso and filter brews, serving artisan coffee alongside homemade pastries.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
+    "address": "Wagenwegstraat 14, Paramaribo",
     "phone": "+597 841-0416",
     "website": "",
-    "email": "",
+    "email": "mokacoffeebarsuriname@gmail.com",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2026/04/Moka-Coffee-Bar-v1-01-ti04.webp",
-    "facebook": "https://www.facebook.com/mokacofeebarsu/"
+    "facebook": "https://www.facebook.com/mokacofeebarsu/",
+    "hours": "Mo-Fr 07:00-16:30; Sa 10:00-16:00"
   },
   {
     "slug": "mokisa-busidataa-osu-nv",
@@ -13549,16 +13570,15 @@
   {
     "slug": "ox88-it-solutions",
     "name": "OX88 IT Solutions",
-    "description": "OX88 IT Solutions is a technology and media company in Paramaribo, Suriname, offering IT services, network services and cybersecurity. Located at Flamboyantstraat 8.",
+    "description": "OX88 IT Solutions is an IT company at Albergastraat 6 in Paramaribo that provides tailored IT solutions, network services and cybersecurity for businesses, with support from its own technicians.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Flamboyantstraat 8, Paramaribo, Suriname",
-    "phone": "+597 8178315",
-    "website": "",
+    "address": "Albergastraat 6, Paramaribo",
+    "phone": "+597 889-4988",
+    "website": "https://ox-88.com",
     "email": "info@ox-88.com",
     "main_image": "https://exploresuriname.com/images/ox88-it-solutions.webp",
-    "facebook": "https://www.facebook.com/OfficialOX88/",
-    "geo": "5.81651,-55.17714"
+    "facebook": "https://www.facebook.com/OfficialOX88/"
   },
   {
     "slug": "oxygen-resort",
@@ -14145,12 +14165,13 @@
     "description": "Point Plaza is a Surinamese department store that gathers household goods, electronics, clothing and toys under one roof. This is the Centrum branch on the Hermand D. Benjaminstraat.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Hermand D. Benjaminstraat, Paramaribo, Suriname",
+    "address": "H.D. Benjaminstraat 44, Paramaribo",
     "phone": "+5978481146",
     "website": "",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/thepointplaza/"
+    "facebook": "https://www.facebook.com/thepointplaza/",
+    "hours": "Mo-Fr 09:00-18:00; Sa 10:00-17:00"
   },
   {
     "slug": "point-plaza-noord",
@@ -14163,7 +14184,8 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/thepointplaza/"
+    "facebook": "https://www.facebook.com/thepointplaza/",
+    "hours": "Mo-Fr 09:00-18:00; Sa 10:00-17:00"
   },
   {
     "slug": "point-plaza-tammenga",
@@ -14185,7 +14207,7 @@
     "description": "Popeyes Centrum is the central Paramaribo branch of the Louisiana-inspired fried chicken chain, serving crispy chicken sandwiches, tenders and sides.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Centrum, Paramaribo",
+    "address": "Domineestraat, Paramaribo",
     "phone": "",
     "website": "",
     "email": "",
@@ -14777,10 +14799,10 @@
     "description": "Raytje's Kukru is a food business in Paramaribo serving Surinamese dishes, which it promotes through a Facebook page with several thousand followers. The name comes from Sranan Tongo, in which kukru means kitchen.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "",
+    "address": "Latourweg 26, Paramaribo",
+    "phone": "+597 764-1810",
     "website": "",
-    "email": "",
+    "email": "raytjeskukru@icloud.com",
     "main_image": "",
     "facebook": "https://www.facebook.com/raychely/"
   },
@@ -15010,10 +15032,10 @@
     "description": "Remy Vastgoed is a Surinamese real estate company offering property sales, rentals and development advisory services. Trusted by clients for reliable property expertise.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "",
-    "website": "https://remyvastgoed.com",
-    "email": "",
+    "address": "Albergastraat 29, Paramaribo",
+    "phone": "+597 842-7000",
+    "website": "https://www.remyvastgoed.com",
+    "email": "info@remyvastgoed.com",
     "main_image": "https://www.remyvastgoed.com/storage/2023/04/RV-vierkant-1.png",
     "facebook": "https://www.facebook.com/remyvastgoed/",
     "geo": "5.82973,-55.18230"
@@ -15189,8 +15211,8 @@
     "description": "Restaurant Sarinah is a classic Indonesian-Surinamese restaurant in Paramaribo serving authentic rijsttafel, a traditional spread of Indonesian dishes with rice. A cultural dining experience rooted in Suriname's diverse heritage.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "+597 4388913",
+    "address": "Verlengde Gemenelandsweg 187, Paramaribo",
+    "phone": "+597 492045",
     "website": "",
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/Sarinah-Indisch-Restaurant.webp",
@@ -15501,12 +15523,13 @@
     "description": "Rossignol 2GO on Kwattaweg 355 in Paramaribo is an outlet of Rossignol, a Surinamese butcher chain selling quality local meat. It also serves ready-made dishes such as spicy chicken wings and chicken nuggets.",
     "category": "",
     "location": "Wanica",
-    "address": "Kwattaweg, Paramaribo",
-    "phone": "+597 493962",
+    "address": "Kwattaweg 355, Paramaribo",
+    "phone": "+597 434373",
     "website": "https://rossignolslagerij.com",
     "email": "",
     "main_image": "https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656",
-    "facebook": "https://www.facebook.com/RossignolSuriname/"
+    "facebook": "https://www.facebook.com/RossignolSuriname/",
+    "hours": "Mo-Sa 07:00-18:00; Su 08:00-15:00"
   },
   {
     "slug": "rossignol-2go-thurkowstraat",
@@ -15514,12 +15537,13 @@
     "description": "Rossignol 2GO on Mr. Thurkowstraat 2, at the extension of Wilhelminastraat in Paramaribo, is an outlet of Rossignol, a Surinamese butcher chain selling quality local meat.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Thurkowstraat, Paramaribo",
-    "phone": "+597 493962",
+    "address": "Mr. Thurkowstraat 2, Paramaribo",
+    "phone": "+597 456369",
     "website": "https://rossignolslagerij.com",
     "email": "",
     "main_image": "https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656",
-    "facebook": "https://www.facebook.com/RossignolSuriname/"
+    "facebook": "https://www.facebook.com/RossignolSuriname/",
+    "hours": "Mo-Sa 07:00-18:00; Su 08:00-15:00"
   },
   {
     "slug": "rossignol-coppename",
@@ -15527,12 +15551,13 @@
     "description": "Rossignol Coppename is a Paramaribo branch of Rossignol, a Surinamese butcher chain selling quality local meat prepared with modern techniques.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Coppename, Paramaribo",
-    "phone": "+597 493962",
+    "address": "Mr. Jagernath Lachmonstraat 14, Paramaribo",
+    "phone": "+597 491014",
     "website": "https://rossignolslagerij.com",
     "email": "",
     "main_image": "https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656",
-    "facebook": "https://www.facebook.com/RossignolSuriname/"
+    "facebook": "https://www.facebook.com/RossignolSuriname/",
+    "hours": "Mo-Fr 07:00-16:00; Sa 07:00-14:00"
   },
   {
     "slug": "rossignol-geyersvlijt",
@@ -15540,12 +15565,13 @@
     "description": "Rossignol Geyersvlijt, on Basitostraat 1 in Paramaribo, is a branch of Rossignol, a Surinamese butcher chain selling quality local meat prepared with modern techniques.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Geyersvlijt, Paramaribo",
-    "phone": "+597 493962",
+    "address": "Basitostraat 1, Paramaribo",
+    "phone": "+597 550990",
     "website": "https://rossignolslagerij.com",
     "email": "",
     "main_image": "https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656",
-    "facebook": "https://www.facebook.com/RossignolSuriname/"
+    "facebook": "https://www.facebook.com/RossignolSuriname/",
+    "hours": "Mo-Sa 07:00-17:00"
   },
   {
     "slug": "rossignol-linda",
@@ -15554,11 +15580,12 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Kwattaweg 471a, Paramaribo",
-    "phone": "+597 493962",
+    "phone": "+597 436890",
     "website": "https://rossignolslagerij.com",
     "email": "",
     "main_image": "https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656",
-    "facebook": "https://www.facebook.com/RossignolSuriname/"
+    "facebook": "https://www.facebook.com/RossignolSuriname/",
+    "hours": "Mo-Sa 08:00-20:00; Su 08:00-15:00"
   },
   {
     "slug": "rossignol-waaldijkstraat",
@@ -15566,12 +15593,13 @@
     "description": "Rossignol Waaldijkstraat, at Waaldijkstraat 17 in Paramaribo, is a branch of Rossignol, a Surinamese butcher chain selling quality local meat prepared with modern techniques.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Waaldijkstraat, Paramaribo",
-    "phone": "+597 493962",
+    "address": "Waaldijkstraat 17, Paramaribo",
+    "phone": "+597 521930",
     "website": "https://rossignolslagerij.com",
     "email": "",
     "main_image": "https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656",
-    "facebook": "https://www.facebook.com/RossignolSuriname/"
+    "facebook": "https://www.facebook.com/RossignolSuriname/",
+    "hours": "Mo-Fr 07:00-16:00; Sa 07:00-15:00"
   },
   {
     "slug": "royal-brasil-hotel",
@@ -15782,7 +15810,7 @@
     "description": "Rudisa World Wide Travel is a travel agency in Paramaribo, established in 2000 as part of the Rudisa group. The group was founded in 1975 by Dilipkoemar Sardjoe and also has companies in distribution, manufacturing and building materials.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
+    "address": "Zwartenhovenbrugstraat 130, Paramaribo",
     "phone": "",
     "website": "",
     "email": "",
@@ -15950,12 +15978,13 @@
     "description": "Sanousch Books is a bookstore in Paramaribo stocking books, stationery and educational materials. One of the few dedicated book shops in Suriname's capital, carrying Dutch-language titles alongside English books, school supplies and gifts.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "+597 478 697",
+    "address": "Mahonylaan 67, Paramaribo",
+    "phone": "+597 478698",
     "website": "",
     "email": "",
     "main_image": "https://www.surinamyp.com/img/sr/c/_1684307098-60-sanoush-books.jpg",
-    "facebook": "https://www.facebook.com/p/Sanousch-Books-61578213186628/"
+    "facebook": "https://www.facebook.com/p/Sanousch-Books-61578213186628/",
+    "hours": "Mo-Fr 08:00-17:30; Sa 09:00-14:00"
   },
   {
     "slug": "saras-brunch-cafe",
@@ -16209,12 +16238,13 @@
     "description": "Self Reliance Verzekeringen is a Surinamese insurer offering health, motor, travel, accident, fire, pension, funeral, term life and dental insurance, as well as roadside assistance. Its head office is on Heerenstraat and Henck Arronstraat in Paramaribo, with branches in Wanica and Nickerie.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "",
+    "address": "Heerenstraat 48-50, Paramaribo",
+    "phone": "+597 472582",
     "website": "https://self-reliance.sr/",
-    "email": "",
+    "email": "customerservice@self-reliance.sr",
     "main_image": "",
-    "facebook": "https://www.facebook.com/selfreliancenv/"
+    "facebook": "https://www.facebook.com/selfreliancenv/",
+    "hours": "Mo-Fr 07:15-15:00"
   },
   {
     "slug": "semc-motors-nv",
@@ -17516,7 +17546,8 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/p/Sun-Ice-Bakkerij-61575770080093/"
+    "facebook": "https://www.facebook.com/p/Sun-Ice-Bakkerij-61575770080093/",
+    "hours": "Mo-Sa 07:00-17:00"
   },
   {
     "slug": "sun-smile-hotel-apartments",
@@ -17963,11 +17994,11 @@
     "name": "Suriname Wildlife Sanctuary",
     "description": "A rescue and rehabilitation centre for native wildlife, founded by Matthijs and Valeska Kuijpers who moved to Suriname in 2024. Unlike most shelters it takes a wide range of species, from capuchin monkeys and parrots to boas and sloths. Injured, orphaned and confiscated animals get medical care and, where possible, release back to the wild. The site covers around 100 hectares of forest with creeks running through it, and takes eco-volunteers on stays from one week.",
     "category": "",
-    "location": "Para",
-    "address": "",
+    "location": "Commewijne",
+    "address": "Oost-Westverbinding 1528A, Tamanredjo, Commewijne",
     "phone": "",
     "website": "https://www.surinamewildlifesanctuary.com/",
-    "email": "",
+    "email": "info@surinamewildlifesanctuary.com",
     "main_image": "https://static.wixstatic.com/media/2c4db9_143a28bec2db41cfb531d70ad47b24d8~mv2.jpeg/v1/fill/w_2500,h_1082,al_c/2c4db9_143a28bec2db41cfb531d70ad47b24d8~mv2.jpeg",
     "facebook": "https://www.facebook.com/p/Suriname-Wildlife-Sanctuary-61581724345310/"
   },
@@ -20575,7 +20606,7 @@
     "description": "Wollys is a Surinamese fast-food chain with hot dogs, burgers and classic Surinamese fast food. A local brand with multiple locations across Paramaribo.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Leliestraat, Zorg & Hoop, Paramaribo",
+    "address": "Tuberoosstraat 2, Zorg en Hoop, Paramaribo",
     "phone": "+597 401214",
     "website": "https://wollys.com",
     "email": "",
@@ -20589,7 +20620,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Latourweg 59b, Paramaribo",
-    "phone": "+597 401214",
+    "phone": "+597 486500",
     "website": "https://wollys.com",
     "email": "",
     "main_image": "https://wollys.com/wp-content/uploads/2014/12/Double-Wolly-Shoarmacc.jpg",
@@ -20602,11 +20633,12 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Steenbakkerijstraat 41, Paramaribo",
-    "phone": "+597 401214",
+    "phone": "+597 422592",
     "website": "https://wollys.com",
     "email": "",
     "main_image": "https://wollys.com/wp-content/uploads/2014/12/Double-Wolly-Shoarmacc.jpg",
-    "facebook": "https://www.facebook.com/wollysnv/"
+    "facebook": "https://www.facebook.com/wollysnv/",
+    "hours": "Mo-Sa 08:00-17:00"
   },
   {
     "slug": "woodwonders-suriname",
@@ -20614,7 +20646,7 @@
     "description": "Wood Wonders is a Surinamese wood products company producing handmade items from local tropical hardwoods: furniture, decorative pieces and custom woodwork. A family business with over 30 years in the trade, combining traditional craft with sustainably sourced Surinamese timber.",
     "category": "Services",
     "location": "Commewijne",
-    "address": "Weg Naar Peperpot 26",
+    "address": "Weg naar Peperpot 26, Commewijne",
     "phone": "+597 866-7104",
     "website": "",
     "email": "Woodwonders88@gmail.com",
@@ -20892,8 +20924,7 @@
     "phone": "+597 8810027",
     "website": "",
     "email": "",
-    "main_image": "https://exploresuriname.com/images/zwembad-energy.webp",
-    "facebook": "https://www.facebook.com/ZwembadEnergy597/"
+    "main_image": "https://exploresuriname.com/images/zwembad-energy.webp"
   },
   {
     "slug": "zwemschool-aquafit",
