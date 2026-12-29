@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "c23fcd2a548cbdd808b780846aa8dbf9",
+    "hash": "69e5ab8c1ff80cafea98cae319791a87",
     "date": "2026-12-29",
     "v": 3
   },
@@ -34,17 +34,17 @@
     "v": 3
   },
   "static:currency.html": {
-    "hash": "2a2dc26db90ec2bf86e8107a8de3f57b",
+    "hash": "5a3cf55aad991d3ed43e1495d10684e8",
     "date": "2026-12-29",
     "v": 3
   },
   "static:flights.html": {
-    "hash": "ecfa2a798cee17571510172cfd9c70e8",
+    "hash": "418afa08e31b33214b7be08190867c10",
     "date": "2026-12-29",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "7c09a8892b9ea027bd3823fe353824a2",
+    "hash": "5664e75e9fab856004d57d107a51f79c",
     "date": "2026-12-29",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "4ff45d3e7ca8c4cba48580caec771e6d",
+    "hash": "56b29885c9529d8f7cfd86dd53a23fd0",
     "date": "2026-12-29",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "2e13e84550d1a98a41a0007657942532",
+    "hash": "fcbd6ccc6d5748724dc65c06e225ac34",
     "date": "2026-12-29",
     "v": 3
   },
@@ -34452,8 +34452,8 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "78a3fbb959b53daac98d608b9489d42f",
-    "date": "2026-12-28",
+    "hash": "405963e6f7a4c90d1d961bc7647c14a1",
+    "date": "2026-12-29",
     "v": 3
   },
   "static:flight-cm319": {
@@ -34482,7 +34482,7 @@
     "v": 3
   },
   "static:flight-gum43": {
-    "hash": "2a6a57a9479c29d450faf2590a8ff2ee",
+    "hash": "e548a68b60b2e8238c55ceee3bea7dfd",
     "date": "2026-12-29",
     "v": 3
   },
@@ -34542,8 +34542,8 @@
     "v": 3
   },
   "static:flight-py9914": {
-    "hash": "03687ed6c7655c80a391f80321f24903",
-    "date": "2026-12-28",
+    "hash": "6db69245ebe1fa421213749294f8dfd9",
+    "date": "2026-12-29",
     "v": 3
   },
   "static:flight-py993": {
@@ -35873,7 +35873,7 @@
     "v": 3
   },
   "static:flight-kl195": {
-    "hash": "14befcf74006a0f80a4bf6fc0fcf36f4",
+    "hash": "1dc9178a49ccddb430e712099a58f7ad",
     "date": "2026-12-29",
     "v": 3
   },
