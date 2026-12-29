@@ -88,18 +88,18 @@
     "currency": "USD",
     "name": "US Dollar",
     "flag": "🇺🇸",
-    "buy": "37.25",
-    "sell": "37.55"
+    "buy": "37.30",
+    "sell": "37.70"
    },
    {
     "currency": "EUR",
     "name": "Euro",
     "flag": "🇪🇺",
-    "buy": "39.20",
-    "sell": "40.20"
+    "buy": "39.15",
+    "sell": "40.10"
    }
   ],
-  "updated": "CME: 29 Dec 2026 07:17 SR",
-  "fetched_at": "2026-12-29T07:17:22-0300"
+  "updated": "CME: 29 Dec 2026 07:31 SR",
+  "fetched_at": "2026-12-29T07:31:21-0300"
  }
 }
