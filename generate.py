@@ -31394,7 +31394,7 @@ def build_contact_page():
       </li>
       <li class="flex items-start gap-3">
         <span class="mt-0.5 text-green-700 font-bold shrink-0">&#10003;</span>
-        <span><strong>Partnerships:</strong> advertising, sponsored listings or content collaborations</span>
+        <span><strong>Partnerships:</strong> <span translate="no" data-l10n='{{"nl": "gezamenlijke projecten en content", "es": "proyectos conjuntos y contenido", "zh": "联合项目与内容", "fr": "projets communs et contenus", "pt": "projetos conjuntos e conteúdo"}}'>collaborations and content</span></span>
       </li>
       <li class="flex items-start gap-3">
         <span class="mt-0.5 text-green-700 font-bold shrink-0">&#10003;</span>
@@ -33237,6 +33237,35 @@ def _flight_page_slugs():
         return set()
 
 
+def _true_modified_dates():
+    """JSON-LD "dateModified" = the day the page's own content last changed (the
+    sitemap's lastmod), not the build date: guides reviewed in October used to say
+    they were modified today, every day (29 Dec 2026). Pages with live data really
+    do change daily and keep today's date. build_i18n copies the date to the
+    other languages. Never fatal: without a known date the page stays as it is."""
+    import re as _re
+    today = datetime.now(SR_TZ).strftime("%Y-%m-%d")
+    try:
+        cache = json.loads(Path("listing_lastmod_cache.json").read_text(encoding="utf-8"))
+    except Exception:
+        return
+    rx, n = _re.compile(r'("dateModified":\s?")' + today + r'(")'), 0
+    for p in Path(".").glob("*.html"):
+        e = cache.get("static:" + p.stem) or cache.get("static:" + p.name) or {}
+        real = str(e.get("date") or "")
+        if not _re.fullmatch(r"\d{4}-\d{2}-\d{2}", real) or real >= today:
+            continue
+        try:
+            old = p.read_text(encoding="utf-8")
+            new = rx.sub(lambda m: m.group(1) + real + m.group(2), old)
+            if new != old:
+                p.write_text(new, encoding="utf-8")
+                n += 1
+        except Exception as _e:
+            print(f"  !! modified date of {p.name}: {_e}")
+    print(f"  OK  true modified date on {n} pages")
+
+
 def build_sitemap(biz_slugs, act_slugs, nat_slugs):
     """Generate sitemap.xml covering all pages and listing URLs."""
     today = datetime.now(SR_TZ).strftime("%Y-%m-%d")
@@ -33254,7 +33283,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         """What a lastmod may depend on: title, meta description and <main>.
         Menu, footer, CSS and script versions are left out (28 Dec 2026): a new
         menu item used to move the date of ~9,000 URLs whose content had not
-        changed. "v": 2 marks cache entries hashed this way; older entries keep
+        changed. "v": 3 marks cache entries hashed this way; older entries keep
         their date the first time they are re-hashed."""
         _m = _re.search(r"<main\b.*</main>", html, _re.S)
         if not _m:
@@ -33280,11 +33309,12 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
             return today
         _prev = _lastmod_cache.get(slug) or {}
         if _prev.get("hash") == h:
+            _prev["v"] = 3
             return _prev["date"]
-        if _prev.get("date") and _prev.get("v") != 2:      # hash method changed, not the page
-            _prev.update(hash=h, v=2)
+        if _prev.get("date") and _prev.get("v") != 3:      # hash method changed, not the page
+            _prev.update(hash=h, v=3)
             return _prev["date"]
-        _entry = {"hash": h, "date": today, "v": 2}
+        _entry = {"hash": h, "date": today, "v": 3}
         # first_seen: the build date a slug first entered this cache (added
         # 14 Oct 2026 for the homepage "new listings" rail). Entries older
         # than that carry no first_seen on purpose: "unknown" beats "today".
@@ -33309,6 +33339,8 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         _re.compile(r'tailwind\.css\?v=[0-9a-f]+'),                          # CSS cache-buster
         _re.compile(r'"dateModified":\s?"\d{4}-\d{2}-\d{2}"'),
         _re.compile(r'[Ii]n \d+ days|happening now|&middot; (?:today|tomorrow)'),
+        # event pages: the row of other upcoming events changes daily, the page does not
+        _re.compile(r'<h2 class="serif">More events in Suriname</h2><div class="evp-grid">.*?</section>', _re.S),
         _re.compile(r'was last updated on (?:<span data-srdate-long="[\d-]+">)?[A-Za-z]+ \d{1,2} [A-Za-z]+ \d{4}'),
         _re.compile(r'\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4}(?:,?\s*\d{1,2}:\d{2})?\s*SR'),
         _re.compile(r'(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,\s+\d{1,2}\s+[A-Za-z]+\s+\d{4}'),
@@ -33341,11 +33373,12 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         _key = "static:" + fname
         _prev = _lastmod_cache.get(_key) or {}
         if _prev.get("hash") == _h:
+            _prev["v"] = 3
             return _prev["date"]
-        if _prev.get("date") and _prev.get("v") != 2:      # hash method changed, not the page
-            _prev.update(hash=_h, v=2)
+        if _prev.get("date") and _prev.get("v") != 3:      # hash method changed, not the page
+            _prev.update(hash=_h, v=3)
             return _prev["date"]
-        _lastmod_cache[_key] = {"hash": _h, "date": today, "v": 2}
+        _lastmod_cache[_key] = {"hash": _h, "date": today, "v": 3}
         return today
 
     static_pages = [
@@ -37950,6 +37983,8 @@ if __name__ == "__main__":
 
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write(build_sitemap(list(_BIZ.keys()), act_slugs, nat_slugs))
+
+    _true_modified_dates()
 
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write(build_robots())
