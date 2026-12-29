@@ -83,6 +83,10 @@ if _enrich_path.exists():
             return True
         _n_osm = len(_ENRICHMENTS)
         _ENRICHMENTS = {k: v for k, v in _ENRICHMENTS.items() if _osm_ok(k, v)}
+        # OSM hours that are plainly wrong (09:00-05:00, a copy shop at 24/7): show none.
+        for _k in ('jenny-tours', 'djinipi-copy-center'):
+            if _k in _ENRICHMENTS:
+                _ENRICHMENTS[_k] = {**_ENRICHMENTS[_k], 'opening_hours': ''}
         print(f"  Loaded {len(_ENRICHMENTS)} of {_n_osm} OSM enrichments (name-checked) from listing_enrichments.json")
     except Exception as _err:
         print(f"  Warning: could not load listing_enrichments.json — {_err}")
