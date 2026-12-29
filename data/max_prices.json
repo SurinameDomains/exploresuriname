@@ -1,15 +1,15 @@
 {
  "show": "srdcheck",
  "srdcheck": {
-  "changed": "2026-12-15",
+  "changed": "2026-12-29",
   "rows": [
    {
     "product": "Aardappelen",
     "importer": "NV Dam",
     "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 869,00",
+    "wholesale_price": "SRD 842,00",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 43,45"
+    "retail_price": "SRD 42,10"
    },
    {
     "product": "Babyvoeding: Merk Lactogen 1",
@@ -79,9 +79,9 @@
     "product": "Gele Erwten",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "22,7 kg",
-    "wholesale_price": "SRD 908,00",
+    "wholesale_price": "SRD 894,38",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 50,00"
+    "retail_price": "SRD 49,25"
    },
    {
     "product": "Groene Erwten",
@@ -143,9 +143,9 @@
     "product": "Thee: Merk Pickwick Spice Cinnamon/Lemon",
     "importer": "Subisco International NV",
     "wholesale_pack": "12 stuks",
-    "wholesale_price": "SRD 442,08",
+    "wholesale_price": "SRD 435,36",
     "retail_pack": "per pak @ 20 zakjes @ 1.6-1.5gr",
-    "retail_price": "SRD 46,05"
+    "retail_price": "SRD 45,35"
    },
    {
     "product": "Thee: Merk Jumbo Groen Puur",
@@ -159,25 +159,25 @@
     "product": "Uien (Rood)",
     "importer": "NV Dam Import & Export",
     "wholesale_pack": "10 kg",
-    "wholesale_price": "SRD 373,60",
+    "wholesale_price": "SRD 379,60",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 46,70"
+    "retail_price": "SRD 47,45"
    },
    {
     "product": "Uien (Geel)",
     "importer": "NV Dam Import & Export",
     "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 982,00",
+    "wholesale_price": "SRD 941,00",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 49,10"
+    "retail_price": "SRD 47,05"
    },
    {
     "product": "Wegwerpluiers Volwassen: Merk Adfit Adult Diapers (M)",
     "importer": "Subisco International NV",
     "wholesale_pack": "6 stuks",
-    "wholesale_price": "SRD 740,25",
+    "wholesale_price": "SRD 752,75",
     "retail_pack": "10 stuks",
-    "retail_price": "SRD 148,05"
+    "retail_price": "SRD 150,55"
    },
    {
     "product": "Wegwerpluiers Baby: Merk Ppl Baby Diapers (L)",
@@ -199,7 +199,7 @@
     "product": "Zonnebloem Olie: Merk Delicia",
     "importer": "Simpex International NV",
     "wholesale_pack": "15 stuks",
-    "wholesale_price": "SRD 663,60",
+    "wholesale_price": "SRD 530,88",
     "retail_pack": "900 ml",
     "retail_price": "SRD 55,30"
    },
@@ -359,9 +359,9 @@
     "product": "Soja Olie: Merk Soya",
     "importer": "Saf Trade NV",
     "wholesale_pack": "20 stuks",
-    "wholesale_price": "SRD 1.315,20",
+    "wholesale_price": "SRD 1.308,00",
     "retail_pack": "900 ml",
-    "retail_price": "SRD 82,20"
+    "retail_price": "SRD 81,75"
    },
    {
     "product": "Soja Olie: Merk Primor",
@@ -399,9 +399,9 @@
     "product": "Zout",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 407,00",
+    "wholesale_price": "SRD 372,00",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 20,35"
+    "retail_price": "SRD 18,60"
    },
    {
     "product": "Soja Olie: Merk Unoli",
@@ -511,9 +511,9 @@
     "product": "Uien (Rood)",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "10 kg",
-    "wholesale_price": "SRD 366,00",
+    "wholesale_price": "SRD 396,40",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 45,75"
+    "retail_price": "SRD 49,55"
    },
    {
     "product": "Babyvoeding: Merk Lactogen 3",
@@ -543,9 +543,9 @@
     "product": "Aardappelen",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 868,00",
+    "wholesale_price": "SRD 927,00",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 43,40"
+    "retail_price": "SRD 46,35"
    },
    {
     "product": "Wegwerpluiers Baby: Merk Kids Kit Baby Diaper (M)",
@@ -567,9 +567,9 @@
     "product": "Bruine Bonen: Merk Coroos",
     "importer": "NV Dam Import & Export",
     "wholesale_pack": "12 stuks",
-    "wholesale_price": "SRD 662,40",
+    "wholesale_price": "SRD 651,84",
     "retail_pack": "850 ml",
-    "retail_price": "SRD 69,00"
+    "retail_price": "SRD 67,90"
    },
    {
     "product": "Witte Suiker",
@@ -599,9 +599,9 @@
     "product": "Uien (Geel)",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 917,00",
+    "wholesale_price": "SRD 975,00",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 45,85"
+    "retail_price": "SRD 48,75"
    },
    {
     "product": "Zonnebloem Olie: Merk Vip",
@@ -623,9 +623,9 @@
     "product": "Groene Erwten",
     "importer": "Best Food Supply NV",
     "wholesale_pack": "22,7 kg",
-    "wholesale_price": "SRD 1.011,51",
+    "wholesale_price": "SRD 976,10",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 55,70"
+    "retail_price": "SRD 53,75"
    },
    {
     "product": "Bruine Bonen: Merk Vip",
@@ -735,17 +735,17 @@
     "product": "Kindervoeding Van Granen: Phosphatine Honey",
     "importer": "NV Nutrisur",
     "wholesale_pack": "12 stuks",
-    "wholesale_price": "SRD 1.424,35",
+    "wholesale_price": "SRD 1.364,87",
     "retail_pack": "190 g",
-    "retail_price": "SRD 136,50"
+    "retail_price": "SRD 130,80"
    },
    {
     "product": "Kindervoeding Van Granen: Phosphatine Multicereal",
     "importer": "NV Nutrisur",
     "wholesale_pack": "12 stuks",
-    "wholesale_price": "SRD 1.424,35",
+    "wholesale_price": "SRD 1.492,70",
     "retail_pack": "190 g",
-    "retail_price": "SRD 136,50"
+    "retail_price": "SRD 143,05"
    },
    {
     "product": "Gele Erwten",
@@ -756,12 +756,12 @@
     "retail_price": "SRD 40,05"
    },
    {
-    "product": "Uien (Rood)",
-    "importer": "Sosar Express NV",
-    "wholesale_pack": "10 kg",
-    "wholesale_price": "SRD 863,00",
+    "product": "Uien (Geel)",
+    "importer": "B.Bisheshar NV",
+    "wholesale_pack": "25 kg",
+    "wholesale_price": "SRD 879,00",
     "retail_pack": "1 kg",
-    "retail_price": "SRD 43,15"
+    "retail_price": "SRD 43,95"
    },
    {
     "product": "Wegwerpluiers Baby: Merk Softlove Baby Diapers (Xl)",
@@ -775,23 +775,15 @@
     "product": "Wegwerpluiers Baby: Merk Softlove Baby Diapers (M)",
     "importer": "Subisco International NV",
     "wholesale_pack": "4 stuks",
-    "wholesale_price": "SRD 1.208,17",
+    "wholesale_price": "SRD 1.228,67",
     "retail_pack": "60 stuks",
-    "retail_price": "SRD 362,45"
-   },
-   {
-    "product": "Knoflook",
-    "importer": "King Long Trading NV",
-    "wholesale_pack": "10 kg",
-    "wholesale_price": "SRD 602,80",
-    "retail_pack": "1 kg",
-    "retail_price": "SRD 75,35"
+    "retail_price": "SRD 368,60"
    },
    {
     "product": "Zonnebloem Olie: Merk Sor",
     "importer": "Mini Stepper NV",
     "wholesale_pack": "20 stuks",
-    "wholesale_price": "SRD 1.216,00",
+    "wholesale_price": "SRD 912,00",
     "retail_pack": "825 L",
     "retail_price": "SRD 76,00"
    },
@@ -799,7 +791,7 @@
     "product": "Zonnebloem Olie: Merk Oleina",
     "importer": "Simpex International NV",
     "wholesale_pack": "15 stuks",
-    "wholesale_price": "SRD 1.280,40",
+    "wholesale_price": "SRD 1.024,32",
     "retail_pack": "900 ml",
     "retail_price": "SRD 106,70"
    },
@@ -820,14 +812,6 @@
     "retail_price": "SRD 193,20"
    },
    {
-    "product": "Aardappelen",
-    "importer": "Sosar Express NV",
-    "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 786,00",
-    "retail_pack": "1 kg",
-    "retail_price": "SRD 39,30"
-   },
-   {
     "product": "Zout",
     "importer": "Sosar Express NV",
     "wholesale_pack": "25 kg",
@@ -844,34 +828,34 @@
     "retail_price": "SRD 84,40"
    },
    {
-    "product": "Uien (Geel)",
-    "importer": "Sosar Express NV",
-    "wholesale_pack": "25 kg",
-    "wholesale_price": "SRD 848,00",
-    "retail_pack": "1 kg",
-    "retail_price": "SRD 42,40"
-   },
-   {
     "product": "Zonnebloem Olie: Merk A Efendi",
     "importer": "Sur Com Impex NV",
-    "wholesale_pack": "15 stuks",
-    "wholesale_price": "SRD 818,40",
+    "wholesale_pack": "12 stuks",
+    "wholesale_price": "SRD 539,52",
     "retail_pack": "850 ml",
-    "retail_price": "SRD 68,20"
+    "retail_price": "SRD 56,20"
    },
    {
     "product": "Zonnebloem Olie: Merk Bestolie",
     "importer": "Sur Com Impex NV",
     "wholesale_pack": "15 stuks",
-    "wholesale_price": "SRD 919,80",
+    "wholesale_price": "SRD 617,28",
     "retail_pack": "920 ml",
-    "retail_price": "SRD 76,65"
+    "retail_price": "SRD 64,30"
+   },
+   {
+    "product": "Knoflook",
+    "importer": "Best Food Supply NV",
+    "wholesale_pack": "10 kg",
+    "wholesale_price": "SRD 884,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 110,50"
    },
    {
     "product": "Zonnebloem Olie: Merk Tazeden Aycicik Yagi",
     "importer": "Sur Com Impex NV",
     "wholesale_pack": "15 stuks",
-    "wholesale_price": "SRD 883,20",
+    "wholesale_price": "SRD 706,56",
     "retail_pack": "900 ml",
     "retail_price": "SRD 73,60"
    },
@@ -882,12 +866,36 @@
     "wholesale_price": "SRD 1.283,40",
     "retail_pack": "850 ml",
     "retail_price": "SRD 106,95"
+   },
+   {
+    "product": "Aardappelen",
+    "importer": "Simi Trading",
+    "wholesale_pack": "25 kg",
+    "wholesale_price": "SRD 844,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 42,20"
+   },
+   {
+    "product": "Uien (Rood)",
+    "importer": "B.Bisheshar NV",
+    "wholesale_pack": "10 kg",
+    "wholesale_price": "SRD 902,00",
+    "retail_pack": "1 kg",
+    "retail_price": "SRD 45,10"
+   },
+   {
+    "product": "Zonnebloem Olie: Fryday's",
+    "importer": "Parbo Inklaringen",
+    "wholesale_pack": "15 stuks",
+    "wholesale_price": "SRD 606,60",
+    "retail_pack": "900 ml",
+    "retail_price": "SRD 50,55"
    }
   ],
   "url": "https://ez.gov.sr/product/index",
-  "checked": "2026-12-29T04:22-03:00",
-  "error": "SRD Check table layout changed: ['#', 'Naam', 'Importeur', 'Groothandel Verpakking', 'Groothandel Prijs', 'Kleinhandel Verpakking', 'Kleinhandel Prijs']",
-  "fails": 10
+  "checked": "2026-12-29T14:23-03:00",
+  "error": "",
+  "fails": 0
  },
  "pdf": {
   "pdf_url": "https://gov.sr/wp-content/uploads/2026/11/Publicatielijst-Basis-goederen-voor-de-periode-31-okt-13-nov-2026.pdf",
@@ -1657,9 +1665,9 @@
   ],
   "price_lines": 104,
   "fetched": "2026-11-02T16:34-03:00",
-  "checked": "2026-12-29T04:22-03:00",
+  "checked": "2026-12-29T14:23-03:00",
   "error": ""
  },
  "source_page": "https://gov.sr/ministeries/ministerie-van-economische-zaken-ondernemerschap-technologische-innovatie/richtprijzen-basis-en-strategische-goederen/",
- "checked": "2026-12-29T04:22-03:00"
+ "checked": "2026-12-29T14:23-03:00"
 }
