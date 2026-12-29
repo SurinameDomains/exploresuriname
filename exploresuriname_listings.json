@@ -658,15 +658,16 @@
   {
     "slug": "amada-shopping",
     "name": "Amada Shopping",
-    "description": "Amada Shopping is a retail centre in Paramaribo with shops and services under one roof. A practical stop for everyday shopping needs.",
+    "description": "Amada Shopping is a department store on the Tourtonnelaan in Paramaribo selling toys, fans, cool boxes, clocks, clothing and other household goods. The store's own posts give Tourtonnelaan 75-77 (2F) as the address, open every day from 8:40 to 21:30.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "+597 874-5566",
+    "address": "Tourtonnelaan 75-77, Paramaribo",
+    "phone": "+597 470-498",
     "website": "",
     "email": "",
     "main_image": "https://media.evendo.com/locations-resized/ShoppingImages/1920x466/6a3e0bdf-e4ec-42d2-9b03-3966d72e5ae7",
-    "facebook": "https://www.facebook.com/p/Amada-shopping-61573804202068/"
+    "facebook": "https://www.facebook.com/p/Amada-shopping-61573804202068/",
+    "hours": "Mo-Su 08:40-21:30"
   },
   {
     "slug": "amazone-international-nv",
@@ -1668,14 +1669,15 @@
   {
     "slug": "bbq-bar-hermitage",
     "name": "BBQ Bar",
-    "description": "BBQ Bar is a restaurant at Plutostraat 118 in Paramaribo serving Chinese-style barbecue, including barbecue chicken, spare ribs, wings, squid and mixed seafood. The menu also features soups, fried rice and fried noodles.",
+    "description": "BBQ Bar is a Chinese barbecue restaurant at Plutostraat 118 in Paramaribo, serving barbecue chicken, spare ribs, wings, squid and seafood boil, plus soups, fried rice and fried noodles. You can eat inside or outside. It often stays open late: the restaurant's own posts mention closing times of 2 or 3 in the morning.",
     "category": "",
     "location": "Paramaribo",
     "address": "Plutostraat 118, Paramaribo, Suriname",
-    "phone": "",
+    "phone": "+597 868-4865",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100062113315610"
   },
   {
     "slug": "bdo-suriname",
@@ -1737,13 +1739,16 @@
   {
     "slug": "bed-bath-more-bbm",
     "name": "Bed Bath & More (BB&M)",
-    "description": "Bed Bath & More (BB&M) in Paramaribo carries home textiles, bedding, bathroom accessories and lifestyle products from international brands including Birkenstock and Calvin Klein homeware. A practical stop for household goods and gifts.",
+    "description": "BB&M (Bed Bath & More) is a fashion and lifestyle store in the Hermitage Mall in Paramaribo, with another store in the International Mall of Suriname. It carries brands such as Calvin Klein, Michael Kors, Karl Lagerfeld, Ralph Lauren, Birkenstock and Crocs.",
     "category": "Shopping And Souvenirs",
     "location": "Paramaribo",
     "address": "Hermitage Mall, Paramaribo, Suriname",
     "phone": "+597 820-7225",
     "website": "",
-    "main_image": "https://ims.sr/wp-content/uploads/2024/01/BBM-LOGO-2-1024x724.png"
+    "main_image": "https://ims.sr/wp-content/uploads/2024/01/BBM-LOGO-2-1024x724.png",
+    "email": "marketing@bbm.sr",
+    "hours": "Mo-Sa 09:00-21:00; Su 16:00-21:00",
+    "facebook": "https://www.facebook.com/bbmsuriname"
   },
   {
     "slug": "beelys-pastry",
@@ -1898,7 +1903,7 @@
   {
     "slug": "biharies-car-center-nv",
     "name": "Biharie's Car Center N.V",
-    "description": "Biharie's Car Center N.V is a car dealership at Indira Gandhiweg 124 in De Nieuwe Grond, Wanica, selling vehicles, including used cars, from its stock on site. The business offers a warranty on the vehicles it sells.",
+    "description": "Biharie's Car Center N.V. is a car dealership at Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. It imports cars directly from Japan, such as the Toyota Harrier, Raize and Corolla Sport and the Honda Vezel and CR-V, and sells them from stock with a warranty. In-house financing and trade-ins are possible. Phone: +597 580-110, WhatsApp: +597 850-1333.",
     "category": "",
     "location": "Wanica",
     "address": "Indira Gandhiweg 124, De Nieuwe Grond, Wanica",
@@ -2403,7 +2408,8 @@
     "phone": "+597 765-4080",
     "website": "",
     "email": "",
-    "main_image": "https://exploresuriname.com/images/brasa-suriname.webp"
+    "main_image": "https://exploresuriname.com/images/brasa-suriname.webp",
+    "hours": "Mo 18:00-24:00; We-Su 18:00-24:00"
   },
   {
     "slug": "braumuller-nature-resort",
@@ -3207,15 +3213,15 @@
   {
     "slug": "chm-automotive",
     "name": "CHM Automotive",
-    "description": "CHM Automotive is an automotive business in Paramaribo, Suriname, offering vehicle sales, shipping and customs clearance. Located at Kernkampweg 50A.",
+    "description": "CHM Automotive N.V. is a car dealership at Kernkampweg 50A in Paramaribo that has been selling vehicles in Suriname since 2003. The business also handles shipping and customs clearance.",
     "category": "",
     "location": "Paramaribo",
     "address": "Kernkampweg 50A , Paramaribo, Suriname",
     "phone": "+597 8784058",
-    "website": "http://chmautomotive.com/",
+    "website": "",
     "email": "azaad.kasimbeg@chmsuriname.com",
     "main_image": "https://exploresuriname.com/images/chm-automotive.webp",
-    "facebook": "https://www.facebook.com/ChmAutomotiveNv/",
+    "facebook": "https://www.facebook.com/p/CHM-Automotive-NV-100063672534891/",
     "geo": "5.83310,-55.18528"
   },
   {
@@ -4013,14 +4019,16 @@
   {
     "slug": "curvy-sense",
     "name": "Curvy Sense",
-    "description": "Curvy Sense is a women's fashion retailer located at Waterlandstraat 16 in Paramaribo, Suriname, and was founded in 2022. The business imports and sells plus-size and special-size clothing for women, with a focus on comfortable and inclusive fashion.",
+    "description": "Curvy Sense is a women's fashion shop at Waterlandstraat 16 in Paramaribo, in the extension of the Mijnhooplaan. The shop was founded in 2022 and imports affordable plus-size clothing, with regular new arrivals. You can pay by debit card in the shop.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Waterlandstraat 16, Paramaribo, Paramaribo, Suriname",
+    "address": "Waterlandstraat 16, Paramaribo, Suriname",
     "phone": "+597 8559837",
     "website": "",
     "email": "Curvysensesu@gmail.com",
-    "main_image": "https://exploresuriname.com/images/curvy-sense.webp"
+    "main_image": "https://exploresuriname.com/images/curvy-sense.webp",
+    "hours": "Mo-Fr 11:00-19:00; Sa 11:00-18:00",
+    "facebook": "https://www.facebook.com/CurvySenseFashionShop"
   },
   {
     "slug": "custom-connect-suriname",
@@ -4081,15 +4089,16 @@
   {
     "slug": "d-mighty-view-lounge",
     "name": "D Mighty View Lounge",
-    "description": "D'Mighty View Lounge is a scenic rooftop bar and lounge in Paramaribo offering panoramic city views, cocktails and a relaxed social atmosphere.",
+    "description": "D'Mighty View Lounge is a restaurant and lounge with a view at Johannes Mungrastraat 63 in Paramaribo. The kitchen serves seafood boils, king crab, steaks and seafood gratin. It is open every evening from 18:00 to midnight. Call +597 777-8777 or use WhatsApp on +597 892-3390.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "",
+    "address": "Johannes Mungrastraat 63, Paramaribo, Suriname",
+    "phone": "+597 892-3390",
     "website": "",
     "email": "",
     "main_image": "https://travelbubu.com/images/spots/d-mighty.jpg",
-    "facebook": "https://www.facebook.com/p/D-Mighty-view-lounge-61585588507944/"
+    "facebook": "https://www.facebook.com/p/D-Mighty-view-lounge-61585588507944/",
+    "hours": "Mo-Su 18:00-24:00"
   },
   {
     "slug": "da-drogisterij-coppename",
@@ -4220,8 +4229,7 @@
     "phone": "+597 35 02 20",
     "website": "",
     "email": "",
-    "main_image": "https://exploresuriname.com/images/dak-platen-fabriek-h-jadoenath-zonen.webp",
-    "facebook": "https://www.facebook.com/Jadoenath-Zonen-2184309048479651/"
+    "main_image": "https://exploresuriname.com/images/dak-platen-fabriek-h-jadoenath-zonen.webp"
   },
   {
     "slug": "dance-devotion-sr",
@@ -4739,14 +4747,15 @@
   {
     "slug": "dhl-express-service-point",
     "name": "DHL Express Service Point",
-    "description": "DHL Express Service Point Suriname provides fast and reliable international courier, shipping and logistics services for documents and parcels across the globe.",
+    "description": "The DHL Express Service Point at Johan Adolf Pengelstraat 212 in Paramaribo handles international documents and parcels sent with DHL Express. It is open on weekdays and closed at the weekend.",
     "category": "",
     "location": "Paramaribo",
     "address": "Johan Adolf Pengelstraat 212, Paramaribo",
     "phone": "+597 402909",
     "website": "",
     "email": "",
-    "main_image": "https://exploresuriname.com/images/dhl-express.webp"
+    "main_image": "https://exploresuriname.com/images/dhl-express.webp",
+    "hours": "Mo-Fr 08:00-16:00"
   },
   {
     "slug": "diakonessenhuis",
@@ -4823,12 +4832,13 @@
     "description": "Digicel Albina is a Digicel Suriname store at Olton Willem van Genderen Boulevard 9 in Albina, in the Marowijne district of Suriname. Customers can visit the store for Digicel mobile phone services, SIM cards, smartphones and data plans.",
     "category": "",
     "location": "Marowijne",
-    "address": "Albina, Marowijne",
-    "phone": "+597 462626",
+    "address": "Olton Willem van Genderen Boulevard 9, Albina, Marowijne",
+    "phone": "+597 826-0999",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-13:00"
   },
   {
     "slug": "digicel-business-center",
@@ -4836,12 +4846,13 @@
     "description": "Digicel Business Center is the dedicated corporate services hub of Suriname's leading mobile operator, offering tailored mobile and connectivity solutions for businesses.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "+597 462626",
+    "address": "Henck Arronstraat 27-29, Paramaribo",
+    "phone": "+597 819-0000",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 08:00-16:00"
   },
   {
     "slug": "digicel-extacy",
@@ -4849,12 +4860,13 @@
     "description": "Digicel Extacy is a retail outlet of Suriname's leading mobile operator offering SIM cards, smartphones, accessories and mobile plan subscriptions.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "+597 462626",
+    "address": "Waterkant 88, Paramaribo",
+    "phone": "+597 821-3132",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-14:00"
   },
   {
     "slug": "digicel-hermitage",
@@ -4863,11 +4875,12 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Hermitage Mall, Lalla Rookhweg 73, Paramaribo, Suriname",
-    "phone": "+597 462626",
+    "phone": "+597 821-3131",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Sa 09:00-21:00; Su 16:00-21:00"
   },
   {
     "slug": "digicel-latour",
@@ -4875,12 +4888,13 @@
     "description": "Digicel Latour is a branch of Suriname's largest mobile operator in the Latour district of Paramaribo, offering mobile connectivity products and services.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Latour, Paramaribo",
-    "phone": "+597 462626",
+    "address": "Indira Gandhiweg 107B, Latour, Paramaribo",
+    "phone": "+597 825-0555",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00"
   },
   {
     "slug": "digicel-lelydorp",
@@ -4888,12 +4902,13 @@
     "description": "Digicel Lelydorp is a Digicel Suriname store at Indira Gandhiweg 849 in Lelydorp, in the Wanica district of Suriname. Customers can visit the store for Digicel mobile phone services, SIM cards, smartphones and data plans.",
     "category": "",
     "location": "Wanica",
-    "address": "Lelydorp, Wanica",
-    "phone": "+597 462626",
+    "address": "Indira Gandhiweg 849, Lelydorp, Wanica",
+    "phone": "+597 825-0777",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00"
   },
   {
     "slug": "digicel-nickerie",
@@ -4901,12 +4916,13 @@
     "description": "Digicel Nickerie is a Digicel Suriname store at G.G. Maynardstraat 1 in the Nickerie district in western Suriname. Customers can visit the store for Digicel mobile phone services, SIM cards, smartphones and data plans.",
     "category": "",
     "location": "Nickerie",
-    "address": "Nickerie, Suriname",
-    "phone": "+597 462626",
+    "address": "G.G. Maynardstraat 1, Nieuw Nickerie, Nickerie",
+    "phone": "+597 821-7444",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 08:00-19:00; Sa 08:00-14:00"
   },
   {
     "slug": "digicel-wilhelminastraat",
@@ -4914,12 +4930,13 @@
     "description": "Digicel Wilhelminastraat is a Digicel Suriname store at the corner of Wilhelminastraat and Jamaludinstraat in Paramaribo, Suriname. Customers can visit the store for Digicel mobile phone services, SIM cards, smartphones and data plans.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Wilhelminastraat, Paramaribo",
-    "phone": "+597 462626",
+    "address": "Wilhelminastraat, corner Jamaludinstraat, Paramaribo",
+    "phone": "+597 825-0222",
     "website": "https://www.digicelgroup.com/sr",
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
-    "facebook": "https://www.facebook.com/DigicelSuriname/"
+    "facebook": "https://www.facebook.com/DigicelSuriname/",
+    "hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00"
   },
   {
     "slug": "digital-world-hermitage-mall",
@@ -5394,14 +5411,16 @@
   {
     "slug": "edso-home-finishing",
     "name": "Edso Home Finishing",
-    "description": "Edso Home Finishing is a home finishing store at Van Idsingastraat 49 in Paramaribo, selling tiles, WPC wall panels and other interior finishing materials.",
+    "description": "EDSO Home Finishing is a home finishing and bathroom store at Van Idsingastraat 49 in Paramaribo, with a second branch at Pt. Paltan Tewarieweg 287 in Wanica. It sells wall and floor tiles, PVC and WPC wall panels, Decosa decorative mouldings, washbasins, massage baths and jacuzzis, as well as tile and joint products.",
     "category": "",
     "location": "Paramaribo",
     "address": "Van Idsingastraat 49, Paramaribo, Suriname",
     "phone": "+597 86 84 857",
     "website": "https://edsohf.com/",
-    "email": "geetaedso@hotmail.com",
-    "main_image": "https://exploresuriname.com/images/edso-home-finishing.webp"
+    "email": "info@edsohf.com",
+    "main_image": "https://exploresuriname.com/images/edso-home-finishing.webp",
+    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-14:00",
+    "facebook": "https://www.facebook.com/EdsoHomeFinishing"
   },
   {
     "slug": "eethuis-liv",
@@ -5507,14 +5526,15 @@
   {
     "slug": "elev8te",
     "name": "Elev8te",
-    "description": "Elev8te is an Asian-fusion restaurant at Heerenstraat #34 in the heart of Paramaribo. The kitchen blends Asian flavours and techniques into a modern menu served in a stylish setting in the historic city centre. Guests can choose dine-in, delivery, in-store pickup or reservations, with outdoor seating available for warm evenings.",
+    "description": "Elev8te is an Asian-fusion restaurant at Heerenstraat 34 in the historic centre of Paramaribo. The menu includes poké bowls, Asian-inspired sandwiches and tapas, with cocktails from a full bar. You can eat inside or outside, or order to go. Reservations and to-go orders go through WhatsApp on +597 888-8902; ask for the current opening hours when you book.",
     "category": "Food",
     "location": "Paramaribo",
-    "address": "Heerenstraat #34, Paramaribo, Suriname",
-    "phone": "+597 844-0888",
+    "address": "Heerenstraat 34, Paramaribo, Suriname",
+    "phone": "+597 888-8902",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61563474726836"
   },
   {
     "slug": "elevate-real-estate",
@@ -6736,11 +6756,11 @@
   {
     "slug": "genade-hairstyle",
     "name": "Jenny Genade Hairstyle",
-    "description": "Jenny Genade Hairstyle is a hair business at Verlengde Keizerstraat 66 in Paramaribo offering hair treatments and styling, Brazilian and raw hair extensions, wigs and Got2b products. Appointments and orders: +597 711-8525.",
+    "description": "Jenny Genade Hairstyle is a hair salon and hair shop at Verlengde Keizerstraat 66 in Paramaribo. It sells Brazilian, Burmese and raw hair, including bone straight and pixie curl, as well as closures, wigs and Got2b products, and does hair treatments and styling. Appointments and orders: WhatsApp +597 711-8525 or call +597 857-3502.",
     "category": "",
     "location": "Paramaribo",
     "address": "Verlengde Keizerstraat 66, Paramaribo, Suriname",
-    "phone": "",
+    "phone": "+597 711-8525",
     "website": "",
     "email": "",
     "main_image": "",
@@ -7264,14 +7284,15 @@
   {
     "slug": "gym-boss-fitness-center",
     "name": "Gym Boss Fitness Center",
-    "description": "Gym Boss Fitness Center is a fitness and wellness centre in Paramaribo, Suriname, offering training courses and gym facilities. Located at Mahonylaan #51.",
+    "description": "Gym Boss Fitness Center is a gym at Mahonylaan 51 in Paramaribo, on the corner of the Wilhelminastraat, that also offers Zumba and kickboxing. It is open seven days a week, on weekdays from 5:00 to 22:00.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Mahonylaan #51, Paramaribo, Suriname",
+    "address": "Mahonylaan 51, Paramaribo, Suriname",
     "phone": "+597  8954173",
     "website": "",
     "email": "",
-    "main_image": "https://exploresuriname.com/images/gym-boss-fitness-center.webp"
+    "main_image": "https://exploresuriname.com/images/gym-boss-fitness-center.webp",
+    "hours": "Mo-Fr 05:00-22:00; Sa 06:00-19:00; Su 09:00-19:00"
   },
   {
     "slug": "h-bromet-shipping-agency-nv",
@@ -7497,14 +7518,16 @@
   {
     "slug": "han-palace",
     "name": "Han Palace",
-    "description": "Han Palace is a traditional Chinese health center in northern Paramaribo. Its therapists specialise in traditional Chinese massage techniques and acupuncture treatments.",
+    "description": "Han Palace is a Chinese massage and wellness centre at Powisistraat 239 in northern Paramaribo, on the second floor above Sudong Supermarkt. It offers body, back and foot massage, acupuncture, gua sha, lymphatic drainage, red light sessions and ear care. Appointments go through WhatsApp on +597 879-7822.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Powisistraat 241",
+    "address": "Powisistraat 239, Paramaribo, Suriname",
     "phone": "+597 879-7822",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "hours": "Mo-Th 10:00-22:00; Fr-Su 10:00-23:00",
+    "facebook": "https://www.facebook.com/p/Han-Palace-61560085482273/"
   },
   {
     "slug": "handelmaatschappij-bsewnath-nv",
@@ -8483,14 +8506,15 @@
   {
     "slug": "ingipipa-park",
     "name": "Ingipipa Park",
-    "description": "A small eco park and nature retreat on the edge of Paramaribo, with mango trees, still water and cabins for overnight stays. Quiet enough to feel far from the city without leaving it.",
+    "description": "Ingipipa Park is a green event venue of 11 hectares at Ingipipaweg 20, towards Weg naar Zee on the edge of Paramaribo. The grounds have a pond with a boardwalk, mango trees and coconut palms, and an event hall for concerts, parties, weddings and business events. Overnight stays by the water are planned but not possible yet. Events are booked through the park's website or WhatsApp.",
     "category": "",
     "location": "Paramaribo",
     "address": "Ingipipaweg 20, Paramaribo, Suriname",
-    "phone": "+31620740892",
+    "phone": "+597 833-5712",
     "website": "https://ingipipa-park.com",
-    "email": "",
-    "main_image": ""
+    "email": "info@ingipipa-park.com",
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61596492733104"
   },
   {
     "slug": "inksane-tattoos",
@@ -11247,14 +11271,16 @@
   {
     "slug": "mimi-market",
     "name": "Mimi Market",
-    "description": "Mimi Market is a neighbourhood grocery store in Paramaribo offering fresh products, pantry essentials and daily needs at accessible prices.",
+    "description": "Mimi Market is a supermarket at Anamoestraat 63-67 in Paramaribo selling groceries, fresh products and household items such as storage containers and fans. Customers save points with every purchase. The store is open every day from 8:00 to 22:30.",
     "category": "",
     "location": "Paramaribo",
     "address": "Anamoestraat 63-67, Paramaribo",
     "phone": "+597456766",
     "website": "",
     "email": "",
-    "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/Mimi-Market-v1.webp"
+    "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/Mimi-Market-v1.webp",
+    "hours": "Mo-Su 08:00-22:30",
+    "facebook": "https://www.facebook.com/profile.php?id=61553158835794"
   },
   {
     "slug": "minequip-suriname",
@@ -11638,7 +11664,7 @@
   {
     "slug": "monarch-furnishings-and-sofa",
     "name": "Monarch Furnishings and Sofa",
-    "description": "Monarch Furnishings and Sofa is a furniture store at Rahemalweg 16-18 in Wanica, selling furniture, upholstery fabrics and faux leather.",
+    "description": "Monarch Furnishings and Sofa is a furniture store at Rahemalweg 16-18 in Wanica. It sells sofas, beds, mattresses, dining chairs and coffee tables, as well as upholstery fabric and faux leather, and makes sofas and beds to order in the colour you choose. The store is also open on Sundays.",
     "category": "",
     "location": "Wanica",
     "address": "Rahemalweg #16-18, Wanica, Suriname",
@@ -11647,7 +11673,8 @@
     "email": "monarchfurnishingsandsofa@gmail.com",
     "main_image": "https://exploresuriname.com/images/monarch-furnishings-and-sofa.webp",
     "facebook": "https://www.facebook.com/Monarchfurnishing/",
-    "geo": "5.83800,-55.16461"
+    "geo": "5.83800,-55.16461",
+    "hours": "Mo-Fr 08:30-17:30; Sa 08:30-15:00; Su 09:30-15:00"
   },
   {
     "slug": "mondowa-tours",
@@ -11693,14 +11720,16 @@
   {
     "slug": "ms-trading",
     "name": "M&S Trading",
-    "description": "M&S Trading is a building materials supplier in Wanica, Suriname, offering construction, import and trading. Located at Martin Lutherkingweg 33.",
+    "description": "M&S Trading is a building materials and farm supply store at Martin Lutherkingweg 33 in Wanica. It sells cement, sand, stone, plywood and MDF, tools and machines, as well as poultry and cattle feed, chemicals and agricultural supplies. Landline: +597 372-351.",
     "category": "",
     "location": "Wanica",
     "address": "Martin Lutherkingweg 33, Wanica, Suriname",
-    "phone": "+597 37 23 51",
+    "phone": "+597 865-0046",
     "website": "",
-    "email": "",
-    "main_image": "https://exploresuriname.com/images/ms-trading.webp"
+    "email": "m-s_trading@hotmail.com",
+    "main_image": "https://exploresuriname.com/images/ms-trading.webp",
+    "hours": "Mo-Fr 08:00-17:30; Sa 08:00-17:00",
+    "facebook": "https://www.facebook.com/p/MS-trading-100051649826099/"
   },
   {
     "slug": "msc-suriname-nv",
@@ -12217,10 +12246,10 @@
   {
     "slug": "night-club-diamond",
     "name": "Night Club Diamond",
-    "description": "A nightclub on Anton Dragtenweg with resident DJs and live performances, drawing a young crowd. There is a bar and restaurant attached.",
+    "description": "Night Club Diamond is an adults-only (18+) nightclub and strip club at H.J. de Vriesstraat 19-21 in Paramaribo. Themed party nights with live DJs start at 22:00. The club's own posters advertise free entry and free parking.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Anton Dragtenweg 382-384, Paramaribo, Suriname",
+    "address": "H.J. de Vriesstraat 19-21, Paramaribo, Suriname",
     "phone": "",
     "website": "",
     "email": "",
@@ -15204,9 +15233,9 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Flustraat 9, Paramaribo, Suriname",
-    "phone": "",
+    "phone": "+597 881-1563",
     "website": "",
-    "email": "",
+    "email": "revasurinfo@gmail.com",
     "main_image": ""
   },
   {
@@ -16585,7 +16614,7 @@
   {
     "slug": "slagerij-stolk",
     "name": "Slagerij Stolk",
-    "description": "Slagerij Stolk is a well-established Surinamese butcher known for quality fresh meats, cold cuts and speciality products. A trusted supplier to Paramaribo households and the food industry.",
+    "description": "Slagerij Stolk, also known as De Topslager, is a butcher at Anamoestraat 38 in Paramaribo selling fresh meat, cold cuts and other meat products. A second shop is listed at Kwattaweg 222.",
     "category": "",
     "location": "Paramaribo",
     "address": "Anamoestraat 38, Paramaribo",
@@ -17507,7 +17536,7 @@
   {
     "slug": "sundae-bliss",
     "name": "Sundae Bliss",
-    "description": "An ice cream shop in Shafantur Mall on Verlengde Gemenelandsweg. Open Tuesday to Saturday from midday to 8pm and Sunday from 4pm, closed Mondays.",
+    "description": "Sundae Bliss is an ice cream shop in the Shafantur Mall on the Verlengde Gemenelandsweg in Paramaribo, serving sundaes and soft swirl ice cream with seasonal specials. The shop is closed on Mondays.",
     "category": "",
     "location": "Paramaribo",
     "address": "Verlengde Gemenelandsweg 147, unit 115-116, Shafantur Mall, Paramaribo, Suriname",
@@ -17515,7 +17544,8 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/profile.php?id=61584146035487"
+    "facebook": "https://www.facebook.com/profile.php?id=61584146035487",
+    "hours": "Tu-Sa 12:00-20:00; Su 16:00-20:00"
   },
   {
     "slug": "sunrice-nv",
@@ -19897,15 +19927,15 @@
   {
     "slug": "utec-opleidingen",
     "name": "UTEC Opleidingen",
-    "description": "A vocational training provider in Suriname running courses and programmes aimed at the workplace, with most leading to a Dutch-recognised diploma or certificate.",
+    "description": "UTEC Opleidingen is a training institute for practice-oriented courses at Drambrandersgracht 93a in Paramaribo. One of its courses covers practical and communication skills for office work: front desk work, customer service, telephone skills, personal presentation, written Dutch and typing. Call or email for the current course schedule.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo, Suriname",
-    "phone": "",
+    "address": "Drambrandersgracht 93a, Paramaribo, Suriname",
+    "phone": "+597 817-4934",
     "website": "",
-    "email": "",
+    "email": "utecopleidingen@gmail.com",
     "main_image": "",
-    "facebook": "https://www.facebook.com/utecsur/"
+    "facebook": "https://www.facebook.com/p/UTEC-Opleidingen-61560120365601/"
   },
   {
     "slug": "vabi-nv",
@@ -20175,15 +20205,16 @@
   {
     "slug": "viva-mexico",
     "name": "Viva Mexico",
-    "description": "Viva Mexico is a Mexican restaurant and bar in Paramaribo serving tacos, burritos, nachos and classic Mexican dishes alongside margaritas and Latin cocktails.",
+    "description": "Viva Mexico is a Tex-Mex restaurant and tequila bar at Van Sommelsdijckstraat 19 in Paramaribo, serving tacos, burritos, nachos and other Mexican dishes with margaritas and Latin cocktails. It is open every evening from 17:00 to 22:45.",
     "category": "",
     "location": "Paramaribo",
     "address": "Van Sommelsdijckstraat 19, Paramaribo",
-    "phone": "+597415074",
+    "phone": "+597 520-200",
     "website": "",
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2025/10/Viva-Mexico-v1.webp",
-    "facebook": "https://www.facebook.com/profile.php?id=61579703678812"
+    "facebook": "https://www.facebook.com/profile.php?id=61579703678812",
+    "hours": "Mo-Su 17:00-22:45"
   },
   {
     "slug": "vj-partners",
@@ -20355,15 +20386,16 @@
   {
     "slug": "warung-blauwtjie",
     "name": "Warung Blauwtjie",
-    "description": "Warung Blauwtjie is a Javanese warung at Stolkweg 1 serving Javanese specialities for breakfast, brunch and lunch, with takeaway orders by phone on +597 856-4381. It has a large local following on Facebook.",
+    "description": "Warung Blauwtjie is a Javanese warung at Stolkweg 1, on the corner of the Kwattaweg in Paramaribo. It cooks nasi, bami, bakkeljauw and other Javanese dishes and is open every day from 10:00 to 15:00. Takeaway and delivery orders go by phone on +597 856-4381, preferably in the morning.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Stolkweg 1, Paramaribo",
+    "address": "Stolkweg 1 (corner Kwattaweg), Paramaribo",
     "phone": "+597 856-4381",
     "website": "",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/profile.php?id=61556577209349"
+    "facebook": "https://www.facebook.com/profile.php?id=61556577209349",
+    "hours": "Mo-Su 10:00-15:00"
   },
   {
     "slug": "warung-mbah-paidjah",

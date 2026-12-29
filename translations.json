@@ -60041,7 +60041,10 @@
 },
 "Find the right place to stay from {#} hotels, lodges and jungle retreats across Suriname. Paramaribo offers modern city hotels and casino resorts, while the interior has eco-lodges and remote river camps along the Suriname River. Whether you’re in town for business or heading deep into the rainforest, this is your full accommodation guide.": {
 "nl": "Vind de juiste plek om te overnachten uit {#} hotels, lodges en junglelodges in heel Suriname. Paramaribo heeft moderne stadshotels en casinoresorts, het binnenland ecolodges en afgelegen riviercampementen langs de Surinamerivier. Of je nu voor zaken in de stad bent of diep het regenwoud in trekt: dit is je complete accommodatiegids.",
-"es": "Encuentra dónde alojarte entre {#} hoteles, lodges y refugios en la selva de todo Surinam. Paramaribo ofrece hoteles urbanos modernos y resorts con casino, y el interior ecolodges y campamentos remotos a orillas del río Surinam. Tanto si vienes por negocios como si te adentras en la selva, esta es tu guía completa de alojamiento."
+"es": "Encuentra dónde alojarte entre {#} hoteles, lodges y refugios en la selva de todo Surinam. Paramaribo ofrece hoteles urbanos modernos y resorts con casino, y el interior ecolodges y campamentos remotos a orillas del río Surinam. Tanto si vienes por negocios como si te adentras en la selva, esta es tu guía completa de alojamiento.",
+"zh": "从遍布苏里南的 {#} 家酒店、旅舍和丛林度假地中找到合适的住处。帕拉马里博有现代化的城市酒店和赌场度假村，内陆则有生态旅舍和苏里南河沿岸的偏远河畔营地。无论您是来城里出差，还是要深入雨林，这里都是您的完整住宿指南。",
+"fr": "Trouvez où séjourner parmi {#} hôtels, lodges et refuges en pleine jungle à travers le Suriname. Paramaribo offre des hôtels urbains modernes et des complexes avec casino, tandis que l'intérieur compte des écolodges et des campements isolés le long du fleuve Suriname. Que vous soyez en ville pour affaires ou en route vers le cœur de la forêt tropicale, voici votre guide complet de l'hébergement.",
+"pt": "Encontre o lugar certo para se hospedar entre {#} hotéis, lodges e refúgios na selva em todo o Suriname. Paramaribo oferece hotéis urbanos modernos e resorts com cassino, enquanto o interior tem ecolodges e acampamentos remotos às margens do rio Suriname. Seja a negócios na cidade ou rumo ao coração da floresta tropical, este é o seu guia completo de hospedagem."
 },
 "Find {#} service providers in Suriname: banks, beauty, health, fitness, education, telecom, real estate and more.": {
 "nl": "Vind {#} dienstverleners in Suriname: banken, beauty, gezondheid, fitness, onderwijs, telecom, vastgoed en meer.",
@@ -95661,7 +95664,9 @@
 "{#} experiences": {
 "zh": "{#} 项体验",
 "fr": "{#} expériences",
-"pt": "{#} experiências"
+"pt": "{#} experiências",
+"nl": "{#} ervaringen",
+"es": "{#} experiencias"
 },
 "Today’s five places (#{#})": {
 "zh": "今日五个地点（#{#}）",
@@ -106900,7 +106905,10 @@
 },
 "Mon-Fri 08:00-16:00": {
 "nl": "ma-vr 08:00-16:00",
-"es": "lun-vie 08:00-16:00"
+"es": "lun-vie 08:00-16:00",
+"zh": "周一至周五 08:00-16:00",
+"fr": "lun.-ven. 08:00-16:00",
+"pt": "seg-sex 08:00-16:00"
 },
 "Mon-Fri 08:00-16:30": {
 "nl": "ma-vr 08:00-16:30",
@@ -106936,7 +106944,10 @@
 },
 "Mon-Sat 09:00-21:00": {
 "nl": "ma-za 09:00-21:00",
-"es": "lun-sáb 09:00-21:00"
+"es": "lun-sáb 09:00-21:00",
+"zh": "周一至周六 09:00-21:00",
+"fr": "lun.-sam. 09:00-21:00",
+"pt": "seg-sáb 09:00-21:00"
 },
 "Mon-Sun 00:00-24:00": {
 "nl": "ma-zo 00:00-24:00",
@@ -107771,7 +107782,10 @@
 },
 "Sat 08:00-13:00": {
 "nl": "za 08:00-13:00",
-"es": "sáb 08:00-13:00"
+"es": "sáb 08:00-13:00",
+"zh": "周六 08:00-13:00",
+"fr": "sam. 08:00-13:00",
+"pt": "sáb 08:00-13:00"
 },
 "Sat 08:00-13:30": {
 "nl": "za 08:00-13:30",
@@ -107787,7 +107801,10 @@
 },
 "Sat 09:00-15:00": {
 "nl": "za 09:00-15:00",
-"es": "sáb 09:00-15:00"
+"es": "sáb 09:00-15:00",
+"zh": "周六 09:00-15:00",
+"fr": "sam. 09:00-15:00",
+"pt": "sáb 09:00-15:00"
 },
 "Sat 09:00-22:00": {
 "nl": "za 09:00-22:00",
@@ -107967,7 +107984,10 @@
 },
 "Sun 16:00-21:00": {
 "nl": "zo 16:00-21:00",
-"es": "dom 16:00-21:00"
+"es": "dom 16:00-21:00",
+"zh": "周日 16:00-21:00",
+"fr": "dim. 16:00-21:00",
+"pt": "dom 16:00-21:00"
 },
 "Sun 17:00-24:00": {
 "nl": "zo 17:00-24:00",
@@ -118072,5 +118092,509 @@
 "zh": "2030 年年中",
 "fr": "Mi-2030",
 "pt": "Meados de 2030"
+},
+"Elev8te is an Asian-fusion restaurant at Heerenstraat 34 in the historic centre of Paramaribo. The menu includes poké bowls, Asian-inspired sandwiches and…": {
+"nl": "Elev8te is een Aziatisch fusionrestaurant aan de Heerenstraat 34 in de historische binnenstad van Paramaribo. Op de kaart staan onder meer pokébowls…",
+"es": "Elev8te es un restaurante de fusión asiática en Heerenstraat 34, en el centro histórico de Paramaribo. La carta incluye poké bowls, sándwiches de…",
+"fr": "Elev8te est un restaurant de cuisine fusion asiatique situé Heerenstraat 34, dans le centre historique de Paramaribo. La carte comprend des poké bowls, des…",
+"pt": "O Elev8te é um restaurante de fusão asiática na Heerenstraat 34, no centro histórico de Paramaribo. O cardápio inclui poké bowls, sanduíches de inspiração…",
+"zh": "Elev8te 是一家亚洲融合餐厅，位于帕拉马里博历史老城区的 Heerenstraat 34 号。菜单包括波奇饭、亚洲风味三明治和小食，并有酒水齐全的吧台提供鸡尾酒。可在室内或…"
+},
+"Elev8te is an Asian-fusion restaurant at Heerenstraat 34 in the historic centre of Paramaribo. The menu includes poké bowls, Asian-inspired sandwiches and tapas, with cocktails from a full bar. You can eat inside or outside, or order to go. Reservations and to-go orders go through WhatsApp on +597 888-8902; ask for the current opening hours when you book.": {
+"nl": "Elev8te is een Aziatisch fusionrestaurant aan de Heerenstraat 34 in de historische binnenstad van Paramaribo. Op de kaart staan onder meer pokébowls, sandwiches met Aziatische invloeden en tapas, met cocktails van een volledige bar. Je kunt binnen of buiten eten of afhalen. Reserveren en afhaalbestellingen gaan via WhatsApp op +597 888-8902; vraag bij het reserveren naar de actuele openingstijden.",
+"es": "Elev8te es un restaurante de fusión asiática en Heerenstraat 34, en el centro histórico de Paramaribo. La carta incluye poké bowls, sándwiches de inspiración asiática y tapas, con cócteles de un bar completo. Se puede comer dentro o fuera, o pedir para llevar. Las reservas y los pedidos para llevar se hacen por WhatsApp en el +597 888-8902; pregunte por el horario actual al reservar.",
+"fr": "Elev8te est un restaurant de cuisine fusion asiatique situé Heerenstraat 34, dans le centre historique de Paramaribo. La carte comprend des poké bowls, des sandwichs d'inspiration asiatique et des tapas, avec les cocktails d'un bar complet. Vous pouvez manger à l'intérieur ou dehors, ou commander à emporter. Les réservations et les commandes à emporter se font par WhatsApp au +597 888-8902 ; demandez les horaires actuels au moment de réserver.",
+"pt": "O Elev8te é um restaurante de fusão asiática na Heerenstraat 34, no centro histórico de Paramaribo. O cardápio inclui poké bowls, sanduíches de inspiração asiática e tapas, com coquetéis de um bar completo. Você pode comer dentro ou fora, ou pedir para viagem. Reservas e pedidos para viagem são feitos pelo WhatsApp +597 888-8902; pergunte o horário atual ao reservar.",
+"zh": "Elev8te 是一家亚洲融合餐厅，位于帕拉马里博历史老城区的 Heerenstraat 34 号。菜单包括波奇饭、亚洲风味三明治和小食，并有酒水齐全的吧台提供鸡尾酒。可在室内或室外用餐，也可外带。订位和外带请通过 WhatsApp 联系 +597 888-8902，预订时请询问当前营业时间。"
+},
+"Elev8te is an Asian-fusion restaurant at Heerenstraat 34 in the historic centre of Paramaribo. The menu…": {
+"nl": "Elev8te is een Aziatisch fusionrestaurant aan de Heerenstraat 34 in de historische binnenstad van…",
+"es": "Elev8te es un restaurante de fusión asiática en Heerenstraat 34, en el centro histórico de Paramaribo. La…",
+"fr": "Elev8te est un restaurant de cuisine fusion asiatique situé Heerenstraat 34, dans le centre historique de…",
+"pt": "O Elev8te é um restaurante de fusão asiática na Heerenstraat 34, no centro histórico de Paramaribo. O…",
+"zh": "Elev8te 是一家亚洲融合餐厅，位于帕拉马里博历史老城区的 Heerenstraat 34 号。菜单包括…"
+},
+"Night Club Diamond is an adults-only (18+) nightclub and strip club at H.J. de Vriesstraat 19-21 in Paramaribo. Themed party nights with live DJs start at…": {
+"nl": "Night Club Diamond is een nachtclub en stripclub voor volwassenen (18+) aan de H.J. de Vriesstraat 19-21 in Paramaribo. De themafeesten met live-dj's…",
+"es": "Night Club Diamond es una discoteca y club de striptease solo para adultos (18+) en H.J. de Vriesstraat 19-21, en Paramaribo. Las fiestas temáticas con DJ…",
+"fr": "Night Club Diamond est une boîte de nuit et un club de strip-tease réservés aux adultes (18+), situés H.J. de Vriesstraat 19-21 à Paramaribo. Les soirées à…",
+"pt": "O Night Club Diamond é uma casa noturna e clube de striptease só para adultos (18+) na H.J. de Vriesstraat 19-21, em Paramaribo. As festas temáticas com…",
+"zh": "Night Club Diamond 是帕拉马里博一家仅限成人（18 岁以上）的夜总会兼脱衣舞俱乐部，位于 H.J. de Vriesstraat 19-21 号。主题派对配有现…"
+},
+"Night Club Diamond is an adults-only (18+) nightclub and strip club at H.J. de Vriesstraat 19-21 in Paramaribo. Themed party nights with live DJs start at 22:00. The club's own posters advertise free entry and free parking.": {
+"nl": "Night Club Diamond is een nachtclub en stripclub voor volwassenen (18+) aan de H.J. de Vriesstraat 19-21 in Paramaribo. De themafeesten met live-dj's beginnen om 22.00 uur. Volgens de eigen posters van de club zijn de entree en het parkeren gratis.",
+"es": "Night Club Diamond es una discoteca y club de striptease solo para adultos (18+) en H.J. de Vriesstraat 19-21, en Paramaribo. Las fiestas temáticas con DJ en vivo empiezan a las 22:00. Los carteles del propio club anuncian entrada y estacionamiento gratuitos.",
+"fr": "Night Club Diamond est une boîte de nuit et un club de strip-tease réservés aux adultes (18+), situés H.J. de Vriesstraat 19-21 à Paramaribo. Les soirées à thème avec DJ en direct commencent à 22 h. Les affiches du club annoncent l'entrée et le stationnement gratuits.",
+"pt": "O Night Club Diamond é uma casa noturna e clube de striptease só para adultos (18+) na H.J. de Vriesstraat 19-21, em Paramaribo. As festas temáticas com DJs ao vivo começam às 22h. Os cartazes do próprio clube anunciam entrada e estacionamento gratuitos.",
+"zh": "Night Club Diamond 是帕拉马里博一家仅限成人（18 岁以上）的夜总会兼脱衣舞俱乐部，位于 H.J. de Vriesstraat 19-21 号。主题派对配有现场 DJ，22:00 开始。俱乐部自己的海报称免费入场、免费停车。"
+},
+"Night Club Diamond is an adults-only (18+) nightclub and strip club at H.J. de Vriesstraat 19-21 in…": {
+"nl": "Night Club Diamond is een nachtclub en stripclub voor volwassenen (18+) aan de H.J. de Vriesstraat 19-21 in…",
+"es": "Night Club Diamond es una discoteca y club de striptease solo para adultos (18+) en H.J. de Vriesstraat…",
+"fr": "Night Club Diamond est une boîte de nuit et un club de strip-tease réservés aux adultes (18+), situés H.J…",
+"pt": "O Night Club Diamond é uma casa noturna e clube de striptease só para adultos (18+) na H.J. de Vriesstraat…",
+"zh": "Night Club Diamond 是帕拉马里博一家仅限成人（18 岁以上）的夜总会兼脱衣舞俱乐部，位于…"
+},
+"Ingipipa Park is a green event venue of 11 hectares at Ingipipaweg 20, towards Weg naar Zee on the edge of Paramaribo. The grounds have a pond with a boardwalk, mango trees and coconut palms, and an event hall for concerts, parties, weddings and business events. Overnight stays by the water are planned but not possible yet. Events are booked through the park's website or WhatsApp.": {
+"nl": "Ingipipa Park is een groene evenementenlocatie van 11 hectare aan de Ingipipaweg 20, richting Weg naar Zee aan de rand van Paramaribo. Op het terrein vind je een vijver met een boardwalk, mangobomen en kokospalmen, en een evenementenhal voor concerten, feesten, bruiloften en zakelijke evenementen. Overnachten aan het water is gepland, maar nog niet mogelijk. Een evenement boek je via de website van het park of via WhatsApp.",
+"es": "Ingipipa Park es un recinto verde para eventos de 11 hectáreas en Ingipipaweg 20, en dirección a Weg naar Zee, a las afueras de Paramaribo. El terreno tiene un estanque con pasarela, mangos y cocoteros, y una sala para conciertos, fiestas, bodas y eventos de empresa. Está previsto poder pasar la noche junto al agua, pero todavía no es posible. Los eventos se reservan en el sitio web del parque o por WhatsApp.",
+"fr": "Ingipipa Park est un lieu d'événements verdoyant de 11 hectares, situé Ingipipaweg 20, en direction de Weg naar Zee, à la périphérie de Paramaribo. Le domaine compte un étang avec une promenade en bois, des manguiers et des cocotiers, ainsi qu'une salle pour les concerts, les fêtes, les mariages et les événements d'entreprise. Il est prévu de pouvoir y dormir au bord de l'eau, mais ce n'est pas encore possible. Les événements se réservent sur le site du parc ou par WhatsApp.",
+"pt": "O Ingipipa Park é um espaço verde para eventos de 11 hectares na Ingipipaweg 20, na direção de Weg naar Zee, nos arredores de Paramaribo. O terreno tem um lago com passarela, mangueiras e coqueiros, e um salão para shows, festas, casamentos e eventos corporativos. Está previsto poder pernoitar à beira da água, mas ainda não é possível. Os eventos são reservados pelo site do parque ou pelo WhatsApp.",
+"zh": "Ingipipa Park 是一处占地 11 公顷的绿色活动场地，位于帕拉马里博边缘、通往 Weg naar Zee 方向的 Ingipipaweg 20 号。园内有带木栈道的池塘、芒果树和椰子树，以及可举办音乐会、派对、婚礼和商务活动的活动厅。水边住宿在规划中，目前尚不能过夜。活动场地可通过公园网站或 WhatsApp 预订。"
+},
+"Ingipipa Park is a green event venue of 11 hectares at Ingipipaweg 20, towards Weg naar Zee on the edge of Paramaribo. The grounds have a pond with a…": {
+"nl": "Ingipipa Park is een groene evenementenlocatie van 11 hectare aan de Ingipipaweg 20, richting Weg naar Zee aan de rand van Paramaribo. Op het terrein vind…",
+"es": "Ingipipa Park es un recinto verde para eventos de 11 hectáreas en Ingipipaweg 20, en dirección a Weg naar Zee, a las afueras de Paramaribo. El terreno…",
+"fr": "Ingipipa Park est un lieu d'événements verdoyant de 11 hectares, situé Ingipipaweg 20, en direction de Weg naar Zee, à la périphérie de Paramaribo. Le…",
+"pt": "O Ingipipa Park é um espaço verde para eventos de 11 hectares na Ingipipaweg 20, na direção de Weg naar Zee, nos arredores de Paramaribo. O terreno tem um…",
+"zh": "Ingipipa Park 是一处占地 11 公顷的绿色活动场地，位于帕拉马里博边缘、通往 Weg naar Zee 方向的 Ingipipaweg 20 号。园内有带木栈道的池…"
+},
+"Ingipipa Park is a green event venue of 11 hectares at Ingipipaweg 20, towards Weg naar Zee on the edge of…": {
+"nl": "Ingipipa Park is een groene evenementenlocatie van 11 hectare aan de Ingipipaweg 20, richting Weg naar Zee…",
+"es": "Ingipipa Park es un recinto verde para eventos de 11 hectáreas en Ingipipaweg 20, en dirección a Weg naar…",
+"fr": "Ingipipa Park est un lieu d'événements verdoyant de 11 hectares, situé Ingipipaweg 20, en direction de Weg…",
+"pt": "O Ingipipa Park é um espaço verde para eventos de 11 hectares na Ingipipaweg 20, na direção de Weg naar Zee…",
+"zh": "Ingipipa Park 是一处占地 11 公顷的绿色活动场地，位于帕拉马里博边缘、通往 Weg naar…"
+},
+"The DHL Express Service Point at Johan Adolf Pengelstraat 212 in Paramaribo handles international documents and parcels sent with DHL Express. It is open on weekdays and closed at the weekend.": {
+"nl": "Het DHL Express Service Point aan de Johan Adolf Pengelstraat 212 in Paramaribo verzorgt internationale documenten en pakketten die met DHL Express worden verstuurd. Het is op werkdagen open en in het weekend gesloten.",
+"es": "El DHL Express Service Point, en Johan Adolf Pengelstraat 212, en Paramaribo, gestiona documentos y paquetes internacionales enviados con DHL Express. Abre de lunes a viernes y cierra los fines de semana.",
+"fr": "Le DHL Express Service Point, situé Johan Adolf Pengelstraat 212 à Paramaribo, prend en charge les documents et colis internationaux envoyés avec DHL Express. Il est ouvert en semaine et fermé le week-end.",
+"pt": "O DHL Express Service Point, na Johan Adolf Pengelstraat 212, em Paramaribo, cuida de documentos e encomendas internacionais enviados pela DHL Express. Abre nos dias úteis e fecha no fim de semana.",
+"zh": "DHL Express Service Point 位于帕拉马里博 Johan Adolf Pengelstraat 212 号，办理通过 DHL Express 寄送的国际文件和包裹。工作日营业，周末休息。"
+},
+"The DHL Express Service Point at Johan Adolf Pengelstraat 212 in Paramaribo handles international documents and parcels sent with DHL Express. It is open on…": {
+"nl": "Het DHL Express Service Point aan de Johan Adolf Pengelstraat 212 in Paramaribo verzorgt internationale documenten en pakketten die met DHL Express worden…",
+"es": "El DHL Express Service Point, en Johan Adolf Pengelstraat 212, en Paramaribo, gestiona documentos y paquetes internacionales enviados con DHL Express. Abre…",
+"fr": "Le DHL Express Service Point, situé Johan Adolf Pengelstraat 212 à Paramaribo, prend en charge les documents et colis internationaux envoyés avec DHL…",
+"pt": "O DHL Express Service Point, na Johan Adolf Pengelstraat 212, em Paramaribo, cuida de documentos e encomendas internacionais enviados pela DHL Express…",
+"zh": "DHL Express Service Point 位于帕拉马里博 Johan Adolf Pengelstraat 212 号，办理通过 DHL Express 寄送的国际文件…"
+},
+"The DHL Express Service Point at Johan Adolf Pengelstraat 212 in Paramaribo handles international documents…": {
+"nl": "Het DHL Express Service Point aan de Johan Adolf Pengelstraat 212 in Paramaribo verzorgt internationale…",
+"es": "El DHL Express Service Point, en Johan Adolf Pengelstraat 212, en Paramaribo, gestiona documentos y paquetes…",
+"fr": "Le DHL Express Service Point, situé Johan Adolf Pengelstraat 212 à Paramaribo, prend en charge les documents…",
+"pt": "O DHL Express Service Point, na Johan Adolf Pengelstraat 212, em Paramaribo, cuida de documentos e…",
+"zh": "DHL Express Service Point 位于帕拉马里博 Johan Adolf Pengelst…"
+},
+"CHM Automotive N.V. is a car dealership at Kernkampweg 50A in Paramaribo that has been selling vehicles in Suriname since 2003. The business also handles…": {
+"nl": "CHM Automotive N.V. is een autobedrijf aan de Kernkampweg 50A in Paramaribo dat sinds 2003 voertuigen verkoopt in Suriname. Het bedrijf verzorgt ook de…",
+"es": "CHM Automotive N.V. es un concesionario de automóviles en Kernkampweg 50A, en Paramaribo, que vende vehículos en Suriname desde 2003. La empresa también se…",
+"fr": "CHM Automotive N.V. est un concessionnaire automobile situé Kernkampweg 50A à Paramaribo, qui vend des véhicules au Suriname depuis 2003. L'entreprise…",
+"pt": "A CHM Automotive N.V. é uma concessionária na Kernkampweg 50A, em Paramaribo, que vende veículos no Suriname desde 2003. A empresa também cuida do…",
+"zh": "CHM Automotive N.V. 是一家汽车经销商，位于帕拉马里博 Kernkampweg 50A 号，自 2003 年起在苏里南销售车辆，并办理运输和清关。"
+},
+"CHM Automotive N.V. is a car dealership at Kernkampweg 50A in Paramaribo that has been selling vehicles in Suriname since 2003. The business also handles shipping and customs clearance.": {
+"nl": "CHM Automotive N.V. is een autobedrijf aan de Kernkampweg 50A in Paramaribo dat sinds 2003 voertuigen verkoopt in Suriname. Het bedrijf verzorgt ook de verscheping en inklaring.",
+"es": "CHM Automotive N.V. es un concesionario de automóviles en Kernkampweg 50A, en Paramaribo, que vende vehículos en Suriname desde 2003. La empresa también se ocupa del transporte marítimo y el despacho de aduanas.",
+"fr": "CHM Automotive N.V. est un concessionnaire automobile situé Kernkampweg 50A à Paramaribo, qui vend des véhicules au Suriname depuis 2003. L'entreprise s'occupe aussi de l'expédition et du dédouanement.",
+"pt": "A CHM Automotive N.V. é uma concessionária na Kernkampweg 50A, em Paramaribo, que vende veículos no Suriname desde 2003. A empresa também cuida do transporte marítimo e do desembaraço aduaneiro.",
+"zh": "CHM Automotive N.V. 是一家汽车经销商，位于帕拉马里博 Kernkampweg 50A 号，自 2003 年起在苏里南销售车辆，并办理运输和清关。"
+},
+"CHM Automotive N.V. is a car dealership at Kernkampweg 50A in Paramaribo that has been selling vehicles in…": {
+"nl": "CHM Automotive N.V. is een autobedrijf aan de Kernkampweg 50A in Paramaribo dat sinds 2003 voertuigen…",
+"es": "CHM Automotive N.V. es un concesionario de automóviles en Kernkampweg 50A, en Paramaribo, que vende…",
+"fr": "CHM Automotive N.V. est un concessionnaire automobile situé Kernkampweg 50A à Paramaribo, qui vend des…",
+"pt": "A CHM Automotive N.V. é uma concessionária na Kernkampweg 50A, em Paramaribo, que vende veículos no Suriname…",
+"zh": "CHM Automotive N.V. 是一家汽车经销商，位于帕拉马里博 Kernkampweg 50A 号…"
+},
+"Amada Shopping is a department store on the Tourtonnelaan in Paramaribo selling toys, fans, cool boxes, clocks, clothing and other household goods. The…": {
+"nl": "Amada Shopping is een warenhuis aan de Tourtonnelaan in Paramaribo met speelgoed, ventilatoren, koelboxen, klokken, kleding en andere huishoudelijke…",
+"es": "Amada Shopping son unos grandes almacenes en la Tourtonnelaan, en Paramaribo, con juguetes, ventiladores, neveras portátiles, relojes, ropa y otros…",
+"fr": "Amada Shopping est un grand magasin de la Tourtonnelaan à Paramaribo, qui vend des jouets, des ventilateurs, des glacières, des horloges, des vêtements et…",
+"pt": "A Amada Shopping é uma loja de departamentos na Tourtonnelaan, em Paramaribo, com brinquedos, ventiladores, caixas térmicas, relógios, roupas e outros…",
+"zh": "Amada Shopping 是帕拉马里博 Tourtonnelaan 街上的一家百货店，出售玩具、风扇、保温箱、钟表、服装和其他家居用品。店家在自己的帖子中给出的地址是 Tou…"
+},
+"Amada Shopping is a department store on the Tourtonnelaan in Paramaribo selling toys, fans, cool boxes, clocks, clothing and other household goods. The store's own posts give Tourtonnelaan 75-77 (2F) as the address, open every day from 8:40 to 21:30.": {
+"nl": "Amada Shopping is een warenhuis aan de Tourtonnelaan in Paramaribo met speelgoed, ventilatoren, koelboxen, klokken, kleding en andere huishoudelijke artikelen. In eigen berichten noemt de winkel Tourtonnelaan 75-77 (2F) als adres, elke dag open van 8.40 tot 21.30 uur.",
+"es": "Amada Shopping son unos grandes almacenes en la Tourtonnelaan, en Paramaribo, con juguetes, ventiladores, neveras portátiles, relojes, ropa y otros artículos para el hogar. En sus publicaciones, la tienda da como dirección Tourtonnelaan 75-77 (2F), abierta todos los días de 8:40 a 21:30.",
+"fr": "Amada Shopping est un grand magasin de la Tourtonnelaan à Paramaribo, qui vend des jouets, des ventilateurs, des glacières, des horloges, des vêtements et d'autres articles pour la maison. Dans ses publications, le magasin donne pour adresse Tourtonnelaan 75-77 (2F), ouvert tous les jours de 8 h 40 à 21 h 30.",
+"pt": "A Amada Shopping é uma loja de departamentos na Tourtonnelaan, em Paramaribo, com brinquedos, ventiladores, caixas térmicas, relógios, roupas e outros artigos para a casa. Em suas publicações, a loja informa o endereço Tourtonnelaan 75-77 (2F), aberta todos os dias das 8h40 às 21h30.",
+"zh": "Amada Shopping 是帕拉马里博 Tourtonnelaan 街上的一家百货店，出售玩具、风扇、保温箱、钟表、服装和其他家居用品。店家在自己的帖子中给出的地址是 Tourtonnelaan 75-77 号（2F），每天 8:40 至 21:30 营业。"
+},
+"Amada Shopping is a department store on the Tourtonnelaan in Paramaribo selling toys, fans, cool boxes…": {
+"nl": "Amada Shopping is een warenhuis aan de Tourtonnelaan in Paramaribo met speelgoed, ventilatoren, koelboxen…",
+"es": "Amada Shopping son unos grandes almacenes en la Tourtonnelaan, en Paramaribo, con juguetes, ventiladores…",
+"fr": "Amada Shopping est un grand magasin de la Tourtonnelaan à Paramaribo, qui vend des jouets, des ventilateurs…",
+"pt": "A Amada Shopping é uma loja de departamentos na Tourtonnelaan, em Paramaribo, com brinquedos, ventiladores…",
+"zh": "Amada Shopping 是帕拉马里博 Tourtonnelaan 街上的一家百货店，出售玩具、风扇、保…"
+},
+"Slagerij Stolk, also known as De Topslager, is a butcher at Anamoestraat 38 in Paramaribo selling fresh meat, cold cuts and other meat products. A second…": {
+"nl": "Slagerij Stolk, ook bekend als De Topslager, is een slagerij aan de Anamoestraat 38 in Paramaribo met vers vlees, vleeswaren en andere vleesproducten. Een…",
+"es": "Slagerij Stolk, también conocida como De Topslager, es una carnicería en Anamoestraat 38, en Paramaribo, que vende carne fresca, embutidos y otros…",
+"fr": "Slagerij Stolk, aussi connue sous le nom de De Topslager, est une boucherie située Anamoestraat 38 à Paramaribo, qui vend de la viande fraîche, de la…",
+"pt": "A Slagerij Stolk, também conhecida como De Topslager, é um açougue na Anamoestraat 38, em Paramaribo, que vende carne fresca, frios e outros produtos de…",
+"zh": "Slagerij Stolk 又名 De Topslager，是一家肉店，位于帕拉马里博 Anamoestraat 38 号，出售鲜肉、熟食冷切和其他肉制品。另有一家分店登记在…"
+},
+"Slagerij Stolk, also known as De Topslager, is a butcher at Anamoestraat 38 in Paramaribo selling fresh meat, cold cuts and other meat products. A second shop is listed at Kwattaweg 222.": {
+"nl": "Slagerij Stolk, ook bekend als De Topslager, is een slagerij aan de Anamoestraat 38 in Paramaribo met vers vlees, vleeswaren en andere vleesproducten. Een tweede winkel staat vermeld op Kwattaweg 222.",
+"es": "Slagerij Stolk, también conocida como De Topslager, es una carnicería en Anamoestraat 38, en Paramaribo, que vende carne fresca, embutidos y otros productos cárnicos. Figura una segunda tienda en Kwattaweg 222.",
+"fr": "Slagerij Stolk, aussi connue sous le nom de De Topslager, est une boucherie située Anamoestraat 38 à Paramaribo, qui vend de la viande fraîche, de la charcuterie et d'autres produits carnés. Une deuxième boutique est indiquée au Kwattaweg 222.",
+"pt": "A Slagerij Stolk, também conhecida como De Topslager, é um açougue na Anamoestraat 38, em Paramaribo, que vende carne fresca, frios e outros produtos de carne. Consta uma segunda loja na Kwattaweg 222.",
+"zh": "Slagerij Stolk 又名 De Topslager，是一家肉店，位于帕拉马里博 Anamoestraat 38 号，出售鲜肉、熟食冷切和其他肉制品。另有一家分店登记在 Kwattaweg 222 号。"
+},
+"Slagerij Stolk, also known as De Topslager, is a butcher at Anamoestraat 38 in Paramaribo selling fresh meat…": {
+"nl": "Slagerij Stolk, ook bekend als De Topslager, is een slagerij aan de Anamoestraat 38 in Paramaribo met vers…",
+"es": "Slagerij Stolk, también conocida como De Topslager, es una carnicería en Anamoestraat 38, en Paramaribo, que…",
+"fr": "Slagerij Stolk, aussi connue sous le nom de De Topslager, est une boucherie située Anamoestraat 38 à…",
+"pt": "A Slagerij Stolk, também conhecida como De Topslager, é um açougue na Anamoestraat 38, em Paramaribo, que…",
+"zh": "Slagerij Stolk 又名 De Topslager，是一家肉店，位于帕拉马里博 Anamoestr…"
+},
+"Biharie's Car Center N.V. is a car dealership at Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. It imports cars directly from Japan, such as the Toyota…": {
+"nl": "Biharie's Car Center N.V. is een autobedrijf aan de Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. Het importeert auto's rechtstreeks uit Japan, zoals de…",
+"es": "Biharie's Car Center N.V. es un concesionario de automóviles en Indira Gandhiweg 124, en De Nieuwe Grond, Wanica. Importa coches directamente de Japón…",
+"fr": "Biharie's Car Center N.V. est un concessionnaire automobile situé Indira Gandhiweg 124 à De Nieuwe Grond, dans le Wanica. Il importe des voitures…",
+"pt": "A Biharie's Car Center N.V. é uma concessionária na Indira Gandhiweg 124, em De Nieuwe Grond, Wanica. Importa carros diretamente do Japão, como Toyota…",
+"zh": "Biharie's Car Center N.V. 是一家汽车经销商，位于 Wanica 区 De Nieuwe Grond 的 Indira Gandhiweg 124 号。它…"
+},
+"Biharie's Car Center N.V. is a car dealership at Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. It imports cars directly from Japan, such as the Toyota Harrier, Raize and Corolla Sport and the Honda Vezel and CR-V, and sells them from stock with a warranty. In-house financing and trade-ins are possible. Phone: +597 580-110, WhatsApp: +597 850-1333.": {
+"nl": "Biharie's Car Center N.V. is een autobedrijf aan de Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. Het importeert auto's rechtstreeks uit Japan, zoals de Toyota Harrier, Raize en Corolla Sport en de Honda Vezel en CR-V, en verkoopt ze uit voorraad met garantie. Interne financiering en inruil zijn mogelijk. Telefoon: +597 580-110, WhatsApp: +597 850-1333.",
+"es": "Biharie's Car Center N.V. es un concesionario de automóviles en Indira Gandhiweg 124, en De Nieuwe Grond, Wanica. Importa coches directamente de Japón, como el Toyota Harrier, Raize y Corolla Sport y el Honda Vezel y CR-V, y los vende en stock con garantía. Ofrece financiación propia y acepta su coche como parte del pago. Teléfono: +597 580-110, WhatsApp: +597 850-1333.",
+"fr": "Biharie's Car Center N.V. est un concessionnaire automobile situé Indira Gandhiweg 124 à De Nieuwe Grond, dans le Wanica. Il importe des voitures directement du Japon, comme les Toyota Harrier, Raize et Corolla Sport et les Honda Vezel et CR-V, et les vend sur stock avec une garantie. Le financement interne et la reprise sont possibles. Téléphone : +597 580-110, WhatsApp : +597 850-1333.",
+"pt": "A Biharie's Car Center N.V. é uma concessionária na Indira Gandhiweg 124, em De Nieuwe Grond, Wanica. Importa carros diretamente do Japão, como Toyota Harrier, Raize e Corolla Sport e Honda Vezel e CR-V, e os vende em estoque com garantia. Oferece financiamento próprio e aceita carro usado na troca. Telefone: +597 580-110, WhatsApp: +597 850-1333.",
+"zh": "Biharie's Car Center N.V. 是一家汽车经销商，位于 Wanica 区 De Nieuwe Grond 的 Indira Gandhiweg 124 号。它直接从日本进口汽车，如丰田 Harrier、Raize、Corolla Sport 以及本田 Vezel 和 CR-V，现车销售并提供保修，可内部分期付款和以旧换新。电话：+597 580-110，WhatsApp：+597 850-1333。"
+},
+"Biharie's Car Center N.V. is a car dealership at Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. It imports…": {
+"nl": "Biharie's Car Center N.V. is een autobedrijf aan de Indira Gandhiweg 124 in De Nieuwe Grond, Wanica. Het…",
+"es": "Biharie's Car Center N.V. es un concesionario de automóviles en Indira Gandhiweg 124, en De Nieuwe Grond…",
+"fr": "Biharie's Car Center N.V. est un concessionnaire automobile situé Indira Gandhiweg 124 à De Nieuwe Grond…",
+"pt": "A Biharie's Car Center N.V. é uma concessionária na Indira Gandhiweg 124, em De Nieuwe Grond, Wanica…",
+"zh": "Biharie's Car Center N.V. 是一家汽车经销商，位于 Wanica 区 De Nieu…"
+},
+"Viva Mexico is a Tex-Mex restaurant and tequila bar at Van Sommelsdijckstraat 19 in Paramaribo, serving tacos, burritos, nachos and other Mexican dishes with margaritas and Latin cocktails. It is open every evening from 17:00 to 22:45.": {
+"nl": "Viva Mexico is een Tex-Mexrestaurant en tequilabar aan de Van Sommelsdijckstraat 19 in Paramaribo, met taco's, burrito's, nacho's en andere Mexicaanse gerechten, margarita's en Latijnse cocktails. Het is elke avond open van 17.00 tot 22.45 uur.",
+"es": "Viva Mexico es un restaurante tex-mex y bar de tequila en Van Sommelsdijckstraat 19, en Paramaribo, que sirve tacos, burritos, nachos y otros platos mexicanos con margaritas y cócteles latinos. Abre todas las noches de 17:00 a 22:45.",
+"fr": "Viva Mexico est un restaurant tex-mex et bar à tequila situé Van Sommelsdijckstraat 19 à Paramaribo, qui sert des tacos, des burritos, des nachos et d'autres plats mexicains avec des margaritas et des cocktails latinos. Il est ouvert tous les soirs de 17 h à 22 h 45.",
+"pt": "O Viva Mexico é um restaurante tex-mex e bar de tequila na Van Sommelsdijckstraat 19, em Paramaribo, que serve tacos, burritos, nachos e outros pratos mexicanos com margaritas e coquetéis latinos. Abre todas as noites das 17h às 22h45.",
+"zh": "Viva Mexico 是一家德州墨西哥风味餐厅兼龙舌兰酒吧，位于帕拉马里博 Van Sommelsdijckstraat 19 号，供应塔可、墨西哥卷饼、玉米片等墨西哥菜，以及玛格丽特和拉丁鸡尾酒。每晚 17:00 至 22:45 营业。"
+},
+"Viva Mexico is a Tex-Mex restaurant and tequila bar at Van Sommelsdijckstraat 19 in Paramaribo, serving tacos, burritos, nachos and other Mexican dishes…": {
+"nl": "Viva Mexico is een Tex-Mexrestaurant en tequilabar aan de Van Sommelsdijckstraat 19 in Paramaribo, met taco's, burrito's, nacho's en andere Mexicaanse…",
+"es": "Viva Mexico es un restaurante tex-mex y bar de tequila en Van Sommelsdijckstraat 19, en Paramaribo, que sirve tacos, burritos, nachos y otros platos…",
+"fr": "Viva Mexico est un restaurant tex-mex et bar à tequila situé Van Sommelsdijckstraat 19 à Paramaribo, qui sert des tacos, des burritos, des nachos et…",
+"pt": "O Viva Mexico é um restaurante tex-mex e bar de tequila na Van Sommelsdijckstraat 19, em Paramaribo, que serve tacos, burritos, nachos e outros pratos…",
+"zh": "Viva Mexico 是一家德州墨西哥风味餐厅兼龙舌兰酒吧，位于帕拉马里博 Van Sommelsdijckstraat 19 号，供应塔可、墨西哥卷饼、玉米片等墨西哥菜，以及…"
+},
+"Viva Mexico is a Tex-Mex restaurant and tequila bar at Van Sommelsdijckstraat 19 in Paramaribo, serving…": {
+"nl": "Viva Mexico is een Tex-Mexrestaurant en tequilabar aan de Van Sommelsdijckstraat 19 in Paramaribo, met…",
+"es": "Viva Mexico es un restaurante tex-mex y bar de tequila en Van Sommelsdijckstraat 19, en Paramaribo, que…",
+"fr": "Viva Mexico est un restaurant tex-mex et bar à tequila situé Van Sommelsdijckstraat 19 à Paramaribo, qui…",
+"pt": "O Viva Mexico é um restaurante tex-mex e bar de tequila na Van Sommelsdijckstraat 19, em Paramaribo, que…",
+"zh": "Viva Mexico 是一家德州墨西哥风味餐厅兼龙舌兰酒吧，位于帕拉马里博 Van Sommelsdijc…"
+},
+"D'Mighty View Lounge is a restaurant and lounge with a view at Johannes Mungrastraat 63 in Paramaribo. The kitchen serves seafood boils, king crab, steaks…": {
+"nl": "D'Mighty View Lounge is een restaurant en lounge met uitzicht aan de Johannes Mungrastraat 63 in Paramaribo. De keuken serveert seafood boils, koningskrab…",
+"es": "D'Mighty View Lounge es un restaurante y lounge con vistas en Johannes Mungrastraat 63, en Paramaribo. La cocina sirve seafood boils, cangrejo real…",
+"fr": "D'Mighty View Lounge est un restaurant-lounge avec vue, situé Johannes Mungrastraat 63 à Paramaribo. La cuisine propose des seafood boils, du crabe royal…",
+"pt": "O D'Mighty View Lounge é um restaurante e lounge com vista na Johannes Mungrastraat 63, em Paramaribo. A cozinha serve seafood boils, caranguejo-real…",
+"zh": "D'Mighty View Lounge 是一家景观餐厅兼酒廊，位于帕拉马里博 Johannes Mungrastraat 63 号。厨房供应海鲜锅、帝王蟹、牛排和焗海鲜。每晚…"
+},
+"D'Mighty View Lounge is a restaurant and lounge with a view at Johannes Mungrastraat 63 in Paramaribo. The kitchen serves seafood boils, king crab, steaks and seafood gratin. It is open every evening from 18:00 to midnight. Call +597 777-8777 or use WhatsApp on +597 892-3390.": {
+"nl": "D'Mighty View Lounge is een restaurant en lounge met uitzicht aan de Johannes Mungrastraat 63 in Paramaribo. De keuken serveert seafood boils, koningskrab, steaks en gegratineerde zeevruchten. Het is elke avond open van 18.00 uur tot middernacht. Bel +597 777-8777 of gebruik WhatsApp op +597 892-3390.",
+"es": "D'Mighty View Lounge es un restaurante y lounge con vistas en Johannes Mungrastraat 63, en Paramaribo. La cocina sirve seafood boils, cangrejo real, filetes y mariscos gratinados. Abre todas las noches de 18:00 a medianoche. Llame al +597 777-8777 o escriba por WhatsApp al +597 892-3390.",
+"fr": "D'Mighty View Lounge est un restaurant-lounge avec vue, situé Johannes Mungrastraat 63 à Paramaribo. La cuisine propose des seafood boils, du crabe royal, des steaks et un gratin de fruits de mer. Il est ouvert tous les soirs de 18 h à minuit. Appelez le +597 777-8777 ou écrivez par WhatsApp au +597 892-3390.",
+"pt": "O D'Mighty View Lounge é um restaurante e lounge com vista na Johannes Mungrastraat 63, em Paramaribo. A cozinha serve seafood boils, caranguejo-real, filés e frutos do mar gratinados. Abre todas as noites das 18h à meia-noite. Ligue para +597 777-8777 ou use o WhatsApp +597 892-3390.",
+"zh": "D'Mighty View Lounge 是一家景观餐厅兼酒廊，位于帕拉马里博 Johannes Mungrastraat 63 号。厨房供应海鲜锅、帝王蟹、牛排和焗海鲜。每晚 18:00 至午夜营业。请致电 +597 777-8777，或通过 WhatsApp 联系 +597 892-3390。"
+},
+"D'Mighty View Lounge is a restaurant and lounge with a view at Johannes Mungrastraat 63 in Paramaribo. The…": {
+"nl": "D'Mighty View Lounge is een restaurant en lounge met uitzicht aan de Johannes Mungrastraat 63 in Paramaribo…",
+"es": "D'Mighty View Lounge es un restaurante y lounge con vistas en Johannes Mungrastraat 63, en Paramaribo. La…",
+"fr": "D'Mighty View Lounge est un restaurant-lounge avec vue, situé Johannes Mungrastraat 63 à Paramaribo. La…",
+"pt": "O D'Mighty View Lounge é um restaurante e lounge com vista na Johannes Mungrastraat 63, em Paramaribo. A…",
+"zh": "D'Mighty View Lounge 是一家景观餐厅兼酒廊，位于帕拉马里博 Johannes Mungr…"
+},
+"Monarch Furnishings and Sofa is a furniture store at Rahemalweg 16-18 in Wanica. It sells sofas, beds, mattresses, dining chairs and coffee tables, as well…": {
+"nl": "Monarch Furnishings and Sofa is een meubelzaak aan de Rahemalweg 16-18 in Wanica. Je vindt er banken, bedden, matrassen, eetkamerstoelen en salontafels…",
+"es": "Monarch Furnishings and Sofa es una tienda de muebles en Rahemalweg 16-18, en Wanica. Vende sofás, camas, colchones, sillas de comedor y mesas de centro…",
+"fr": "Monarch Furnishings and Sofa est un magasin de meubles situé Rahemalweg 16-18 dans le Wanica. Il vend des canapés, des lits, des matelas, des chaises de…",
+"pt": "A Monarch Furnishings and Sofa é uma loja de móveis na Rahemalweg 16-18, em Wanica. Vende sofás, camas, colchões, cadeiras de jantar e mesas de centro…",
+"zh": "Monarch Furnishings and Sofa 是一家家具店，位于 Wanica 区 Rahemalweg 16-18 号。店内出售沙发、床、床垫、餐椅和茶几，以及家具…"
+},
+"Monarch Furnishings and Sofa is a furniture store at Rahemalweg 16-18 in Wanica. It sells sofas, beds, mattresses, dining chairs and coffee tables, as well as upholstery fabric and faux leather, and makes sofas and beds to order in the colour you choose. The store is also open on Sundays.": {
+"nl": "Monarch Furnishings and Sofa is een meubelzaak aan de Rahemalweg 16-18 in Wanica. Je vindt er banken, bedden, matrassen, eetkamerstoelen en salontafels, maar ook meubelstof en kunstleer. Banken en bedden worden op bestelling gemaakt in de kleur die je kiest. De winkel is ook op zondag open.",
+"es": "Monarch Furnishings and Sofa es una tienda de muebles en Rahemalweg 16-18, en Wanica. Vende sofás, camas, colchones, sillas de comedor y mesas de centro, además de telas de tapicería y cuero sintético, y fabrica sofás y camas por encargo en el color que usted elija. La tienda también abre los domingos.",
+"fr": "Monarch Furnishings and Sofa est un magasin de meubles situé Rahemalweg 16-18 dans le Wanica. Il vend des canapés, des lits, des matelas, des chaises de salle à manger et des tables basses, ainsi que du tissu d'ameublement et du similicuir, et fabrique des canapés et des lits sur commande dans la couleur de votre choix. Le magasin est aussi ouvert le dimanche.",
+"pt": "A Monarch Furnishings and Sofa é uma loja de móveis na Rahemalweg 16-18, em Wanica. Vende sofás, camas, colchões, cadeiras de jantar e mesas de centro, além de tecido para estofado e couro sintético, e faz sofás e camas sob encomenda na cor que você escolher. A loja também abre aos domingos.",
+"zh": "Monarch Furnishings and Sofa 是一家家具店，位于 Wanica 区 Rahemalweg 16-18 号。店内出售沙发、床、床垫、餐椅和茶几，以及家具布料和人造革，并可按您选择的颜色定制沙发和床。周日也营业。"
+},
+"Monarch Furnishings and Sofa is a furniture store at Rahemalweg 16-18 in Wanica. It sells sofas, beds…": {
+"nl": "Monarch Furnishings and Sofa is een meubelzaak aan de Rahemalweg 16-18 in Wanica. Je vindt er banken…",
+"es": "Monarch Furnishings and Sofa es una tienda de muebles en Rahemalweg 16-18, en Wanica. Vende sofás, camas…",
+"fr": "Monarch Furnishings and Sofa est un magasin de meubles situé Rahemalweg 16-18 dans le Wanica. Il vend des…",
+"pt": "A Monarch Furnishings and Sofa é uma loja de móveis na Rahemalweg 16-18, em Wanica. Vende sofás, camas…",
+"zh": "Monarch Furnishings and Sofa 是一家家具店，位于 Wanica 区 Rahema…"
+},
+"M&S Trading is a building materials and farm supply store at Martin Lutherkingweg 33 in Wanica. It sells cement, sand, stone, plywood and MDF, tools and machines, as well as poultry and cattle feed, chemicals and agricultural supplies. Landline: +597 372-351.": {
+"nl": "M&S Trading is een winkel voor bouwmaterialen en landbouwartikelen aan de Martin Lutherkingweg 33 in Wanica. Je vindt er cement, zand, steen, triplex en mdf, gereedschap en machines, maar ook pluimvee- en veevoer, chemicaliën en landbouwspullen. Vaste lijn: +597 372-351.",
+"es": "M&S Trading es una tienda de materiales de construcción y artículos agrícolas en Martin Lutherkingweg 33, en Wanica. Vende cemento, arena, piedra, madera contrachapada y MDF, herramientas y máquinas, además de pienso para aves y ganado, productos químicos y artículos agrícolas. Teléfono fijo: +597 372-351.",
+"fr": "M&S Trading est un magasin de matériaux de construction et de fournitures agricoles situé Martin Lutherkingweg 33 dans le Wanica. Il vend du ciment, du sable, de la pierre, du contreplaqué et du MDF, des outils et des machines, ainsi que des aliments pour volaille et bétail, des produits chimiques et des fournitures agricoles. Téléphone fixe : +597 372-351.",
+"pt": "A M&S Trading é uma loja de materiais de construção e artigos agrícolas na Martin Lutherkingweg 33, em Wanica. Vende cimento, areia, pedra, compensado e MDF, ferramentas e máquinas, além de ração para aves e gado, produtos químicos e artigos agrícolas. Telefone fixo: +597 372-351.",
+"zh": "M&S Trading 是一家建材和农资商店，位于 Wanica 区 Martin Lutherkingweg 33 号。店内出售水泥、沙子、石料、胶合板和中密度板、工具和机器，以及禽畜饲料、化学品和农用物资。固定电话：+597 372-351。"
+},
+"M&S Trading is a building materials and farm supply store at Martin Lutherkingweg 33 in Wanica. It sells cement, sand, stone, plywood and MDF, tools and…": {
+"nl": "M&S Trading is een winkel voor bouwmaterialen en landbouwartikelen aan de Martin Lutherkingweg 33 in Wanica. Je vindt er cement, zand, steen, triplex en…",
+"es": "M&S Trading es una tienda de materiales de construcción y artículos agrícolas en Martin Lutherkingweg 33, en Wanica. Vende cemento, arena, piedra, madera…",
+"fr": "M&S Trading est un magasin de matériaux de construction et de fournitures agricoles situé Martin Lutherkingweg 33 dans le Wanica. Il vend du ciment, du…",
+"pt": "A M&S Trading é uma loja de materiais de construção e artigos agrícolas na Martin Lutherkingweg 33, em Wanica. Vende cimento, areia, pedra, compensado e…",
+"zh": "M&S Trading 是一家建材和农资商店，位于 Wanica 区 Martin Lutherkingweg 33 号。店内出售水泥、沙子、石料、胶合板和中密度板、工具和机器…"
+},
+"M&S Trading is a building materials and farm supply store at Martin Lutherkingweg 33 in Wanica. It sells…": {
+"nl": "M&S Trading is een winkel voor bouwmaterialen en landbouwartikelen aan de Martin Lutherkingweg 33 in Wanica…",
+"es": "M&S Trading es una tienda de materiales de construcción y artículos agrícolas en Martin Lutherkingweg 33, en…",
+"fr": "M&S Trading est un magasin de matériaux de construction et de fournitures agricoles situé Martin…",
+"pt": "A M&S Trading é uma loja de materiais de construção e artigos agrícolas na Martin Lutherkingweg 33, em…",
+"zh": "M&S Trading 是一家建材和农资商店，位于 Wanica 区 Martin Lutherkingwe…"
+},
+"BB&M (Bed Bath & More) is a fashion and lifestyle store in the Hermitage Mall in Paramaribo, with another store in the International Mall of Suriname. It…": {
+"nl": "BB&M (Bed Bath & More) is een mode- en lifestylewinkel in de Hermitage Mall in Paramaribo, met nog een winkel in de International Mall of Suriname. Je…",
+"es": "BB&M (Bed Bath & More) es una tienda de moda y estilo de vida en el Hermitage Mall de Paramaribo, con otra tienda en el International Mall of Suriname…",
+"fr": "BB&M (Bed Bath & More) est une boutique de mode et d'art de vivre au Hermitage Mall de Paramaribo, avec un autre magasin à l'International Mall of…",
+"pt": "A BB&M (Bed Bath & More) é uma loja de moda e estilo de vida no Hermitage Mall, em Paramaribo, com outra loja no International Mall of Suriname. Trabalha…",
+"zh": "BB&M（Bed Bath & More）是一家时尚生活用品店，位于帕拉马里博 Hermitage Mall，在 International Mall of Suriname 另…"
+},
+"BB&M (Bed Bath & More) is a fashion and lifestyle store in the Hermitage Mall in Paramaribo, with another store in the International Mall of Suriname. It carries brands such as Calvin Klein, Michael Kors, Karl Lagerfeld, Ralph Lauren, Birkenstock and Crocs.": {
+"nl": "BB&M (Bed Bath & More) is een mode- en lifestylewinkel in de Hermitage Mall in Paramaribo, met nog een winkel in de International Mall of Suriname. Je vindt er merken als Calvin Klein, Michael Kors, Karl Lagerfeld, Ralph Lauren, Birkenstock en Crocs.",
+"es": "BB&M (Bed Bath & More) es una tienda de moda y estilo de vida en el Hermitage Mall de Paramaribo, con otra tienda en el International Mall of Suriname. Tiene marcas como Calvin Klein, Michael Kors, Karl Lagerfeld, Ralph Lauren, Birkenstock y Crocs.",
+"fr": "BB&M (Bed Bath & More) est une boutique de mode et d'art de vivre au Hermitage Mall de Paramaribo, avec un autre magasin à l'International Mall of Suriname. On y trouve des marques comme Calvin Klein, Michael Kors, Karl Lagerfeld, Ralph Lauren, Birkenstock et Crocs.",
+"pt": "A BB&M (Bed Bath & More) é uma loja de moda e estilo de vida no Hermitage Mall, em Paramaribo, com outra loja no International Mall of Suriname. Trabalha com marcas como Calvin Klein, Michael Kors, Karl Lagerfeld, Ralph Lauren, Birkenstock e Crocs.",
+"zh": "BB&M（Bed Bath & More）是一家时尚生活用品店，位于帕拉马里博 Hermitage Mall，在 International Mall of Suriname 另有一家店。经营 Calvin Klein、Michael Kors、Karl Lagerfeld、Ralph Lauren、Birkenstock 和 Crocs 等品牌。"
+},
+"BB&M (Bed Bath & More) is a fashion and lifestyle store in the Hermitage Mall in Paramaribo, with another…": {
+"nl": "BB&M (Bed Bath & More) is een mode- en lifestylewinkel in de Hermitage Mall in Paramaribo, met nog een…",
+"es": "BB&M (Bed Bath & More) es una tienda de moda y estilo de vida en el Hermitage Mall de Paramaribo, con otra…",
+"fr": "BB&M (Bed Bath & More) est une boutique de mode et d'art de vivre au Hermitage Mall de Paramaribo, avec un…",
+"pt": "A BB&M (Bed Bath & More) é uma loja de moda e estilo de vida no Hermitage Mall, em Paramaribo, com outra…",
+"zh": "BB&M（Bed Bath & More）是一家时尚生活用品店，位于帕拉马里博 Hermitage Mall…"
+},
+"Curvy Sense is a women's fashion shop at Waterlandstraat 16 in Paramaribo, in the extension of the Mijnhooplaan. The shop was founded in 2022 and imports affordable plus-size clothing, with regular new arrivals. You can pay by debit card in the shop.": {
+"nl": "Curvy Sense is een dameskledingwinkel aan de Waterlandstraat 16 in Paramaribo, in het verlengde van de Mijnhooplaan. De winkel is in 2022 opgericht en importeert betaalbare plus-size kleding, met regelmatig nieuwe collecties. In de winkel kun je pinnen.",
+"es": "Curvy Sense es una tienda de moda femenina en Waterlandstraat 16, en Paramaribo, en la prolongación de la Mijnhooplaan. La tienda se fundó en 2022 e importa ropa de tallas grandes a precios asequibles, con novedades frecuentes. En la tienda se puede pagar con tarjeta de débito.",
+"fr": "Curvy Sense est une boutique de mode féminine située Waterlandstraat 16 à Paramaribo, dans le prolongement de la Mijnhooplaan. Fondée en 2022, elle importe des vêtements grande taille à prix abordables, avec des nouveautés régulières. Vous pouvez payer par carte de débit en boutique.",
+"pt": "A Curvy Sense é uma loja de moda feminina na Waterlandstraat 16, em Paramaribo, no prolongamento da Mijnhooplaan. Fundada em 2022, importa roupas plus size a preços acessíveis, com novidades frequentes. Na loja é possível pagar com cartão de débito.",
+"zh": "Curvy Sense 是一家女装店，位于帕拉马里博 Waterlandstraat 16 号，在 Mijnhooplaan 的延长线上。店铺创立于 2022 年，进口价格实惠的大码女装，经常上新。店内可刷借记卡付款。"
+},
+"Curvy Sense is a women's fashion shop at Waterlandstraat 16 in Paramaribo, in the extension of the Mijnhooplaan. The shop was founded in 2022 and imports…": {
+"nl": "Curvy Sense is een dameskledingwinkel aan de Waterlandstraat 16 in Paramaribo, in het verlengde van de Mijnhooplaan. De winkel is in 2022 opgericht en…",
+"es": "Curvy Sense es una tienda de moda femenina en Waterlandstraat 16, en Paramaribo, en la prolongación de la Mijnhooplaan. La tienda se fundó en 2022 e…",
+"fr": "Curvy Sense est une boutique de mode féminine située Waterlandstraat 16 à Paramaribo, dans le prolongement de la Mijnhooplaan. Fondée en 2022, elle importe…",
+"pt": "A Curvy Sense é uma loja de moda feminina na Waterlandstraat 16, em Paramaribo, no prolongamento da Mijnhooplaan. Fundada em 2022, importa roupas plus size…",
+"zh": "Curvy Sense 是一家女装店，位于帕拉马里博 Waterlandstraat 16 号，在 Mijnhooplaan 的延长线上。店铺创立于 2022 年，进口价格实惠的…"
+},
+"Curvy Sense is a women's fashion shop at Waterlandstraat 16 in Paramaribo, in the extension of the…": {
+"nl": "Curvy Sense is een dameskledingwinkel aan de Waterlandstraat 16 in Paramaribo, in het verlengde van de…",
+"es": "Curvy Sense es una tienda de moda femenina en Waterlandstraat 16, en Paramaribo, en la prolongación de la…",
+"fr": "Curvy Sense est une boutique de mode féminine située Waterlandstraat 16 à Paramaribo, dans le prolongement…",
+"pt": "A Curvy Sense é uma loja de moda feminina na Waterlandstraat 16, em Paramaribo, no prolongamento da…",
+"zh": "Curvy Sense 是一家女装店，位于帕拉马里博 Waterlandstraat 16 号，在 Mijn…"
+},
+"EDSO Home Finishing is a home finishing and bathroom store at Van Idsingastraat 49 in Paramaribo, with a second branch at Pt. Paltan Tewarieweg 287 in…": {
+"nl": "EDSO Home Finishing is een winkel voor woningafwerking en badkamers aan de Van Idsingastraat 49 in Paramaribo, met een tweede vestiging aan de Pt. Paltan…",
+"es": "EDSO Home Finishing es una tienda de acabados para el hogar y baños en Van Idsingastraat 49, en Paramaribo, con una segunda sucursal en Pt. Paltan…",
+"fr": "EDSO Home Finishing est un magasin de finitions pour la maison et de salles de bains situé Van Idsingastraat 49 à Paramaribo, avec une deuxième succursale…",
+"pt": "A EDSO Home Finishing é uma loja de acabamentos para casa e banheiros na Van Idsingastraat 49, em Paramaribo, com uma segunda filial na Pt. Paltan…",
+"zh": "EDSO Home Finishing 是一家家装饰面和卫浴商店，位于帕拉马里博 Van Idsingastraat 49 号，在 Wanica 区 Pt. Paltan Tew…"
+},
+"EDSO Home Finishing is a home finishing and bathroom store at Van Idsingastraat 49 in Paramaribo, with a second branch at Pt. Paltan Tewarieweg 287 in Wanica. It sells wall and floor tiles, PVC and WPC wall panels, Decosa decorative mouldings, washbasins, massage baths and jacuzzis, as well as tile and joint products.": {
+"nl": "EDSO Home Finishing is een winkel voor woningafwerking en badkamers aan de Van Idsingastraat 49 in Paramaribo, met een tweede vestiging aan de Pt. Paltan Tewarieweg 287 in Wanica. Het assortiment bestaat uit wand- en vloertegels, wandpanelen van pvc en wpc, Decosa-sierlijsten, wastafels, massagebaden en jacuzzi's, en producten om te lijmen, te voegen en af te werken.",
+"es": "EDSO Home Finishing es una tienda de acabados para el hogar y baños en Van Idsingastraat 49, en Paramaribo, con una segunda sucursal en Pt. Paltan Tewarieweg 287, en Wanica. Vende azulejos y baldosas, paneles de pared de PVC y WPC, molduras decorativas Decosa, lavabos, bañeras de masaje y jacuzzis, además de productos para azulejos y juntas.",
+"fr": "EDSO Home Finishing est un magasin de finitions pour la maison et de salles de bains situé Van Idsingastraat 49 à Paramaribo, avec une deuxième succursale au Pt. Paltan Tewarieweg 287 dans le Wanica. Il vend du carrelage mural et de sol, des panneaux muraux en PVC et en WPC, des moulures décoratives Decosa, des lavabos, des baignoires de massage et des jacuzzis, ainsi que des produits pour carrelage et joints.",
+"pt": "A EDSO Home Finishing é uma loja de acabamentos para casa e banheiros na Van Idsingastraat 49, em Paramaribo, com uma segunda filial na Pt. Paltan Tewarieweg 287, em Wanica. Vende azulejos e pisos, painéis de parede de PVC e WPC, molduras decorativas Decosa, pias, banheiras de massagem e jacuzzis, além de produtos para azulejos e juntas.",
+"zh": "EDSO Home Finishing 是一家家装饰面和卫浴商店，位于帕拉马里博 Van Idsingastraat 49 号，在 Wanica 区 Pt. Paltan Tewarieweg 287 号设有第二家分店。店内出售墙砖和地砖、PVC 和 WPC 墙板、Decosa 装饰线条、洗手盆、按摩浴缸和冲浪浴缸，以及瓷砖和接缝产品。"
+},
+"EDSO Home Finishing is a home finishing and bathroom store at Van Idsingastraat 49 in Paramaribo, with a…": {
+"nl": "EDSO Home Finishing is een winkel voor woningafwerking en badkamers aan de Van Idsingastraat 49 in…",
+"es": "EDSO Home Finishing es una tienda de acabados para el hogar y baños en Van Idsingastraat 49, en Paramaribo…",
+"fr": "EDSO Home Finishing est un magasin de finitions pour la maison et de salles de bains situé Van Idsingastraat…",
+"pt": "A EDSO Home Finishing é uma loja de acabamentos para casa e banheiros na Van Idsingastraat 49, em…",
+"zh": "EDSO Home Finishing 是一家家装饰面和卫浴商店，位于帕拉马里博 Van Idsingast…"
+},
+"Jenny Genade Hairstyle is a hair salon and hair shop at Verlengde Keizerstraat 66 in Paramaribo. It sells Brazilian, Burmese and raw hair, including bone straight and pixie curl, as well as closures, wigs and Got2b products, and does hair treatments and styling. Appointments and orders: WhatsApp +597 711-8525 or call +597 857-3502.": {
+"nl": "Jenny Genade Hairstyle is een kapsalon en haarwinkel aan de Verlengde Keizerstraat 66 in Paramaribo. Je vindt er Braziliaans, Birmees en raw hair, waaronder bone straight en pixie curl, en ook closures, pruiken en producten van Got2b. De salon doet ook haarbehandelingen en styling. Afspraken en bestellingen: WhatsApp +597 711-8525 of bel +597 857-3502.",
+"es": "Jenny Genade Hairstyle es un salón de peluquería y tienda de cabello en Verlengde Keizerstraat 66, en Paramaribo. Vende cabello brasileño, birmano y raw hair, incluidos bone straight y pixie curl, además de closures, pelucas y productos Got2b, y hace tratamientos y peinados. Citas y pedidos: WhatsApp +597 711-8525 o llame al +597 857-3502.",
+"fr": "Jenny Genade Hairstyle est un salon de coiffure et une boutique de cheveux situés Verlengde Keizerstraat 66 à Paramaribo. On y trouve des cheveux brésiliens, birmans et bruts, dont le bone straight et le pixie curl, ainsi que des closures, des perruques et des produits Got2b. Le salon propose aussi des soins et du coiffage. Rendez-vous et commandes : WhatsApp +597 711-8525 ou téléphone +597 857-3502.",
+"pt": "O Jenny Genade Hairstyle é um salão e loja de cabelos na Verlengde Keizerstraat 66, em Paramaribo. Vende cabelo brasileiro, birmanês e raw hair, incluindo bone straight e pixie curl, além de closures, perucas e produtos Got2b, e faz tratamentos e penteados. Agendamentos e pedidos: WhatsApp +597 711-8525 ou ligue para +597 857-3502.",
+"zh": "Jenny Genade Hairstyle 是一家美发沙龙兼假发店，位于帕拉马里博 Verlengde Keizerstraat 66 号。店内出售巴西、缅甸和原生发，包括 bone straight 和 pixie curl，以及发块、假发和 Got2b 产品，并提供护发和造型服务。预约和订购：WhatsApp +597 711-8525，或致电 +597 857-3502。"
+},
+"Jenny Genade Hairstyle is a hair salon and hair shop at Verlengde Keizerstraat 66 in Paramaribo. It sells Brazilian, Burmese and raw hair, including bone…": {
+"nl": "Jenny Genade Hairstyle is een kapsalon en haarwinkel aan de Verlengde Keizerstraat 66 in Paramaribo. Je vindt er Braziliaans, Birmees en raw hair…",
+"es": "Jenny Genade Hairstyle es un salón de peluquería y tienda de cabello en Verlengde Keizerstraat 66, en Paramaribo. Vende cabello brasileño, birmano y raw…",
+"fr": "Jenny Genade Hairstyle est un salon de coiffure et une boutique de cheveux situés Verlengde Keizerstraat 66 à Paramaribo. On y trouve des cheveux…",
+"pt": "O Jenny Genade Hairstyle é um salão e loja de cabelos na Verlengde Keizerstraat 66, em Paramaribo. Vende cabelo brasileiro, birmanês e raw hair, incluindo…",
+"zh": "Jenny Genade Hairstyle 是一家美发沙龙兼假发店，位于帕拉马里博 Verlengde Keizerstraat 66 号。店内出售巴西、缅甸和原生发，包括 b…"
+},
+"Jenny Genade Hairstyle is a hair salon and hair shop at Verlengde Keizerstraat 66 in Paramaribo. It sells…": {
+"nl": "Jenny Genade Hairstyle is een kapsalon en haarwinkel aan de Verlengde Keizerstraat 66 in Paramaribo. Je…",
+"es": "Jenny Genade Hairstyle es un salón de peluquería y tienda de cabello en Verlengde Keizerstraat 66, en…",
+"fr": "Jenny Genade Hairstyle est un salon de coiffure et une boutique de cheveux situés Verlengde Keizerstraat 66…",
+"pt": "O Jenny Genade Hairstyle é um salão e loja de cabelos na Verlengde Keizerstraat 66, em Paramaribo. Vende…",
+"zh": "Jenny Genade Hairstyle 是一家美发沙龙兼假发店，位于帕拉马里博 Verlengde K…"
+},
+"Mimi Market is a supermarket at Anamoestraat 63-67 in Paramaribo selling groceries, fresh products and household items such as storage containers and fans…": {
+"nl": "Mimi Market is een supermarkt aan de Anamoestraat 63-67 in Paramaribo met levensmiddelen, verse producten en huishoudelijke artikelen zoals voorraadpotten…",
+"es": "Mimi Market es un supermercado en Anamoestraat 63-67, en Paramaribo, con comestibles, productos frescos y artículos para el hogar como recipientes y…",
+"fr": "Mimi Market est un supermarché situé Anamoestraat 63-67 à Paramaribo, qui vend de l'épicerie, des produits frais et des articles ménagers comme des boîtes…",
+"pt": "O Mimi Market é um supermercado na Anamoestraat 63-67, em Paramaribo, com mantimentos, produtos frescos e artigos para a casa, como potes e ventiladores…",
+"zh": "Mimi Market 是一家超市，位于帕拉马里博 Anamoestraat 63-67 号，出售食品杂货、生鲜以及储物罐、风扇等家居用品。每次购物均可积分。每天 8:00 至…"
+},
+"Mimi Market is a supermarket at Anamoestraat 63-67 in Paramaribo selling groceries, fresh products and household items such as storage containers and fans. Customers save points with every purchase. The store is open every day from 8:00 to 22:30.": {
+"nl": "Mimi Market is een supermarkt aan de Anamoestraat 63-67 in Paramaribo met levensmiddelen, verse producten en huishoudelijke artikelen zoals voorraadpotten en ventilatoren. Bij elke aankoop spaar je punten. De winkel is elke dag open van 8.00 tot 22.30 uur.",
+"es": "Mimi Market es un supermercado en Anamoestraat 63-67, en Paramaribo, con comestibles, productos frescos y artículos para el hogar como recipientes y ventiladores. Los clientes acumulan puntos con cada compra. La tienda abre todos los días de 8:00 a 22:30.",
+"fr": "Mimi Market est un supermarché situé Anamoestraat 63-67 à Paramaribo, qui vend de l'épicerie, des produits frais et des articles ménagers comme des boîtes de conservation et des ventilateurs. Les clients cumulent des points à chaque achat. Le magasin est ouvert tous les jours de 8 h à 22 h 30.",
+"pt": "O Mimi Market é um supermercado na Anamoestraat 63-67, em Paramaribo, com mantimentos, produtos frescos e artigos para a casa, como potes e ventiladores. Os clientes acumulam pontos a cada compra. A loja abre todos os dias das 8h às 22h30.",
+"zh": "Mimi Market 是一家超市，位于帕拉马里博 Anamoestraat 63-67 号，出售食品杂货、生鲜以及储物罐、风扇等家居用品。每次购物均可积分。每天 8:00 至 22:30 营业。"
+},
+"Mimi Market is a supermarket at Anamoestraat 63-67 in Paramaribo selling groceries, fresh products and…": {
+"nl": "Mimi Market is een supermarkt aan de Anamoestraat 63-67 in Paramaribo met levensmiddelen, verse producten en…",
+"es": "Mimi Market es un supermercado en Anamoestraat 63-67, en Paramaribo, con comestibles, productos frescos y…",
+"fr": "Mimi Market est un supermarché situé Anamoestraat 63-67 à Paramaribo, qui vend de l'épicerie, des produits…",
+"pt": "O Mimi Market é um supermercado na Anamoestraat 63-67, em Paramaribo, com mantimentos, produtos frescos e…",
+"zh": "Mimi Market 是一家超市，位于帕拉马里博 Anamoestraat 63-67 号，出售食品杂货…"
+},
+"BBQ Bar is a Chinese barbecue restaurant at Plutostraat 118 in Paramaribo, serving barbecue chicken, spare ribs, wings, squid and seafood boil, plus soups, fried rice and fried noodles. You can eat inside or outside. It often stays open late: the restaurant's own posts mention closing times of 2 or 3 in the morning.": {
+"nl": "BBQ Bar is een Chinees barbecuerestaurant aan de Plutostraat 118 in Paramaribo, met barbecuekip, spareribs, wings, inktvis en seafood boil, en ook soepen, gebakken rijst en gebakken noedels. Je kunt binnen of buiten eten. Het is vaak tot laat open: in eigen berichten noemt het restaurant sluitingstijden van 2 of 3 uur 's nachts.",
+"es": "BBQ Bar es un restaurante de barbacoa china en Plutostraat 118, en Paramaribo, que sirve pollo a la barbacoa, costillas, alitas, calamar y seafood boil, además de sopas, arroz frito y fideos fritos. Se puede comer dentro o fuera. Suele abrir hasta tarde: en sus publicaciones, el restaurante menciona cierres a las 2 o las 3 de la madrugada.",
+"fr": "BBQ Bar est un restaurant de barbecue chinois situé Plutostraat 118 à Paramaribo, qui sert du poulet au barbecue, des travers de porc, des ailes de poulet, du calmar et du seafood boil, ainsi que des soupes, du riz sauté et des nouilles sautées. Vous pouvez manger à l'intérieur ou dehors. Il reste souvent ouvert tard : dans ses publications, le restaurant mentionne une fermeture à 2 ou 3 heures du matin.",
+"pt": "O BBQ Bar é um restaurante de churrasco chinês na Plutostraat 118, em Paramaribo, que serve frango na brasa, costelinha, asinhas, lula e seafood boil, além de sopas, arroz frito e macarrão frito. Você pode comer dentro ou fora. Costuma abrir até tarde: em suas publicações, o restaurante menciona fechamento às 2 ou 3 da manhã.",
+"zh": "BBQ Bar 是一家中式烧烤餐厅，位于帕拉马里博 Plutostraat 118 号，供应烧烤鸡、排骨、鸡翅、鱿鱼和海鲜锅，以及汤、炒饭和炒面。可在室内或室外用餐。餐厅常营业到很晚：其帖子中提到的打烊时间是凌晨 2 点或 3 点。"
+},
+"BBQ Bar is a Chinese barbecue restaurant at Plutostraat 118 in Paramaribo, serving barbecue chicken, spare ribs, wings, squid and seafood boil, plus soups…": {
+"nl": "BBQ Bar is een Chinees barbecuerestaurant aan de Plutostraat 118 in Paramaribo, met barbecuekip, spareribs, wings, inktvis en seafood boil, en ook soepen…",
+"es": "BBQ Bar es un restaurante de barbacoa china en Plutostraat 118, en Paramaribo, que sirve pollo a la barbacoa, costillas, alitas, calamar y seafood boil…",
+"fr": "BBQ Bar est un restaurant de barbecue chinois situé Plutostraat 118 à Paramaribo, qui sert du poulet au barbecue, des travers de porc, des ailes de poulet…",
+"pt": "O BBQ Bar é um restaurante de churrasco chinês na Plutostraat 118, em Paramaribo, que serve frango na brasa, costelinha, asinhas, lula e seafood boil, além…",
+"zh": "BBQ Bar 是一家中式烧烤餐厅，位于帕拉马里博 Plutostraat 118 号，供应烧烤鸡、排骨、鸡翅、鱿鱼和海鲜锅，以及汤、炒饭和炒面。可在室内或室外用餐。餐厅常营业到…"
+},
+"BBQ Bar is a Chinese barbecue restaurant at Plutostraat 118 in Paramaribo, serving barbecue chicken, spare…": {
+"nl": "BBQ Bar is een Chinees barbecuerestaurant aan de Plutostraat 118 in Paramaribo, met barbecuekip, spareribs…",
+"es": "BBQ Bar es un restaurante de barbacoa china en Plutostraat 118, en Paramaribo, que sirve pollo a la…",
+"fr": "BBQ Bar est un restaurant de barbecue chinois situé Plutostraat 118 à Paramaribo, qui sert du poulet au…",
+"pt": "O BBQ Bar é um restaurante de churrasco chinês na Plutostraat 118, em Paramaribo, que serve frango na brasa…",
+"zh": "BBQ Bar 是一家中式烧烤餐厅，位于帕拉马里博 Plutostraat 118 号，供应烧烤鸡、排骨、鸡…"
+},
+"UTEC Opleidingen is a training institute for practice-oriented courses at Drambrandersgracht 93a in Paramaribo. One of its courses covers practical and communication skills for office work: front desk work, customer service, telephone skills, personal presentation, written Dutch and typing. Call or email for the current course schedule.": {
+"nl": "UTEC Opleidingen is een instituut voor praktijkgerichte opleidingen aan de Drambrandersgracht 93a in Paramaribo. Een van de cursussen gaat over praktijk- en communicatievaardigheden voor kantoorwerk: baliewerk, klantvriendelijkheid, telefoneren, persoonlijke presentatie, correct Nederlands schrijven en typen. Bel of mail voor het actuele cursusaanbod.",
+"es": "UTEC Opleidingen es un instituto de cursos prácticos en Drambrandersgracht 93a, en Paramaribo. Uno de sus cursos trata habilidades prácticas y de comunicación para el trabajo de oficina: atención en mostrador, servicio al cliente, atención telefónica, presentación personal, neerlandés escrito y mecanografía. Llame o escriba para conocer los cursos actuales.",
+"fr": "UTEC Opleidingen est un institut de formations pratiques situé Drambrandersgracht 93a à Paramaribo. L'un de ses cours porte sur les compétences pratiques et la communication au bureau : accueil au guichet, service client, téléphone, présentation personnelle, néerlandais écrit et dactylographie. Appelez ou écrivez pour connaître les cours actuels.",
+"pt": "A UTEC Opleidingen é um instituto de cursos práticos na Drambrandersgracht 93a, em Paramaribo. Um dos cursos trata de habilidades práticas e de comunicação para o trabalho de escritório: atendimento no balcão, atendimento ao cliente, telefone, apresentação pessoal, holandês escrito e digitação. Ligue ou envie um e-mail para saber os cursos atuais.",
+"zh": "UTEC Opleidingen 是一家实用技能培训机构，位于帕拉马里博 Drambrandersgracht 93a 号。其中一门课程讲授办公室工作的实务和沟通技能：前台工作、客户服务、电话礼仪、个人形象、荷兰语写作和打字。当前课程安排请致电或发邮件咨询。"
+},
+"UTEC Opleidingen is a training institute for practice-oriented courses at Drambrandersgracht 93a in Paramaribo. One of its courses covers practical and…": {
+"nl": "UTEC Opleidingen is een instituut voor praktijkgerichte opleidingen aan de Drambrandersgracht 93a in Paramaribo. Een van de cursussen gaat over praktijk-…",
+"es": "UTEC Opleidingen es un instituto de cursos prácticos en Drambrandersgracht 93a, en Paramaribo. Uno de sus cursos trata habilidades prácticas y de…",
+"fr": "UTEC Opleidingen est un institut de formations pratiques situé Drambrandersgracht 93a à Paramaribo. L'un de ses cours porte sur les compétences pratiques…",
+"pt": "A UTEC Opleidingen é um instituto de cursos práticos na Drambrandersgracht 93a, em Paramaribo. Um dos cursos trata de habilidades práticas e de comunicação…",
+"zh": "UTEC Opleidingen 是一家实用技能培训机构，位于帕拉马里博 Drambrandersgracht 93a 号。其中一门课程讲授办公室工作的实务和沟通技能：前台工作…"
+},
+"UTEC Opleidingen is a training institute for practice-oriented courses at Drambrandersgracht 93a in…": {
+"nl": "UTEC Opleidingen is een instituut voor praktijkgerichte opleidingen aan de Drambrandersgracht 93a in…",
+"es": "UTEC Opleidingen es un instituto de cursos prácticos en Drambrandersgracht 93a, en Paramaribo. Uno de sus…",
+"fr": "UTEC Opleidingen est un institut de formations pratiques situé Drambrandersgracht 93a à Paramaribo. L'un de…",
+"pt": "A UTEC Opleidingen é um instituto de cursos práticos na Drambrandersgracht 93a, em Paramaribo. Um dos cursos…",
+"zh": "UTEC Opleidingen 是一家实用技能培训机构，位于帕拉马里博 Drambrandersgrach…"
+},
+"Gym Boss Fitness Center is a gym at Mahonylaan 51 in Paramaribo, on the corner of the Wilhelminastraat, that also offers Zumba and kickboxing. It is open…": {
+"nl": "Gym Boss Fitness Center is een sportschool aan de Mahonylaan 51 in Paramaribo, op de hoek van de Wilhelminastraat, waar je ook zumba en kickboksen kunt…",
+"es": "Gym Boss Fitness Center es un gimnasio en Mahonylaan 51, en Paramaribo, en la esquina con la Wilhelminastraat, que también ofrece zumba y kickboxing. Abre…",
+"fr": "Gym Boss Fitness Center est une salle de sport située Mahonylaan 51 à Paramaribo, à l'angle de la Wilhelminastraat, qui propose aussi de la zumba et du…",
+"pt": "A Gym Boss Fitness Center é uma academia na Mahonylaan 51, em Paramaribo, na esquina com a Wilhelminastraat, que também oferece zumba e kickboxing. Abre…",
+"zh": "Gym Boss Fitness Center 是一家健身房，位于帕拉马里博 Mahonylaan 51 号，在 Wilhelminastraat 街角，也开设尊巴和踢拳课程。每…"
+},
+"Gym Boss Fitness Center is a gym at Mahonylaan 51 in Paramaribo, on the corner of the Wilhelminastraat, that also offers Zumba and kickboxing. It is open seven days a week, on weekdays from 5:00 to 22:00.": {
+"nl": "Gym Boss Fitness Center is een sportschool aan de Mahonylaan 51 in Paramaribo, op de hoek van de Wilhelminastraat, waar je ook zumba en kickboksen kunt doen. De gym is zeven dagen per week open, op werkdagen van 5.00 tot 22.00 uur.",
+"es": "Gym Boss Fitness Center es un gimnasio en Mahonylaan 51, en Paramaribo, en la esquina con la Wilhelminastraat, que también ofrece zumba y kickboxing. Abre los siete días de la semana, de lunes a viernes de 5:00 a 22:00.",
+"fr": "Gym Boss Fitness Center est une salle de sport située Mahonylaan 51 à Paramaribo, à l'angle de la Wilhelminastraat, qui propose aussi de la zumba et du kickboxing. Elle est ouverte sept jours sur sept, en semaine de 5 h à 22 h.",
+"pt": "A Gym Boss Fitness Center é uma academia na Mahonylaan 51, em Paramaribo, na esquina com a Wilhelminastraat, que também oferece zumba e kickboxing. Abre sete dias por semana, nos dias úteis das 5h às 22h.",
+"zh": "Gym Boss Fitness Center 是一家健身房，位于帕拉马里博 Mahonylaan 51 号，在 Wilhelminastraat 街角，也开设尊巴和踢拳课程。每周七天营业，工作日 5:00 至 22:00。"
+},
+"Gym Boss Fitness Center is a gym at Mahonylaan 51 in Paramaribo, on the corner of the Wilhelminastraat, that…": {
+"nl": "Gym Boss Fitness Center is een sportschool aan de Mahonylaan 51 in Paramaribo, op de hoek van de…",
+"es": "Gym Boss Fitness Center es un gimnasio en Mahonylaan 51, en Paramaribo, en la esquina con la…",
+"fr": "Gym Boss Fitness Center est une salle de sport située Mahonylaan 51 à Paramaribo, à l'angle de la…",
+"pt": "A Gym Boss Fitness Center é uma academia na Mahonylaan 51, em Paramaribo, na esquina com a Wilhelminastraat…",
+"zh": "Gym Boss Fitness Center 是一家健身房，位于帕拉马里博 Mahonylaan 51 号…"
+},
+"Han Palace is a Chinese massage and wellness centre at Powisistraat 239 in northern Paramaribo, on the second floor above Sudong Supermarkt. It offers body, back and foot massage, acupuncture, gua sha, lymphatic drainage, red light sessions and ear care. Appointments go through WhatsApp on +597 879-7822.": {
+"nl": "Han Palace is een Chinees massage- en wellnesscentrum aan de Powisistraat 239 in Paramaribo-Noord, op de tweede verdieping boven Sudong Supermarkt. Je kunt er terecht voor lichaams-, rug- en voetmassage, acupunctuur, gua sha, lymfedrainage, roodlichtsessies en oorverzorging. Afspraken gaan via WhatsApp op +597 879-7822.",
+"es": "Han Palace es un centro chino de masajes y bienestar en Powisistraat 239, en el norte de Paramaribo, en la segunda planta encima de Sudong Supermarkt. Ofrece masajes de cuerpo, espalda y pies, acupuntura, gua sha, drenaje linfático, sesiones de luz roja y cuidado de los oídos. Las citas se piden por WhatsApp en el +597 879-7822.",
+"fr": "Han Palace est un centre chinois de massage et de bien-être situé Powisistraat 239, dans le nord de Paramaribo, au deuxième étage au-dessus du Sudong Supermarkt. Il propose des massages du corps, du dos et des pieds, de l'acupuncture, du gua sha, du drainage lymphatique, des séances de lumière rouge et des soins des oreilles. Les rendez-vous se prennent par WhatsApp au +597 879-7822.",
+"pt": "O Han Palace é um centro chinês de massagem e bem-estar na Powisistraat 239, no norte de Paramaribo, no segundo andar acima do Sudong Supermarkt. Oferece massagem corporal, nas costas e nos pés, acupuntura, gua sha, drenagem linfática, sessões de luz vermelha e cuidados com os ouvidos. Os agendamentos são feitos pelo WhatsApp +597 879-7822.",
+"zh": "Han Palace 是一家中式按摩养生馆，位于帕拉马里博北部 Powisistraat 239 号，在 Sudong Supermarkt 楼上二层。提供全身、背部和足部按摩、针灸、刮痧、淋巴引流、红光护理和耳部护理。预约请通过 WhatsApp 联系 +597 879-7822。"
+},
+"Han Palace is a Chinese massage and wellness centre at Powisistraat 239 in northern Paramaribo, on the second floor above Sudong Supermarkt. It offers body…": {
+"nl": "Han Palace is een Chinees massage- en wellnesscentrum aan de Powisistraat 239 in Paramaribo-Noord, op de tweede verdieping boven Sudong Supermarkt. Je kunt…",
+"es": "Han Palace es un centro chino de masajes y bienestar en Powisistraat 239, en el norte de Paramaribo, en la segunda planta encima de Sudong Supermarkt…",
+"fr": "Han Palace est un centre chinois de massage et de bien-être situé Powisistraat 239, dans le nord de Paramaribo, au deuxième étage au-dessus du Sudong…",
+"pt": "O Han Palace é um centro chinês de massagem e bem-estar na Powisistraat 239, no norte de Paramaribo, no segundo andar acima do Sudong Supermarkt. Oferece…",
+"zh": "Han Palace 是一家中式按摩养生馆，位于帕拉马里博北部 Powisistraat 239 号，在 Sudong Supermarkt 楼上二层。提供全身、背部和足部按摩…"
+},
+"Han Palace is a Chinese massage and wellness centre at Powisistraat 239 in northern Paramaribo, on the second…": {
+"nl": "Han Palace is een Chinees massage- en wellnesscentrum aan de Powisistraat 239 in Paramaribo-Noord, op de…",
+"es": "Han Palace es un centro chino de masajes y bienestar en Powisistraat 239, en el norte de Paramaribo, en la…",
+"fr": "Han Palace est un centre chinois de massage et de bien-être situé Powisistraat 239, dans le nord de…",
+"pt": "O Han Palace é um centro chinês de massagem e bem-estar na Powisistraat 239, no norte de Paramaribo, no…",
+"zh": "Han Palace 是一家中式按摩养生馆，位于帕拉马里博北部 Powisistraat 239 号，在 S…"
+},
+"Warung Blauwtjie is a Javanese warung at Stolkweg 1, on the corner of the Kwattaweg in Paramaribo. It cooks nasi, bami, bakkeljauw and other Javanese dishes and is open every day from 10:00 to 15:00. Takeaway and delivery orders go by phone on +597 856-4381, preferably in the morning.": {
+"nl": "Warung Blauwtjie is een Javaanse warung aan de Stolkweg 1, op de hoek van de Kwattaweg in Paramaribo. Je eet er nasi, bami, bakkeljauw en andere Javaanse gerechten. De warung is elke dag open van 10.00 tot 15.00 uur. Afhalen of laten bezorgen doe je telefonisch op +597 856-4381, het liefst in de ochtend.",
+"es": "Warung Blauwtjie es un warung javanés en Stolkweg 1, en la esquina con la Kwattaweg, en Paramaribo. Prepara nasi, bami, bakkeljauw y otros platos javaneses y abre todos los días de 10:00 a 15:00. Los pedidos para llevar y a domicilio se hacen por teléfono en el +597 856-4381, preferiblemente por la mañana.",
+"fr": "Warung Blauwtjie est un warung javanais situé Stolkweg 1, à l'angle du Kwattaweg à Paramaribo. Il prépare du nasi, du bami, du bakkeljauw et d'autres plats javanais, et ouvre tous les jours de 10 h à 15 h. Les commandes à emporter et en livraison se passent par téléphone au +597 856-4381, de préférence le matin.",
+"pt": "O Warung Blauwtjie é um warung javanês na Stolkweg 1, na esquina com a Kwattaweg, em Paramaribo. Prepara nasi, bami, bakkeljauw e outros pratos javaneses e abre todos os dias das 10h às 15h. Pedidos para viagem e entrega são feitos pelo telefone +597 856-4381, de preferência de manhã.",
+"zh": "Warung Blauwtjie 是一家爪哇小餐馆，位于帕拉马里博 Stolkweg 1 号，在 Kwattaweg 街角。供应 nasi、bami、bakkeljauw 等爪哇菜，每天 10:00 至 15:00 营业。外带和外送请致电 +597 856-4381，最好在上午订餐。"
+},
+"Warung Blauwtjie is a Javanese warung at Stolkweg 1, on the corner of the Kwattaweg in Paramaribo. It cooks nasi, bami, bakkeljauw and other Javanese dishes…": {
+"nl": "Warung Blauwtjie is een Javaanse warung aan de Stolkweg 1, op de hoek van de Kwattaweg in Paramaribo. Je eet er nasi, bami, bakkeljauw en andere Javaanse…",
+"es": "Warung Blauwtjie es un warung javanés en Stolkweg 1, en la esquina con la Kwattaweg, en Paramaribo. Prepara nasi, bami, bakkeljauw y otros platos javaneses…",
+"fr": "Warung Blauwtjie est un warung javanais situé Stolkweg 1, à l'angle du Kwattaweg à Paramaribo. Il prépare du nasi, du bami, du bakkeljauw et d'autres plats…",
+"pt": "O Warung Blauwtjie é um warung javanês na Stolkweg 1, na esquina com a Kwattaweg, em Paramaribo. Prepara nasi, bami, bakkeljauw e outros pratos javaneses e…",
+"zh": "Warung Blauwtjie 是一家爪哇小餐馆，位于帕拉马里博 Stolkweg 1 号，在 Kwattaweg 街角。供应 nasi、bami、bakkeljauw 等爪哇…"
+},
+"Warung Blauwtjie is a Javanese warung at Stolkweg 1, on the corner of the Kwattaweg in Paramaribo. It cooks…": {
+"nl": "Warung Blauwtjie is een Javaanse warung aan de Stolkweg 1, op de hoek van de Kwattaweg in Paramaribo. Je eet…",
+"es": "Warung Blauwtjie es un warung javanés en Stolkweg 1, en la esquina con la Kwattaweg, en Paramaribo. Prepara…",
+"fr": "Warung Blauwtjie est un warung javanais situé Stolkweg 1, à l'angle du Kwattaweg à Paramaribo. Il prépare du…",
+"pt": "O Warung Blauwtjie é um warung javanês na Stolkweg 1, na esquina com a Kwattaweg, em Paramaribo. Prepara…",
+"zh": "Warung Blauwtjie 是一家爪哇小餐馆，位于帕拉马里博 Stolkweg 1 号，在 Kwatt…"
+},
+"Sundae Bliss is an ice cream shop in the Shafantur Mall on the Verlengde Gemenelandsweg in Paramaribo, serving sundaes and soft swirl ice cream with seasonal specials. The shop is closed on Mondays.": {
+"nl": "Sundae Bliss is een ijssalon in de Shafantur Mall aan de Verlengde Gemenelandsweg in Paramaribo, met sundaes en softijs en speciale smaken per seizoen. Op maandag is de zaak gesloten.",
+"es": "Sundae Bliss es una heladería en el Shafantur Mall, en la Verlengde Gemenelandsweg de Paramaribo, con sundaes, helado suave y especialidades de temporada. Cierra los lunes.",
+"fr": "Sundae Bliss est un glacier du Shafantur Mall, sur le Verlengde Gemenelandsweg à Paramaribo, qui sert des sundaes et de la glace italienne, avec des spécialités de saison. Il est fermé le lundi.",
+"pt": "A Sundae Bliss é uma sorveteria no Shafantur Mall, na Verlengde Gemenelandsweg, em Paramaribo, com sundaes, sorvete soft e especialidades da estação. Fecha às segundas-feiras.",
+"zh": "Sundae Bliss 是一家冰淇淋店，位于帕拉马里博 Verlengde Gemenelandsweg 的 Shafantur Mall 内，供应圣代和软冰淇淋，并有季节限定款。周一休息。"
+},
+"Sundae Bliss is an ice cream shop in the Shafantur Mall on the Verlengde Gemenelandsweg in Paramaribo, serving sundaes and soft swirl ice cream with…": {
+"nl": "Sundae Bliss is een ijssalon in de Shafantur Mall aan de Verlengde Gemenelandsweg in Paramaribo, met sundaes en softijs en speciale smaken per seizoen. Op…",
+"es": "Sundae Bliss es una heladería en el Shafantur Mall, en la Verlengde Gemenelandsweg de Paramaribo, con sundaes, helado suave y especialidades de temporada…",
+"fr": "Sundae Bliss est un glacier du Shafantur Mall, sur le Verlengde Gemenelandsweg à Paramaribo, qui sert des sundaes et de la glace italienne, avec des…",
+"pt": "A Sundae Bliss é uma sorveteria no Shafantur Mall, na Verlengde Gemenelandsweg, em Paramaribo, com sundaes, sorvete soft e especialidades da estação. Fecha…",
+"zh": "Sundae Bliss 是一家冰淇淋店，位于帕拉马里博 Verlengde Gemenelandsweg 的 Shafantur Mall 内，供应圣代和软冰淇淋，并有季节限定…"
+},
+"Sundae Bliss is an ice cream shop in the Shafantur Mall on the Verlengde Gemenelandsweg in Paramaribo…": {
+"nl": "Sundae Bliss is een ijssalon in de Shafantur Mall aan de Verlengde Gemenelandsweg in Paramaribo, met sundaes…",
+"es": "Sundae Bliss es una heladería en el Shafantur Mall, en la Verlengde Gemenelandsweg de Paramaribo, con…",
+"fr": "Sundae Bliss est un glacier du Shafantur Mall, sur le Verlengde Gemenelandsweg à Paramaribo, qui sert des…",
+"pt": "A Sundae Bliss é uma sorveteria no Shafantur Mall, na Verlengde Gemenelandsweg, em Paramaribo, com sundaes…",
+"zh": "Sundae Bliss 是一家冰淇淋店，位于帕拉马里博 Verlengde Gemenelandsweg…"
+},
+"Sat 08:00-16:00": {
+"nl": "za 08:00-16:00",
+"es": "sáb 08:00-16:00",
+"zh": "周六 08:00-16:00",
+"fr": "sam. 08:00-16:00",
+"pt": "sáb 08:00-16:00"
+},
+"Mon-Fri 08:00-19:00": {
+"nl": "ma-vr 08:00-19:00",
+"es": "lun-vie 08:00-19:00",
+"zh": "周一至周五 08:00-19:00",
+"fr": "lun.-ven. 08:00-19:00",
+"pt": "seg-sex 08:00-19:00"
+},
+"Mon-Fri 09:00-18:00": {
+"nl": "ma-vr 09:00-18:00",
+"es": "lun-vie 09:00-18:00",
+"zh": "周一至周五 09:00-18:00",
+"fr": "lun.-ven. 09:00-18:00",
+"pt": "seg-sex 09:00-18:00"
 }
 }
