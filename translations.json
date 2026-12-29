@@ -89935,7 +89935,7 @@
 },
 "Zorg & Hoop": {
 "nl": "Zorg & Hoop",
-"es": "Zorg y aro"
+"es": "Zorg & Hoop"
 },
 "Zorg En Hoop": {
 "nl": "Zorg En Hoop",
@@ -106904,7 +106904,10 @@
 },
 "Mon-Fri 08:00-15:00": {
 "nl": "ma-vr 08:00-15:00",
-"es": "lun-vie 08:00-15:00"
+"es": "lun-vie 08:00-15:00",
+"zh": "周一至周五 08:00-15:00",
+"fr": "lun.-ven. 08:00-15:00",
+"pt": "seg-sex 08:00-15:00"
 },
 "Mon-Fri 08:00-16:00": {
 "nl": "ma-vr 08:00-16:00",
@@ -109033,7 +109036,10 @@
 },
 "honeycaresu.com": {
 "nl": "honeycaresu.com",
-"es": "honeycaresu.com"
+"es": "honeycaresu.com",
+"fr": "honeycaresu.com",
+"pt": "honeycaresu.com",
+"zh": "honeycaresu.com"
 },
 "honing": {
 "nl": "honing",
@@ -118845,5 +118851,201 @@
 "fr": "Suriname Wildlife Sanctuary, Commewijne",
 "pt": "Suriname Wildlife Sanctuary em Commewijne",
 "zh": "Suriname Wildlife Sanctuary，Commewijne"
+},
+"Cafe Amsterdam is a late-night brown cafe at the International Mall of Suriname, built around the look of a classic Amsterdam bar: dark wood, amber lighting and a long counter. It serves drinks and small bites from 23:30 until 06:00 on Friday and Saturday and from 20:00 until 02:00 on Sunday, and the venue can be hired for private parties and events.": {
+"nl": "Cafe Amsterdam is een bruin café voor de late uurtjes in de International Mall of Suriname, in de stijl van een klassieke Amsterdamse kroeg: donker hout, amberkleurig licht en een lange bar. Er zijn drankjes en kleine hapjes van 23.30 tot 06.00 uur op vrijdag en zaterdag en van 20.00 tot 02.00 uur op zondag. De locatie is te huur voor besloten feesten en evenementen.",
+"es": "Cafe Amsterdam es un bar nocturno al estilo de los «bruin cafés» neerlandeses en el International Mall of Suriname, con el aspecto de un bar clásico de Ámsterdam: madera oscura, luz ámbar y una barra larga. Sirve bebidas y bocados de 23:30 a 06:00 los viernes y sábados y de 20:00 a 02:00 los domingos, y el local se puede alquilar para fiestas privadas y eventos.",
+"fr": "Le Cafe Amsterdam est un « bruin café » de nuit situé à l'International Mall of Suriname, inspiré d'un bar amstellodamois classique : bois sombre, éclairage ambré et long comptoir. On y sert des boissons et des petites bouchées de 23:30 à 06:00 le vendredi et le samedi et de 20:00 à 02:00 le dimanche, et la salle peut être louée pour des fêtes privées et des événements.",
+"pt": "O Cafe Amsterdam é um bar noturno no estilo dos tradicionais \"bruin cafés\" holandeses, no International Mall of Suriname, inspirado no visual de um clássico bar de Amsterdã: madeira escura, iluminação âmbar e um balcão comprido. Serve bebidas e petiscos das 23:30 às 06:00 às sextas e sábados e das 20:00 às 02:00 aos domingos, e o espaço pode ser alugado para festas particulares e eventos.",
+"zh": "Cafe Amsterdam 是位于 International Mall of Suriname 的一家深夜“棕色咖啡馆”（荷兰传统老式酒馆），按经典阿姆斯特丹酒吧的样子打造：深色木材、琥珀色灯光和长吧台。周五、周六 23:30 至次日 06:00、周日 20:00 至次日 02:00 营业，供应酒水和小食；场地也可包租举办私人派对和活动。"
+},
+"Mon-Fri 09:00-17:00": {
+"nl": "ma-vr 09:00-17:00",
+"es": "lun-vie 09:00-17:00",
+"zh": "周一至周五 09:00-17:00",
+"fr": "lun.-ven. 09:00-17:00",
+"pt": "seg-sex 09:00-17:00"
+},
+"Sun 10:30-04:00": {
+"nl": "zo 10:30-04:00",
+"es": "dom 10:30-04:00",
+"zh": "周日 10:30-04:00",
+"fr": "dim. 10:30-04:00",
+"pt": "dom 10:30-04:00"
+},
+"Mon-Thu 09:30-04:00": {
+"nl": "ma-do 09:30-04:00",
+"es": "lun-jue 09:30-04:00",
+"fr": "lun.-jeu. 09:30-04:00",
+"pt": "seg-qui 09:30-04:00",
+"zh": "周一至周四 09:30-04:00"
+},
+"Fri-Sat 09:30-01:00": {
+"nl": "vr-za 09:30-01:00",
+"es": "vie-sáb 09:30-01:00",
+"zh": "周五至周六 09:30-01:00",
+"fr": "ven.-sam. 09:30-01:00",
+"pt": "sex-sáb 09:30-01:00"
+},
+"Sun 10:30-02:00": {
+"nl": "zo 10:30-02:00",
+"es": "dom 10:30-02:00",
+"zh": "周日 10:30-02:00",
+"fr": "dim. 10:30-02:00",
+"pt": "dom 10:30-02:00"
+},
+"Mon-Thu 09:30-02:00": {
+"nl": "ma-do 09:30-02:00",
+"es": "lun-jue 09:30-02:00",
+"fr": "lun.-jeu. 09:30-02:00",
+"pt": "seg-qui 09:30-02:00",
+"zh": "周一至周四 09:30-02:00"
+},
+"Mon-Thu,Sun 09:30-23:00": {
+"nl": "ma-do,zo 09:30-23:00",
+"es": "lun-jue,dom 09:30-23:00",
+"fr": "lun.-jeu.,dim. 09:30-23:00",
+"pt": "seg-qui,dom 09:30-23:00",
+"zh": "周一至周四,周日 09:30-23:00"
+},
+"Fri-Sat 09:30-06:00": {
+"nl": "vr-za 09:30-06:00",
+"es": "vie-sáb 09:30-06:00",
+"zh": "周五至周六 09:30-06:00",
+"fr": "ven.-sam. 09:30-06:00",
+"pt": "sex-sáb 09:30-06:00"
+},
+"Mon-Fri 07:30-18:00": {
+"nl": "ma-vr 07:30-18:00",
+"es": "lun-vie 07:30-18:00",
+"zh": "周一至周五 07:30-18:00",
+"fr": "lun.-ven. 07:30-18:00",
+"pt": "seg-sex 07:30-18:00"
+},
+"Sun 08:00-18:00": {
+"nl": "zo 08:00-18:00",
+"es": "dom 08:00-18:00",
+"zh": "周日 08:00-18:00",
+"fr": "dim. 08:00-18:00",
+"pt": "dom 08:00-18:00"
+},
+"Mon-Sat 13:00-21:00": {
+"nl": "ma-za 13:00-21:00",
+"es": "lun-sáb 13:00-21:00",
+"zh": "周一至周六 13:00-21:00",
+"fr": "lun.-sam. 13:00-21:00",
+"pt": "seg-sáb 13:00-21:00"
+},
+"Sun 16:00-20:30": {
+"nl": "zo 16:00-20:30",
+"es": "dom 16:00-20:30",
+"zh": "周日 16:00-20:30",
+"fr": "dim. 16:00-20:30",
+"pt": "dom 16:00-20:30"
+},
+"Mon-Sat 09:00-20:30": {
+"nl": "ma-za 09:00-20:30",
+"es": "lun-sáb 09:00-20:30",
+"zh": "周一至周六 09:00-20:30",
+"fr": "lun.-sam. 09:00-20:30",
+"pt": "seg-sáb 09:00-20:30"
+},
+"Sat 09:00-14:00": {
+"nl": "za 09:00-14:00",
+"es": "sáb 09:00-14:00",
+"zh": "周六 09:00-14:00",
+"fr": "sam. 09:00-14:00",
+"pt": "sáb 09:00-14:00"
+},
+"Mon-Fri 08:00-18:30": {
+"nl": "ma-vr 08:00-18:30",
+"es": "lun-vie 08:00-18:30",
+"zh": "周一至周五 08:00-18:30",
+"fr": "lun.-ven. 08:00-18:30",
+"pt": "seg-sex 08:00-18:30"
+},
+"Mon-Fri 07:30-16:30": {
+"nl": "ma-vr 07:30-16:30",
+"es": "lun-vie 07:30-16:30",
+"zh": "周一至周五 07:30-16:30",
+"fr": "lun.-ven. 07:30-16:30",
+"pt": "seg-sex 07:30-16:30"
+},
+"DA Drogisterij has 5 locations in Suriname: Paramaribo, Wanica.": {
+"nl": "DA Drogisterij heeft 5 vestigingen in Suriname: Paramaribo, Wanica.",
+"es": "DA Drogisterij tiene 5 sucursales en Surinam: Paramaribo, Wanica.",
+"fr": "DA Drogisterij compte 5 établissements au Suriname : Paramaribo, Wanica.",
+"pt": "DA Drogisterij tem 5 unidades no Suriname: Paramaribo, Wanica.",
+"zh": "DA Drogisterij 在苏里南共有 5 个网点：帕拉马里博、Wanica。"
+},
+"All 5 DA Drogisterij locations in Suriname in one place: Paramaribo, Wanica. Addresses, opening hours, phone numbers and directions": {
+"nl": "Alle 5 DA Drogisterij locaties in Suriname op één plek: Paramaribo, Wanica. Adressen, openingstijden, telefoonnummers en routebeschrijving",
+"es": "Las 5 sucursales de DA Drogisterij en Surinam en un solo lugar: Paramaribo, Wanica. Direcciones, horarios de apertura, números de teléfono y direcciones",
+"fr": "Les 5 établissements DA Drogisterij au Suriname réunis sur une page : Paramaribo, Wanica. Adresses, horaires d'ouverture, numéros de téléphone et itinéraires",
+"pt": "As 5 unidades da DA Drogisterij no Suriname em um só lugar: Paramaribo, Wanica. Endereços, horários de funcionamento, telefones e como chegar",
+"zh": "一站查看 DA Drogisterij 在苏里南的全部 5 个网点：帕拉马里博、Wanica。含地址、营业时间、电话和路线"
+},
+"Washingtonstraat 26-28": {
+"nl": "Washingtonstraat 26-28",
+"es": "Washingtonstraat 26-28",
+"fr": "Washingtonstraat 26-28",
+"pt": "Washingtonstraat 26-28",
+"zh": "Washingtonstraat 26-28"
+},
+"All 4 Optiek All Vision locations in Suriname in one place: Marowijne, Nickerie, Paramaribo, Wanica. Addresses, opening hours, phone numbers and directions": {
+"nl": "Alle 4 Optiek All Vision locaties in Suriname op één plek: Marowijne, Nickerie, Paramaribo, Wanica. Adressen, openingstijden, telefoonnummers en routebeschrijving",
+"es": "Las 4 ubicaciones de Optiek All Vision en Surinam en un solo lugar: Marowijne, Nickerie, Paramaribo, Wanica. Direcciones, horarios de apertura, números de teléfono y direcciones",
+"fr": "Les 4 établissements Optiek All Vision au Suriname réunis sur une page : Marowijne, Nickerie, Paramaribo, Wanica. Adresses, horaires d'ouverture, numéros de téléphone et itinéraires",
+"pt": "As 4 unidades da Optiek All Vision no Suriname em um só lugar: Marowijne, Nickerie, Paramaribo, Wanica. Endereços, horários de funcionamento, telefones e como chegar",
+"zh": "Optiek All Vision 在苏里南的全部 4 个网点一览：Marowijne、Nickerie、帕拉马里博、Wanica。含地址、营业时间、电话及路线"
+},
+"savageden.sr": {
+"nl": "savageden.sr",
+"es": "savageden.sr",
+"fr": "savageden.sr",
+"pt": "savageden.sr",
+"zh": "savageden.sr"
+},
+"All 2 Kasimex locations in Suriname in one place: Paramaribo, Wanica. Addresses, opening hours, phone numbers and directions": {
+"nl": "Alle 2 Kasimex locaties in Suriname op één plek: Paramaribo, Wanica. Adressen, openingstijden, telefoonnummers en routebeschrijving",
+"es": "Las 2 ubicaciones de Kasimex en Surinam en un solo lugar: Paramaribo, Wanica. Direcciones, horarios de apertura, números de teléfono y direcciones",
+"fr": "Les 2 établissements Kasimex au Suriname réunis sur une page : Paramaribo, Wanica. Adresses, horaires d'ouverture, numéros de téléphone et itinéraires",
+"pt": "As 2 unidades da Kasimex no Suriname em um só lugar: Paramaribo, Wanica. Endereços, horários de funcionamento, telefones e como chegar",
+"zh": "苏里南全部 2 家 Kasimex 网点一览：帕拉马里博、Wanica。提供地址、营业时间、电话和路线"
+},
+"kascocustomssolutions.com": {
+"nl": "kascocustomssolutions.com",
+"es": "kascocustomssolutions.com",
+"fr": "kascocustomssolutions.com",
+"pt": "kascocustomssolutions.com",
+"zh": "kascocustomssolutions.com"
+},
+"saamakamuseum.com": {
+"nl": "saamakamuseum.com",
+"es": "saamakamuseum.com",
+"fr": "saamakamuseum.com",
+"pt": "saamakamuseum.com",
+"zh": "saamakamuseum.com"
+},
+"Kasimex in Wanica": {
+"nl": "Kasimex in Wanica",
+"es": "Kasimex en Wanica",
+"fr": "Kasimex à Wanica",
+"pt": "Kasimex em Wanica",
+"zh": "Wanica 的 Kasimex"
+},
+"Dierenpoli Lobo in Commewijne": {
+"nl": "Dierenpoli Lobo in Commewijne",
+"es": "Dierenpoli Lobo en Commewijne",
+"fr": "Dierenpoli Lobo à Commewijne",
+"pt": "Dierenpoli Lobo em Commewijne",
+"zh": "Commewijne 的 Dierenpoli Lobo"
+},
+"Technovate N.V. in Commewijne": {
+"nl": "Technovate N.V. in Commewijne",
+"es": "Technovate N.V. en Commewijne",
+"fr": "Technovate N.V. à Commewijne",
+"pt": "Technovate N.V. em Commewijne",
+"zh": "Commewijne 的 Technovate N.V."
 }
 }

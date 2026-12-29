@@ -89,6 +89,7 @@ if _enrich_path.exists():
                 _ENRICHMENTS[_k] = {**_ENRICHMENTS[_k], 'opening_hours': ''}
         # OSM pin of another branch, far outside the city: the listing is the Heerenstraat head office.
         _ENRICHMENTS.pop('self-reliance', None)
+        _ENRICHMENTS.pop('furniture-city-north', None)   # pin of the Commissaris Weythingweg store
         print(f"  Loaded {len(_ENRICHMENTS)} of {_n_osm} OSM enrichments (name-checked) from listing_enrichments.json")
     except Exception as _err:
         print(f"  Warning: could not load listing_enrichments.json — {_err}")
@@ -312,6 +313,8 @@ _SUB_FIXES = {
                            "category": "shopping"},  # owner asked 16 Oct 2026: sells a product (syrup), not a service
     "praia-branca":       {"drop_website": "https://www.facebook.com/share/p/19KG6QA5fo/",  # link to one post
                            "subcat": "resorts"},  # 26 Oct 2026: private creek house in Para, not an interior lodge
+    "beauty-haven-paradise": {"facebook": "https://www.facebook.com/people/Beauty-Haven/100063657454412/",
+                           "drop_website": "https://www.facebook.com/profile.php?id=100063657454412"},  # a Facebook page, not a site
     "beauty-blooms":      {"subcat": "events-party"},  # 26 Oct 2026: wedding flowers and corsages, not clothing
 }
 try:
