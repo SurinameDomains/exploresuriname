@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "0002c622adf32cee9d3f1d5c352d025e",
+    "hash": "f0abb177b37848b92865a071b2042525",
     "date": "2026-12-30",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "55a7095fcaa494d8d08fda04f5b9bb40",
+    "hash": "a7c3612567cd798abcabda9608277160",
     "date": "2026-12-30",
     "v": 3
   },
@@ -29,7 +29,7 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "3353d918f4edb2dd7638e63e2716b9bf",
+    "hash": "87c8bb023403ea3201f6059ba72b2e6f",
     "date": "2026-12-30",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "69487fcfed50e387f224dc8a38ba65af",
+    "hash": "d08c4b23cf37f8fb4e990fa142df9836",
     "date": "2026-12-30",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "0a333042c53b2fd9f1c866b7b9e86ea2",
+    "hash": "edfeab0fcc134b542b42af7e5a7d443f",
     "date": "2026-12-30",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "b12a91e7077688cd34d892664f895984",
+    "hash": "2bfdd9af33ee78abc9df8f4e2cf3f66d",
     "date": "2026-12-30",
     "v": 3
   },
@@ -2836,17 +2836,17 @@
     "v": 2
   },
   "hes-ds": {
-    "hash": "8b43d664b365cd56e42408c5e8de522f",
+    "hash": "b5b0a44c51c4e1ec3055e9479270898e",
     "date": "2026-12-30",
     "v": 3
   },
   "hes-ds-2": {
-    "hash": "416329e8282719a2a5324b492807d9c7",
+    "hash": "a6b0e57eca0b9c6e1a9d298824eb029b",
     "date": "2026-12-30",
     "v": 3
   },
   "hes-ds-3": {
-    "hash": "d0015b608406c0d3dcd60b20a760feda",
+    "hash": "b695afb61970ec2a100acaade0e53a4d",
     "date": "2026-12-30",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "44ba3c4c580553ee4a71a2d4759eab31",
+    "hash": "ce039285369ebcf9309bdc6f365247ec",
     "date": "2026-12-30",
     "v": 3
   },
@@ -34452,7 +34452,7 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "2825400be9ed83c24a23aa6df17dd723",
+    "hash": "f056b296e205264d2bc4ae51350a0acd",
     "date": "2026-12-30",
     "v": 3
   },
@@ -35873,7 +35873,7 @@
     "v": 3
   },
   "static:flight-kl195": {
-    "hash": "b19cd2710f680772f1545707d975ff01",
+    "hash": "b527cf78f90dc3bc2363a98840810700",
     "date": "2026-12-30",
     "v": 3
   },
@@ -37219,6 +37219,18 @@
   },
   "li-tam-tech": {
     "hash": "767ecf0f7ba89dc8d9da3f944f762bce",
+    "date": "2026-12-30",
+    "v": 3,
+    "first_seen": "2026-12-30"
+  },
+  "hes-ds-ringweg": {
+    "hash": "456a334889de795d069af9e223b9ed50",
+    "date": "2026-12-30",
+    "v": 3,
+    "first_seen": "2026-12-30"
+  },
+  "hes-ds-wolframstraat": {
+    "hash": "edb50fc335d0fc59170645dd98465f0a",
     "date": "2026-12-30",
     "v": 3,
     "first_seen": "2026-12-30"
