@@ -4,83 +4,83 @@
    {
     "currency": "USD",
     "name": "US Dollar",
-    "buy": "37.178",
+    "buy": "37.109",
     "sell": "37.663",
     "flag": "🇺🇸"
    },
    {
     "currency": "EUR",
     "name": "Euro",
-    "buy": "39.623",
-    "sell": "40.541",
+    "buy": "39.601",
+    "sell": "40.704",
     "flag": "🇪🇺"
    },
    {
     "currency": "GBP",
     "name": "British Pound",
-    "buy": "47.520",
-    "sell": "48.451",
+    "buy": "47.432",
+    "sell": "48.362",
     "flag": "🇬🇧"
    },
    {
     "currency": "XCG",
     "name": "Curaçao Guilder",
-    "buy": "20.427",
-    "sell": "20.828",
+    "buy": "20.390",
+    "sell": "20.789",
     "flag": "🇨🇼"
    },
    {
     "currency": "AWG",
     "name": "Aruban Florin",
-    "buy": "20.654",
-    "sell": "21.059",
+    "buy": "20.616",
+    "sell": "21.020",
     "flag": "🇦🇼"
    },
    {
     "currency": "BRL",
     "name": "Brazilian Real",
-    "buy": "6.545",
-    "sell": "6.673",
+    "buy": "6.533",
+    "sell": "6.661",
     "flag": "🇧🇷"
    },
    {
     "currency": "TTD",
     "name": "T&T Dollar",
-    "buy": "5.468",
-    "sell": "5.575",
+    "buy": "5.458",
+    "sell": "5.565",
     "flag": "🇹🇹"
    },
    {
     "currency": "BBD",
     "name": "Barbados Dollar",
-    "buy": "18.327",
-    "sell": "18.686",
+    "buy": "18.293",
+    "sell": "18.652",
     "flag": "🇧🇧"
    },
    {
     "currency": "XCD",
     "name": "E. Caribbean Dollar",
-    "buy": "13.769",
-    "sell": "14.039",
+    "buy": "13.744",
+    "sell": "14.013",
     "flag": "🏝️"
    },
    {
     "currency": "GYD",
     "name": "Guyana Dollar",
-    "buy": "0.17666",
-    "sell": "0.18012",
+    "buy": "0.17633",
+    "sell": "0.17979",
     "flag": "🇬🇾"
    },
    {
     "currency": "CNY",
     "name": "Chinese Yuan",
-    "buy": "5.572",
-    "sell": "5.681",
+    "buy": "5.561",
+    "sell": "5.670",
     "flag": "🇨🇳"
    }
   ],
-  "updated": "CBVS: 29 december - 15:00u",
-  "fetched_at": "2026-12-29T15:31:53-0300"
+  "updated": "CBVS: 30 december - 10:00u",
+  "fetched_at": "2026-12-30T10:31:43-0300"
  },
  "cme": {
   "rates": [
@@ -95,11 +95,11 @@
     "currency": "EUR",
     "name": "Euro",
     "flag": "🇪🇺",
-    "buy": "39.05",
-    "sell": "40.00"
+    "buy": "39.00",
+    "sell": "39.90"
    }
   ],
-  "updated": "CME: 30 Dec 2026 10:16 SR",
-  "fetched_at": "2026-12-30T10:16:36-0300"
+  "updated": "CME: 30 Dec 2026 10:31 SR",
+  "fetched_at": "2026-12-30T10:31:43-0300"
  }
 }
