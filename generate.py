@@ -17477,6 +17477,8 @@ def build_events_page():
 
     def _in_days(st, en=None):
         if en and st <= today <= en:
+            if st == en:          # a one-day event (or one date of a weekly series)
+                return "today"
             if en == today:
                 return "happening now, last day"
             return ("happening now, until " + en.strftime("%a") + " "
@@ -17648,6 +17650,10 @@ def build_events_page():
         _pin_id, _pin_until = "", None
     if _pin_id and (_pin_until is None or today <= _pin_until):
         _pinned = next((r for r in _conf if r[5].get("id") == _pin_id), None)
+        # A pinned yearly event rolls over to next year once it is past (Owru Yari on 1 January):
+        # it is then a year away and must not stay in the spotlight. One-off events keep their pin.
+        if _pinned and _pinned[5].get("kind", "fixed") != "oneoff" and _pinned[3] > today + _td(days=60):
+            _pinned = None
         if _pinned:
             _spot = _pinned
             print(f"  Events spotlight pinned from admin panel: {_pin_id}")
@@ -30169,7 +30175,7 @@ _IT_CSS = r"""
 
 def build_safety_page():
     """Is Suriname safe: practical safety guide for visitors."""
-    title = "Is Suriname Safe? Travel Safety Guide (2026)"
+    title = "Is Suriname Safe? Travel Safety Guide"
     desc  = ("Honest answers on safety in Suriname: Paramaribo by day and night, taxis and driving, "
              "the rainforest interior, health, money and emergency numbers.")
     faq = [
@@ -30776,7 +30782,7 @@ def build_about_suriname_page():
     population block when the ABS publishes the 2024-25 census results."""
     title = "Suriname: Where It Is, People, Languages and History"
     desc  = ("Suriname in one page: where it is, population and peoples, languages, religions, "
-             "climate, history, government, economy, nature and national symbols. Updated for 2026.")
+             "climate, history, government, economy, nature and national symbols.")
 
     faq = [
         ("Where is Suriname?",

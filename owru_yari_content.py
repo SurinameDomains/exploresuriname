@@ -9,8 +9,8 @@ with the 2026 facts as soon as the organisers publish them (EDITION / AREAS / LI
 Rules: no em dashes, curly apostrophes, French NBSP is added by the page code, es = usted, pt = Brazilian.
 """
 
-CHECKED = {"iso": "2026-12-23", "en": "23 December 2026", "nl": "23 december 2026", "es": "23 de diciembre de 2026",
-           "zh": "2026年12月23日", "fr": "23 décembre 2026", "pt": "23 de dezembro de 2026"}
+CHECKED = {"iso": "2026-12-30", "en": "30 December 2026", "nl": "30 december 2026", "es": "30 de diciembre de 2026",
+           "zh": "2026年12月30日", "fr": "30 décembre 2026", "pt": "30 de dezembro de 2026"}
 
 # The edition this page is about. start/end are Suriname time (announced 17 Dec 2026). The
 # countdown runs to the start of the day; the Event schema carries the times (times_known True).
@@ -21,10 +21,18 @@ PARTNER = False
 
 # Last-minute updates for the block at the top of the page (AB promised one for 31 December).
 # Newest first: {"at": "2026-12-31T09:15", "t": {"en": "...", "nl": "...", "es": ..., "zh": ..., "fr": ..., "pt": ...}}
-UPDATES = []
+UPDATES = [
+    {"at": "2026-12-30T12:00", "t": {
+        "en": "Road closures (police): Domineestraat closes on 30 December at 22:00, between Keizerstraat and Zwartenhovenbrugstraat. Zwartenhovenbrugstraat closes on 31 December from 08:00, between Keizerstraat and Dr. S. Redmondstraat. From 09:00 not even local traffic gets in.",
+        "nl": "Wegafsluitingen (politie): de Domineestraat gaat op 30 december om 22.00 uur dicht, tussen de Keizerstraat en de Zwartenhovenbrugstraat. De Zwartenhovenbrugstraat gaat op 31 december vanaf 08.00 uur dicht, tussen de Keizerstraat en de Dr. S. Redmondstraat. Vanaf 09.00 uur mag ook bestemmingsverkeer er niet meer in.",
+        "es": "Cierres de calles (policía): la Domineestraat cierra el 30 de diciembre a las 22:00, entre la Keizerstraat y la Zwartenhovenbrugstraat. La Zwartenhovenbrugstraat cierra el 31 de diciembre desde las 08:00, entre la Keizerstraat y la Dr. S. Redmondstraat. Desde las 09:00 no entra ni el tráfico local.",
+        "zh": "封路（警方公告）：Domineestraat 12月30日 22:00 起在 Keizerstraat 与 Zwartenhovenbrugstraat 之间封闭；Zwartenhovenbrugstraat 12月31日 08:00 起在 Keizerstraat 与 Dr. S. Redmondstraat 之间封闭。09:00 起，到访区内的车辆也不得进入。",
+        "fr": "Rues fermées (police) : la Domineestraat ferme le 30 décembre à 22 h, entre la Keizerstraat et la Zwartenhovenbrugstraat. La Zwartenhovenbrugstraat ferme le 31 décembre dès 8 h, entre la Keizerstraat et la Dr. S. Redmondstraat. À partir de 9 h, même la desserte locale est interdite.",
+        "pt": "Ruas fechadas (polícia): a Domineestraat fecha em 30 de dezembro às 22h, entre a Keizerstraat e a Zwartenhovenbrugstraat. A Zwartenhovenbrugstraat fecha em 31 de dezembro a partir das 8h, entre a Keizerstraat e a Dr. S. Redmondstraat. A partir das 9h, nem o trânsito local entra."}},
+]
 
 # Line-up per area once announced: {"area-zw": [("13:00", "Artist name"), ...], ...}. Empty = "line-up follows".
-LINEUP = {}
+LINEUP = {"area-st": [("10:00", "Soca Pon Di Corner: DJ Comva Don, DJ Mel The Firestarter, MC Raymond Th Socaholic")]}
 
 ORG = {
     "name": "Stichting Owru Yari Fest",
@@ -61,6 +69,8 @@ AREAS = [
 ]
 
 SOURCES = [("owruyarifest.com", "https://owruyarifest.com/"),
+           ("Korps Politie Suriname: verkeersmaatregelen", "https://politie.sr/bekendmaking-verkeersmaatregelen-in-verband-met-owru-yari-fest-2026-en-pagara-estafette/"),
+           ("Korps Politie Suriname: vuurwerkregels", "https://politie.sr/politie-wijst-op-vuurwerkregels-verkoop-en-afsteken-alleen-toegestaan-van-27-december-2026-tot-en-met-1-januari-2027/"),
            ("Suriname Times", "https://www.surinametimes.com/artikel/owru-yari-festival-zet-in-op-verdere-professionalisering-en-toeristische-ontwikkeling"),
            ("Suriname Herald 2026", "https://www.srherald.com/suriname/2026/12/18/owru-yari-fest-eindigt-eerder-en-voert-strengere-veiligheidsregels-in/"),
            ("ABC Suriname", "https://abcsuriname.com/owru-yari-fest-dit-jaar-tot-1700-uur/"),
@@ -234,12 +244,12 @@ T = {
     "prog_h": {"en": "Programme and line-up", "nl": "Programma en line-up", "es": "Programa y cartel", "zh": "节目与阵容",
                "fr": "Programme et artistes", "pt": "Programação e atrações"},
     "prog_txt": {
-        "en": "The festival opens at 10:00, the pagara estafette starts at 12:00 and the festival ends at 17:00. That is an hour earlier than in 2025, so that the clean-up can begin sooner. Each of the five stages has its own host, listed below. The artists have not been announced yet; in 2025 there were more than 50. The organisers announce the line-up on <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> and <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, and we add it here.",
-        "nl": "Het festival gaat om 10.00 uur open, de pagara-estafette begint om 12.00 uur en om 17.00 uur is het afgelopen. Dat is een uur eerder dan in 2025, zodat de schoonmaak eerder kan beginnen. Elk van de vijf podia heeft een eigen organisator; je ziet ze hieronder. De artiesten zijn nog niet bekend; in 2025 waren het er meer dan 50. De organisatie maakt de line-up bekend op <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> en <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, en wij zetten hem dan hier.",
-        "es": "El festival abre a las 10:00, la pagara estafette empieza a las 12:00 y el festival termina a las 17:00. Es una hora antes que en 2025, para que la limpieza pueda empezar antes. Cada uno de los cinco escenarios tiene su propio responsable, indicado abajo. Los artistas aún no se han anunciado; en 2025 fueron más de 50. La organización anuncia el cartel en <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> y <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, y lo añadiremos aquí.",
-        "zh": "活动 10:00 开始，Pagara 鞭炮接力 12:00 开始，17:00 结束。结束时间比 2025 年早一小时，以便更早开始清扫。五个舞台各有负责方，见下方列表。艺人名单尚未公布；2025 年有 50 多位艺人。主办方会在 <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> 和 <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a> 上公布阵容，我们随后会加到本页。",
-        "fr": "Le festival ouvre à 10 h, la pagara estafette commence à 12 h et le festival se termine à 17 h. C’est une heure plus tôt qu’en 2025, pour commencer le nettoyage plus tôt. Chacune des cinq scènes a son propre responsable, indiqué ci-dessous. Les artistes ne sont pas encore annoncés ; en 2025, ils étaient plus de 50. Les organisateurs annoncent la programmation sur <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> et <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, et nous l’ajouterons ici.",
-        "pt": "O festival abre às 10h, a pagara estafette começa ao meio-dia e o festival termina às 17h. É uma hora mais cedo que em 2025, para que a limpeza possa começar antes. Cada um dos cinco palcos tem seu próprio responsável, indicado abaixo. Os artistas ainda não foram divulgados; em 2025 foram mais de 50. A organização divulga as atrações no <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> e no <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, e nós as colocamos aqui."},
+        "en": "The festival opens at 10:00, the pagara estafette starts at 12:00 and the festival ends at 17:00. That is an hour earlier than in 2025, so that the clean-up can begin sooner. Each of the five stages has its own host, listed below. Most artists have not been announced yet; in 2025 there were more than 50. The organisers announce the line-up on <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> and <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, and we add it here.",
+        "nl": "Het festival gaat om 10.00 uur open, de pagara-estafette begint om 12.00 uur en om 17.00 uur is het afgelopen. Dat is een uur eerder dan in 2025, zodat de schoonmaak eerder kan beginnen. Elk van de vijf podia heeft een eigen organisator; je ziet ze hieronder. De meeste artiesten zijn nog niet bekend; in 2025 waren het er meer dan 50. De organisatie maakt de line-up bekend op <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> en <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, en wij zetten hem dan hier.",
+        "es": "El festival abre a las 10:00, la pagara estafette empieza a las 12:00 y el festival termina a las 17:00. Es una hora antes que en 2025, para que la limpieza pueda empezar antes. Cada uno de los cinco escenarios tiene su propio responsable, indicado abajo. La mayoría de los artistas aún no se ha anunciado; en 2025 fueron más de 50. La organización anuncia el cartel en <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> y <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, y lo añadiremos aquí.",
+        "zh": "活动 10:00 开始，Pagara 鞭炮接力 12:00 开始，17:00 结束。结束时间比 2025 年早一小时，以便更早开始清扫。五个舞台各有负责方，见下方列表。大部分艺人尚未公布；2025 年有 50 多位艺人。主办方会在 <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> 和 <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a> 上公布阵容，我们随后会加到本页。",
+        "fr": "Le festival ouvre à 10 h, la pagara estafette commence à 12 h et le festival se termine à 17 h. C’est une heure plus tôt qu’en 2025, pour commencer le nettoyage plus tôt. Chacune des cinq scènes a son propre responsable, indiqué ci-dessous. La plupart des artistes ne sont pas encore annoncés ; en 2025, ils étaient plus de 50. Les organisateurs annoncent la programmation sur <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> et <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, et nous l’ajouterons ici.",
+        "pt": "O festival abre às 10h, a pagara estafette começa ao meio-dia e o festival termina às 17h. É uma hora mais cedo que em 2025, para que a limpeza possa começar antes. Cada um dos cinco palcos tem seu próprio responsável, indicado abaixo. A maioria dos artistas ainda não foi divulgada; em 2025 foram mais de 50. A organização divulga as atrações no <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> e no <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>, e nós as colocamos aqui."},
     "lineup_tba": {"en": "{h}, line-up follows", "nl": "{h}, line-up volgt", "es": "{h}, cartel por anunciar", "zh": "{h}，阵容待公布",
                    "fr": "{h}, programmation à venir", "pt": "{h}, atrações em breve"},
 
@@ -274,31 +284,37 @@ T = {
              "fr": "Accès, rues fermées et stationnement", "pt": "Como chegar, ruas fechadas e estacionamento"},
     "go_li": {
         "en": ["The city centre is car-free on 31 December. Domineestraat closes on 30 December at 22:00. Zwartenhovenbrugstraat, Jodenbreestraat and Steenbakkerijstraat close on 31 December between 08:00 and 09:00. Cars left inside are towed.",
+               "Through traffic can only use Waterkant, Keizerstraat, Fred Derbystraat, Dr. S. Redmondstraat and Maagdenstraat. From 09:00 on 31 December not even local traffic is let into the closed area.",
                "There is no festival parking. Park outside the centre and walk in, or get dropped off.",
                "E-bikes, motorbikes and mopeds were not allowed in the festival area in 2025.",
                "Check the news and the organisers’ social media for last-minute changes and detours.",
                "Leave early: the day is busy everywhere in Paramaribo. <a href=\"getting-around-suriname.html\">How to get around Suriname</a>."],
         "nl": ["De binnenstad is op 31 december autovrij. De Domineestraat gaat op 30 december om 22.00 uur dicht. De Zwartenhovenbrugstraat, Jodenbreestraat en Steenbakkerijstraat gaan op 31 december tussen 08.00 en 09.00 uur dicht. Auto’s die er dan nog staan, worden weggesleept.",
+               "Doorgaand verkeer kan alleen via de Waterkant, Keizerstraat, Fred Derbystraat, Dr. S. Redmondstraat en Maagdenstraat. Vanaf 09.00 uur op 31 december mag ook bestemmingsverkeer het afgesloten gebied niet meer in.",
                "Er is geen festivalparkeerplaats. Parkeer buiten de binnenstad en loop het laatste stuk, of laat je afzetten.",
                "E-bikes, motoren en brommers mochten in 2025 niet het festivalgebied in.",
                "Kijk in het nieuws en op de sociale media van de organisatie voor late wijzigingen en omleidingen.",
                "Vertrek op tijd: het is die dag overal in Paramaribo druk. <a href=\"getting-around-suriname.html\">Vervoer in Suriname</a>."],
         "es": ["El centro está cerrado al tráfico el 31 de diciembre. La Domineestraat cierra el 30 de diciembre a las 22:00. Zwartenhovenbrugstraat, Jodenbreestraat y Steenbakkerijstraat cierran el 31 de diciembre entre las 08:00 y las 09:00. Los autos que queden dentro serán remolcados.",
+               "El tráfico de paso solo puede usar Waterkant, Keizerstraat, Fred Derbystraat, Dr. S. Redmondstraat y Maagdenstraat. Desde las 09:00 del 31 de diciembre no entra a la zona cerrada ni el tráfico local.",
                "No hay estacionamiento para el festival. Estacione fuera del centro y entre caminando, o pida que lo dejen cerca.",
                "En 2025 no se permitieron bicicletas eléctricas, motos ni ciclomotores en la zona del festival.",
                "Consulte las noticias y las redes sociales de la organización por si hay cambios de última hora y desvíos.",
                "Salga temprano: ese día hay mucho movimiento en todo Paramaribo. <a href=\"getting-around-suriname.html\">Cómo moverse por Surinam</a>."],
         "zh": ["12月31日市中心禁止机动车通行。Domineestraat 于12月30日 22:00 封闭；Zwartenhovenbrugstraat、Jodenbreestraat 和 Steenbakkerijstraat 于12月31日 08:00 至 09:00 之间封闭。留在区内的车辆会被拖走。",
+               "过境车辆只能走 Waterkant、Keizerstraat、Fred Derbystraat、Dr. S. Redmondstraat 和 Maagdenstraat。12月31日 09:00 起，到访区内的车辆也不得进入封闭区。",
                "活动不设停车场。请把车停在市中心外步行进入，或请人送到附近。",
                "2025 年电动自行车、摩托车和轻便摩托车不得进入活动区。",
                "临时变动和绕行信息请留意新闻以及主办方的社交媒体。",
                "请提早出发：当天帕拉马里博到处都很拥挤。<a href=\"getting-around-suriname.html\">苏里南交通指南</a>。"],
         "fr": ["Le centre-ville est interdit aux voitures le 31 décembre. La Domineestraat ferme le 30 décembre à 22 h. La Zwartenhovenbrugstraat, la Jodenbreestraat et la Steenbakkerijstraat ferment le 31 décembre entre 8 h et 9 h. Les voitures restées à l’intérieur seront enlevées.",
+               "La circulation de transit passe uniquement par la Waterkant, la Keizerstraat, la Fred Derbystraat, la Dr. S. Redmondstraat et la Maagdenstraat. Le 31 décembre dès 9 h, même la desserte locale est interdite dans la zone fermée.",
                "Il n’y a pas de parking pour le festival. Garez-vous hors du centre et finissez à pied, ou faites-vous déposer.",
                "En 2025, les vélos électriques, motos et mobylettes étaient interdits dans le périmètre du festival.",
                "Consultez la presse et les réseaux sociaux des organisateurs pour les changements de dernière minute et les déviations.",
                "Partez tôt : ce jour-là, tout Paramaribo est animé. <a href=\"getting-around-suriname.html\">Se déplacer au Suriname</a>."],
         "pt": ["O centro fica fechado para carros em 31 de dezembro. A Domineestraat fecha em 30 de dezembro às 22h. Zwartenhovenbrugstraat, Jodenbreestraat e Steenbakkerijstraat fecham em 31 de dezembro entre 8h e 9h. Carros que ficarem lá dentro serão guinchados.",
+               "O trânsito de passagem só pode usar Waterkant, Keizerstraat, Fred Derbystraat, Dr. S. Redmondstraat e Maagdenstraat. A partir das 9h de 31 de dezembro, nem o trânsito local entra na área fechada.",
                "Não há estacionamento do festival. Estacione fora do centro e entre a pé, ou peça para deixarem você perto.",
                "Em 2025 bicicletas elétricas, motos e ciclomotores não podiam entrar na área do festival.",
                "Confira o noticiário e as redes sociais da organização para mudanças de última hora e desvios.",
@@ -378,27 +394,27 @@ T = {
         "en": ["Owru Yari means ‘old year’ in Sranan Tongo. On 31 December people all over Suriname celebrate the turn of the year together, with music, dance and traditions that bring the country’s communities together. It is a day to look back, give thanks and look ahead.",
                "In Paramaribo the day belongs to the city centre. From the morning people head to the historic streets for the music and the pagara. In the late afternoon the centre empties as people go home for family dinners and church services, and at midnight the whole country lights up with fireworks. New Year’s Day, 1 January, is a public holiday.",
                "When the celebration returned in 2022 after two years of COVID-19 restrictions, the separate street parties in the centre came together in one festival: Owru Yari Fest, run by Stichting Owru Yari Fest. It now draws visitors from Suriname, the diaspora and further abroad.",
-               "Consumer fireworks may only be sold and set off in a short window around New Year. In 2025 that window ran from 27 December to 1 January."],
+               "Consumer fireworks may only be sold and set off in a short window around New Year. This year that window runs from 27 December to 1 January. Shops may not sell fireworks to children under 16."],
         "nl": ["Owru Yari betekent ‘oud jaar’ in het Sranantongo. Op 31 december vieren mensen in heel Suriname samen de overgang naar het nieuwe jaar, met muziek, dans en tradities die de gemeenschappen van het land bij elkaar brengen. Het is een dag om terug te kijken, dankbaar te zijn en vooruit te kijken.",
                "In Paramaribo is de dag van de binnenstad. Vanaf de ochtend trekken mensen naar de historische straten voor de muziek en de pagara. Aan het eind van de middag loopt de binnenstad leeg: mensen gaan naar huis voor het familiediner en de kerkdienst, en om middernacht kleurt het hele land met vuurwerk. Nieuwjaarsdag, 1 januari, is een nationale feestdag.",
                "Toen het feest in 2022 na twee jaar coronamaatregelen terugkwam, werden de losse straatfeesten in de binnenstad samengebracht in één festival: Owru Yari Fest, georganiseerd door Stichting Owru Yari Fest. Het trekt inmiddels bezoekers uit Suriname, de diaspora en verder.",
-               "Consumentenvuurwerk mag alleen in een korte periode rond de jaarwisseling verkocht en afgestoken worden. In 2025 was dat van 27 december tot en met 1 januari."],
+               "Consumentenvuurwerk mag alleen in een korte periode rond de jaarwisseling verkocht en afgestoken worden. Dit jaar is dat van 27 december tot en met 1 januari. Winkels mogen geen vuurwerk verkopen aan kinderen onder de 16 jaar."],
         "es": ["Owru Yari significa ‘año viejo’ en sranan tongo. El 31 de diciembre, en todo Surinam se celebra junto el paso al nuevo año, con música, baile y tradiciones que unen a las comunidades del país. Es un día para mirar atrás, dar gracias y mirar adelante.",
                "En Paramaribo, el día es del centro. Desde la mañana la gente va a las calles históricas por la música y la pagara. A última hora de la tarde el centro se vacía porque todos vuelven a casa para la cena en familia y el servicio religioso, y a medianoche todo el país se ilumina con fuegos artificiales. El Año Nuevo, el 1 de enero, es feriado.",
                "Cuando la celebración volvió en 2022, tras dos años de restricciones por la COVID-19, las fiestas callejeras del centro se unieron en un solo festival: Owru Yari Fest, organizado por Stichting Owru Yari Fest. Hoy atrae a visitantes de Surinam, de la diáspora y de más lejos.",
-               "La pirotecnia para particulares solo puede venderse y usarse en un periodo corto alrededor de Año Nuevo. En 2025 fue del 27 de diciembre al 1 de enero."],
+               "La pirotecnia para particulares solo puede venderse y usarse en un periodo corto alrededor de Año Nuevo. Este año es del 27 de diciembre al 1 de enero. Las tiendas no pueden vender pirotecnia a menores de 16 años."],
         "zh": ["Owru Yari 在苏里南语（Sranan Tongo）中意为“旧年”。12月31日，苏里南各地的人们一起迎接新年，用音乐、舞蹈和各种传统把这个国家的不同族群聚在一起。这是回顾过去、心怀感恩、展望未来的一天。",
                "在帕拉马里博，这一天属于市中心。从早上开始，人们涌向历史街区听音乐、看 Pagara。傍晚时分市中心逐渐散去，大家回家吃团圆饭、去教堂做礼拜；到了午夜，全国烟花齐放。1月1日元旦是法定假日。",
                "2022 年，在两年新冠限制之后庆祝活动恢复，市中心各自举办的街头派对合并成一个节庆：由 Stichting Owru Yari Fest 主办的 Owru Yari Fest。如今它吸引着来自苏里南本地、海外侨民以及更远地方的游客。",
-               "个人燃放的烟花只能在新年前后的短时间内销售和燃放。2025 年的期限是12月27日至1月1日。"],
+               "个人燃放的烟花只能在新年前后的短时间内销售和燃放。今年的期限是12月27日至1月1日。商店不得向 16 岁以下儿童出售烟花。"],
         "fr": ["Owru Yari signifie « vieille année » en sranan tongo. Le 31 décembre, dans tout le Suriname, on fête ensemble le passage à la nouvelle année, avec de la musique, de la danse et des traditions qui rassemblent les communautés du pays. C’est un jour pour regarder en arrière, dire merci et se tourner vers l’avenir.",
                "À Paramaribo, la journée appartient au centre-ville. Dès le matin, on rejoint les rues historiques pour la musique et la pagara. En fin d’après-midi, le centre se vide : chacun rentre pour le dîner en famille et l’office religieux, et à minuit tout le pays s’illumine de feux d’artifice. Le jour de l’An, le 1er janvier, est férié.",
                "Quand la fête a repris en 2022 après deux ans de restrictions liées au COVID-19, les fêtes de rue du centre se sont réunies en un seul festival : l’Owru Yari Fest, organisé par la Stichting Owru Yari Fest. Il attire aujourd’hui des visiteurs du Suriname, de la diaspora et d’ailleurs.",
-               "Les feux d’artifice grand public ne peuvent être vendus et tirés que pendant une courte période autour du Nouvel An. En 2025, elle allait du 27 décembre au 1er janvier."],
+               "Les feux d’artifice grand public ne peuvent être vendus et tirés que pendant une courte période autour du Nouvel An. Cette année, elle va du 27 décembre au 1er janvier. Les magasins ne peuvent pas en vendre aux moins de 16 ans."],
         "pt": ["Owru Yari quer dizer ‘ano velho’ em sranan tongo. Em 31 de dezembro, o Suriname inteiro comemora junto a passagem de ano, com música, dança e tradições que unem as comunidades do país. É um dia para olhar para trás, agradecer e olhar para frente.",
                "Em Paramaribo, o dia é do centro. Desde a manhã as pessoas vão às ruas históricas pela música e pela pagara. No fim da tarde o centro esvazia: todo mundo volta para casa para o jantar em família e o culto, e à meia-noite o país inteiro se ilumina com fogos. O Ano-Novo, 1º de janeiro, é feriado.",
                "Quando a festa voltou em 2022, depois de dois anos de restrições da COVID-19, as festas de rua do centro se juntaram em um só festival: o Owru Yari Fest, organizado pela Stichting Owru Yari Fest. Hoje ele atrai visitantes do Suriname, da diáspora e de mais longe.",
-               "Fogos de artifício para consumidores só podem ser vendidos e soltos num período curto perto do Ano-Novo. Em 2025 foi de 27 de dezembro a 1º de janeiro."]},
+               "Fogos de artifício para consumidores só podem ser vendidos e soltos num período curto perto do Ano-Novo. Neste ano, vai de 27 de dezembro a 1º de janeiro. As lojas não podem vender fogos a menores de 16 anos."]},
 
     # ── more events ──
     "more_h": {"en": "Owru Yari parties and other events", "nl": "Owru Yari-feesten en meer", "es": "Fiestas de Owru Yari y más",
@@ -566,4 +582,67 @@ FAQ = {
         ("1º de janeiro é feriado no Suriname?", "Sim. O Ano-Novo é feriado, então bancos e repartições públicas fecham."),
         ("Como falo com a organização?", "Mande e-mail para info@owruyarifest.com ou ligue ou mande WhatsApp para +597 846 9888."),
     ],
+}
+
+
+# ── After the edition ───────────────────────────────────────────────────────
+# From 1 January these texts replace the ones above, so the page never announces a day that has passed.
+# When the next edition is announced: update EDITION and the texts at the top; the switch then turns itself off.
+_MON = {"en": "{d} Dec", "nl": "{d} dec", "es": "{d} dic", "zh": "12月{d}日", "fr": "{d} déc.", "pt": "{d} dez."}
+
+
+def day_label(iso):
+    """Short date for an update posted before the day itself (always December)."""
+    return {lg: f.format(d=int(iso[8:10])) for lg, f in _MON.items()}
+
+
+AFTER_T = {
+    "title": {"en": "Owru Yari in Suriname: Owru Yari Fest & Pagara Estafette",
+              "nl": "Owru Yari in Suriname: Owru Yari Fest en pagara-estafette",
+              "es": "Owru Yari en Surinam: Owru Yari Fest y pagara estafette",
+              "zh": "苏里南 Owru Yari：Owru Yari Fest 与 Pagara 鞭炮接力",
+              "fr": "Owru Yari au Suriname : Owru Yari Fest et pagara estafette",
+              "pt": "Owru Yari no Suriname: Owru Yari Fest e pagara estafette"},
+    "desc": {
+        "en": "Owru Yari is Suriname’s street party on 31 December. What it means, how Owru Yari Fest works, the pagara estafette, road closures, rules and what to bring.",
+        "nl": "Owru Yari is het Surinaamse straatfeest op 31 december. Wat het betekent, hoe Owru Yari Fest werkt, de pagara-estafette, afsluitingen, regels en tips.",
+        "es": "Owru Yari es la fiesta callejera de Surinam el 31 de diciembre. Qué significa, cómo es Owru Yari Fest, la pagara estafette, cierres, normas y qué llevar.",
+        "zh": "Owru Yari 是苏里南每年12月31日的街头庆典。了解它的含义、Owru Yari Fest 的安排、Pagara 鞭炮接力、封路、规则以及该带什么。",
+        "fr": "Owru Yari est la fête de rue du Suriname, le 31 décembre. Son sens, le déroulement de l’Owru Yari Fest, la pagara estafette, les rues fermées, les règles.",
+        "pt": "Owru Yari é a festa de rua do Suriname em 31 de dezembro. O que significa, como é o Owru Yari Fest, a pagara estafette, ruas fechadas, regras e dicas."},
+    "date_line": {"en": "31 December, Paramaribo city centre", "nl": "31 december, binnenstad van Paramaribo",
+                  "es": "31 de diciembre, centro de Paramaribo", "zh": "12月31日，帕拉马里博市中心",
+                  "fr": "31 décembre, centre de Paramaribo", "pt": "31 de dezembro, centro de Paramaribo"},
+    "glance_note": {
+        "en": "This page describes the 2026 edition. We update it as soon as the organisers announce their plans for 31 December 2027.",
+        "nl": "Deze pagina beschrijft de editie van 2026. We werken hem bij zodra de organisatie de plannen voor 31 december 2027 bekendmaakt.",
+        "es": "Esta página describe la edición de 2026. La actualizaremos en cuanto la organización anuncie sus planes para el 31 de diciembre de 2027.",
+        "zh": "本页介绍的是 2026 年的活动。主办方公布 2027年12月31日的安排后，我们会立即更新。",
+        "fr": "Cette page décrit l’édition 2026. Nous la mettrons à jour dès que les organisateurs annonceront leurs projets pour le 31 décembre 2027.",
+        "pt": "Esta página descreve a edição de 2026. Ela será atualizada assim que a organização divulgar os planos para 31 de dezembro de 2027."},
+    "stage_txt": {"en": "Live music. In 2026 this stage was run by {h}.", "nl": "Live muziek. In 2026 werd dit podium verzorgd door {h}.",
+                  "es": "Música en vivo. En 2026 este escenario estuvo a cargo de {h}.", "zh": "现场音乐。2026 年该舞台由 {h} 负责。",
+                  "fr": "Musique live. En 2026, cette scène était assurée par {h}.", "pt": "Música ao vivo. Em 2026, este palco ficou por conta de {h}."},
+    "food_txt": {"en": "Food and drink stalls.", "nl": "Eet- en drankkramen.", "es": "Puestos de comida y bebida.",
+                 "zh": "餐饮摊位。", "fr": "Stands de nourriture et de boissons.", "pt": "Barracas de comida e bebida."},
+    "lineup_tba": {"en": "{h}", "nl": "{h}", "es": "{h}", "zh": "{h}", "fr": "{h}", "pt": "{h}"},
+    "prog_txt": {
+        "en": "In 2026 the festival ran from 10:00 to 17:00, with the pagara estafette at 12:00 and five stages, each with its own host. The organisers announce the next programme on <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> and <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>.",
+        "nl": "In 2026 duurde het festival van 10.00 tot 17.00 uur, met de pagara-estafette om 12.00 uur en vijf podia met elk een eigen organisator. De organisatie maakt het volgende programma bekend op <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> en <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>.",
+        "es": "En 2026 el festival fue de 10:00 a 17:00, con la pagara estafette a las 12:00 y cinco escenarios, cada uno con su propio responsable. La organización anuncia el próximo programa en <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> y <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>.",
+        "zh": "2026 年活动时间为 10:00 至 17:00，Pagara 鞭炮接力 12:00 开始，五个舞台各有负责方。主办方会在 <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> 和 <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a> 上公布下一届的节目。",
+        "fr": "En 2026, le festival a duré de 10 h à 17 h, avec la pagara estafette à 12 h et cinq scènes, chacune avec son propre responsable. Les organisateurs annoncent le prochain programme sur <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> et <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>.",
+        "pt": "Em 2026, o festival foi das 10h às 17h, com a pagara estafette ao meio-dia e cinco palcos, cada um com seu próprio responsável. A organização divulga a próxima programação no <a href=\"{ig}\" target=\"_blank\" rel=\"noopener\">Instagram</a> e no <a href=\"{fb}\" target=\"_blank\" rel=\"noopener\">Facebook</a>."},
+    "go_h": {"en": "Getting there, road closures and parking (2026)", "nl": "Bereikbaarheid, afsluitingen en parkeren (2026)",
+             "es": "Cómo llegar, cierres de calles y estacionamiento (2026)", "zh": "交通、封路与停车（2026 年）",
+             "fr": "Accès, rues fermées et stationnement (2026)", "pt": "Como chegar, ruas fechadas e estacionamento (2026)"},
+}
+
+AFTER_FAQ = {
+    "en": ("When is the next Owru Yari?", "Owru Yari is always on 31 December. In 2027 that is a Friday. The organisers of Owru Yari Fest have not announced the 2027 programme yet."),
+    "nl": ("Wanneer is de volgende Owru Yari?", "Owru Yari is altijd op 31 december. In 2027 is dat een vrijdag. De organisatie van Owru Yari Fest heeft het programma voor 2027 nog niet bekendgemaakt."),
+    "es": ("¿Cuándo es el próximo Owru Yari?", "Owru Yari es siempre el 31 de diciembre. En 2027 cae en viernes. La organización de Owru Yari Fest aún no ha anunciado el programa de 2027."),
+    "zh": ("下一个 Owru Yari 是哪天？", "Owru Yari 总是在12月31日，2027 年是星期五。Owru Yari Fest 主办方尚未公布 2027 年的节目。"),
+    "fr": ("Quand a lieu le prochain Owru Yari ?", "Owru Yari a toujours lieu le 31 décembre. En 2027, c’est un vendredi. Les organisateurs de l’Owru Yari Fest n’ont pas encore annoncé le programme 2027."),
+    "pt": ("Quando é o próximo Owru Yari?", "O Owru Yari é sempre em 31 de dezembro. Em 2027, cai numa sexta-feira. A organização do Owru Yari Fest ainda não divulgou a programação de 2027."),
 }

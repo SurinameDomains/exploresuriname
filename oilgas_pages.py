@@ -1210,7 +1210,7 @@ def _build_jobs(ctx, D):
         ctx, "oiljobs",
         "Suriname Oil and Gas Jobs and Local Content",
         "How Surinamese workers and companies get into oil and gas: supplier registration via the SSRP "
-        "and SAP Ariba, offshore safety training, NATIN and local content in 2026.",
+        "and SAP Ariba, offshore safety training, NATIN and local content.",
         "suriname-oil-jobs.html",
         "Work, contracts and training",
         "Jobs &amp; Local Content",

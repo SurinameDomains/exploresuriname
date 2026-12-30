@@ -28,6 +28,7 @@ import owru_yari_content as C
 LANGS = ("en", "nl", "es", "zh", "fr", "pt")
 IN_LANG = {"en": "en", "nl": "nl", "es": "es", "zh": "zh-Hans", "fr": "fr", "pt": "pt-BR"}
 FILE = "owru-yari.html"
+AFTER = False   # set by build_owru_yari_pages() once the edition is past
 NAV_KEY = "events"
 IMG = "/images/owru-yari/"
 HERO = "/images/event-photo-owru-yari"   # Wikimedia Commons, Ada Korbee, CC BY 3.0 (also used by events.json)
@@ -416,7 +417,7 @@ def _hero(today):
             f'<p class="oy-crumb"><a href="./">{tx(T["home"])}</a> / <a href="events.html">{tx(T["crumb_events"])}</a></p>'
             + partner
             + tx(T["date_line"], "p", "oy-date")
-            + '<h1 class="oy-h1" translate="no"><span>Owru Yari</span><span>Fest 2026</span></h1>'
+            + '<h1 class="oy-h1" translate="no"><span>Owru Yari</span><span>' + ("Fest" if AFTER else f"Fest {C.EDITION['year']}") + '</span></h1>'
             + tx(T["lead"], "p", "oy-lead")
             + '<div class="oy-cta">'
             + f'<a class="oy-btn" href="#map">{tx(T["btn_map"])}</a>'
@@ -432,13 +433,16 @@ def _toc():
 
 
 def _updates():
-    if not C.UPDATES:
+    if not C.UPDATES or AFTER:
         return ""
     lis = ""
     for u in C.UPDATES:
         at = u["at"]
-        hhmm = at[11:16]
-        lis += f'<li><time datetime="{esc(at)}-03:00" translate="no">{esc(hhmm)}</time>{tx(u["t"])}</li>'
+        if at[:10] == C.EDITION["date"]:      # on the day itself: the time, before that: the date
+            when = f'<time datetime="{esc(at)}-03:00" translate="no">{esc(at[11:16])}</time>'
+        else:
+            when = tx(C.day_label(at[:10]), "time", "", f' datetime="{esc(at[:10])}"')
+        lis += f'<li>{when}{tx(u["t"])}</li>'
     return f'<section class="oy-upd" id="updates" aria-live="polite"><h2>{tx(T["upd_h"])}</h2><ol>{lis}</ol></section>'
 
 
@@ -682,6 +686,13 @@ def build_owru_yari_pages(ctx):
     site = ctx["SITE_URL"]
     url = f"{site}/{FILE[:-5]}"
     today = ctx.get("today") or _dt.date.today()
+    # From 1 January the guide looks back on the past edition instead of announcing it (C.AFTER_T / AFTER_FAQ).
+    global AFTER
+    if today > _dt.date.fromisoformat(C.EDITION["date"]) and not AFTER:
+        AFTER = True
+        T.update(C.AFTER_T)
+        for _lg in LANGS:
+            C.FAQ[_lg].insert(0, C.AFTER_FAQ[_lg])
     events = ctx.get("events") or []
     body = ('<div class="oy">' + _hero(today) + _toc()
             + '<main class="oy-main">' + _glance() + _map() + _programme() + "</main>"
