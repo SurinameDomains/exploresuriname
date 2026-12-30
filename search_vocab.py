@@ -143,7 +143,7 @@ C("cleaning", "Cleaning services", "Schoonmaak", "Limpieza", "清洁服务", "Ne
   "reiniging, huisreiniging, glazenwassen, ramen wassen, deep clean, deep cleaning, cleaning, cleaning service, cleaners, cleaner, "
   "maid, housekeeping, kantoor schoonmaak, office cleaning, skoro",
   sub="cleaning-maintenance",
-  rx=r"\bclean(ing|ers)\b|schoonma|reiniging|housekeeping|janitor", scope="V", r="laundry")
+  rx=r"(?<!vacuum )\bclean(ing|ers)\b|schoonma|reiniging|housekeeping|janitor", scope="V", r="laundry")
 C("laundry", "Laundry & dry cleaning", "Wasserij & stomerij", "Lavandería", "洗衣店", "Blanchisserie & pressing", "Lavanderia",
   "wasserij, wasserijen, wasserette, stomerij, stomen, strijken, strijkservice, wassen, was, wasi, laundry, laundromat, "
   "laundry service, dry cleaning, dry cleaner, dry cleaners, wash and fold, ironing",
@@ -232,7 +232,14 @@ C("car-rental", "Car rental", "Autoverhuur", "Alquiler de autos", "租车", "Loc
   "car rentals, car hire, rental car, rent car, location voiture, location voitures, location de voiture, louer une voiture, "
   "alquiler de carro, alquiler de carros, alquiler auto, renta de autos, renta de carros, aluguel carro, aluguel de carro, alugar carro,  4x4 huren, jeep huren, pickup huren, busje huren, bus huren, vehicle rental",
   rx=r"car rental|rent[- ]a[- ]car|autoverhuur|car hire|vehicle rental|huurauto|rent(s|al)?\b.{0,30}(cars|vehicles|4x4|jeeps|suvs)|(cars|vehicles|4x4s?) for (hire|rent)",
-  scope="VHA", r="taxi car-dealer")
+  scope="VHA", r="taxi car-dealer", neg=r"^4x4 rental \|")   # a tool rental shop, not cars
+C("tool-rental", "Tool & equipment rental", "Gereedschap & materieel huren", "Alquiler de herramientas", "工具设备租赁", "Location d'outillage", "Aluguel de ferramentas",
+  "gereedschap huren, gereedschap verhuur, gereedschapsverhuur, gereedschapverhuur, materieel huren, materieelverhuur, machine huren, machines huren, "
+  "breekhamer huren, boormachine huren, stellage huren, stellages huren, steiger huren, steigers huren, stellage, stellages, steiger, steigers, "
+  "breekhamer, scaffolding, scaffold, jackhammer, tool rental, tool hire, equipment rental, equipment hire, machine rental, rent tools, "
+  "alquiler de herramientas, alquiler de equipos, location outillage, location d'outils, aluguel de ferramentas, aluguel de equipamentos",
+  rx=r"(tools?|equipment|machinery|scaffolding)( and equipment| and machinery)?,? (for (hire|rent)|rental|hire)\b|rents? (out )?(construction |heavy |power )?(tools|equipment|machinery|scaffolding)|(gereedschap|materieel|stellage|steiger)s?(verhuur| verhuur| huren)|verhuur(t)? (van )?(bouw)?(gereedschap|materieel|machines|stellages|steigers)",
+  scope="V", r="hardware construction party-rental", neg=r"sound equipment|audio|party (rental|equipment)|vehicle rental")
 C("taxi", "Taxis & transfers", "Taxi & vervoer", "Taxis y traslados", "出租车与接送", "Taxis & transferts", "Táxis e transfers",
   "bus, bussen, lijnbus, busdienst, nvb, minibus, ferry, veerboot, veerpont, pont, taxi, taxis, taxi's, taxibedrijf, taxicentrale, taxi bestellen, cab, chauffeur, chauffeurs, driver, airport transfer, "
   "airport taxi, vliegveld taxi, transfer, transfers, vervoer, personenvervoer, shuttle, shuttles, busvervoer, rit, ride, "
@@ -266,7 +273,7 @@ C("security", "Security & cameras", "Beveiliging & camera's", "Seguridad y cáma
   "beveiligingscamera, beveiligingscamera's, bewakingscamera, dvr, nvr, poortmotor, poortmotoren, gate motor, brandbeveiliging, "
   "brandblusser, brandblussers, fire extinguisher, fire safety",
   sub="security",
-  rx=r"security (company|services?|guard|solution|system)|beveilig|bewaking|cctv|\bcameras?\b|alarm|fire (safety|protection|extinguish)|brandblus",
+  rx=r"security (company|services?|guard|solution|system)|beveilig|bewaking|cctv|(?<!inspection )(?<!inspectie)\bcameras?\b|alarm|fire (safety|protection|extinguish)|brandblus",
   scope="VH", r="locksmith")
 C("locksmith", "Locksmiths & keys", "Slotenmakers & sleutels", "Cerrajeros", "锁匠", "Serruriers", "Chaveiros",
   "slotenmaker, slotenmakers, sloten, slot, sleutel, sleutels, sleutels bijmaken, sleutel bijmaken, sleutelservice, keyshop, "
@@ -1110,6 +1117,9 @@ def tags_for(b, cat, nl_desc=""):
             hit = False
         if hit:
             out.append(c["i"])
+    # also listed on a second category page (generate.py _ALSO_IN): the needs of that type count too
+    for cat2, sub2 in (b.get("also") or []):
+        out += [t for t in tags_for({**b, "subcat": sub2, "also": None}, cat2, nl_desc) if t not in out]
     return out
 
 

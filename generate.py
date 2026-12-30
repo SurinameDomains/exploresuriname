@@ -90,6 +90,11 @@ if _enrich_path.exists():
         # OSM pin of another branch, far outside the city: the listing is the Heerenstraat head office.
         _ENRICHMENTS.pop('self-reliance', None)
         _ENRICHMENTS.pop('furniture-city-north', None)   # pin of the Commissaris Weythingweg store
+        # 30 Dec 2026: these map points contradict the business's own address (another street or district)
+        for _k in ('notariaat-kalisingh', 'regionale-gezondheidsdienst', 'overdoughsed-suriname', 'flex-phones',
+                   'the-sweetest-thing', 'newmont-suriname', 'fernandes-group'):
+            if _k in _ENRICHMENTS:
+                _ENRICHMENTS[_k] = {**_ENRICHMENTS[_k], 'lat': None, 'lon': None}
         print(f"  Loaded {len(_ENRICHMENTS)} of {_n_osm} OSM enrichments (name-checked) from listing_enrichments.json")
     except Exception as _err:
         print(f"  Warning: could not load listing_enrichments.json — {_err}")
@@ -1543,7 +1548,6 @@ _IMGS = {
     # Aug 11 2026 — AB is saving the cover photos off each business's Facebook page.
     # Live as soon as the three files land in images/; blank until then.
     # Aug 11 2026 - large employers and institutions; image is each company's own logo.
-    'fernandes-group': 'https://www.fernandesgroup.com/images/fernandes-group-logo.png',
     'vsh-united': 'https://vshunited.com/assets/vsh-logo.png',
     'staatsolie': 'https://www.staatsolie.com/media/s3slkhxb/staatsolie_logo.png',
     'grassalco': 'https://grassalco.com/wp-content/uploads/2026/07/grassalco-logo.png',
@@ -5409,6 +5413,38 @@ def _collapse_chains(lst):
     return out
 
 
+# A business that belongs on a second category page as well (it rents out tools AND sells
+# plants): slug -> [(category, type on that page)]. The listing keeps ONE page, one category
+# (breadcrumb, schema, search row, app); the second page only gets an extra card that links
+# to it. Search also uses the second type.
+_ALSO_IN = {
+    "4x4-rental": [("shopping", "nursery-garden")],   # owner, 30 Dec 2026: also sells plants, perfume, small tools
+}
+_ALSO_SECTION = {"restaurant": "Eat & Drink", "hotel": "Stay", "shopping": "Shopping", "service": "Services"}
+
+
+# Business whose type label does not describe it: (schema.org type, tag above the title).
+_TYPE_FIX = {
+    "4x4-rental": ("Store", {"en": "Rental & Shop", "nl": "Verhuur & winkel", "es": "Alquiler y tienda",
+                             "fr": "Location et boutique", "pt": "Aluguel e loja", "zh": "租赁与商店"}),
+}
+
+
+def _with_also(lst, cat):
+    """The category list plus the cards of businesses that also belong on this page."""
+    have = {b["slug"] for b in lst}
+    valid = {k for k, _l, _i in SUBCATS[cat]}
+    extra = []
+    for slug, places in _ALSO_IN.items():
+        for c, sub in places:
+            if c != cat or slug in have or sub not in valid:
+                continue
+            b = next((x for l in (RESTAURANTS, HOTELS, SHOPPING, SERVICES) for x in l if x["slug"] == slug), None)
+            if b:
+                extra.append({**b, "subcat": sub, "_also": True})
+    return _alpha(list(lst) + extra) if extra else lst
+
+
 # Sort every category list alphabetically by display name
 # Grouped taxonomy (Oct 2026): chain branches follow the re-sorted type of
 # their reviewed sibling, and no Services/Shopping item may keep a key its page
@@ -5442,6 +5478,9 @@ SIGHTSEEING   = _alpha(_collapse_chains(SIGHTSEEING))
 ADVENTURES_BIZ= _alpha(_collapse_chains(ADVENTURES_BIZ))
 SHOPPING      = _alpha(_collapse_chains(SHOPPING))
 SERVICES      = _alpha(_collapse_chains(SERVICES))
+for _b in RESTAURANTS + HOTELS + SHOPPING + SERVICES:
+    if _b["slug"] in _ALSO_IN:
+        _b["also"] = [(_ALSO_SECTION[_c], _k) for _c, _k in _ALSO_IN[_b["slug"]]]
 
 # Branch listings left the grids but keep their pages, so they must stay
 # findable by name: "Hakrinbank Nickerie" has to reach the Nickerie page, not
@@ -9779,7 +9818,7 @@ def poi_card(item, badge_key="cuisine", eager=False, featured=False, cat_key=Non
         desc_html = f'<p class="listing-blurb">{html_lib.escape(_desc)}</p>' if _desc else ""
 
     _cat_lbl   = _subcat_label(cat_key, item.get("subcat", "")) if cat_key and item.get("subcat") else ""
-    if cat_key:
+    if cat_key and not item.get("_also"):   # the app keeps one category per business
         _app_reg(item, cat_key, img, featured, url=url, sub_lbl=_cat_lbl, desc=_desc)
     district   = item.get("area", item.get("location", "Paramaribo"))
     # "Suriname" is the no-district placeholder; it says nothing on a card.
@@ -11996,30 +12035,32 @@ def build_hotels_page(hotels):
         intro_text=f"Find the right place to stay from {len(hotels)} hotels, lodges and jungle retreats across Suriname. Paramaribo offers modern city hotels and casino resorts, while the interior has eco-lodges and remote river camps along the Suriname River. Whether you&#8217;re in town for business or heading deep into the rainforest, this is your full accommodation guide.", faq=_FAQ_HOTELS)
 
 def build_shopping_page():
-    _order = _featured_order(SHOPPING)
+    _items = _with_also(SHOPPING, "shopping")
+    _order = _featured_order(_items)
     _eag  = _first_img_idx(_order)
     cards = "\n".join(poi_card(b, eager=(i==_eag), featured=(b["slug"] in _ADMIN_FEATURED), cat_key="shopping", layout="row") for i,b in enumerate(_order))
     fb    = _filter_bar_html(_order, "shopping")
     _lcp  = _order[_eag].get("image") if _order else None
     return listing_page("Shopping", "Supermarkets, malls, markets and local shops",
-        f"Discover {len(SHOPPING)} shops in Suriname: supermarkets, malls, fashion, electronics, furniture, butchers and specialty stores in Paramaribo.",
-        SHOPPING, cards, bg_color=_CAT_ACCENT["Shopping"], page_file="shopping.html", filter_bar=fb, grid_class="listing-rows",
+        f"Discover {len(_items)} shops in Suriname: supermarkets, malls, fashion, electronics, furniture, butchers and specialty stores in Paramaribo.",
+        _items, cards, bg_color=_CAT_ACCENT["Shopping"], page_file="shopping.html", filter_bar=fb, grid_class="listing-rows",
         og_image=_og_share_image(_lcp),
         lcp_image=_lcp, seo_title="Shopping in Paramaribo, Suriname", h1="Shopping in Suriname",
-        intro_text=f"Shop across {len(SHOPPING)} stores in Suriname, from supermarkets, malls and fashion boutiques to electronics, furniture and specialty food stores. Hermitage Mall and International Mall of Suriname are Paramaribo&#8217;s main retail hubs, with a wide range of local and international brands. Use the filters to browse by category or district.", faq=_FAQ_SHOPPING)
+        intro_text=f"Shop across {len(_items)} stores in Suriname, from supermarkets, malls and fashion boutiques to electronics, furniture and specialty food stores. Hermitage Mall and International Mall of Suriname are Paramaribo&#8217;s main retail hubs, with a wide range of local and international brands. Use the filters to browse by category or district.", faq=_FAQ_SHOPPING)
 
 def build_services_page():
-    _order = _featured_order(SERVICES)
+    _items = _with_also(SERVICES, "service")
+    _order = _featured_order(_items)
     _eag  = _first_img_idx(_order)
     cards = "\n".join(poi_card(b, eager=(i==_eag), featured=(b["slug"] in _ADMIN_FEATURED), cat_key="service", layout="row") for i,b in enumerate(_order))
     fb    = _filter_bar_html(_order, "service")
     _lcp  = _order[_eag].get("image") if _order else None
     return listing_page("Services", "Banks, health, beauty, telecom, repairs and more",
-        f"Find {len(SERVICES)} service providers in Suriname: banks, beauty, health, fitness, education, telecom, real estate and more.",
-        SERVICES, cards, bg_color=_CAT_ACCENT["Services"], page_file="services.html", filter_bar=fb, grid_class="listing-rows",
+        f"Find {len(_items)} service providers in Suriname: banks, beauty, health, fitness, education, telecom, real estate and more.",
+        _items, cards, bg_color=_CAT_ACCENT["Services"], page_file="services.html", filter_bar=fb, grid_class="listing-rows",
         og_image=_og_share_image(_lcp),
         lcp_image=_lcp, seo_title="Local Services in Paramaribo, Suriname", h1="Services in Suriname",
-        intro_text=f"Find {len(SERVICES)} service providers across Suriname: banks, insurance, beauty salons, gyms, pharmacies, schools, real estate agencies, travel agents and more. Whether you need a haircut, a mortgage, a gym membership or a doctor in Paramaribo, this directory covers the essential services that keep the city running.", faq=_FAQ_SERVICES)
+        intro_text=f"Find {len(_items)} service providers across Suriname: banks, insurance, beauty salons, gyms, pharmacies, schools, real estate agencies, travel agents and more. Whether you need a haircut, a mortgage, a gym membership or a doctor in Paramaribo, this directory covers the essential services that keep the city running.", faq=_FAQ_SERVICES)
 
 def build_currency_page(cme_rates, cme_live, cme_updated, cbvs_rates, cbvs_live, cbvs_updated, brent_price=None, brent_updated=None, bank_rates=None, banks_updated="", douane_state=None):
     import json as _json
@@ -14968,7 +15009,7 @@ def build_listing_page(slug, b, brand_short=None):
 
     # Refine @type and cuisine using subcategory — unlocks more Google rich result types
     _sub = _subcat(slug)
-    _sub_schema = _SUBCAT_SCHEMA.get(_sub)
+    _sub_schema = (_TYPE_FIX[slug][0], None) if slug in _TYPE_FIX else _SUBCAT_SCHEMA.get(_sub)
     if _sub_schema:
         ld_type, _cuisine = _sub_schema
     else:
@@ -15140,6 +15181,7 @@ def build_listing_page(slug, b, brand_short=None):
 
     # Tag above the title: the type of business ("Surinamese Restaurant"); no tag when it is unknown.
     _hero_tag = (_l10n_span(_BRAND_TX["type"]) if (brand_short and not category)
+                 else _l10n_span(_TYPE_FIX[slug][1]) if slug in _TYPE_FIX
                  else html_lib.escape(_SEO_TYPE_LABEL.get(_subcat(slug), "") or category))
     hero = (
         '\n<body class="bg-gray-50 overflow-x-hidden">\n' +
