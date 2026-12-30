@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "bfeb6399ee9415930c8b684c37246e61",
+    "hash": "94dc07294257ed70ee202ac4976f0911",
     "date": "2026-12-30",
     "v": 3
   },
@@ -29,22 +29,22 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "3d30b1258d9591554031a1f3f62d2ddf",
-    "date": "2026-12-29",
+    "hash": "9d4396f66bf9ec6b6a1827a7c6fe967c",
+    "date": "2026-12-30",
     "v": 3
   },
   "static:currency.html": {
-    "hash": "47867b306f457bea395c8ca4885fdd99",
+    "hash": "b59c6dd9bb910f9cbb9b11978e98bd41",
     "date": "2026-12-30",
     "v": 3
   },
   "static:flights.html": {
-    "hash": "53443e32bc6e5c81134b1e6c173e93b9",
+    "hash": "91140fd515d73d4539bf2e5666022b87",
     "date": "2026-12-30",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "7ee978b7c100e857559a090cd59b79b7",
+    "hash": "e3d8d8cd7fbf87b50ca8377b2408034c",
     "date": "2026-12-30",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "992a34ceaed01407fd4070c66483aa3b",
+    "hash": "54d3624bd6099bb3338105e74457961e",
     "date": "2026-12-30",
     "v": 3
   },
@@ -3748,7 +3748,7 @@
     "date": "2026-06-12"
   },
   "static:events.html": {
-    "hash": "1ef9f85470bf740345325ef853dca75f",
+    "hash": "f5bc729135810f6e361abeda9340bd66",
     "date": "2026-12-30",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "c8ad6e559366711ddffb1505b2d4ab46",
+    "hash": "0f69278892d0ac7e2914f25def74f8ef",
     "date": "2026-12-30",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "0bed6a3263155eedcf2aa8980d109673",
+    "hash": "44564b10a4ec17e694aec4c959e203b5",
     "date": "2026-12-30",
     "v": 3
   },
@@ -34452,7 +34452,7 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "82a7ea91fbebf3b4429dc95205deae11",
+    "hash": "3821c7e8ac8b858ddce589aeaadb3e4d",
     "date": "2026-12-30",
     "v": 3
   },
@@ -34487,12 +34487,12 @@
     "v": 3
   },
   "static:flight-gum44": {
-    "hash": "b54c29351417e8756650c6f9eab2ee3d",
+    "hash": "52e3cc3a0dbac9c5d9f00b79b3cbb323",
     "date": "2026-12-30",
     "v": 3
   },
   "static:flight-kl713": {
-    "hash": "0c900321b0da696d04b9f2f95b352cab",
+    "hash": "fcae51254daf2b0bad2a838f62cd5cff",
     "date": "2026-12-30",
     "v": 3
   },
@@ -35330,7 +35330,7 @@
     "date": "2026-12-21"
   },
   "static:event-loyal-fest-20261230": {
-    "hash": "18d4ad4c304e3aac1005a7d2121b2e19",
+    "hash": "683af6ba3dab4d11e5874d4d842f9942",
     "date": "2026-12-30",
     "v": 3
   },
@@ -35536,7 +35536,7 @@
     "date": "2026-12-05"
   },
   "static:events-december": {
-    "hash": "539bbd5d6655ed6ccb22af1b63d6c9f3",
+    "hash": "759aa0fa871867c20e79dd3253398779",
     "date": "2026-12-30",
     "v": 3
   },
@@ -35873,7 +35873,7 @@
     "v": 3
   },
   "static:flight-kl195": {
-    "hash": "46b28fd4219b43498e0378ff4d5def9f",
+    "hash": "665fa8c74d45f4ceff7390484b16815f",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36102,7 +36102,7 @@
     "date": "2026-12-23"
   },
   "static:event-old-skool-20261230": {
-    "hash": "659dea70c7020466aea894ae2811b7b8",
+    "hash": "3ff36e1d74a19631c8603483437ce825",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36195,7 +36195,7 @@
     "date": "2026-12-26"
   },
   "static:event-end-of-the-year-blast-2026-20261230": {
-    "hash": "8a0ac4f1c6ef549f05e8819af8adc7d4",
+    "hash": "c6c47c485b6653722c09c7843a33f5fc",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36227,7 +36227,7 @@
     "v": 3
   },
   "static:event-tap-a-yari-20261230": {
-    "hash": "d95c2d7060ec723eb27986152eec6b99",
+    "hash": "697be4078a59c3b3f50fa3c3fda5319c",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36436,7 +36436,7 @@
     "date": "2026-12-27"
   },
   "static:event-tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": {
-    "hash": "dd67e273ef0167708abd5b3a77fc8f73",
+    "hash": "101ae6f4325c14a68a093031554c112e",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36445,7 +36445,7 @@
     "date": "2026-12-21"
   },
   "static:event-double-ending-the-ultimate-winter-party-20261230": {
-    "hash": "0871bd7967261a512276f67e5c936cc5",
+    "hash": "734f4a7576fd457ba6a036de34b73749",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36579,7 +36579,7 @@
     "date": "2026-12-25"
   },
   "static:event-end-of-the-year-kaseko-live-broki-20261230": {
-    "hash": "ca807e207f607b64c340f38e722cb7af",
+    "hash": "738b5180899cbed7357f99d3f144412e",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36619,7 +36619,7 @@
     "date": "2026-12-27"
   },
   "static:event-magic-kaseko-kawina-festival-20261230": {
-    "hash": "425158cfc7b978389d9418cdfcc60aee",
+    "hash": "d70ea8db1fba0d40840acebf8a1e4838",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36942,7 +36942,7 @@
     "date": "2026-12-25"
   },
   "static:event-bye-bye-zwaai-zwaai-2026-20261230": {
-    "hash": "46b7874f6e98b3f01f6062d971742890",
+    "hash": "24047e0e7b9a12e41b6b2915b2302d50",
     "date": "2026-12-30",
     "v": 3
   },
@@ -36956,7 +36956,7 @@
     "date": "2026-12-24"
   },
   "static:event-end-of-the-year-party-at-the-corner-spot-20261230": {
-    "hash": "538bfa8d579c6c21cc5a57b60f57a4bb",
+    "hash": "38917854aef9bcb044f385d44cc06cda",
     "date": "2026-12-30",
     "v": 3
   },
@@ -37007,7 +37007,7 @@
     "v": 3
   },
   "static:event-smfl-jaar-afsluiting-20261230": {
-    "hash": "1f704ae97fd27b614c9a8ec0e937351f",
+    "hash": "13b8915c1f448ed17784a1769b391830",
     "date": "2026-12-30",
     "v": 3
   },
@@ -37017,7 +37017,7 @@
     "v": 2
   },
   "static:event-tap-a-jari-streetparty-at-cafe-friendz-20261230": {
-    "hash": "f284c2b65380e19df26db3d249d1b290",
+    "hash": "ce7556737bcf2a4a319979675595c425",
     "date": "2026-12-30",
     "v": 3
   },
@@ -37210,5 +37210,11 @@
     "date": "2026-12-29",
     "v": 3,
     "first_seen": "2026-12-29"
+  },
+  "jodenbree-mall": {
+    "hash": "ee21c63dc1c35afd5bc31acae1a88da4",
+    "date": "2026-12-30",
+    "v": 3,
+    "first_seen": "2026-12-30"
   }
 }
