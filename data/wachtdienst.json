@@ -1,52 +1,52 @@
 {
-  "date_range": "zaterdag 19 december tot maandag 21 december 2026",
+  "date_range": "vrijdag 01 januari 2027 (Nieuwjaar)",
   "doctors": [
     {
-      "name": "Drs. Baal Antoine",
-      "clinic": "Gezondheidscentrum Geyersvlijt",
+      "name": "Drs. Ormskerk Charleen",
+      "clinic": "Polikliniek Flustraat",
       "district": "Paramaribo",
-      "address": "Wongsoredjostraat no. 02",
-      "phone": "454917",
+      "address": "Professor Flustraat no. 03",
+      "phone": "440232",
       "note": ""
     },
     {
-      "name": "Drs. Jethoe Devika",
-      "clinic": "Polikliniek Sophia’s Lust",
+      "name": "Drs. Ori Amit",
+      "clinic": "Gezondheidscentrum Derde Rijweg",
       "district": "Paramaribo",
-      "address": "Anton Budelstraat no. 76",
-      "phone": "331401",
+      "address": "Kwattaweg no. 620",
+      "phone": "435767",
       "note": ""
     },
     {
-      "name": "Drs. Manger-Mahangi Vina",
-      "clinic": "Polikliniek Jarikaba",
+      "name": "Drs. Debidien Shafieda",
+      "clinic": "Polikliniek Chandishawweg",
       "district": "Wanica",
-      "address": "Bananen Bacovenweg no. 13",
-      "phone": "328677",
+      "address": "Chandishawweg (Uitkijk)",
+      "phone": "328490",
       "note": ""
     },
     {
-      "name": "Drs. Naranjo Tamayo Mauro",
-      "clinic": "Polikliniek Domburg",
+      "name": "Drs. Ghoerai Zarish",
+      "clinic": "Polikliniek Houttuin",
       "district": "Wanica",
-      "address": "Herbertstraat perceel no. 15",
-      "phone": "370044",
+      "address": "Mirahoedoelaan no. 02",
+      "phone": "372090",
       "note": ""
     },
     {
-      "name": "Drs. Tjin-A-Joe Susan",
-      "clinic": "Polikliniek Nieuwe Grond",
+      "name": "Drs. Roep- Nurmohamed Zoraida",
+      "clinic": "Gezondheidscentrum lelydorp",
       "district": "Wanica",
-      "address": "Indira Gandhiweg no. 12",
-      "phone": "585838",
+      "address": "Indira Gandhiweg no. 42",
+      "phone": "366125",
       "note": ""
     },
     {
-      "name": "Drs. Soemai Suraj",
-      "clinic": "Gezondheidscentrum Onverwacht",
+      "name": "Drs. Jhanjan Cyril",
+      "clinic": "Polkliniek Bernharddorp",
       "district": "Para",
-      "address": "Akrumstraat no. 09",
-      "phone": "352097",
+      "address": "Indira Gandhiweg no. 894",
+      "phone": "352590",
       "note": ""
     }
   ],
@@ -57,43 +57,63 @@
       "phone": "481479"
     },
     {
+      "name": "Apotheek Kampong Baroe",
+      "address": "Saramaccaweg",
+      "phone": "327272"
+    },
+    {
+      "name": "Apotheek Lelydorp",
+      "address": "Indira Gandhiweg no. 42",
+      "phone": "366125"
+    },
+    {
+      "name": "Apotheek Wageningen",
+      "address": "Molenweg no. 01",
+      "phone": "233141"
+    },
+    {
+      "name": "Apotheek Houttuin",
+      "address": "Mirahoedoelaan no. 02",
+      "phone": "372090"
+    },
+    {
+      "name": "Apotheek Groot Henar",
+      "address": "Wooncentrum Groot- Henar no. 352",
+      "phone": "234172"
+    },
+    {
+      "name": "Apotheek Corantijnpolder",
+      "address": "Rambaran Misreweg no. 07",
+      "phone": "231962"
+    },
+    {
       "name": "Apotheek Meerzorg",
       "address": "Weg naar Peperpot br. 01",
       "phone": "354098"
     },
     {
       "name": "Apotheek Tijgerkreek",
-      "address": "Catharina Sophiastraat no. 208",
+      "address": "Catharina Sophiastraat no.208",
       "phone": "375144"
     },
     {
-      "name": "Apotheek Nieuwe Grond",
-      "address": "Indira Gandhiweg no. 12",
-      "phone": "585838"
+      "name": "Apotheek Wonoredjo",
+      "address": "Lijnweg no.73",
+      "phone": "341305"
     },
     {
       "name": "Apotheek Paradise",
-      "address": "Fredericiweg no. 732",
+      "address": "Fredericiweg no.732",
       "phone": "236015"
     },
     {
       "name": "Apotheek Coronie",
-      "address": "Friendship no. 35",
+      "address": "Friendship no.35",
       "phone": "235143"
-    },
-    {
-      "name": "Apotheek Domburg",
-      "address": "Herbertstraat perceel no. 15",
-      "phone": "370044"
-    },
-    {
-      "name": "Apotheek Derde Rijweg",
-      "address": "Kwattaweg no. 620",
-      "phone": "435767"
     }
   ],
-  "doctor_hours": "Spreekuren: zaterdag en zondag van 9:00 u–10:00 u en van 17:00 u–18:00 u.",
-  "pharmacy_hours": "De wachtapotheken zijn op zaterdag en zon- feestdagen open van 09:00 u-10:00 u en van 17:00 u – 18:00u.",
-  "last_updated": "2026-12-29T10:20:35.844992+00:00",
+  "doctor_hours": "Spreekuren: vrijdag van 9:00 u–10:00 u en van 17:00 u–18:00 u.",
+  "pharmacy_hours": "De wachtapotheken zijn op zaterdag en zon- feestdagen open van 09:00 u-10:00 u en van 17:00 u – 18:00.",
+  "last_updated": "2026-12-30T10:20:37.822331+00:00",
   "source": "http://www.rgd.sr/nl/zorg-aanbod/wachtdienst"
 }
