@@ -6766,11 +6766,35 @@ def _fetch_finabank_rates():
     return (_n(usd.group(1)), _n(usd.group(2))), (_n(eur.group(1)), _n(eur.group(2)))
 
 def _fetch_dsb_rates():
-    # DSB publishes a plain JSON endpoint with per-currency buy/sell.
-    raw = _bank_http_get("https://service.dsbtools.com/exchange/rates")
-    d = json.loads(raw)["valuta"]
-    return ((float(d["USD"]["buy"]), float(d["USD"]["sell"])),
-            (float(d["EUR"]["buy"]), float(d["EUR"]["sell"])))
+    # New dsb.sr (30 Dec 2026): the site reads /assets/exchange-rates.json, where "valuta" is
+    # a list of {"name", "buy", "sell"} strings. The old service.dsbtools.com endpoint is gone.
+    # Backup: the "Handelskoersen" table (Valuta | Aankoop | Verkoop) at the top of the homepage.
+    def _pick(rows):
+        got = {}
+        for name, buy, sell in rows:
+            code = str(name).strip().upper()
+            if code not in ("USD", "EUR") or code in got:
+                continue
+            try:
+                b, v = float(str(buy).replace(",", ".")), float(str(sell).replace(",", "."))
+            except ValueError:
+                continue
+            if 5 < b <= v < 500:
+                got[code] = (b, v)
+        if len(got) != 2:
+            raise ValueError("USD/EUR rows not found")
+        return got["USD"], got["EUR"]
+    try:
+        d = json.loads(_bank_http_get("https://www.dsb.sr/assets/exchange-rates.json"))
+        return _pick((r["name"], r["buy"], r["sell"]) for r in d["valuta"])
+    except Exception as e:
+        print(f"  DSB rates file error: {e} (trying the homepage table)")
+    rows = []
+    for tbl in re.findall(r"<table[^>]*>(.*?)</table>", _bank_http_get("https://www.dsb.sr/"), re.DOTALL | re.IGNORECASE):
+        head = re.sub(r"<[^>]+>", " ", tbl).lower()
+        if "aankoop" in head and "verkoop" in head:
+            rows += [c[:3] for c in _bank_table_rows(tbl) if len(c) >= 3]
+    return _pick(rows)
 
 def _fetch_hakrinbank_rates():
     # Foreign-exchange page: target the table with Purchase/Sale columns
@@ -6858,7 +6882,7 @@ def fetch_bank_rates():
     """
     USD/EUR buy-sell from four commercial banks, scraped from each bank's own
     published rates (Finabank giro table, Hakrinbank and Republic rate tables,
-    DSB JSON endpoint). Every live answer is kept in data/bank_rates_last_good.json.
+    DSB rates file). Every live answer is kept in data/bank_rates_last_good.json.
     A bank whose fetch fails shows that copy (live False) while it is younger than
     BANK_STALE_H hours; older or missing = the bank is left out of the list, so the
     page, converter and app feed never show months-old rates. It returns by itself
