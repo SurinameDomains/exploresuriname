@@ -7893,8 +7893,8 @@
   },
   {
     "slug": "hes-ds",
-    "name": "HES DS",
-    "description": "HES-D's is a barbecue restaurant on Johannes Mungrastraat in Paramaribo, part of the HES-D's BBQ chain serving barbecue, burgers and fries.",
+    "name": "HES-D's BBQ Johannes Mungrastraat",
+    "description": "HES-D's BBQ Johannes Mungrastraat is the sausage branch of the HES-D's BBQ chain in Paramaribo. You buy HES-D's own sausages here by the piece.",
     "category": "",
     "location": "Paramaribo",
     "address": "Etnalaan, Johannes Mungrastraat, Paramaribo",
@@ -7907,8 +7907,8 @@
   },
   {
     "slug": "hes-ds-2",
-    "name": "HES DS 2",
-    "description": "HES DS 2 is the Latour branch of HES-D's BBQ, located on Latourweg in Paramaribo. It serves barbecued chicken, pork, spare ribs and baby back ribs, along with fries, satay and sausages from its sausage stand.",
+    "name": "HES-D's BBQ Latour",
+    "description": "HES-D's BBQ Latour is the Latour branch of HES-D's BBQ, located on Latourweg in Paramaribo. It serves barbecued chicken, pork, spare ribs and baby back ribs, along with fries, satay and sausages from its sausage stand.",
     "category": "",
     "location": "Paramaribo",
     "address": "Hoek Latourweg & Mathoera Doebeweg, Paramaribo",
@@ -7921,8 +7921,8 @@
   },
   {
     "slug": "hes-ds-3",
-    "name": "HES DS 3",
-    "description": "HES DS 3 is the Kwatta branch of HES-D's BBQ, located at Kwattaweg 772 in Paramaribo. It serves barbecued chicken, pork, spare ribs and baby back ribs, along with fries, satay and sausages from its sausage stand.",
+    "name": "HES-D's BBQ Kwattaweg",
+    "description": "HES-D's BBQ Kwattaweg is the Kwatta branch of HES-D's BBQ, located at Kwattaweg 772 in Paramaribo. It serves barbecued chicken, pork, spare ribs and baby back ribs, along with fries, satay and sausages from its sausage stand.",
     "category": "",
     "location": "Paramaribo",
     "address": "Kwattaweg 772, Paramaribo",
@@ -7932,6 +7932,34 @@
     "main_image": "https://exploresuriname.com/images/hes-ds-3.webp",
     "facebook": "https://www.facebook.com/HESDSBBQ/",
     "hours": "Mo-Th 17:00-24:00; Fr-Sa 17:00-01:00"
+  },
+  {
+    "slug": "hes-ds-ringweg",
+    "name": "HES-D's BBQ Ringweg-Noord",
+    "description": "HES-D's BBQ Ringweg-Noord is the main branch of the HES-D's BBQ chain, at Ringweg-Noord 108 in Paramaribo. It serves barbecue, fries, sausages and drinks. You can order online for pickup or delivery.",
+    "category": "",
+    "location": "Paramaribo",
+    "address": "Ringweg-Noord 108, Paramaribo",
+    "phone": "+597 878-6457",
+    "website": "https://www.hes-d.com/",
+    "email": "info@hesdsbbq.com",
+    "main_image": "https://exploresuriname.com/images/hes-ds-2.webp",
+    "facebook": "https://www.facebook.com/HESDSBBQ/",
+    "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00"
+  },
+  {
+    "slug": "hes-ds-wolframstraat",
+    "name": "HES-D's BBQ Wolframstraat",
+    "description": "HES-D's BBQ Wolframstraat is an evening branch of the HES-D's BBQ chain, on the corner of Jozef Israëlstraat and Wolframstraat in Paramaribo. It serves barbecue, fries and sausages.",
+    "category": "",
+    "location": "Paramaribo",
+    "address": "Hoek Jozef Israëlstraat & Wolframstraat, Paramaribo",
+    "phone": "+597 846-4072",
+    "website": "https://www.hes-d.com/",
+    "email": "info@hesdsbbq.com",
+    "main_image": "https://exploresuriname.com/images/hes-ds-2.webp",
+    "facebook": "https://www.facebook.com/HESDSBBQ/",
+    "hours": "Mo-Sa 16:00-24:00"
   },
   {
     "slug": "het-geologisch-museum",
@@ -18398,19 +18426,6 @@
     "website": "https://tcfnv.com/",
     "email": "Info@tcfnv.com",
     "main_image": ""
-  },
-  {
-    "slug": "teasee",
-    "name": "Teasee",
-    "description": "Teasee is a tea house on Van Roseveltkade in Paramaribo with a tea shop and café, tea workshops and ceremonies, a gift shop and a mini library, and it hosts high teas and private events.",
-    "category": "",
-    "location": "Paramaribo",
-    "address": "Van Roseveltkade 36, Paramaribo",
-    "phone": "+5978860601",
-    "website": "",
-    "email": "",
-    "main_image": "https://socialsuriname.com/wp-content/uploads/2025/01/Teasee.webp",
-    "facebook": "https://www.facebook.com/teaseesuriname/"
   },
   {
     "slug": "technovate-nv",

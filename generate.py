@@ -1034,6 +1034,8 @@ _IMGS = {
     'hammer-nail-trading': 'https://exploresuriname.com/images/hammer-nail-trading.webp',
     'hes-ds-2': 'https://exploresuriname.com/images/hes-ds-2.webp',
     'hes-ds-3': 'https://exploresuriname.com/images/hes-ds-3.webp',
+    'hes-ds-ringweg': 'https://exploresuriname.com/images/hes-ds-2.webp',
+    'hes-ds-wolframstraat': 'https://exploresuriname.com/images/hes-ds-2.webp',
     'infinity-holding': 'https://exploresuriname.com/images/infinity-holding.webp',
     'ires-property-agency-nv': 'https://exploresuriname.com/images/ires-property-agency-nv.webp',
     'kangoeroe-high': 'https://exploresuriname.com/images/kangoeroe-high.webp',
@@ -4247,6 +4249,7 @@ def _subcat_raw(slug, main_cat=""):
         'alegria':'bars-lounges','ciranos':'bars-lounges','le-den':'bars-lounges',
         'lobby':'bars-lounges','sun-ice':'bakeries-sweets','x-avenue':'local-caribbean',
         'hes-ds':'fast-food','hes-ds-2':'fast-food','hes-ds-3':'fast-food',
+        'hes-ds-ringweg':'fast-food','hes-ds-wolframstraat':'fast-food',
         # retail → Shopping page
         'maze':'fashion-clothing','max-n-co':'fashion-clothing','jjs-place-zuid':'events-party',
         'itrendzz':'electronics','wow-plus':'malls-markets','pandie':'other',
@@ -4972,7 +4975,7 @@ def _make_biz(slug):
             "image": _biz_img(slug) or _fdet.get("photo_url", ""),
             "subcat": _subcat(slug)}
 
-RESTAURANTS = [b for slug in ["a-la-john", "aaras-cafe", "ac-bar-restaurant", "ace-restaurant-lounge", "ayo-river-lounge", "baka-foto-restaurant", "bar-qle", "bar-zuid", "bella-italia", "big-tex", "bingo-pizza-coppename", "bingo-pizza-kwatta", "bistro-brwni", "bistro-don-julio", "bistro-lequatorze", "bloom-wellness-cafe", "blue-grand-cafe", "bori-tori", "boss-burgers", "burger-king-centrum", "burger-king-latour", "cafe-amsterdam", "chi-min", "cinnagirl", "coffee-mama", "cookie-closet", "cupcake-fantasy", "cy-coffee", "d-mighty-view-lounge", "de-gadri", "de-spot", "de-verdieping", "dlish", "dolce-bella-cafe", "eethuis-liv", "el-patron-latin-grill", "elev8te", "elines-pizza", "etembe-rainforest-restaurant", "ettores-pizza-kitchen", "flavor-restaurant", "frygri", "garden-of-eden", "georgies-bar-chill", "goe-thai-noodle-bar", "goldenwings", "habco-delight", "habco-delight-north", "hard-rock-cafe-suriname", "holy-moly", "jadore-cafe-grill", "jage-caffe", "jage-caffe-2", "joey-ds", "joosje-roti-shop", "julias-food", "karans-indian-food", "kfc-ims", "kfc-kwatta", "kfc-lallarookh", "kfc-latour", "kfc-lelydorp", "kfc-meerzorg", "kfc-waterkant", "kfc-wilhelminastraat", "kong-nam-snack", "krioro", "kushiyaki-the-next-episode", "kwan-tai-restaurant", "kwan-tai-restaurant-2", "kyu-pho-grill", "lamour-restaurant", "las-tias", "lees-korean-grill", "leiding-1-restaurant", "lucky-twins-restaurant", "maharaja-palace", "matcha-loft", "mcdonalds-centrum", "mcdonalds-hermitage-mall", "mezze-suriname", "mickis-palace-noord", "mickis-palace-zuid", "mighty-racks", "mingle-paramaribo", "mingle-sushi", "moka-coffeebar", "moments-restaurant", "muntjes-take-out-juniors-place", "murphys-irish-pub", "naskip", "naskip-2", "naskip-3", "naskip-4", "naskip-5", "new-suriname-dream-cafe", "norrii-zushii", "numa-cafe", "oasis-restaurant", "ogi-teppanyaki-sushi-bar", "okopipi-tropical-grill", "olive-multi-cuisine-restaurant", "overdoughsed-suriname", "padre-nostro-italian-restaurant", "pane-e-vino", "pannekoek-en-poffertjes-cafe", "passie-food-and-wines", "petisco-restaurant", "petit-bouchon", "pizza-hut-leysweg", "pizza-hut-south", "pizza-hut-wilhelminastraat", "pizza-mafia", "popeyes-centrum", "popeyes-lelydorp", "popeyes-tbl", "popeyes-wilhelminastraat", "raja-ji", "restaurant-lhermitage", "restaurant-sarinah", "restoran-bibit", "ricos-a-gladiator-foodtruck", "ritas-roti-shop", "rolines-de-waag", "roopram-roti-shop", "sakura", "samba-cafe", "saras-brunch-cafe", "sizzler-midnight-grill", "sizzlers-signature", "souposo", "south-america-hot-pot", "spice-quest", "squeezy-hot-pot-restaurant", "subway", "subway-2", "subway-3", "sugar", "sushi-ya", "sweet-tooth-pastries", "sweetie-coffee", "tapauku-terras", "tastelicious", "tasty-fresh-food-coffee-bar", "teasee", "the-bakery-house", "the-coffee-box", "the-coffee-box-north", "the-coffee-hobbyist", "the-maillard-cafe", "the-old-garage", "the-sweetest-thing", "three-little-beans", "tipsy-bar-lounge", "tirzahs-patisserie", "tori-oso", "tout-tout-petit", "twins-pizza-burgers", "u-s-bakery", "uitkijk-riverlounge-cafe", "viva-mexico", "warung-resa-centrum", "warung-soepy-ann", "wollys", "wollys-2", "wollys-3", "zeg-ijsje", "zus-zo-cafe", "guru-rotishop", "shlx-cafe", "alegria", "lobby", "ciranos", "sun-ice", "x-avenue", "hes-ds", "hes-ds-2", "hes-ds-3", "bbq-bar-hermitage", "beelys-pastry", "chicking", "crazy-churros", "dough-re-mi", "elements-restaurant-lounge", "krispy", "livorno-snacks-broodjes-winkel", "momo-korean-fried-chicken", "raytjes-kukru", "rustique-grill", "sundae-bliss", "sweets-brews-by-nass", "tian-you-paranam", "tulip-cafeteria", "warung-blauwtjie", "warung-oetomo", "fast-fresh-centrum", "fast-fresh-beekhuizen", "fast-fresh-dijkveld", "locacion-lounge-bar", "meat-at-midnight", "dim-sum-cuisine", "warung-mbah-paidjah", "op-smaak-food-services", "anthonys-corner", "candys-bar-restaurant", "jamz-lounge", "mirosso", "my-bakery", "t-vat-sidewalk-cafe", "the-ramada-rooftop-lounge-bar", "brasa-suriname", "pot-cova", "andjiros", "combe-bazaar", "fernandes-bakkery-nv", "wan-bon-biri", "wing-hung-cake-shop", "amits-sport-cafe", "hollandia-bakkerij-north", "hollandia-bakkerij-south", "coco-cafe", "de-pier-torarica"] for b in [_make_biz(slug)] if b]
+RESTAURANTS = [b for slug in ["a-la-john", "aaras-cafe", "ac-bar-restaurant", "ace-restaurant-lounge", "ayo-river-lounge", "baka-foto-restaurant", "bar-qle", "bar-zuid", "bella-italia", "big-tex", "bingo-pizza-coppename", "bingo-pizza-kwatta", "bistro-brwni", "bistro-don-julio", "bistro-lequatorze", "bloom-wellness-cafe", "blue-grand-cafe", "bori-tori", "boss-burgers", "burger-king-centrum", "burger-king-latour", "cafe-amsterdam", "chi-min", "cinnagirl", "coffee-mama", "cookie-closet", "cupcake-fantasy", "cy-coffee", "d-mighty-view-lounge", "de-gadri", "de-spot", "de-verdieping", "dlish", "dolce-bella-cafe", "eethuis-liv", "el-patron-latin-grill", "elev8te", "elines-pizza", "etembe-rainforest-restaurant", "ettores-pizza-kitchen", "flavor-restaurant", "frygri", "garden-of-eden", "georgies-bar-chill", "goe-thai-noodle-bar", "goldenwings", "habco-delight", "habco-delight-north", "hard-rock-cafe-suriname", "holy-moly", "jadore-cafe-grill", "jage-caffe", "jage-caffe-2", "joey-ds", "joosje-roti-shop", "julias-food", "karans-indian-food", "kfc-ims", "kfc-kwatta", "kfc-lallarookh", "kfc-latour", "kfc-lelydorp", "kfc-meerzorg", "kfc-waterkant", "kfc-wilhelminastraat", "kong-nam-snack", "krioro", "kushiyaki-the-next-episode", "kwan-tai-restaurant", "kwan-tai-restaurant-2", "kyu-pho-grill", "lamour-restaurant", "las-tias", "lees-korean-grill", "leiding-1-restaurant", "lucky-twins-restaurant", "maharaja-palace", "matcha-loft", "mcdonalds-centrum", "mcdonalds-hermitage-mall", "mezze-suriname", "mickis-palace-noord", "mickis-palace-zuid", "mighty-racks", "mingle-paramaribo", "mingle-sushi", "moka-coffeebar", "moments-restaurant", "muntjes-take-out-juniors-place", "murphys-irish-pub", "naskip", "naskip-2", "naskip-3", "naskip-4", "naskip-5", "new-suriname-dream-cafe", "norrii-zushii", "numa-cafe", "oasis-restaurant", "ogi-teppanyaki-sushi-bar", "okopipi-tropical-grill", "olive-multi-cuisine-restaurant", "overdoughsed-suriname", "padre-nostro-italian-restaurant", "pane-e-vino", "pannekoek-en-poffertjes-cafe", "passie-food-and-wines", "petisco-restaurant", "petit-bouchon", "pizza-hut-leysweg", "pizza-hut-south", "pizza-hut-wilhelminastraat", "pizza-mafia", "popeyes-centrum", "popeyes-lelydorp", "popeyes-tbl", "popeyes-wilhelminastraat", "raja-ji", "restaurant-lhermitage", "restaurant-sarinah", "restoran-bibit", "ricos-a-gladiator-foodtruck", "ritas-roti-shop", "rolines-de-waag", "roopram-roti-shop", "sakura", "samba-cafe", "saras-brunch-cafe", "sizzler-midnight-grill", "sizzlers-signature", "souposo", "south-america-hot-pot", "spice-quest", "squeezy-hot-pot-restaurant", "subway", "subway-2", "subway-3", "sugar", "sushi-ya", "sweet-tooth-pastries", "sweetie-coffee", "tapauku-terras", "tastelicious", "tasty-fresh-food-coffee-bar", "the-bakery-house", "the-coffee-box", "the-coffee-box-north", "the-coffee-hobbyist", "the-maillard-cafe", "the-old-garage", "the-sweetest-thing", "three-little-beans", "tipsy-bar-lounge", "tirzahs-patisserie", "tori-oso", "tout-tout-petit", "twins-pizza-burgers", "u-s-bakery", "uitkijk-riverlounge-cafe", "viva-mexico", "warung-resa-centrum", "warung-soepy-ann", "wollys", "wollys-2", "wollys-3", "zeg-ijsje", "zus-zo-cafe", "guru-rotishop", "shlx-cafe", "alegria", "lobby", "ciranos", "sun-ice", "x-avenue", "hes-ds", "hes-ds-2", "hes-ds-3", "hes-ds-ringweg", "hes-ds-wolframstraat", "bbq-bar-hermitage", "beelys-pastry", "chicking", "crazy-churros", "dough-re-mi", "elements-restaurant-lounge", "krispy", "livorno-snacks-broodjes-winkel", "momo-korean-fried-chicken", "raytjes-kukru", "rustique-grill", "sundae-bliss", "sweets-brews-by-nass", "tian-you-paranam", "tulip-cafeteria", "warung-blauwtjie", "warung-oetomo", "fast-fresh-centrum", "fast-fresh-beekhuizen", "fast-fresh-dijkveld", "locacion-lounge-bar", "meat-at-midnight", "dim-sum-cuisine", "warung-mbah-paidjah", "op-smaak-food-services", "anthonys-corner", "candys-bar-restaurant", "jamz-lounge", "mirosso", "my-bakery", "t-vat-sidewalk-cafe", "the-ramada-rooftop-lounge-bar", "brasa-suriname", "pot-cova", "andjiros", "combe-bazaar", "fernandes-bakkery-nv", "wan-bon-biri", "wing-hung-cake-shop", "amits-sport-cafe", "hollandia-bakkerij-north", "hollandia-bakkerij-south", "coco-cafe", "de-pier-torarica"] for b in [_make_biz(slug)] if b]
 
 HOTELS = [b for slug in ["afobaka-resort", "akira-overwater-resort", "kodouffi-tapawatra-resort", "tio-boto-eco-resort", "bronbella-villa-residence", "courtyard-by-marriott", "eco-resort-miano", "eco-torarica", "holland-lodge", "hotel-palacio", "hotel-peperpot", "houttuyn-wellness-river-resort", "jacana-amazon-wellness-resort", "oxygen-resort", "royal-brasil-hotel", "royal-breeze-hotel-paramaribo", "royal-torarica", "taman-indah-resort", "the-golden-truly-hotel", "tiny-house-tropical-appartment", "torarica-resort", "villa-famiri", "waterland-suites", "zeelandia-suites", "anaula-nature-resort", "atlantis-hotel-casino", "danpaati-river-lodge", "greenheart-boutique-hotel", "guesthouse-albergoalberga", "guesthouse-albina", "hotel-north-resort", "kabalebo-nature-resort", "kimboto", "marina-resort-waterland", "overbridge-river-resort", "radisson-hotel", "ramada-paramaribo-princess", "residence-inn-nickerie", "residence-inn-paramaribo", "savannah-casino-hotel", "tropicana-hotel-casino-suriname", "tucan-resort-and-spa", "villas-paramaribo", "alafasi-botopasi-lodge", "alkebuland-resort", "amazonica-bungalows", "anjuli-nature-resort", "apetina-eco-river-resort", "awarradam-jungle-lodge", "bakaaboto-nature-resort", "biharies-resort", "blanche-marie-nature-resort", "braumuller-nature-resort", "capella-nature-eco-resort", "caribo-beach-resort", "carmelitas-nature-resort", "casa-blanca-hotel", "chotelal-sons-resort", "colonial-resort-n-v", "da-kaboera-resort", "elegance-hotel-casino", "fallawatra-green-resort", "gess-hotel", "golden-west-hotel-casino", "green-village-resort", "guesthouse-amice", "gunsi-eco-resort-tei-wei", "harbour-resort-domburg", "hotel-botopassie", "hotel-cactus", "hotel-de-luifel", "hotel-en-restaurant-concorde", "hotel-paramuru", "hotel-perola", "hotel-tyche", "jadah-lauren-resort", "jungle-lodge-palumeu", "jungle-resort-pingpe-suriname", "kana-r-resort", "kekemba-resort-paramaribo", "kimberlys-vip-resort", "koina-resort", "luxury-resort-surinat", "maretraite-hotel", "marinalex-resort-waterpark", "marowijne-resort", "melilew-boutique-hotel", "menimi-eco-resort", "millies-resort", "mtc-resort", "new-babunhol-river-resort", "nirvana-business-hotel", "octopus-resort-suriname", "owos-resort", "pension-asia-inn", "q-inn-boutique-hotel-paramaribo", "queens-hotel", "recreatieoord-tropic-resort", "royal-inn-suriname-hotel-casino", "savoie-hotel-apartments", "shiritjo-lodge-tours", "silver-moon-resort", "spanhoek-boutique-hotel", "ston-eiland-resort", "sun-smile-hotel-apartments", "suriname-tulip-hotel", "sutopia-resort", "the-ark-hotel", "tran-elite-hotel-apartments", "twenty4-hostel", "urusji-lodge", "victorious-eco-resort", "village-park-33", "yasmin-luxury-resort", "zeedijk-resort-nickerie", "101-suites", "joah-inn-appartementen", "nazubs-suites", "rachels-apartments", "sheva-hotel", "tropical-breeze-apartments", "nr-1-spot", "yogh-hospitality", "tranquil-at-mamba-republiek", "knini-paati"] for b in [_make_biz(slug)] if b]
 
@@ -5025,7 +5028,7 @@ _CHAIN_GROUPS = {
     "Kwan Tai":                      ["kwan-tai-restaurant", "kwan-tai-restaurant-2"],
     "Micki's Palace":                ["mickis-palace-noord", "mickis-palace-zuid"],
     "The Coffee Box":                ["the-coffee-box", "the-coffee-box-north"],
-    "HES DS":                        ["hes-ds", "hes-ds-2", "hes-ds-3"],
+    "HES-D's BBQ":                    ["hes-ds", "hes-ds-ringweg", "hes-ds-2", "hes-ds-3", "hes-ds-wolframstraat"],
     "Hakrinbank":                    ["hakrinbank", "hakrinbank-flora", "hakrinbank-latour", "hakrinbank-nickerie", "hakrinbank-nieuwe-haven", "hakrinbank-tamanredjo", "hakrinbank-tourtonne"],
     "DSB":                           ["de-surinaamsche-bank-hoofdkantoor", "de-surinaamsche-bank-hermitage-mall", "de-surinaamsche-bank-lelydorp", "de-surinaamsche-bank-ma-retraite", "de-surinaamsche-bank-nickerie", "de-surinaamsche-bank-nieuwe-haven"],
     "Republic Bank":                 ["republic-bank-head-office", "republic-bank-jozef-israelstraat", "republic-bank-kernkampweg", "republic-bank-nickerie", "republic-bank-vant-hogerhuysstraat", "republic-bank-zorg-en-hoop"],
@@ -5762,7 +5765,11 @@ with open(os.path.join(_SV_DIR, "search_ui.js"), encoding="utf-8") as _svf:
     _SV2_JS += "\n" + _svf.read()
 assert "</script" not in _SV2_JS.lower(), "search JS must not contain a closing script tag"
 
+# Spellings people type that the name does not contain.
+_SI_ALSO = {"listing/hes-ds/": "hesds hesdsbbq"}
 for _e in _SI_LIST:
+    if _e["u"] in _SI_ALSO:
+        _e["k"] = ((_e.get("k") or "") + " " + _SI_ALSO[_e["u"]]).strip()
     _alias = _CHAIN_HUB_ALIAS.get(_e["u"])
     if _alias and _alias.lower() not in (_e.get("k") or ""):
         _e["k"] = ((_e.get("k") or "") + " " + _alias).strip().lower()
@@ -7657,44 +7664,52 @@ PAGE_HEAD = """\
   <script>
   /* PWA install (29 Oct 2026): phones and tablets only, never on desktop.
      Android/Chromium: our bar + the browser's own install dialog (beforeinstallprompt).
-     iPhone/iPad: Apple offers no install API, so the bar opens a 3-step guide matched to the
-     browser (Safari 26+, older Safari, Chrome) with the button names in the phone's language. */
+     iPhone/iPad (30 Dec 2026): bar and menu button open the App Store (the app needs iOS 16.4).
+     Older iPhones, and the rain alert card on the Weather page (web push only works from the
+     Home Screen), keep the 3-step Home Screen guide matched to the browser (Safari 26+, older
+     Safari, Chrome) with the button names in the phone's language. */
   (function(){
-    var DKEY="esr_pwa_dismiss", dp=null, bar=null, sheet=null;
+    var DKEY="esr_pwa_dismiss", STORE="https://apps.apple.com/app/id6846880337", dp=null, bar=null, sheet=null;
     var UA=navigator.userAgent||"";
     var PL=((document.documentElement.getAttribute("lang")||"en")+"").toLowerCase().slice(0,2);
     var T={
-      en:{tA:"Install Explore Suriname",sA:"Live SRD rates and offline access on your home screen.",go:"Install",
+      en:{tS:"Get the Explore Suriname app",sS:"Rates, weather, events and radio. Free in the App Store.",
+          tA:"Install Explore Suriname",sA:"Live SRD rates and offline access on your home screen.",go:"Install",
           tI:"Put Explore Suriname on your Home Screen",sI:"Opens full screen like an app. Free, no App Store.",how:"Show me how",
           hd:"Add to your Home Screen in 3 taps",ok:"Got it",x:"Close",
           s26:["Tap {dots} next to the address bar, then tap {share}.","Scroll down and tap {add}.","Keep the web app switch on and tap {addbtn}."],
           sOld:["Tap the Share button {shareic} in the toolbar.","Scroll down and tap {add}.","Tap {addbtn}. The icon now sits on your Home Screen."],
           sCr:["Tap the Share button {shareic} next to the address bar.","Tap {add} (scroll down if needed).","Tap {addbtn}."]},
-      nl:{tA:"Installeer Explore Suriname",sA:"Live SRD-koersen en offline toegang op je beginscherm.",go:"Installeren",
+      nl:{tS:"Download de Explore Suriname-app",sS:"Koersen, weer, events en radio. Gratis in de App Store.",
+          tA:"Installeer Explore Suriname",sA:"Live SRD-koersen en offline toegang op je beginscherm.",go:"Installeren",
           tI:"Zet Explore Suriname op je beginscherm",sI:"Opent schermvullend als een app. Gratis, zonder App Store.",how:"Laat zien hoe",
           hd:"In 3 tikken op je beginscherm",ok:"Begrepen",x:"Sluiten",
           s26:["Tik op {dots} naast de adresbalk en daarna op {share}.","Scroll omlaag en tik op {add}.","Laat de webapp-schakelaar aan en tik op {addbtn}."],
           sOld:["Tik op de deelknop {shareic} in de werkbalk.","Scroll omlaag en tik op {add}.","Tik op {addbtn}. Het icoon staat nu op je beginscherm."],
           sCr:["Tik op de deelknop {shareic} naast de adresbalk.","Tik op {add} (scroll zo nodig omlaag).","Tik op {addbtn}."]},
-      es:{tA:"Instala Explore Suriname",sA:"Tipos de cambio del SRD en vivo y acceso sin conexión en tu pantalla de inicio.",go:"Instalar",
+      es:{tS:"Descarga la app de Explore Suriname",sS:"Tipos de cambio, clima, eventos y radio. Gratis en el App Store.",
+          tA:"Instala Explore Suriname",sA:"Tipos de cambio del SRD en vivo y acceso sin conexión en tu pantalla de inicio.",go:"Instalar",
           tI:"Pon Explore Suriname en tu pantalla de inicio",sI:"Se abre a pantalla completa como una app. Gratis, sin App Store.",how:"Muéstrame cómo",
           hd:"En tu pantalla de inicio en 3 toques",ok:"Entendido",x:"Cerrar",
           s26:["Toca {dots} junto a la barra de direcciones y luego {share}.","Desplázate hacia abajo y toca {add}.","Deja activado el interruptor de app web y toca {addbtn}."],
           sOld:["Toca el botón Compartir {shareic} en la barra de herramientas.","Desplázate hacia abajo y toca {add}.","Toca {addbtn}. El icono aparecerá en tu pantalla de inicio."],
           sCr:["Toca el botón Compartir {shareic} junto a la barra de direcciones.","Toca {add} (desplázate hacia abajo si hace falta).","Toca {addbtn}."]},
-      fr:{tA:"Installer Explore Suriname",sA:"Taux du SRD en direct et accès hors ligne sur votre écran d’accueil.",go:"Installer",
+      fr:{tS:"Téléchargez l’app Explore Suriname",sS:"Taux, météo, événements et radio. Gratuit sur l’App Store.",
+          tA:"Installer Explore Suriname",sA:"Taux du SRD en direct et accès hors ligne sur votre écran d’accueil.",go:"Installer",
           tI:"Ajoutez Explore Suriname à votre écran d’accueil",sI:"S’ouvre en plein écran comme une app. Gratuit, sans App Store.",how:"Comment faire",
           hd:"Sur votre écran d’accueil en 3 gestes",ok:"Compris",x:"Fermer",
           s26:["Touchez {dots} à côté de la barre d’adresse, puis {share}.","Faites défiler et touchez {add}.","Laissez l’option app web activée et touchez {addbtn}."],
           sOld:["Touchez le bouton Partager {shareic} dans la barre d’outils.","Faites défiler et touchez {add}.","Touchez {addbtn}. L’icône apparaît sur votre écran d’accueil."],
           sCr:["Touchez le bouton Partager {shareic} à côté de la barre d’adresse.","Touchez {add} (faites défiler si besoin).","Touchez {addbtn}."]},
-      pt:{tA:"Instale o Explore Suriname",sA:"Câmbio do SRD ao vivo e acesso offline na sua tela de início.",go:"Instalar",
+      pt:{tS:"Baixe o app Explore Suriname",sS:"Câmbio, clima, eventos e rádio. Grátis na App Store.",
+          tA:"Instale o Explore Suriname",sA:"Câmbio do SRD ao vivo e acesso offline na sua tela de início.",go:"Instalar",
           tI:"Coloque o Explore Suriname na sua tela de início",sI:"Abre em tela cheia como um app. Grátis, sem App Store.",how:"Mostrar como",
           hd:"Na sua tela de início em 3 toques",ok:"Entendi",x:"Fechar",
           s26:["Toque em {dots} ao lado da barra de endereço e depois em {share}.","Role para baixo e toque em {add}.","Deixe a opção de app web ativada e toque em {addbtn}."],
           sOld:["Toque no botão Compartilhar {shareic} na barra de ferramentas.","Role para baixo e toque em {add}.","Toque em {addbtn}. O ícone aparece na sua tela de início."],
           sCr:["Toque no botão Compartilhar {shareic} ao lado da barra de endereço.","Toque em {add} (role para baixo se precisar).","Toque em {addbtn}."]},
-      zh:{tA:"安装 Explore Suriname",sA:"在主屏幕上查看实时 SRD 汇率，离线也能用。",go:"安装",
+      zh:{tS:"下载 Explore Suriname App",sS:"汇率、天气、活动和电台。可在 App Store 免费下载。",
+          tA:"安装 Explore Suriname",sA:"在主屏幕上查看实时 SRD 汇率，离线也能用。",go:"安装",
           tI:"把 Explore Suriname 添加到主屏幕",sI:"像 App 一样全屏打开。免费，无需 App Store。",how:"查看步骤",
           hd:"三步添加到主屏幕",ok:"知道了",x:"关闭",
           s26:["轻点地址栏旁的 {dots}，再轻点{share}。","向下滚动，轻点{add}。","保持网页 App 开关打开，然后轻点{addbtn}。"],
@@ -7738,9 +7753,18 @@ PAGE_HEAD = """\
       var i=UA.indexOf("Version/"),v=i<0?0:parseInt(UA.substr(i+8),10)||0;
       return v>=26?"s26":"sOld";
     }
-    var MOBILE=isMobile(), IOSK=iosKind();
+    /* the App Store app runs on iOS/iPadOS 16.4 and newer (an iPad that poses as a Mac only shows its Safari version) */
+    function iosStore(){
+      if(!isAppleTouch())return false;
+      var m=/ OS ([0-9]+)_([0-9]+)/.exec(UA)||/Version[/]([0-9]+)[.]([0-9]+)/.exec(UA);
+      return !m||+m[1]>16||(+m[1]===16&&+m[2]>=4);
+    }
+    /* pages opened inside our own app carry this style tag: never offer the app there */
+    function inApp(){return !!document.getElementById("esr-app-css");}
+    var MOBILE=isMobile(), IOSK=iosKind(), IOSS=iosStore();
+    if(IOSS)DKEY="esr_app_dismiss";
     function track(n,p){
-      p=p||{};p.pwa_platform=IOSK?("ios-"+IOSK):(/Android/i.test(UA)?"android":"other");
+      p=p||{};p.pwa_platform=IOSS?"ios-store":IOSK?("ios-"+IOSK):(/Android/i.test(UA)?"android":"other");
       var tries=0;
       (function send(){
         var d=window.dataLayer||[],ok=false;
@@ -7758,6 +7782,8 @@ PAGE_HEAD = """\
               .replace("{add}",IC_ADD+"<b>"+lb.add+"</b>")
               .replace("{addbtn}","<b>"+lb.addbtn+"</b>");
     }
+    /* someone who went to the App Store is not asked again for half a year */
+    function toStore(from){track("pwa_install_click",{pwa_from:from});try{localStorage.setItem(DKEY,String(Date.now()+14342400000));}catch(e){}remove();}
     function openSheet(){
       if(sheet||!IOSK)return;
       remove();
@@ -7780,18 +7806,19 @@ PAGE_HEAD = """\
       track("pwa_ios_steps");
     }
     function show(mode,force){
-      if(!MOBILE||bar||sheet||(!force&&isDismissed())||isStandalone())return;
+      if(!MOBILE||bar||sheet||(!force&&isDismissed())||isStandalone()||inApp())return;
       if(!document.body){document.addEventListener("DOMContentLoaded",function(){show(mode,force);});return;}
       bar=document.createElement("div");
-      bar.id="pwa-bar";bar.setAttribute("role","dialog");bar.setAttribute("aria-label",mode==="ios"?t.tI:t.tA);
+      bar.id="pwa-bar";bar.setAttribute("role","dialog");bar.setAttribute("aria-label",mode==="store"?t.tS:mode==="ios"?t.tI:t.tA);
       var ic='<img class="pwa-ic" src="/icons/icon-192.png" width="42" height="42" alt="">';
-      var tt=mode==="ios"?t.tI:t.tA, sb=mode==="ios"?t.sI:t.sA, go=mode==="ios"?t.how:t.go;
+      var tt=mode==="store"?t.tS:mode==="ios"?t.tI:t.tA, sb=mode==="store"?t.sS:mode==="ios"?t.sI:t.sA, go=mode==="ios"?t.how:t.go;
       bar.innerHTML=ic+'<div class="pwa-tx"><div class="pwa-tt">'+tt+'</div><div class="pwa-sb">'+sb+'</div></div>'+
-        '<button class="pwa-go" type="button">'+go+'</button><button class="pwa-x" type="button" aria-label="'+t.x+'">&times;</button>';
+        (mode==="store"?'<a class="pwa-go" style="text-decoration:none" href="'+STORE+'">'+go+'</a>':'<button class="pwa-go" type="button">'+go+'</button>')+'<button class="pwa-x" type="button" aria-label="'+t.x+'">&times;</button>';
       document.body.appendChild(bar);
       requestAnimationFrame(function(){requestAnimationFrame(function(){if(bar)bar.classList.add("pwa-show");});});
       track("pwa_prompt_shown");
       bar.querySelector(".pwa-go").addEventListener("click",function(){
+        if(mode==="store"){toStore("bar");return;}
         if(mode==="ios"){openSheet();return;}
         if(!dp){remove();return;}
         track("pwa_install_click");
@@ -7801,12 +7828,14 @@ PAGE_HEAD = """\
       bar.querySelector(".pwa-x").addEventListener("click",function(){track("pwa_dismiss");setDismissed();remove();});
     }
     function navEl(){return document.getElementById("pwa-nav");}
-    function revealNav(){var n=navEl();if(n&&MOBILE&&!isStandalone()){var s=n.querySelector("span");if(s)s.textContent=t.go;n.style.display="inline-flex";}}
+    function revealNav(){var n=navEl();if(n&&MOBILE&&!isStandalone()&&!inApp()){var s=n.querySelector("span");if(s)s.textContent=t.go;n.style.display="inline-flex";}}
     function hideNav(){var n=navEl();if(n)n.style.display="none";}
     window.pwaInstall=function(){
       if(dp){track("pwa_install_click",{pwa_from:"menu"});dp.prompt();dp.userChoice.then(function(c){track("pwa_install_choice",{pwa_outcome:(c&&c.outcome)||""});setDismissed();dp=null;hideNav();}).catch(function(){});return;}
+      if(IOSS){toStore("menu");window.location.href=STORE;return;}
       if(IOSK){openSheet();}
     };
+    window.pwaGuide=openSheet;   /* Home Screen steps, for the rain alert card */
     window.addEventListener("beforeinstallprompt",function(e){
       if(!MOBILE)return; /* desktop: leave Chrome/Edge's own address-bar install icon alone */
       e.preventDefault();dp=e;revealNav();show("android");
@@ -7814,8 +7843,8 @@ PAGE_HEAD = """\
     window.addEventListener("appinstalled",function(){track("pwa_installed");setDismissed();hideNav();remove();});
     if(isStandalone()){
       try{if(!sessionStorage.getItem("esr_pwa_launch")){sessionStorage.setItem("esr_pwa_launch","1");track("pwa_launch");}}catch(e){}
-    }else if(IOSK){
-      var iosInit=function(){revealNav();setTimeout(function(){show("ios");},1400);};
+    }else if(IOSS||IOSK){
+      var iosInit=function(){revealNav();setTimeout(function(){show(IOSS?"store":"ios");},1400);};
       if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",iosInit);}
       else{iosInit();}
     }
@@ -15109,6 +15138,9 @@ def build_listing_page(slug, b, brand_short=None):
         "\n</head>"
     )
 
+    # Tag above the title: the type of business ("Surinamese Restaurant"); no tag when it is unknown.
+    _hero_tag = (_l10n_span(_BRAND_TX["type"]) if (brand_short and not category)
+                 else html_lib.escape(_SEO_TYPE_LABEL.get(_subcat(slug), "") or category))
     hero = (
         '\n<body class="bg-gray-50 overflow-x-hidden">\n' +
         nav_html(prefix=_pfx) +
@@ -15123,9 +15155,8 @@ def build_listing_page(slug, b, brand_short=None):
                '\n      <span class="text-white/40">&#8250;</span>\n      <a href="' + _pfx + _BRAND_PAGES[_brand] + '.html" '
                'class="hover:text-white transition" translate="no">' + html_lib.escape(_brand) + '</a>'
                '\n      <span class="text-white/40">&#8250;</span>\n      <span class="text-white font-medium" aria-current="page">', 1)) +
-        '\n    <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-3 w-fit"'
-        '\n          style="background:var(--coral);color:#fff">' + (
-            _l10n_span(_BRAND_TX["type"]) if (brand_short and not category) else html_lib.escape(category)) + '</span>'
+        ('\n    <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-3 w-fit"'
+         '\n          style="background:var(--coral);color:#fff">' + _hero_tag + '</span>' if _hero_tag else '') +
         '\n    <h1 class="serif text-4xl sm:text-5xl font-bold text-white mb-2">' + name_e + '</h1>'
         '\n    <p class="text-white/70 text-sm">' + (
             html_lib.escape(f"{_chain['count']} locations in Suriname") if _chain
@@ -34440,7 +34471,7 @@ _PUSH_JS = r"""<script>
       var canGuide=typeof window.pwaInstall==="function"&&/Safari\//.test(UA)&&!/CriOS|FxiOS|EdgiOS|GSA|FBAN|FBAV|Instagram|musical_ly|Bytedance/.test(UA);
       var chrome=/CriOS/.test(UA);
       frame('<p class="wx-sm">'+esc(t.ios)+'</p>'+((canGuide||chrome)&&typeof window.pwaInstall==="function"?'<button type="button" class="wx-al-btn" id="wx-al-how">'+esc(t.how)+'</button>':'<p class="wx-sm wx-al-note">'+esc(t.inapp)+'</p>'));
-      var hb=document.getElementById("wx-al-how");if(hb)hb.addEventListener("click",function(){ga("push_ios_how");window.pwaInstall();});
+      var hb=document.getElementById("wx-al-how");if(hb)hb.addEventListener("click",function(){ga("push_ios_how");(window.pwaGuide||window.pwaInstall)();});
       return;
     }
     if(!can)return;                       /* old browser: no card at all */
@@ -37867,6 +37898,7 @@ if __name__ == "__main__":
 
     # ── Legacy listing redirects (renamed slugs keep their old URLs alive) ──
     _LEGACY_LISTING_REDIRECTS = {
+        "teasee":        "teasee-tea-house",    # 30 Dec 2026: same tea house; the owner's submission stays
         "9173":          "tulip-supermarket",   # duplicate listing merged
         "ford-zeelandia": "fort-zeelandia",     # slug typo fixed
         "passion-food-and-wines": "passie-food-and-wines",  # Sep 23 2026 - name is Passie, not Passion
