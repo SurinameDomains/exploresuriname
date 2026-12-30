@@ -22,6 +22,13 @@ PARTNER = False
 # Last-minute updates for the block at the top of the page (AB promised one for 31 December).
 # Newest first: {"at": "2026-12-31T09:15", "t": {"en": "...", "nl": "...", "es": ..., "zh": ..., "fr": ..., "pt": ...}}
 UPDATES = [
+    {"at": "2026-12-30T14:00", "until": "2026-12-30", "t": {
+        "en": "Street party at 't Vat tonight (30 December): DJ Fano, South South West, Xessionz, Effe Anders, Kasimex Houseband, Lingo Skoomsky and DJ Joel. From about 19:00 police divert traffic at Grote Combéweg/Henck Arronstraat and Sommelsdijckstraat/Kleine Waterstraat until the party is over.",
+        "nl": "Streetparty bij 't Vat vanavond (30 december): DJ Fano, South South West, Xessionz, Effe Anders, Kasimex Houseband, Lingo Skoomsky en DJ Joel. Vanaf ongeveer 19.00 uur leidt de politie het verkeer om bij de Grote Combéweg/Henck Arronstraat en de Sommelsdijckstraat/Kleine Waterstraat, tot het feest is afgelopen.",
+        "es": "Fiesta callejera en 't Vat esta noche (30 de diciembre): DJ Fano, South South West, Xessionz, Effe Anders, Kasimex Houseband, Lingo Skoomsky y DJ Joel. Desde las 19:00 aproximadamente, la policía desvía el tráfico en Grote Combéweg/Henck Arronstraat y Sommelsdijckstraat/Kleine Waterstraat hasta que termine la fiesta.",
+        "zh": "今晚（12月30日）'t Vat 街头派对：DJ Fano、South South West、Xessionz、Effe Anders、Kasimex Houseband、Lingo Skoomsky 和 DJ Joel。约 19:00 起至活动结束，警方在 Grote Combéweg/Henck Arronstraat 和 Sommelsdijckstraat/Kleine Waterstraat 路口实施绕行。",
+        "fr": "Fête de rue au 't Vat ce soir (30 décembre) : DJ Fano, South South West, Xessionz, Effe Anders, Kasimex Houseband, Lingo Skoomsky et DJ Joel. Dès 19 h environ, la police dévie la circulation à Grote Combéweg/Henck Arronstraat et à Sommelsdijckstraat/Kleine Waterstraat, jusqu’à la fin de la fête.",
+        "pt": "Festa de rua no 't Vat hoje à noite (30 de dezembro): DJ Fano, South South West, Xessionz, Effe Anders, Kasimex Houseband, Lingo Skoomsky e DJ Joel. A partir das 19h, aproximadamente, a polícia desvia o trânsito em Grote Combéweg/Henck Arronstraat e Sommelsdijckstraat/Kleine Waterstraat até o fim da festa."}},
     {"at": "2026-12-30T12:00", "t": {
         "en": "Road closures (police): Domineestraat closes on 30 December at 22:00, between Keizerstraat and Zwartenhovenbrugstraat. Zwartenhovenbrugstraat closes on 31 December from 08:00, between Keizerstraat and Dr. S. Redmondstraat. From 09:00 not even local traffic gets in.",
         "nl": "Wegafsluitingen (politie): de Domineestraat gaat op 30 december om 22.00 uur dicht, tussen de Keizerstraat en de Zwartenhovenbrugstraat. De Zwartenhovenbrugstraat gaat op 31 december vanaf 08.00 uur dicht, tussen de Keizerstraat en de Dr. S. Redmondstraat. Vanaf 09.00 uur mag ook bestemmingsverkeer er niet meer in.",
@@ -70,6 +77,7 @@ AREAS = [
 
 SOURCES = [("owruyarifest.com", "https://owruyarifest.com/"),
            ("Korps Politie Suriname: verkeersmaatregelen", "https://politie.sr/bekendmaking-verkeersmaatregelen-in-verband-met-owru-yari-fest-2026-en-pagara-estafette/"),
+           ("Korps Politie Suriname: wegomlegging Kleine Waterstraat", "https://politie.sr/bekendmaking-wegomlegging-kleine-waterstraat/"),
            ("Korps Politie Suriname: vuurwerkregels", "https://politie.sr/politie-wijst-op-vuurwerkregels-verkoop-en-afsteken-alleen-toegestaan-van-27-december-2026-tot-en-met-1-januari-2027/"),
            ("Suriname Times", "https://www.surinametimes.com/artikel/owru-yari-festival-zet-in-op-verdere-professionalisering-en-toeristische-ontwikkeling"),
            ("Suriname Herald 2026", "https://www.srherald.com/suriname/2026/12/18/owru-yari-fest-eindigt-eerder-en-voert-strengere-veiligheidsregels-in/"),

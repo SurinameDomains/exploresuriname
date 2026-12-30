@@ -432,11 +432,12 @@ def _toc():
             + "".join(f'<li><a href="#{a}">{tx(T[k])}</a></li>' for a, k in items) + "</ul></nav>")
 
 
-def _updates():
-    if not C.UPDATES or AFTER:
+def _updates(today):
+    ups = [u for u in C.UPDATES if u.get("until", "9999") >= today.isoformat()]   # "until" = last day to show it
+    if not ups or AFTER:
         return ""
     lis = ""
-    for u in C.UPDATES:
+    for u in ups:
         at = u["at"]
         if at[:10] == C.EDITION["date"]:      # on the day itself: the time, before that: the date
             when = f'<time datetime="{esc(at)}-03:00" translate="no">{esc(at[11:16])}</time>'
@@ -446,7 +447,7 @@ def _updates():
     return f'<section class="oy-upd" id="updates" aria-live="polite"><h2>{tx(T["upd_h"])}</h2><ol>{lis}</ol></section>'
 
 
-def _glance():
+def _glance(today):
     rows = [("g_date_l", T["g_date_v"]), ("g_time_l", T["g_time_v"]), ("g_where_l", T["g_where_v"]),
             ("g_entry_l", T["g_entry_v"]), ("g_areas_l", T["g_areas_v"]), ("g_crowd_l", T["g_crowd_v"]),
             ("g_org_l", None)]
@@ -457,7 +458,7 @@ def _glance():
         dl += f"<div>{tx(T[k], 'dt')}{dd}</div>"
     return ('<section class="oy-sec" id="glance"><div class="oy-glance">'
             f'<h2 class="oy-h2">{tx(T["glance_h"])}</h2><dl class="oy-dl">{dl}</dl>'
-            + tx(T["glance_note"], "p", "oy-note") + _updates() + "</div></section>")
+            + tx(T["glance_note"], "p", "oy-note") + _updates(today) + "</div></section>")
 
 
 def _gm(q):
@@ -695,7 +696,7 @@ def build_owru_yari_pages(ctx):
             C.FAQ[_lg].insert(0, C.AFTER_FAQ[_lg])
     events = ctx.get("events") or []
     body = ('<div class="oy">' + _hero(today) + _toc()
-            + '<main class="oy-main">' + _glance() + _map() + _programme() + "</main>"
+            + '<main class="oy-main">' + _glance(today) + _map() + _programme() + "</main>"
             + _pagara()
             + '<div class="oy-main">' + _know() + _what() + _more(events)
             + _vendors() + _plan() + _organiser() + _faq() + _sources() + _ld(site, url, today)
