@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "967b090bd0b0999e389a980361b5f94b",
+    "hash": "61872419e85541d105984dcb0a926588",
     "date": "2026-12-31",
     "v": 3
   },
@@ -29,22 +29,22 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "97d02e0b1604af42495268c8684dd5b9",
-    "date": "2026-12-30",
+    "hash": "f0d7c085af5a5b8c8ff1172e2c75fbd8",
+    "date": "2026-12-31",
     "v": 3
   },
   "static:currency.html": {
-    "hash": "54d44247139f9cfb0eb27849cfe2742a",
+    "hash": "fac8223cddd239cf90df46a552698a4e",
     "date": "2026-12-31",
     "v": 3
   },
   "static:flights.html": {
-    "hash": "e23d7ce445eccd1d25d1081b0959bd0b",
+    "hash": "b07b62700c9026a553d80bba4534b2a3",
     "date": "2026-12-31",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "46c60c18b10bcc547ee09c463b136b55",
+    "hash": "6ac7f0b59db04c3c6ed679da16c6c501",
     "date": "2026-12-31",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "6d29dce09c3466319b3608a31dbc8fad",
+    "hash": "1d987039b307f35b2c587bb0281f4403",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "e69954be4d720822deca637306d63afb",
+    "hash": "35754695d52acec3167931f9778b9c82",
     "date": "2026-12-31",
     "v": 3
   },
@@ -34477,7 +34477,7 @@
     "v": 3
   },
   "static:flight-gum42": {
-    "hash": "d0a89981689f76a3c4040e6d2d7544f4",
+    "hash": "3802913d6d9df23d9a7f02679ea0e149",
     "date": "2026-12-31",
     "v": 3
   },
@@ -37287,5 +37287,11 @@
     "hash": "fa3912850dd72c9cf24802e217468b60",
     "date": "2026-12-31",
     "v": 3
+  },
+  "m-ri": {
+    "hash": "447610344fc2e64843cf2b2d669863a0",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
   }
 }
