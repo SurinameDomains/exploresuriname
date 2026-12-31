@@ -1,36 +1,56 @@
 {
-  "last_updated": "2026-12-30T16:00:49.076753+00:00",
-  "date_label": "Today",
+  "last_updated": "2026-12-31T10:00:49.754794+00:00",
+  "date_label": "Sat 2 Jan 2027",
   "showings": [
     {
-      "time": "03:30 PM",
-      "title": "Avengers: Doomsday",
-      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
-    },
-    {
-      "time": "03:45 PM",
-      "title": "The Angry Birds Movie 3",
-      "url": "https://www.tblcinemas.com/movie/RS735402266419/the-angry-birds-movie-3"
-    },
-    {
-      "time": "04:45 PM",
+      "time": "02:00 PM",
       "title": "Avengers: Doomsday (3D)",
       "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday"
     },
     {
-      "time": "05:30 PM",
+      "time": "02:45 PM",
       "title": "King",
       "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
     },
     {
-      "time": "06:15 PM",
+      "time": "03:30 PM",
+      "title": "The Angry Birds Movie 3",
+      "url": "https://www.tblcinemas.com/movie/RS735402266419/the-angry-birds-movie-3"
+    },
+    {
+      "time": "04:15 PM",
+      "title": "Avengers: Doomsday",
+      "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
+    },
+    {
+      "time": "05:00 PM",
+      "title": "King",
+      "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
+    },
+    {
+      "time": "06:00 PM",
+      "title": "Avengers: Doomsday (3D)",
+      "url": "https://www.tblcinemas.com/movie/RS783521430129/avengers-doomsday"
+    },
+    {
+      "time": "06:45 PM",
+      "title": "King",
+      "url": "https://www.tblcinemas.com/movie/RS341519071613/king"
+    },
+    {
+      "time": "07:30 PM",
       "title": "Dune: Part Three",
       "url": "https://www.tblcinemas.com/movie/RS364753858973/dune-part-three"
     },
     {
-      "time": "07:00 PM",
+      "time": "08:15 PM",
       "title": "Avengers: Doomsday",
       "url": "https://www.tblcinemas.com/movie/RS762595197436/avengers-doomsday"
+    },
+    {
+      "time": "09:15 PM",
+      "title": "Werwulf",
+      "url": "https://www.tblcinemas.com/movie/RS732824558110/werwulf"
     }
   ],
   "source": "https://www.tblcinemas.com/films/dagschema"
