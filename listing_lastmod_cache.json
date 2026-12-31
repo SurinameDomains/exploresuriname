@@ -1,21 +1,21 @@
 {
   "static:index.html": {
-    "hash": "1c429072c5dcd5bd497a21e7e8cd4dd8",
+    "hash": "77849f97720b8299273af113e81e000c",
     "date": "2026-12-31",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "86b31a07d6306523ad5391b085986bf4",
+    "hash": "c4bd6a1d790a8ddb2d1d0dd649b5735f",
     "date": "2026-12-31",
     "v": 3
   },
   "static:hotels.html": {
-    "hash": "1bc06650d49c67779abdfa26898208e8",
+    "hash": "9df1b66da2ec5a1c51f1184755bd1f3b",
     "date": "2026-12-31",
     "v": 3
   },
   "static:activities.html": {
-    "hash": "8cbc37a89f10848b866f31ab0d906e4e",
+    "hash": "bfee6b2370d6c3cfb8ad22c4c3dd12d6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "13cfd4437cf0c604b87246b94a1ce481",
+    "hash": "acc07405a275a4f5313881603dacc2d7",
     "date": "2026-12-31",
     "v": 3
   },
   "static:services.html": {
-    "hash": "27e4a762d384df3703a6b5f37583124f",
+    "hash": "05b272a30bede615fc50734c3e9a33c1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "b85507b08ee706fe06bc381183b93069",
+    "hash": "4d4abe4abbea20fed0331f7630c91eb3",
     "date": "2026-12-31",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "9974596f620289b445b28f0aba02442d",
+    "hash": "a064bc60b60529c965f0b7b7fb7eebbd",
     "date": "2026-12-31",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "53a38f0a6dd7e998486e8cdc3b09d74d",
+    "hash": "652a83b1860c933b96335a95d21237a8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -212,7 +212,7 @@
     "v": 3
   },
   "fatum": {
-    "hash": "700b5df9ca4b4b1223ac9ebad32c0206",
+    "hash": "455ec37522c13fd67626ebdf2c1ae7d3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1088,7 +1088,7 @@
     "v": 3
   },
   "roopram-roti-shop": {
-    "hash": "9bb168374ec559e96a4e09636393f29c",
+    "hash": "e34158cd135445b0506b77daa0980065",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1163,7 +1163,7 @@
     "v": 3
   },
   "subway": {
-    "hash": "2eb7c799a813f387a41519b7fd20179f",
+    "hash": "1dd053a94ff21a5490bf5e1d39870db8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1173,7 +1173,7 @@
     "v": 3
   },
   "subway-3": {
-    "hash": "7e79318651e4de819e2b9b617361666f",
+    "hash": "93f8a73ca5d9e8de5d82e9ce4093de85",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1929,7 +1929,7 @@
     "date": "2026-10-01"
   },
   "fatum-schadeverzekering-kwatta": {
-    "hash": "fe19283236bdbb14335c7910ec35f8b8",
+    "hash": "058d5144fb6b488d4e27b0e6e7dffd9e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3485,7 +3485,7 @@
     "v": 3
   },
   "suran-adventures-tours-travel": {
-    "hash": "f0ae40492aa82d2e5f5479c12c8b9754",
+    "hash": "3ca796c1d92df890eebd862c61573abc",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3529,7 +3529,7 @@
     "v": 3
   },
   "joden-savanne": {
-    "hash": "bc576ccaeee7af12a9a1d31167d307e3",
+    "hash": "339498b75063d3de5b6ff9073b51da6d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3579,77 +3579,77 @@
     "v": 3
   },
   "activity-jungle-trekking": {
-    "hash": "642fd6d0a37a64869396b8c9670963f9",
+    "hash": "97ee2d49d1d71fb82cac9818db32faa9",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-river-canoe-tours": {
-    "hash": "57b47463f6ba9c64ac000f47da5f8507",
+    "hash": "4667f6c86c9d820875160c0a1accc4dc",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-bird-watching": {
-    "hash": "2ab7f3de9a802d2ae039e82cf8d8dcf2",
+    "hash": "4cb44bf1cdb395cdba1714e2a0fabf83",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-indigenous-village-tours": {
-    "hash": "d9f915b627fcd4f2749bc962273f3be7",
-    "date": "2026-12-03",
+    "hash": "c42ac03242d0c002d04ba2e49da610ff",
+    "date": "2026-12-31",
     "v": 3
   },
   "activity-maroon-village-tours": {
-    "hash": "3c0767d014252ba41ae0d4fa1e4a752a",
+    "hash": "af98d4683471d56effcc48c76e532b0c",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-paramaribo-city-walk": {
-    "hash": "aa5ceedead34ad235e47348873447391",
+    "hash": "c6df711ad92181b5f91b11c9f3563519",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-natural-swimming": {
-    "hash": "f38a6372b9b1317a823d327769c3934a",
+    "hash": "9e30ec25b5d045f04f65ffc9677458a4",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-turtle-watching": {
-    "hash": "e4ef55e7d619aee55ecd4e14cef89ba0",
+    "hash": "b02a54293a7e92e7ff01256b5a2aa449",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-river-dolphin-watching": {
-    "hash": "ed3544845ca593643f8eff8e3ebce884",
+    "hash": "bdd06020052df093b7e4f62f0e8830d1",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-maroon-art-craft": {
-    "hash": "305a860ef13b8052fd54095842ca6fa1",
-    "date": "2026-12-03",
+    "hash": "06ad96b7ad83198ef24ae0c8bec7c3a7",
+    "date": "2026-12-31",
     "v": 3
   },
   "activity-sport-fishing": {
-    "hash": "41914a33d6fa16802631a5ab09bd8565",
+    "hash": "33a6644c67e5881b0ed421effd2b8744",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-colonial-plantation-tours": {
-    "hash": "da9db667ea67f23d82d0811463a04ba3",
+    "hash": "1eb9f283c3b8112b7284d2ae1bc3b6b4",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-surinamese-cooking-class": {
-    "hash": "81731cae60b5c865ad87f3ddfd0939cc",
+    "hash": "7e86207a979d688f825902deb6ef1a53",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-atv-4x4-interior-tours": {
-    "hash": "68127d94a2cc8254dd34a77994a44816",
+    "hash": "eaa4e80905aaf21215820f8b6a7f0f9a",
     "date": "2026-12-31",
     "v": 3
   },
   "activity-kayaking-paddling": {
-    "hash": "bf5118d59dc0bc46602640a670ee4f6c",
+    "hash": "a9cca92ea77e0e51589945c4e801c161",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3659,37 +3659,37 @@
     "v": 3
   },
   "nature-central-suriname-nature-reserve": {
-    "hash": "59e0fa20df0f81587f9d578b65c5b7ad",
+    "hash": "d9cdb31aed1fc7f577c380559b0949fb",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-brownsberg-nature-park": {
-    "hash": "c2151d769cca9354e7db3612cde71882",
+    "hash": "8f45d9eadf6813f316d28c7e676ba8b5",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-galibi-nature-reserve": {
-    "hash": "511cf545bda80450687fbf9f2085e457",
+    "hash": "c3473c5eb6b0cc1434b13c2106bc50e6",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-peperpot-nature-park": {
-    "hash": "5d2c33a70f5cdbbc7ae16d640fc33ffc",
+    "hash": "962edc92796682ff4f1d6a2b067f5607",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-voltzberg-raleighvallen": {
-    "hash": "8dad98daec33f0d28179ad4005725623",
+    "hash": "5b296d57e67c9b9477be7e6fc2d71bb1",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-paramaribo-historic-inner-city": {
-    "hash": "0d956404d75e6d5212e0ab93065b67d4",
+    "hash": "6bebbc8aa5eb540a42919b9fa1695a1a",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-bigi-pan-nature-reserve": {
-    "hash": "e2a0e60e3b3eeaa56661196af8c12b54",
+    "hash": "88e32521454730b90ee6d151a76be645",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3699,18 +3699,18 @@
     "v": 3
   },
   "nature-commewijne-river": {
-    "hash": "b9e4118e52e936cffc2c0f2b15b810b4",
+    "hash": "5242b5de9e7b22ef3e49a459a81cab4e",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-upper-suriname-river": {
-    "hash": "d4f9e832d7883b19dd71cd3c74e742f4",
+    "hash": "61d582a77d9ad03b3b110186241e68e1",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-tafelberg": {
-    "hash": "93ed99a69b86e0759431f785de0b7cca",
-    "date": "2026-12-03",
+    "hash": "3661df854a16dd532733002ba454d8cd",
+    "date": "2026-12-31",
     "v": 3
   },
   "nature-fort-nieuw-amsterdam": {
@@ -3719,18 +3719,18 @@
     "v": 3
   },
   "nature-sipaliwini-savanna": {
-    "hash": "58dbbef1131f4e38df4dc0a90402d6c3",
+    "hash": "b4079a22063b2f07b4a9835955dc6f5a",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-palumeu-trio-village": {
-    "hash": "399736abe8cd83eaf6335b80e270434c",
+    "hash": "4d6d4a904c7801cf66ca31cb1e5c49b4",
     "date": "2026-12-31",
     "v": 3
   },
   "nature-colakreek": {
-    "hash": "c55269e1cc511b92b1bd7e258f61f30d",
-    "date": "2026-12-03",
+    "hash": "85aaae944247bc92c001685aae9ded85",
+    "date": "2026-12-31",
     "v": 3
   },
   "static:suriname-itinerary.html": {
@@ -3753,7 +3753,7 @@
     "v": 3
   },
   "fort-zeelandia": {
-    "hash": "b4d3e737a6b200dcdc279f1cbea77542",
+    "hash": "3c839b17e69405f70bc41ec7b0172705",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "b12c99347218b15af93f930e0e0da64a",
+    "hash": "8bc80b480eda6d0e38059c0e5b13676f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -34492,7 +34492,7 @@
     "v": 3
   },
   "static:flight-kl713": {
-    "hash": "0cf1e1661d05d8c9403b0735746df150",
+    "hash": "acad851168bf7b6c86e449ad187a2c83",
     "date": "2026-12-31",
     "v": 3
   },
@@ -37302,6 +37302,54 @@
   },
   "notariaat-ramautar-ramautar": {
     "hash": "965a7d6a83d2b2742117723d60975316",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "roopram-roti-lachmonstraat": {
+    "hash": "e276e2e02cde9287a23923c1a470087b",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "roopram-roti-saturnusstraat": {
+    "hash": "127921449b32d4288e22095687ad7552",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "jairoop-roti-restaurant": {
+    "hash": "6858a1ac2645ecc2b192c7d87dbf2e5a",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "suda-roti-restaurant": {
+    "hash": "35f7055c0fc41173e717362e6dbbb8dc",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "roopram-roti-watermolenstraat": {
+    "hash": "e2349c8f14a94c2d219bb9535760b67a",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "roopram-roti-indira-gandhiweg": {
+    "hash": "2b44045fdfb040235f58b8c5d74ab06f",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "roopram-roti-waaldijkstraat": {
+    "hash": "c785a1cd8c4ca83b1a7118e5c3f6b29e",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "roopram-roti-highway": {
+    "hash": "b72df2edd578f5dae728c0c430f79191",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-31"
