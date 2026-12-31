@@ -874,12 +874,12 @@ NATURE_SPOTS = [
      "desc": "Perched 500m above the Brokopondo Reservoir, Brownsberg rewards visitors with jaw-dropping views, swimming waterfalls and abundant wildlife just 2 hours from Paramaribo.",
      "tags": ["Hiking", "Waterfall", "Views"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Leo_val_brownsberg.JPG/1280px-Leo_val_brownsberg.JPG",
-     "fact": "Howler monkeys, toucans & jaguars", "url": "https://en.wikipedia.org/wiki/Brownsberg_Nature_Park"},
+     "fact": "Howler monkeys, spider monkeys & toucans", "url": "https://en.wikipedia.org/wiki/Brownsberg_Nature_Park"},
     {"name": "Galibi Nature Reserve", "badge": "Turtle Nesting Site",
      "desc": "On Suriname's Atlantic coast, giant leatherback sea turtles haul ashore to nest in one of nature's most breathtaking spectacles.",
      "tags": ["Sea Turtles", "Coastal", "Wildlife"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dermochelys_coriacea_%282719177753%29.jpg",
-     "fact": "Nesting season: February to July", "url": "https://en.wikipedia.org/wiki/Galibi_Nature_Reserve"},
+     "fact": "Nesting season: February to August", "url": "https://en.wikipedia.org/wiki/Galibi_Nature_Reserve"},
     {"name": "Peperpot Nature Park", "badge": "Bird Watcher's Paradise",
      "desc": "A former plantation turned bird sanctuary just minutes from the capital. Over 200 bird species recorded.",
      "tags": ["Birding", "Easy Access", "Peaceful"],
@@ -891,7 +891,7 @@ NATURE_SPOTS = [
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Voltzberg_Mountain_top.jpg/1280px-Voltzberg_Mountain_top.jpg",
      "fact": "Multi-day jungle trek required", "url": "https://en.wikipedia.org/wiki/Voltzberg"},
     {"name": "Paramaribo Historic Inner City", "badge": "UNESCO World Heritage", "subcat": "museums-heritage",
-     "desc": "The only wooden colonial city in the Americas. Dutch colonial architecture, Hindu temples, mosques and synagogues coexist in remarkable harmony along the Suriname River.",
+     "desc": "A colonial city centre built largely of wood along the Suriname River. Dutch colonial architecture stands side by side with a wooden cathedral, Hindu temples, mosques and a synagogue.",
      "tags": ["UNESCO", "History", "Culture"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Paramaribo_city_collage.png/1280px-Paramaribo_city_collage.png",
      "fact": "3 UNESCO sites in one country", "url": "https://whc.unesco.org/en/list/940/"},
@@ -899,7 +899,7 @@ NATURE_SPOTS = [
      "desc": "One of the largest mangrove areas in the Caribbean region, home to spectacular flamingo flocks and extraordinary coastal birdlife.",
      "tags": ["Flamingos", "Mangroves", "Coastal Birds"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/A_flock_of_flamingo%27s_in_Bigi_Pan_%2831095600672%29.jpg/1280px-A_flock_of_flamingo%27s_in_Bigi_Pan_%2831095600672%29.jpg",
-     "fact": "Thousands of flamingos year-round", "url": "https://en.wikipedia.org/wiki/Bigi_Pan"},
+     "fact": "Flamingos, scarlet ibises & herons", "url": "https://en.wikipedia.org/wiki/Bigi_Pan"},
     {"name": "Wia Wia Nature Reserve", "badge": "Coastal Wilderness",
      "desc": "A protected stretch of Atlantic coastline where endangered sea turtles have nested for centuries. Remote, rarely visited and utterly wild.",
      "tags": ["Sea Turtles", "Coastal", "Remote"],
@@ -911,10 +911,10 @@ NATURE_SPOTS = [
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Br%C3%BCckeStolkertsijver.jpeg/1280px-Br%C3%BCckeStolkertsijver.jpeg",
      "fact": "River dolphins seen year-round", "url": "https://www.impressivesuriname.com/to_book/commewijne-dolphin-plantation-boat-tour/"},
     {"name": "Upper Suriname River", "badge": "Maroon Heritage",
-     "desc": "Journey upriver through dense jungle to Maroon villages of the Saramacca and Matawai peoples. Stay in traditional lodges and experience a living ancient culture.",
+     "desc": "Travel upriver by dugout canoe to the villages of the Saamaka Maroons. Stay in small riverside lodges and get to know village life in the rainforest.",
      "tags": ["Maroon Culture", "River", "Multi-day"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Atjoni_%2833496718666%29.jpg/1280px-Atjoni_%2833496718666%29.jpg",
-     "fact": "Ancient Afro-Surinamese cultures", "url": "https://www.knini-paati.com/en/"},
+     "fact": "Villages of the Saamaka Maroons", "url": "https://www.knini-paati.com/en/"},
     {"name": "Tafelberg", "badge": "Remote Tepui",
      "desc": "A flat-topped mountain rising dramatically from the rainforest, harbouring unique plant species found nowhere else on earth.",
      "tags": ["Tepui", "Expedition", "Unique Flora"],
@@ -926,29 +926,29 @@ NATURE_SPOTS = [
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cannon_near_Fort_Nieuw_Amsterdam_in_Suriname_%2830451879073%29.jpg/1280px-Cannon_near_Fort_Nieuw_Amsterdam_in_Suriname_%2830451879073%29.jpg",
      "fact": "18th-century Dutch fortification", "url": "https://en.wikipedia.org/wiki/Fort_Nieuw-Amsterdam"},
     {"name": "Sipaliwini Savanna", "badge": "Far South Wilderness",
-     "desc": "An isolated savanna near the Brazilian border. Home to giant anteaters, pumas and pristine black-water rivers.",
+     "desc": "An isolated savanna on the Brazilian border with giant anteaters, pumas, the blue poison dart frog and birds you rarely see elsewhere in Suriname.",
      "tags": ["Remote", "Savanna", "Wildlife"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Along_the_river_%2817979749230%29.jpg",
      "fact": "Accessible only by small aircraft", "url": "https://www.discoversurinametours.com/english/Tours/expedities/sipaliwini.html"},
     {"name": "Palumeu – Trio Village", "badge": "Indigenous Culture",
-     "desc": "Deep in the southern jungle, the Trio indigenous village of Palumeu offers a rare window into a way of life unchanged for generations.",
+     "desc": "An Indigenous village deep in the south, where the Palumeu and Tapanahony rivers meet. Most residents are Trio, and visitors stay in a lodge next to the village.",
      "tags": ["Indigenous", "Remote", "Cultural"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/Primary_school_Paloemeu_Suriname_%2817981257229%29.jpg",
      "fact": "Accessible by charter flight only", "url": "https://mets.sr/"},
     {"name": "Colakreek", "badge": "Local Favourite",
-     "desc": "A beautiful freshwater creek just outside Paramaribo, perfect for swimming and picnicking surrounded by jungle.",
+     "desc": "A creek with cola-coloured water and white sand near Zanderij airport, where families come to swim and picnic among the trees.",
      "tags": ["Swimming", "Easy Access", "Local Favourite"],
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Suriname_Colakreek.jpg/1280px-Suriname_Colakreek.jpg",
-     "fact": "30 min from Paramaribo city centre", "url": "https://mets.sr/nl/tour/colakreek-recreation-park/"},
+     "fact": "About an hour from Paramaribo", "url": "https://mets.sr/nl/tour/colakreek-recreation-park/"},
 ]
 
 ACTIVITIES = [
     {"icon": "🌿", "name": "Jungle Trekking",
-     "desc": "Multi-day guided expeditions through primary rainforest with expert Amerindian guides.",
+     "desc": "Multi-day guided treks through primary rainforest with local guides who know the forest.",
      "url": "https://mets.sr/",
      "image": "https://exploresuriname.com/images/unlock-nature-trail.webp"},
     {"icon": "🛶", "name": "River Canoe Tours",
-     "desc": "Glide through the Amazon basin on traditional dugout canoes, spotting caimans and river dolphins.",
+     "desc": "Travel the jungle rivers in a traditional dugout canoe and look out for caimans, monkeys and birds along the banks.",
      "url": "https://allsurinametours.com/en/reservoir-canoe-tour/",
      "image": "https://exploresuriname.com/images/unlock-nature-canoe.webp"},
     {"icon": "🦜", "name": "Bird Watching",
@@ -960,23 +960,23 @@ ACTIVITIES = [
      "url": "https://mets.sr/",
      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Wayana%2C_muziek_en_dans%2C_1.PNG"},
     {"icon": "🥁", "name": "Maroon Village Tours",
-     "desc": "Experience the living culture of the Saramacca and Matawai Maroon peoples: music, craft and history.",
+     "desc": "Visit Maroon villages such as those of the Saamaka and learn about their music, craft and history.",
      "url": "https://allsurinametours.com/en/visit-to-maroon-village-santigron/",
      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Santigron_pleng%2C_African_Culture_in_Suriname.jpg"},
     {"icon": "🏙️", "name": "Paramaribo City Walk",
-     "desc": "Explore the UNESCO-listed historic inner city on foot. The only wooden colonial city in the Americas.",
+     "desc": "Explore the UNESCO-listed historic inner city on foot, past wooden colonial houses, Fort Zeelandia and the cathedral.",
      "url": "https://whc.unesco.org/en/list/940/",
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Paramaribo_city_collage.png/1280px-Paramaribo_city_collage.png"},
     {"icon": "🏊️", "name": "Natural Swimming",
-     "desc": "Take a dip in crystal-clear jungle rivers and natural rock pools at Colakreek and Brownsberg.",
+     "desc": "Swim in the cola-coloured water of Colakreek, under the waterfalls of Brownsberg or in the rapids of the Upper Suriname River.",
      "url": "https://mets.sr/nl/tour/colakreek-recreation-park/",
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Suriname_Colakreek.jpg/1280px-Suriname_Colakreek.jpg"},
     {"icon": "🐢", "name": "Turtle Watching",
-     "desc": "Witness giant leatherback sea turtles nesting on Suriname's Atlantic coast at Galibi or Wia Wia.",
+     "desc": "See sea turtles come ashore to nest at Braamspunt, Matapica or Galibi, with a guide and mostly at night.",
      "url": "https://en.wikipedia.org/wiki/Galibi_Nature_Reserve",
      "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Dermochelys_coriacea_%282719177753%29.jpg"},
     {"icon": "🐬", "name": "River Dolphin Watching",
-     "desc": "Spot the rare freshwater boto dolphins on a boat tour along the scenic Commewijne River.",
+     "desc": "Look for Guiana dolphins, known here as profosu, on a boat tour where the Commewijne and Suriname rivers meet.",
      "url": "https://www.impressivesuriname.com/to_book/commewijne-dolphin-plantation-boat-tour/",
      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Sotalia_guianensis_Guyane_fran%C3%A7aise_Amandine_Bordin_2.jpg/1280px-Sotalia_guianensis_Guyane_fran%C3%A7aise_Amandine_Bordin_2.jpg"},
     {"icon": "🎨", "name": "Maroon Art & Craft",
@@ -984,9 +984,9 @@ ACTIVITIES = [
      "url": "https://www.knini-paati.com/en/excursions-suriname/",
      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Wayana%2C_Culturele_voorwerpen.png"},
     {"icon": "🎣", "name": "Sport Fishing",
-     "desc": "Fish for piranha, arapaima and peacock bass in jungle rivers and reservoirs.",
+     "desc": "Fish for piranha, anjoemara and peacock bass (tukunari) in jungle rivers and on the Brokopondo reservoir.",
      "url": "https://www.orangesuriname.com/en/boat-trips-fishing-tours/",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Arapaima_gigas.jpg/1280px-Arapaima_gigas.jpg"},
+     "image": "https://exploresuriname.com/images/sport-fishing-tukunari.webp"},
     {"icon": "🏛️", "name": "Colonial Plantation Tours",
      "desc": "Cycle or boat through the Commewijne River district, visiting historic coffee and cacao plantations.",
      "url": "https://www.trips-suriname.com/tours/commewijne-plantation-tour/",
@@ -1042,6 +1042,63 @@ def _biz_url(b):
     return f"https://www.google.com/search?q={urllib.parse.quote(b['name'] + ' Suriname')}"
 
 _IMGS = {
+    # Dec 2026: logos and photos from the firms' own websites
+    'apotheek-sibilo': 'https://exploresuriname.com/images/apotheek-sibilo.webp',
+    'cardy-adventures-bike-rental': 'https://exploresuriname.com/images/cardy-adventures-bike-rental.webp',
+    'caribbean-airlines': 'https://exploresuriname.com/images/caribbean-airlines.webp',
+    'carline-centrum': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'cheungs-center': 'https://exploresuriname.com/images/cheungs-center.webp',
+    'creative-styles': 'https://exploresuriname.com/images/creative-styles.webp',
+    'de-cederboom-school': 'https://exploresuriname.com/images/de-cederboom-school.webp',
+    'dennebos-suriname-nv': 'https://exploresuriname.com/images/dennebos-suriname-nv.webp',
+    'discover-suriname-tours': 'https://exploresuriname.com/images/discover-suriname-tours-2.webp',
+    'duttenhofer-outsourcing-company-nv': 'https://exploresuriname.com/images/duttenhofer-outsourcing-company-nv.webp',
+    'goe-thai-noodle-bar': 'https://exploresuriname.com/images/goe-thai-noodle-bar.webp',
+    'hertog-taxi-airport-shuttle-service': 'https://exploresuriname.com/images/hertog-taxi-airport-shuttle-service.webp',
+    'ingipipa-park': 'https://exploresuriname.com/images/ingipipa-park-2.webp',
+    'jenny-tours': 'https://exploresuriname.com/images/jenny-tours.webp',
+    'jobpower-group-n-v': 'https://exploresuriname.com/images/jobpower-group-n-v.webp',
+    'kdv-architects': 'https://exploresuriname.com/images/kdv-architects.webp',
+    'kepler-group': 'https://exploresuriname.com/images/kepler-group.webp',
+    'keyhouse-consultancy': 'https://exploresuriname.com/images/keyhouse-consultancy.webp',
+    'luxury-resort-surinat': 'https://exploresuriname.com/images/luxury-resort-surinat.webp',
+    'marchand-notariaat': 'https://exploresuriname.com/images/marchand-notariaat-2.webp',
+    'mcdonalds-centrum': 'https://exploresuriname.com/images/mcdonalds-centrum.webp',
+    'melilew-boutique-hotel': 'https://exploresuriname.com/images/melilew-boutique-hotel.webp',
+    'newtech-rainville': 'https://exploresuriname.com/images/newtech-rainville-2.webp',
+    'notariaat-kemp': 'https://exploresuriname.com/images/notariaat-kemp.webp',
+    'notariaat-sewradj': 'https://exploresuriname.com/images/notariaat-sewradj.webp',
+    'nv-sintec': 'https://exploresuriname.com/images/nv-sintec.webp',
+    'nv-threefold-quality-system-support': 'https://exploresuriname.com/images/nv-threefold-quality-system-support.webp',
+    'ontime-nv': 'https://exploresuriname.com/images/ontime-nv.webp',
+    'paramaribo-cargo': 'https://exploresuriname.com/images/paramaribo-cargo.webp',
+    'rachels-apartments': 'https://exploresuriname.com/images/rachels-apartments.webp',
+    'ramada-paramaribo-princess': 'https://exploresuriname.com/images/ramada-paramaribo-princess.webp',
+    'rent-sale-vastgoed': 'https://exploresuriname.com/images/rent-sale-vastgoed.webp',
+    'rich-skin': 'https://exploresuriname.com/images/rich-skin.webp',
+    'rudan-trading-co': 'https://exploresuriname.com/images/rudan-trading-co.webp',
+    'saamaka-marron-museum': 'https://exploresuriname.com/images/saamaka-marron-museum.webp',
+    'simson-gym': 'https://exploresuriname.com/images/simson-gym.webp',
+    'soekhoe-zonen-houtzagerij-en-houthandel-nv': 'https://exploresuriname.com/images/soekhoe-zonen-houtzagerij-en-houthandel-nv.webp',
+    'spanhoek-boutique-hotel': 'https://exploresuriname.com/images/spanhoek-boutique-hotel.webp',
+    'surinaamsche-waterleiding-maatschappij': 'https://exploresuriname.com/images/surinaamsche-waterleiding-maatschappij.webp',
+    'surinaamse-postspaarbank': 'https://exploresuriname.com/images/surinaamse-postspaarbank-2.webp',
+    'suriname-sea-catch-nv': 'https://exploresuriname.com/images/suriname-sea-catch-nv.webp',
+    'suriname-tuk-tuk-tours': 'https://exploresuriname.com/images/suriname-tuk-tuk-tours.webp',
+    'taman-indah-resort': 'https://exploresuriname.com/images/taman-indah-resort.webp',
+    'tcf-nv': 'https://exploresuriname.com/images/tcf-nv.webp',
+    'terzol-vastgoed-nv': 'https://exploresuriname.com/images/terzol-vastgoed-nv.webp',
+    'tiny-house-tropical-appartment': 'https://exploresuriname.com/images/tiny-house-tropical-appartment.webp',
+    'typing-nomad-nv': 'https://exploresuriname.com/images/typing-nomad-nv.webp',
+    'unique-package-plan': 'https://exploresuriname.com/images/unique-package-plan-2.webp',
+    'wayfinders-exclusive-n-v': 'https://exploresuriname.com/images/wayfinders-exclusive-n-v.webp',
+    'carline-gompertstraat': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'carline-indira-gandhiweg': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'carline-kwatta': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'carline-lachmonstraat': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'carline-nickerie': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'carline-waaldijkstraat': 'https://exploresuriname.com/images/carline-centrum-2.webp',
+    'mcdonalds-hermitage-mall': 'https://exploresuriname.com/images/mcdonalds-centrum.webp',
     # Dec 11 2026: own logo sent by Flora & Fauna Tours (mail 30 Nov 2026)
     'flora-fauna-tours': 'https://exploresuriname.com/images/flora-fauna-tours-logo.webp',
     # Oct 30 2026 markets: own photo of the Centrale Markt (homepage image)
@@ -1517,7 +1574,7 @@ _IMGS = {
     "surinaamse-brouwerij-nv": "https://exploresuriname.com/images/surinaamse-brouwerij-nv.webp",
     "surinam-plastics-manufacturing-nv": "https://exploresuriname.com/images/surinam-plastics-manufacturing-nv.webp",
     "suriname-alcoholic-beverages": "https://exploresuriname.com/images/suriname-alcoholic-beverages.webp",
-    "suriname-bush-clearing-and-mining-nv": "https://exploresuriname.com/images/suriname-bush-clearing-and-mining-nv.webp",
+    "suriname-bush-clearing-and-mining-nv": "https://exploresuriname.com/images/suriname-bush-clearing-and-mining-nv-2.webp",
     "suriname-cloud-services": "https://exploresuriname.com/images/suriname-cloud-services.webp",
     "suriname-energy-chamber": "https://exploresuriname.com/images/suriname-energy-chamber.webp",
     "suriname-guyana-chamber-of-commerce": "https://exploresuriname.com/images/suriname-guyana-chamber-of-commerce.webp",
@@ -1663,8 +1720,8 @@ _IMGS = {
     'bright-cleaning': 'https://socialsuriname.com/wp-content/uploads/2024/06/Bright-Cleaning-scaled.webp',
     'bronbella-villa-residence': 'https://bronbellavillaresidence.com/wp-content/uploads/2024/08/Bronbella_website-7-1024x683.jpg',
     'building-depot': 'https://media.evendo.com/locations-resized/ShoppingImages/1920x466/b347d2d1-574a-4c21-8c75-afa6e4aedda9',
-    'burger-king-centrum': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbCjvHfbGdFlhB6LJQjbLq-GipEldY9BP1w&s',
-    'burger-king-latour': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbCjvHfbGdFlhB6LJQjbLq-GipEldY9BP1w&s',
+    'burger-king-centrum': 'https://exploresuriname.com/images/burger-king-suriname.webp',
+    'burger-king-latour': 'https://exploresuriname.com/images/burger-king-suriname.webp',
     'byd-suriname': 'https://socialsuriname.com/wp-content/uploads/2024/08/BYD-Suriname-v1.webp',
     'car-rental-city': 'https://socialsuriname.com/wp-content/uploads/2024/06/car-rental-city-01-r623.webp',
     'carpe-diem-massagepraktijk': 'https://socialsuriname.com/wp-content/uploads/2025/03/Carpe-Diem-Massagepraktijk.webp',
@@ -1982,7 +2039,15 @@ _IMGS = {
     'rock-fitness-paramaribo': 'https://scontent.cdninstagram.com/v/t51.2885-19/323927566_2363695813793183_6816847086011728244_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=108&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zNDcuQzMifQ%3D%3D&_nc_ohc=Td0IhDwyjSEQ7kNvwGEIzdo&_nc_oc=Adoyaew-h90CZwAOCIO-d6icKoKiDL3yfiFmLBNEqkOdVs2EOGeVlkmn58XtaxU3DYk&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7ea02&oh=00_Af4BRv3pIf3tXqV7nrE6zasEJidyaEJpGJ1qR5exHLkYjQ&oe=6A1C6933',
     'rogom-farm-nv': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/383348469_733285878810950_4272529358870357972_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=111&ccb=1-7&_nc_sid=f907e8&_nc_ohc=fA5srkm0oMEQ7kNvwECGYQR&_nc_oc=AdpPHgIVKd64HhX2WdlCdQ-uyYrO08uT6x9s19ZOqygzmBOH97Ft_8FpilUK-NIVFaM&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=MciGcouPrOA9WXNkHVMsOg&oh=00_Af6JYDvvygNw0CBYSX6Akabo1uZSdzlL1oe8uqX2aGMnQw&oe=6A1C4187',
     'rolines-de-waag': 'https://socialsuriname.com/wp-content/uploads/2024/06/Rolines-De-Waag-V1.webp',
-    'roopram-roti-shop': 'https://www.surinamyp.com/img/sr/a/1683283161-65-roopram-rotie-shop.jpg',
+    'roopram-roti-shop': 'https://exploresuriname.com/images/roopram-roti-shop.webp',
+    'roopram-roti-lachmonstraat': 'https://exploresuriname.com/images/roopram-roti-lachmonstraat.webp',
+    'roopram-roti-saturnusstraat': 'https://exploresuriname.com/images/roopram-roti-saturnusstraat.webp',
+    'jairoop-roti-restaurant': 'https://exploresuriname.com/images/jairoop-roti-restaurant.webp',
+    'suda-roti-restaurant': 'https://exploresuriname.com/images/suda-roti-restaurant.webp',
+    'roopram-roti-watermolenstraat': 'https://exploresuriname.com/images/roopram-roti-watermolenstraat.webp',
+    'roopram-roti-indira-gandhiweg': 'https://exploresuriname.com/images/roopram-roti-indira-gandhiweg.webp',
+    'roopram-roti-waaldijkstraat': 'https://exploresuriname.com/images/roopram-roti-waaldijkstraat.webp',
+    'roopram-roti-highway': 'https://exploresuriname.com/images/roopram-roti-highway.webp',
     'ross-rental-cars': 'https://socialsuriname.com/wp-content/uploads/2024/06/Ross-Rental-Cars-v1.webp',
     'rossignol-2go-kwattaweg': 'https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656',
     'rossignol-2go-thurkowstraat': 'https://rossignolslagerij.com/cdn/shop/files/Rossignol-Logo_No-Name_1200x1200.png?v=1621953656',
@@ -2463,11 +2528,34 @@ try:
 except Exception:
     _IMG_WIDTHS = {}
 
+# Pictures that are a logo: file name -> background colour. A logo is shown whole (card and
+# page hero), never cropped or stretched over the page. A file that is not in the list is
+# treated as a photo.
+try:
+    with open("data/logo_images.json", encoding="utf-8") as _f:
+        _LOGO_IMGS = json.load(_f)
+except Exception:
+    _LOGO_IMGS = {}
+
+
+def _logo_bg(img):
+    """Background colour for a known logo picture, "" for a photo."""
+    return _LOGO_IMGS.get(os.path.basename((img or "").split("?")[0]), "")
+
+
+def _logo_css(img):
+    """Inline style that shows a logo whole inside a card picture."""
+    _bg = _logo_bg(img)
+    return f' style="object-fit:contain;background:{_bg}"' if _bg else ""
+
+
 def _is_small_logo(img):
-    """True for a picture too small to fill the listing hero (a logo or profile picture of
-    100-350px, or an SVG logo). It is shown as a tile then, not stretched over the page."""
+    """True for a logo, or a picture too small to fill the listing hero (100-350px, or an
+    SVG logo). It is shown as a tile then, not stretched over the page."""
     if not img:
         return False
+    if _logo_bg(img):
+        return True
     if img.split("?")[0].endswith(".svg"):
         return True
     return 0 < _IMG_WIDTHS.get(os.path.basename(img), 0) < 360
@@ -4100,6 +4188,7 @@ _RESORT_SUBCAT.update({
     # Roti & Hindustani
     "guru-rotishop": "roti-hindustani", "joosje-roti-shop": "roti-hindustani",
     "ritas-roti-shop": "roti-hindustani", "roopram-roti-shop": "roti-hindustani",
+    "roopram-roti-lachmonstraat": "roti-hindustani", "roopram-roti-saturnusstraat": "roti-hindustani", "jairoop-roti-restaurant": "roti-hindustani", "suda-roti-restaurant": "roti-hindustani", "roopram-roti-watermolenstraat": "roti-hindustani", "roopram-roti-indira-gandhiweg": "roti-hindustani", "roopram-roti-waaldijkstraat": "roti-hindustani", "roopram-roti-highway": "roti-hindustani",
     # Javanese & warungs
     "mirosso": "javanese-warung", "restaurant-sarinah": "javanese-warung", "restoran-bibit": "javanese-warung",
     "warung-blauwtjie": "javanese-warung", "warung-mbah-paidjah": "javanese-warung", "warung-oetomo": "javanese-warung",
@@ -4996,7 +5085,7 @@ def _make_biz(slug):
             "image": _biz_img(slug) or _fdet.get("photo_url", ""),
             "subcat": _subcat(slug)}
 
-RESTAURANTS = [b for slug in ["a-la-john", "ochama-amazing", "ochama-hermitage-mall", "aaras-cafe", "ac-bar-restaurant", "ace-restaurant-lounge", "ayo-river-lounge", "baka-foto-restaurant", "bar-qle", "bar-zuid", "bella-italia", "big-tex", "bingo-pizza-coppename", "bingo-pizza-kwatta", "bistro-brwni", "bistro-don-julio", "bistro-lequatorze", "bloom-wellness-cafe", "blue-grand-cafe", "bori-tori", "boss-burgers", "burger-king-centrum", "burger-king-latour", "cafe-amsterdam", "chi-min", "cinnagirl", "coffee-mama", "cookie-closet", "cupcake-fantasy", "cy-coffee", "d-mighty-view-lounge", "de-gadri", "de-spot", "de-verdieping", "dlish", "dolce-bella-cafe", "eethuis-liv", "el-patron-latin-grill", "elev8te", "elines-pizza", "etembe-rainforest-restaurant", "ettores-pizza-kitchen", "flavor-restaurant", "frygri", "garden-of-eden", "georgies-bar-chill", "goe-thai-noodle-bar", "goldenwings", "habco-delight", "habco-delight-north", "hard-rock-cafe-suriname", "holy-moly", "jadore-cafe-grill", "jage-caffe", "jage-caffe-2", "joey-ds", "joosje-roti-shop", "julias-food", "karans-indian-food", "kfc-ims", "kfc-kwatta", "kfc-lallarookh", "kfc-latour", "kfc-lelydorp", "kfc-meerzorg", "kfc-waterkant", "kfc-wilhelminastraat", "kong-nam-snack", "krioro", "kushiyaki-the-next-episode", "kwan-tai-restaurant", "kwan-tai-restaurant-2", "kyu-pho-grill", "lamour-restaurant", "las-tias", "lees-korean-grill", "leiding-1-restaurant", "lucky-twins-restaurant", "maharaja-palace", "matcha-loft", "mcdonalds-centrum", "mcdonalds-hermitage-mall", "mezze-suriname", "mickis-palace-noord", "mickis-palace-zuid", "mighty-racks", "mingle-paramaribo", "mingle-sushi", "moka-coffeebar", "moments-restaurant", "muntjes-take-out-juniors-place", "murphys-irish-pub", "naskip", "naskip-2", "naskip-3", "naskip-4", "naskip-5", "naskip-commewijne", "new-suriname-dream-cafe", "norrii-zushii", "numa-cafe", "oasis-restaurant", "ogi-teppanyaki-sushi-bar", "okopipi-tropical-grill", "olive-multi-cuisine-restaurant", "overdoughsed-suriname", "padre-nostro-italian-restaurant", "pane-e-vino", "pannekoek-en-poffertjes-cafe", "passie-food-and-wines", "petisco-restaurant", "petit-bouchon", "pizza-hut-leysweg", "pizza-hut-south", "pizza-hut-wilhelminastraat", "pizza-mafia", "popeyes-centrum", "popeyes-lelydorp", "popeyes-tbl", "popeyes-wilhelminastraat", "raja-ji", "restaurant-lhermitage", "restaurant-sarinah", "restoran-bibit", "ricos-a-gladiator-foodtruck", "ritas-roti-shop", "rolines-de-waag", "roopram-roti-shop", "sakura", "samba-cafe", "saras-brunch-cafe", "sizzler-midnight-grill", "sizzlers-signature", "souposo", "south-america-hot-pot", "spice-quest", "squeezy-hot-pot-restaurant", "subway", "subway-2", "subway-3", "sugar", "sushi-ya", "sweet-tooth-pastries", "sweetie-coffee", "tapauku-terras", "tastelicious", "tasty-fresh-food-coffee-bar", "the-bakery-house", "the-coffee-box", "the-coffee-box-north", "the-coffee-hobbyist", "the-maillard-cafe", "the-old-garage", "the-sweetest-thing", "three-little-beans", "tipsy-bar-lounge", "tirzahs-patisserie", "tori-oso", "tout-tout-petit", "twins-pizza-burgers", "u-s-bakery", "uitkijk-riverlounge-cafe", "viva-mexico", "warung-resa-centrum", "warung-soepy-ann", "wollys", "wollys-2", "wollys-3", "zeg-ijsje", "zus-zo-cafe", "guru-rotishop", "shlx-cafe", "alegria", "lobby", "ciranos", "sun-ice", "x-avenue", "hes-ds", "hes-ds-2", "hes-ds-3", "hes-ds-ringweg", "hes-ds-wolframstraat", "bbq-bar-hermitage", "beelys-pastry", "chicking", "crazy-churros", "dough-re-mi", "elements-restaurant-lounge", "krispy", "livorno-snacks-broodjes-winkel", "momo-korean-fried-chicken", "raytjes-kukru", "rustique-grill", "sundae-bliss", "sweets-brews-by-nass", "tian-you-paranam", "tulip-cafeteria", "warung-blauwtjie", "warung-oetomo", "fast-fresh-centrum", "fast-fresh-beekhuizen", "fast-fresh-dijkveld", "locacion-lounge-bar", "meat-at-midnight", "dim-sum-cuisine", "warung-mbah-paidjah", "op-smaak-food-services", "anthonys-corner", "candys-bar-restaurant", "jamz-lounge", "mirosso", "my-bakery", "t-vat-sidewalk-cafe", "the-ramada-rooftop-lounge-bar", "brasa-suriname", "pot-cova", "andjiros", "combe-bazaar", "fernandes-bakkery-nv", "wan-bon-biri", "wing-hung-cake-shop", "amits-sport-cafe", "hollandia-bakkerij-north", "hollandia-bakkerij-south", "coco-cafe", "de-pier-torarica"] for b in [_make_biz(slug)] if b]
+RESTAURANTS = [b for slug in ["a-la-john", "ochama-amazing", "ochama-hermitage-mall", "aaras-cafe", "ac-bar-restaurant", "ace-restaurant-lounge", "ayo-river-lounge", "baka-foto-restaurant", "bar-qle", "bar-zuid", "bella-italia", "big-tex", "bingo-pizza-coppename", "bingo-pizza-kwatta", "bistro-brwni", "bistro-don-julio", "bistro-lequatorze", "bloom-wellness-cafe", "blue-grand-cafe", "bori-tori", "boss-burgers", "burger-king-centrum", "burger-king-latour", "cafe-amsterdam", "chi-min", "cinnagirl", "coffee-mama", "cookie-closet", "cupcake-fantasy", "cy-coffee", "d-mighty-view-lounge", "de-gadri", "de-spot", "de-verdieping", "dlish", "dolce-bella-cafe", "eethuis-liv", "el-patron-latin-grill", "elev8te", "elines-pizza", "etembe-rainforest-restaurant", "ettores-pizza-kitchen", "flavor-restaurant", "frygri", "garden-of-eden", "georgies-bar-chill", "goe-thai-noodle-bar", "goldenwings", "habco-delight", "habco-delight-north", "hard-rock-cafe-suriname", "holy-moly", "jadore-cafe-grill", "jage-caffe", "jage-caffe-2", "joey-ds", "joosje-roti-shop", "julias-food", "karans-indian-food", "kfc-ims", "kfc-kwatta", "kfc-lallarookh", "kfc-latour", "kfc-lelydorp", "kfc-meerzorg", "kfc-waterkant", "kfc-wilhelminastraat", "kong-nam-snack", "krioro", "kushiyaki-the-next-episode", "kwan-tai-restaurant", "kwan-tai-restaurant-2", "kyu-pho-grill", "lamour-restaurant", "las-tias", "lees-korean-grill", "leiding-1-restaurant", "lucky-twins-restaurant", "maharaja-palace", "matcha-loft", "mcdonalds-centrum", "mcdonalds-hermitage-mall", "mezze-suriname", "mickis-palace-noord", "mickis-palace-zuid", "mighty-racks", "mingle-paramaribo", "mingle-sushi", "moka-coffeebar", "moments-restaurant", "muntjes-take-out-juniors-place", "murphys-irish-pub", "naskip", "naskip-2", "naskip-3", "naskip-4", "naskip-5", "naskip-commewijne", "new-suriname-dream-cafe", "norrii-zushii", "numa-cafe", "oasis-restaurant", "ogi-teppanyaki-sushi-bar", "okopipi-tropical-grill", "olive-multi-cuisine-restaurant", "overdoughsed-suriname", "padre-nostro-italian-restaurant", "pane-e-vino", "pannekoek-en-poffertjes-cafe", "passie-food-and-wines", "petisco-restaurant", "petit-bouchon", "pizza-hut-leysweg", "pizza-hut-south", "pizza-hut-wilhelminastraat", "pizza-mafia", "popeyes-centrum", "popeyes-lelydorp", "popeyes-tbl", "popeyes-wilhelminastraat", "raja-ji", "restaurant-lhermitage", "restaurant-sarinah", "restoran-bibit", "ricos-a-gladiator-foodtruck", "ritas-roti-shop", "rolines-de-waag", "roopram-roti-shop", "roopram-roti-lachmonstraat", "roopram-roti-saturnusstraat", "jairoop-roti-restaurant", "suda-roti-restaurant", "roopram-roti-watermolenstraat", "roopram-roti-indira-gandhiweg", "roopram-roti-waaldijkstraat", "roopram-roti-highway", "sakura", "samba-cafe", "saras-brunch-cafe", "sizzler-midnight-grill", "sizzlers-signature", "souposo", "south-america-hot-pot", "spice-quest", "squeezy-hot-pot-restaurant", "subway", "subway-2", "subway-3", "sugar", "sushi-ya", "sweet-tooth-pastries", "sweetie-coffee", "tapauku-terras", "tastelicious", "tasty-fresh-food-coffee-bar", "the-bakery-house", "the-coffee-box", "the-coffee-box-north", "the-coffee-hobbyist", "the-maillard-cafe", "the-old-garage", "the-sweetest-thing", "three-little-beans", "tipsy-bar-lounge", "tirzahs-patisserie", "tori-oso", "tout-tout-petit", "twins-pizza-burgers", "u-s-bakery", "uitkijk-riverlounge-cafe", "viva-mexico", "warung-resa-centrum", "warung-soepy-ann", "wollys", "wollys-2", "wollys-3", "zeg-ijsje", "zus-zo-cafe", "guru-rotishop", "shlx-cafe", "alegria", "lobby", "ciranos", "sun-ice", "x-avenue", "hes-ds", "hes-ds-2", "hes-ds-3", "hes-ds-ringweg", "hes-ds-wolframstraat", "bbq-bar-hermitage", "beelys-pastry", "chicking", "crazy-churros", "dough-re-mi", "elements-restaurant-lounge", "krispy", "livorno-snacks-broodjes-winkel", "momo-korean-fried-chicken", "raytjes-kukru", "rustique-grill", "sundae-bliss", "sweets-brews-by-nass", "tian-you-paranam", "tulip-cafeteria", "warung-blauwtjie", "warung-oetomo", "fast-fresh-centrum", "fast-fresh-beekhuizen", "fast-fresh-dijkveld", "locacion-lounge-bar", "meat-at-midnight", "dim-sum-cuisine", "warung-mbah-paidjah", "op-smaak-food-services", "anthonys-corner", "candys-bar-restaurant", "jamz-lounge", "mirosso", "my-bakery", "t-vat-sidewalk-cafe", "the-ramada-rooftop-lounge-bar", "brasa-suriname", "pot-cova", "andjiros", "combe-bazaar", "fernandes-bakkery-nv", "wan-bon-biri", "wing-hung-cake-shop", "amits-sport-cafe", "hollandia-bakkerij-north", "hollandia-bakkerij-south", "coco-cafe", "de-pier-torarica"] for b in [_make_biz(slug)] if b]
 
 HOTELS = [b for slug in ["afobaka-resort", "akira-overwater-resort", "kodouffi-tapawatra-resort", "tio-boto-eco-resort", "bronbella-villa-residence", "courtyard-by-marriott", "eco-resort-miano", "eco-torarica", "holland-lodge", "hotel-palacio", "hotel-peperpot", "houttuyn-wellness-river-resort", "jacana-amazon-wellness-resort", "oxygen-resort", "royal-brasil-hotel", "royal-breeze-hotel-paramaribo", "royal-torarica", "taman-indah-resort", "the-golden-truly-hotel", "tiny-house-tropical-appartment", "torarica-resort", "villa-famiri", "waterland-suites", "zeelandia-suites", "anaula-nature-resort", "atlantis-hotel-casino", "danpaati-river-lodge", "greenheart-boutique-hotel", "guesthouse-albergoalberga", "guesthouse-albina", "hotel-north-resort", "kabalebo-nature-resort", "kimboto", "marina-resort-waterland", "overbridge-river-resort", "radisson-hotel", "ramada-paramaribo-princess", "residence-inn-nickerie", "residence-inn-paramaribo", "savannah-casino-hotel", "tropicana-hotel-casino-suriname", "tucan-resort-and-spa", "villas-paramaribo", "alafasi-botopasi-lodge", "alkebuland-resort", "amazonica-bungalows", "anjuli-nature-resort", "apetina-eco-river-resort", "awarradam-jungle-lodge", "bakaaboto-nature-resort", "biharies-resort", "blanche-marie-nature-resort", "braumuller-nature-resort", "capella-nature-eco-resort", "caribo-beach-resort", "carmelitas-nature-resort", "casa-blanca-hotel", "chotelal-sons-resort", "colonial-resort-n-v", "da-kaboera-resort", "elegance-hotel-casino", "fallawatra-green-resort", "gess-hotel", "golden-west-hotel-casino", "green-village-resort", "guesthouse-amice", "gunsi-eco-resort-tei-wei", "harbour-resort-domburg", "hotel-botopassie", "hotel-cactus", "hotel-de-luifel", "hotel-en-restaurant-concorde", "hotel-paramuru", "hotel-perola", "hotel-tyche", "jadah-lauren-resort", "jungle-lodge-palumeu", "jungle-resort-pingpe-suriname", "kana-r-resort", "kekemba-resort-paramaribo", "kimberlys-vip-resort", "koina-resort", "luxury-resort-surinat", "maretraite-hotel", "marinalex-resort-waterpark", "marowijne-resort", "melilew-boutique-hotel", "menimi-eco-resort", "millies-resort", "mtc-resort", "new-babunhol-river-resort", "nirvana-business-hotel", "octopus-resort-suriname", "owos-resort", "pension-asia-inn", "q-inn-boutique-hotel-paramaribo", "queens-hotel", "recreatieoord-tropic-resort", "royal-inn-suriname-hotel-casino", "savoie-hotel-apartments", "shiritjo-lodge-tours", "silver-moon-resort", "spanhoek-boutique-hotel", "ston-eiland-resort", "sun-smile-hotel-apartments", "suriname-tulip-hotel", "sutopia-resort", "the-ark-hotel", "tran-elite-hotel-apartments", "twenty4-hostel", "urusji-lodge", "victorious-eco-resort", "village-park-33", "yasmin-luxury-resort", "zeedijk-resort-nickerie", "101-suites", "joah-inn-appartementen", "nazubs-suites", "rachels-apartments", "sheva-hotel", "tropical-breeze-apartments", "nr-1-spot", "yogh-hospitality", "tranquil-at-mamba-republiek", "knini-paati"] for b in [_make_biz(slug)] if b]
 
@@ -5049,6 +5138,7 @@ _CHAIN_GROUPS = {
     "Kwan Tai":                      ["kwan-tai-restaurant", "kwan-tai-restaurant-2"],
     "Micki's Palace":                ["mickis-palace-noord", "mickis-palace-zuid"],
     "The Coffee Box":                ["the-coffee-box", "the-coffee-box-north"],
+    "Grand Roopram Roti":            ["roopram-roti-shop", "roopram-roti-lachmonstraat", "roopram-roti-saturnusstraat", "jairoop-roti-restaurant", "suda-roti-restaurant", "roopram-roti-watermolenstraat", "roopram-roti-indira-gandhiweg", "roopram-roti-waaldijkstraat", "roopram-roti-highway"],
     "HES-D's BBQ":                    ["hes-ds", "hes-ds-ringweg", "hes-ds-2", "hes-ds-3", "hes-ds-wolframstraat"],
     "Hakrinbank":                    ["hakrinbank", "hakrinbank-flora", "hakrinbank-latour", "hakrinbank-nickerie", "hakrinbank-nieuwe-haven", "hakrinbank-tamanredjo", "hakrinbank-tourtonne"],
     "DSB":                           ["de-surinaamsche-bank-hoofdkantoor", "de-surinaamsche-bank-hermitage-mall", "de-surinaamsche-bank-lelydorp", "de-surinaamsche-bank-ma-retraite", "de-surinaamsche-bank-nickerie", "de-surinaamsche-bank-nieuwe-haven"],
@@ -9850,7 +9940,7 @@ def poi_card(item, badge_key="cuisine", eager=False, featured=False, cat_key=Non
     _wh = 'width="400" height="400"' if layout == "row" else 'width="400" height="300"'
     _img_tag = (f'<img src="{img}"{_ss} alt="{html_lib.escape(item["name"] + ((", " + badge) if badge else "") + " in " + area)}" loading="{_loading}" '
                 f'{_wh} '
-                f'class="w-full h-full object-cover" '
+                f'class="w-full h-full object-cover"{_logo_css(img)} '
                 f'onerror="this.style.display=\'none\'">') if img else ""
     img_html = f'<div class="listing-ph">{_ph_fallback(item["name"])}{_img_tag}</div>'
     _desc = (item.get("description") or _JSON_DESCS.get(item.get("slug", ""), "")).strip()
@@ -13698,7 +13788,7 @@ def _related_listings_html(current_slug, sub, prefix="../../"):
         thumb = (
             f'<div class="w-full h-32 rounded-xl overflow-hidden mb-3 bg-gray-100">'
             f'<img src="{bimg}" alt="{_hl.escape(bname + ", " + bloc)}" loading="lazy" '
-            f'width="400" height="128" class="w-full h-full object-cover">'
+            f'width="400" height="128" class="w-full h-full object-cover"{_logo_css(bimg)}>'
             f'</div>'
         )
         cards_html += (
@@ -15247,7 +15337,7 @@ def build_listing_page(slug, b, brand_short=None):
                'class="hover:text-white transition" translate="no">' + html_lib.escape(_brand) + '</a>'
                '\n      <span class="text-white/40">&#8250;</span>\n      <span class="text-white font-medium" aria-current="page">', 1)) +
         ('\n    <div style="align-self:flex-start;display:flex;align-items:center;justify-content:center;height:88px;min-width:88px;'
-         'max-width:220px;padding:8px;margin:14px 0 14px;background:#fff;border-radius:6px;overflow:hidden">'
+         'max-width:220px;padding:8px;margin:14px 0 14px;background:' + (_logo_bg(img) or '#fff') + ';border-radius:6px;overflow:hidden">'
          '<img src="' + html_lib.escape(img) + '" alt="" height="72" style="height:72px;width:auto;max-width:204px;object-fit:contain"></div>'
          if _logo else '') +
         ('\n    <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-3 w-fit"'
@@ -15450,7 +15540,7 @@ def _ttd_parts(slug, kind):
     def _card(b, sub_html, ext_url=""):
         img = b.get("image") or ""
         thumb = ('<img src="' + esc(img, quote=True) + '" alt="' + esc(b["name"], quote=True) + '" loading="lazy" '
-                 'width="64" height="64" class="w-16 h-16 rounded-xl object-cover shrink-0 bg-gray-100" '
+                 'width="64" height="64" class="w-16 h-16 rounded-xl object-cover shrink-0 bg-gray-100"' + _logo_css(img) + ' '
                  'onerror="this.style.display=\'none\'">') if img else ""
         ext = ""
         if ext_url:

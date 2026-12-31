@@ -259,7 +259,7 @@ def _build_hub(ctx, D):
                       f'<p class="text-gray-500 text-xs mt-1">per barrel &middot; updated {brent_upd}</p>')
     else:
         brent_html = ('<p class="serif text-3xl font-bold text-gray-300">Unavailable</p>'
-                      '<p class="text-gray-500 text-xs mt-1">price feed did not respond on this build</p>')
+                      '<p class="text-gray-500 text-xs mt-1">The price is not available right now</p>')
 
     body += (
         '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">'
@@ -364,8 +364,9 @@ def _build_hub(ctx, D):
                       '<a href="news.html#oil" class="inline-block px-5 py-2.5 rounded-full text-sm '
                       f'font-semibold text-white" style="background:{_OIL}">All oil &amp; gas headlines</a>')
     else:
-        news_block = ('<p class="text-gray-500 text-sm">The feed did not return articles on this build. '
-                      'The full archive is on the ' + ilink("news.html", "news page") + '.</p>')
+        news_block = ('<p class="text-gray-500 text-sm mb-4">No new articles right now.</p>'
+                      '<a href="news.html#oil" class="inline-block px-5 py-2.5 rounded-full text-sm '
+                      f'font-semibold text-white" style="background:{_OIL}">All oil &amp; gas headlines</a>')
     body += ('<h2 class="serif text-2xl font-bold text-gray-900 mb-5 mt-2">Latest oil and gas news</h2>'
              + news_block + '<div class="mb-8"></div>')
 
