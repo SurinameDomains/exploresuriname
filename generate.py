@@ -104,6 +104,7 @@ if _enrich_path.exists():
 # which enrich.yml overwrites wholesale every Sunday.
 _MANUAL_HOURS = {
     "farmers-world": "Mo-Sa 11:00-13:00",   # confirmed by owner Aug 2026
+    "li-tam-tech": "Mo-Fr 08:00-16:00",     # in the owner's own text, Dec 2026
 }
 
 # Load Foursquare enrichment cache (produced by scripts/fetch_foursquare.py, committed manually)
@@ -331,7 +332,7 @@ _SUB_FIXES = {
     "sana-budaya":        {"facebook": "https://www.facebook.com/sanabudaya/",
                            "drop_website": "https://www.vhji.sr"},                  # domain no longer resolves
     "van-axel-dongen-revalidatie-service": {"drop_website": "https://www.axeldongen@gmail.com"},  # an e-mail address
-    "kwarts-appartementen": {"drop_website": "https://www,kwartsappartementen.com",          # typo: comma for a dot
+    "kwarts-appartementen": {"subcat": "guesthouses", "drop_website": "https://www,kwartsappartementen.com",          # typo: comma for a dot
                              "website": "https://kwartsappartementen.com/"},
     "suundergrnd":        {"facebook": "https://www.facebook.com/suundergrnd/"},
     "rbl-stroop":         {"facebook": "https://www.facebook.com/RBLStroop/",
@@ -341,6 +342,15 @@ _SUB_FIXES = {
                            "subcat": "resorts"},  # 26 Oct 2026: private creek house in Para, not an interior lodge
     "beauty-haven-paradise": {"facebook": "https://www.facebook.com/people/Beauty-Haven/100063657454412/",
                            "drop_website": "https://www.facebook.com/profile.php?id=100063657454412"},  # a Facebook page, not a site
+    # 31 Dec 2026: sent in as "Other", so they were missing from every filter
+    "apotheek-pharmacare":     {"subcat": "health-pharmacy"},
+    "buildrent-solutioms-nv":  {"subcat": "construction-trades"},
+    "hanief-tire-service-nv":  {"subcat": "automotive"},
+    "mobi-mobile-carwash":     {"subcat": "automotive"},
+    "keekestudio":             {"subcat": "design-print"},
+    "stolio-web-solutions":    {"subcat": "it-software"},
+    "jodenbree-mall":          {"category": "shopping", "subcat": "malls-markets"},
+    "jpbestrating":            {"category": "service", "subcat": "construction-trades"},
     "beauty-blooms":      {"subcat": "events-party"},  # 26 Oct 2026: wedding flowers and corsages, not clothing
 }
 try:
@@ -1613,7 +1623,6 @@ _IMGS = {
     'anaula-nature-resort': 'https://upload.wikimedia.org/wikipedia/commons/3/35/Anaula_Nature_Resort_%2814406614971%29.jpg',
     'anton-de-kom-universiteit-van-suriname': 'https://www.uvs.edu/wp-content/uploads/2017/12/STM_2770.jpg',
     'apotheek-rafeka': 'https://socialsuriname.com/wp-content/uploads/2024/06/Apotheek-Rafeka-v1.webp',
-    'apotheek-sibilo': 'https://apotheeksibilo.com/wp-content/uploads/elementor/thumbs/3-p49ki4c1iycfrhvjt8hwt18ke9g6rn1kwf6pnwhp90.png',
     'ashley-furniture-homestore': 'https://www.ashleyfurniture.com/_appnext/immutable/assets/ogimage.DgfO7h4b.webp',
     'assuria-hermitage-high-rise': 'https://www.assuria.sr/assets/globals/highrise.jpg',
     'assuria-insurance-walk-in-city': 'https://www.assuria.sr/assets/globals/highrise.jpg',
@@ -1633,7 +1642,6 @@ _IMGS = {
     'baka-foto-restaurant': 'https://exploresuriname.com/images/bakafoto.webp',
     'balletschool-marlene': 'https://socialsuriname.com/wp-content/uploads/2025/10/Marlenes-Ballet-Company-viert-39-jaar-danskunst-in-Suriname.webp',
     'bar-zuid': 'https://socialsuriname.com/wp-content/uploads/2024/06/Bar-Zuid-v1.webp',
-    'bed-bath-more-bbm': 'https://ims.sr/wp-content/uploads/2024/01/BBM-LOGO-2-1024x724.png',
     'best-mart': 'https://socialsuriname.com/wp-content/uploads/2024/06/Best-Mart-v1.webp',
     'beyrouth-bazaar': 'https://media.evendo.com/locations-resized/ShoppingImages/1920x466/6bb1563b-3e2a-4ab4-9b80-21058899d91a',
     'big-tex': 'https://socialsuriname.com/wp-content/uploads/2024/06/Big-Tex-BBQ.webp',
@@ -1644,7 +1652,7 @@ _IMGS = {
     'bitdynamics': 'https://bitdynamics.sr/wp-content/uploads/2024/08/hero-banner.webp',
     'bloom-wellness-cafe': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/304927764_107824752066501_7292221203492184991_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=f907e8&_nc_ohc=mYEOmJf0aFsQ7kNvwEkbMz8&_nc_oc=AdptcXdz6qYd0nEo157Yt4hxHjWUP0QX6l3Be_W290ow7ljc81vZRvNk3QY_3D4rCP0&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=Uqs1MJasa7pa7P8AYb9dgA&oh=00_Af6vunXxAq2H4DlpHLS-xKaj9QNTTHvee6i3_-rTsrKO2A&oe=6A1C669D',
     'blue-grand-cafe': 'https://media.evendo.com/locations-resized/RestaurantImages/1920x466/279d3513-01e0-4a6f-a566-2aa86fcb9cd3',
-    'bmw-suriname': 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/BMW_dealership_Ann_Street%2C_Brisbane.JPG/1280px-BMW_dealership_Ann_Street%2C_Brisbane.JPG',
+    'bmw-suriname': 'https://bmwcaribbean.com/suriname/wp-content/uploads/sites/9/2025/09/4-Series-Coupe-M440i-C-1024x461.webp',
     'body-enhancement-gym': 'https://socialsuriname.com/wp-content/uploads/2024/06/body-enhancement-gym-01-cf3p.webp',
     'boekhandel-vaco': 'https://socialsuriname.com/wp-content/uploads/2025/04/Boekhandel-VACO.webp',
     'bori-tori': 'https://socialsuriname.com/wp-content/uploads/2024/06/Bori-Tori-v1.webp',
@@ -1659,12 +1667,6 @@ _IMGS = {
     'burger-king-latour': 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbCjvHfbGdFlhB6LJQjbLq-GipEldY9BP1w&s',
     'byd-suriname': 'https://socialsuriname.com/wp-content/uploads/2024/08/BYD-Suriname-v1.webp',
     'car-rental-city': 'https://socialsuriname.com/wp-content/uploads/2024/06/car-rental-city-01-r623.webp',
-    'carline-kwatta': 'https://www.carline.sr/wp-content/uploads/2022/01/chase.jpg',
-    'carline-waaldijkstraat': 'https://www.carline.sr/wp-content/uploads/2022/01/chase.jpg',
-    'carline-nickerie': 'https://www.carline.sr/wp-content/uploads/2022/01/chase.jpg',
-    'carline-lachmonstraat': 'https://www.carline.sr/wp-content/uploads/2022/01/chase.jpg',
-    'carline-indira-gandhiweg': 'https://www.carline.sr/wp-content/uploads/2022/01/chase.jpg',
-    'carline-gompertstraat': 'https://www.carline.sr/wp-content/uploads/2022/01/chase.jpg',
     'carpe-diem-massagepraktijk': 'https://socialsuriname.com/wp-content/uploads/2025/03/Carpe-Diem-Massagepraktijk.webp',
     'carvision-paramaribo': 'https://carvision.io/wp-content/uploads/2024/03/carvision3.jpg',
     'chees-jewelry-watches': 'https://www.surinamyp.com/img/sr/a/_1684146815-27-chee-s-jewelry-watches.png',
@@ -1730,13 +1732,13 @@ _IMGS = {
     'dolce-bella-cafe': 'https://socialsuriname.com/wp-content/uploads/2025/06/Dolce-Bella-Cafe-v1.webp',
     'ec-operations': 'https://socialsuriname.com/wp-content/uploads/2025/05/EC-Operations.webp',
     'eco-resort-miano': 'https://mianoecoresort.wordpress.com/wp-content/uploads/2025/09/05bab-1755531893645.jpg',
-    'eco-torarica': 'https://ecotorarica.com/uploads/images/page/original/whatsapp-image-2026-03-22-at-10-05-24.jpeg',
+    'eco-torarica': 'https://ecotorarica.com/uploads/images/rooms/detail/dsc-1347.jpg',
     'eethuis-liv': 'https://socialsuriname.com/wp-content/uploads/2025/11/Eethuis-Liv-v1.webp',
     'ekay-media': 'https://socialsuriname.com/wp-content/uploads/2024/11/Ekay-Media.webp',
     'el-patron-latin-grill': 'https://elpatronlatingrill.com/wp-content/uploads/2024/09/EPLG-1-scaled.jpg',
     'elev8te': 'https://exploresuriname.com/images/elev8te.webp',
     'elines-pizza': 'https://socialsuriname.com/wp-content/uploads/2024/06/Elines-Pizza-mini-pizzas.webp',
-    'energiebedrijven-suriname-ebs': 'https://img.youtube.com/vi/jmMIdsBlXDw/hqdefault.jpg',
+    'energiebedrijven-suriname-ebs': 'https://nvebs.com/uploads/images/brandbox/crop_large/dji-0262.jpg',
     'etembe-rainforest-restaurant': 'https://media.evendo.com/locations-resized/RestaurantImages/1920x466/fc5d6a30-bcd7-4eb1-b9d2-b880b803d5a3',
     'eterno': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/596179824_1439363764864914_8795267892956429984_n.jpg?stp=cp1_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=f907e8&_nc_ohc=nA6EgkRnLJIQ7kNvwHOg44b&_nc_oc=AdrqPeXgLvRj4Qtfuiq0DoIiokP6ySELuLDZpagzhPpWSYVZ0JvLEfVm2PYIjoJyW0Q&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=TZAiZMas7ByMPy2XamK4Hw&oh=00_Af6J0cG2Q8rMkuSCdaJ97nMt1nzxAuOsnIsYQifqxV1fDg&oe=6A1C3991',
     'ettores-pizza-kitchen': 'https://cache.marriott.com/content/dam/marriott-renditions/PBMCY/pbmcy-restaurant-2683-sq.jpg',
@@ -1771,14 +1773,12 @@ _IMGS = {
     'furniture-city-kwatta': 'https://images.squarespace-cdn.com/content/v1/641dd0ce8e44087636ccf334/214f42ae-b8f9-4e96-94be-aa5c8d8652a5/FurnitureCityLogo%27s+solo.png?format=1500w',
     'furniture-city-north': 'https://images.squarespace-cdn.com/content/v1/641dd0ce8e44087636ccf334/214f42ae-b8f9-4e96-94be-aa5c8d8652a5/FurnitureCityLogo%27s+solo.png?format=1500w',
     'gaby-april-beauty-clinic': 'https://socialsuriname.com/wp-content/uploads/2025/11/Gaby-April-Beauty-Clinic-v1.webp',
-    'galaxy': 'https://ims.sr/wp-content/uploads/2023/07/Galaxy-logo-zwart-1024x837.png',
     'galaxyliving': 'https://galaxy.sr/wp-content/uploads/2019/10/Galaxy-zwart.png',
     'gao-ming-trading-north': 'https://www.surinamyp.com/img/sr/z/_1683566205-19-gao-ming-trading.jpg',
     'gao-ming-trading-south': 'https://www.surinamyp.com/img/sr/z/_1683566205-19-gao-ming-trading.jpg',
     'garage-d-a-ashruf': 'https://garageashruf.com/wp-content/uploads/2023/05/GarageDaAshruf-OGImage-1200x360Concept_1.jpg',
     'gateway-fire-nv': 'https://gatewayfirenv.com/wp-content/uploads/2025/06/a5-removebg-preview.png',
     'georgies-bar-chill': 'https://socialsuriname.com/wp-content/uploads/2024/06/Georgies-Bar-Chill.webp',
-    'goe-thai-noodle-bar': 'https://www.goe.sr/wp-content/uploads/2020/07/home-700-inter.png',
     'goldenwings': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/326213287_993494784964120_1416981208817456510_n.jpg?stp=dst-jpg_p200x200_tt6&_nc_cat=104&ccb=1-7&_nc_sid=f907e8&_nc_ohc=SG8lYyqNF4sQ7kNvwEfpHB4&_nc_oc=Adr441YZpEriaa1LeJ6EAh-Vnlk15-PJ-pDxceRMVbicgi5cePabu-K-RQ6klgXKrWc&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=ef9IQTcIVC6mUZnIA0hpeg&oh=00_Af5cuvxKyab_s_v0PfkUgrRVGICbQD7JArhh7KVVIcoIww&oe=6A1C4BCC',
     'golf-club-paramaribo': 'https://golfclubparamaribo.com/wp-content/uploads/2025/05/488417682_1416452269681580_8011502248948940642_n.jpg',
     'greenheart-boutique-hotel': 'https://www.greenheartboutiquehotel.com/images/logo-green.png',
@@ -1829,7 +1829,6 @@ _IMGS = {
     'jage-caffe': 'https://ims.sr/wp-content/uploads/2025/02/jage-2.png',
     'jage-caffe-2': 'https://ims.sr/wp-content/uploads/2025/02/jage-2.png',
     'janelles-shoes-and-bags': 'https://media.evendo.com/locations-resized/ShoppingImages/1920x466/7580db81-eb04-4445-80e2-0789b03625f5',
-    'jenny-tours': 'https://suriname-tour.com/wp-content/uploads/benodigdheden-inreizen-suriname-1.png',
     'joden-savanne': 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Jodensavanne.jpg/1280px-Jodensavanne.jpg',
     'joey-ds': 'https://socialsuriname.com/wp-content/uploads/2024/06/Joey-Ds-v2.webp',
     'joosje-roti-shop': 'https://www.surinamyp.com/img/sr/z/1683543876-37-joosje-roti-shop.jpg',
@@ -1854,9 +1853,10 @@ _IMGS = {
     'kfc-wilhelminastraat': 'https://www.surinamyp.com/img/sr/e/1683205990-93-kfc.png',
     'kimboto': 'https://i0.wp.com/sairahtujeehut.com/wp-content/uploads/2022/02/kimboto-cover-website.png?fit=1200%2C676&ssl=1',
     'kirpalani': 'https://www.surinamyp.com/img/sr/e/1683222276-81-kirpalani-s-nv-warenhuis.jpg',
-    'kirpalani-domineestraat': 'https://www.kirpalani.com/media/bluebird/widget/widget/image/h/i/highlights.webp',
-    'kirpalani-maagdenstraat': 'https://www.kirpalani.com/media/bluebird/widget/widget/image/h/i/highlights.webp',
-    'kirpalani-super-store': 'https://www.kirpalani.com/media/bluebird/widget/widget/image/h/i/highlights.webp',
+    'handelmaatschappij-kuldipsingh': 'https://exploresuriname.com/images/kuldipsingh-oilfield-services-nv.webp',
+    'kirpalani-domineestraat': 'https://www.surinamyp.com/img/sr/e/1683222276-81-kirpalani-s-nv-warenhuis.jpg',
+    'kirpalani-maagdenstraat': 'https://www.surinamyp.com/img/sr/e/1683222276-81-kirpalani-s-nv-warenhuis.jpg',
+    'kirpalani-super-store': 'https://www.surinamyp.com/img/sr/e/1683222276-81-kirpalani-s-nv-warenhuis.jpg',
     'klm-royal-dutch-airlines': 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/KLM_Boeing_747-400_PH-BFP_at_Narita_airport_2014.jpg/1280px-KLM_Boeing_747-400_PH-BFP_at_Narita_airport_2014.jpg',
     'knini-paati': 'https://www.knini-paati.com/wp-content/uploads/eco-vakantie-suriname.jpg',
     'kodouffi-tapawatra-resort': 'https://socialsuriname.com/wp-content/uploads/2025/08/Kodoufii-tapawatra-resort-v1.webp',
@@ -1877,8 +1877,6 @@ _IMGS = {
     'marina-resort-waterland': 'https://surinameholidays.nl/wp-content/uploads/2016/05/IMG_3067-Edit.jpg',
     'max-n-co': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/341877603_641175724508386_4151129468266324299_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=f907e8&_nc_ohc=UWCiwUbTD7EQ7kNvwEhnL1a&_nc_oc=Adot9Y085vRsCHlM4DpB9SkdmheKe0OoYE4B3TOpVanhudiIaaN1BdKY-6nZCHyVpmg&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=DWeevJpOAks3ivSgpSEiHg&oh=00_Af4ByM9n7kjnKBQbO2S4T6WVNi3ae3nxVUSroDFdxGjk1w&oe=6A1C6266',
     'maze': 'https://socialsuriname.com/wp-content/uploads/2024/06/Maze-v1.webp',
-    'mcdonalds-centrum': 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/McDonald%27s_logo_Targ%C3%B3wek.JPG/1280px-McDonald%27s_logo_Targ%C3%B3wek.JPG',
-    'mcdonalds-hermitage-mall': 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/McDonald%27s_logo_Targ%C3%B3wek.JPG/1280px-McDonald%27s_logo_Targ%C3%B3wek.JPG',
     'mezze-suriname': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/294898173_733270397960924_646666619644519551_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=102&ccb=1-7&_nc_sid=f907e8&_nc_ohc=bPsd_w_2ypAQ7kNvwHquhQt&_nc_oc=AdqirSYI-vgYkI86pr2qpSwz7ZVlbuDB6gPNYr0UzPurxhRB3rHikDK7Ci8li8AoI_w&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=ag09vLkCk2J7dFLdqkN9gg&oh=00_Af7tE4uS0dOjr19DNaxhP9_xG39IouES5gZJutIdnJSGhQ&oe=6A1C3B3D',
     'mickis-palace-noord': 'https://socialsuriname.com/wp-content/uploads/2025/01/Mickis-Palace-Zuid.webp',
     'mickis-palace-zuid': 'https://socialsuriname.com/wp-content/uploads/2025/01/Mickis-Palace-Zuid.webp',
@@ -1891,8 +1889,6 @@ _IMGS = {
     'mokisa-wellness': 'https://socialsuriname.com/wp-content/uploads/2025/03/De-Harmonie-van-Traditionele-Marron-Geneeskunst-en-Moderne-Gezondheidszorg-scaled.webp',
     'moments-restaurant': 'https://socialsuriname.com/wp-content/uploads/2025/05/Moments-Restaurant-v1.webp',
     'mon-plaisir-nursery': 'https://socialsuriname.com/wp-content/uploads/2024/06/Mon-Plaisir-Nursery-v1.webp',
-    'mondowa-tours': 'https://img.youtube.com/vi/wvFWCxPvzYA/hqdefault.jpg',
-    'morevans-outlet': 'https://img.youtube.com/vi/SEAFaXpvjmE/hqdefault.jpg',
     'multi-travel': 'https://www.surinamyp.com/img/sr/g/_1684246192-86-multi-travel.jpg',
     'cafe-amsterdam': 'https://cafe-amsterdam.sr/__l5e/assets-v1/681f3bb0-ff28-4659-b65e-484fc1191df6/cafe-amsterdam-logo.jpg',
     'murphys-irish-pub': 'https://ims.sr/wp-content/uploads/2023/07/murphys.png',
@@ -1935,9 +1931,8 @@ _IMGS = {
     'overbridge-river-resort': 'https://overbridge.sr/wp-content/uploads/2019/02/overbridge-river-resort-type_sm.png',
     'overdoughsed-suriname': 'https://socialsuriname.com/wp-content/uploads/2024/06/Overdoughsed.webp',
     'oxygen-resort': 'https://oxygen-resort.com/wp-content/uploads/2022/07/slide-1.jpg',
-    'padel-x-suriname': 'https://upload.wikimedia.org/wikipedia/commons/f/ff/Platform_26_padel_tennis_courts_behind_Railway_Street%2C_Chatham.jpg',
     'padre-nostro-italian-restaurant': 'https://padrenostro16.com/wp-content/uploads/2023/12/cropped-Small-Logo-Padre-Nostro-150x92.png',
-    'pandie': 'https://www.ilovepandie.com/wp-content/uploads/2022/05/Untitled-design-19-1-e1652362466132.png',
+    'pandie': 'https://www.ilovepandie.com/wp-content/uploads/2022/05/cropped-cropped-logo-pandie-2-2-278x300.png',
     'pane-e-vino': 'https://socialsuriname.com/wp-content/uploads/2024/06/Pane-E-Vino-v2.webp',
     'papillon-crafts': 'https://socialsuriname.com/wp-content/uploads/2024/10/Papillon-Crafts-v1.webp',
     'paramaribo-zoo': 'https://paramaribozoo.sr/wp-content/uploads/2024/12/slider-paramaribo-zoo-2.jpg',
@@ -1950,7 +1945,7 @@ _IMGS = {
     'pizza-hut-south': 'https://exploresuriname.com/images/pizza-hut-suriname.webp',
     'pizza-hut-wilhelminastraat': 'https://exploresuriname.com/images/pizza-hut-suriname.webp',
     'pizza-mafia': 'https://socialsuriname.com/wp-content/uploads/2024/06/pizza-mafia.webp',
-    'plantage-frederiksdorp': 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Br%C3%BCckeStolkertsijver.jpeg/1280px-Br%C3%BCckeStolkertsijver.jpeg',
+    'plantage-frederiksdorp': 'https://www.frederiksdorp.com/wp-content/uploads/2022/10/3-FOI-History-_-heritage.jpg',
     'popeyes-centrum': 'https://www.surinamyp.com/img/sr/e/1683207102-18-popeyes.jpg',
     'popeyes-lelydorp': 'https://www.surinamyp.com/img/sr/e/1683207102-18-popeyes.jpg',
     'popeyes-tbl': 'https://www.surinamyp.com/img/sr/e/1683207102-18-popeyes.jpg',
@@ -1958,10 +1953,8 @@ _IMGS = {
     'protrade-international': 'https://socialsuriname.com/wp-content/uploads/2024/06/Protrade-International-NV.webp',
     'qsi-international-school-of-suriname': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/273588828_336908151778927_9195296465908990520_n.png?stp=c109.135.879.879a_dst-png_s200x200&_nc_cat=100&ccb=1-7&_nc_sid=f907e8&_nc_ohc=mdnb4GCI1-EQ7kNvwG17gBy&_nc_oc=AdrN45tanyFVetnDwVCSt9vd8dE_pyvRszfFefm6rH8OindgkeX0q9U032PvSxf6KQw&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=qXzHofMGmpoy8ugiB0eM6g&oh=00_Af4LYTtFvdWf5gYBYuG3sgIDN67169GhFFiw5idJnXeNsA&oe=6A1C4655',
     'radisson-hotel': 'https://ak-d.tripcdn.com/images/0226b12000rtqz8o4F02F_Z_1280_853_R50_Q90.jpg',
-    'ramada-paramaribo-princess': 'https://www.ramadaparamaribo.com/wp-content/uploads/2026/02/pizza-cover.jpeg',
     'randoe-meubelen': 'https://www.randoe.com/uploads/3/1/6/5/31655579/bar-v3-2.png',
     're-max-suriname': 'https://static-images.remax.com/assets/web/global/v2/homepage/global-hero.jpg',
-    'readytex-art-gallery': 'https://www.readytexartgallery.com/wp-content/uploads/2026/02/rag_expo-3-26_1920x870.jpg',
     'readytex-souvenirs-and-crafts': 'https://www.readytexcrafts.com/wp-content/uploads/2021/03/sigaar.jpg',
     'real-one-fitness-gym': 'https://socialsuriname.com/wp-content/uploads/2025/08/REAL-ONE-Fitness-GYM.webp',
     'recreatie-oord-carolina-kreek': 'https://socialsuriname.com/wp-content/uploads/2025/01/Carolinakreek.webp',
@@ -1984,7 +1977,6 @@ _IMGS = {
     'restaurant-lhermitage': 'https://www.hermitage.sr/wp-content/uploads/2021/03/Hermitage-Fine-Dining-menukaart-1-1300x352-1.png',
     'restaurant-sarinah': 'https://socialsuriname.com/wp-content/uploads/2024/06/Sarinah-Indisch-Restaurant.webp',
     'restoran-bibit': 'https://socialsuriname.com/wp-content/uploads/2024/06/Restoran-Bibit-1.webp',
-    'rich-skin': 'https://richskinsu.com/wp-content/uploads/2025/03/Asset-2_5.png',
     'ricos-a-gladiator-foodtruck': 'https://socialsuriname.com/wp-content/uploads/2025/04/Ricos-v3.webp',
     'rif-cleaning-service': 'https://socialsuriname.com/wp-content/uploads/2024/06/Rifgroup-nv-v1.webp',
     'rock-fitness-paramaribo': 'https://scontent.cdninstagram.com/v/t51.2885-19/323927566_2363695813793183_6816847086011728244_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=108&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4zNDcuQzMifQ%3D%3D&_nc_ohc=Td0IhDwyjSEQ7kNvwGEIzdo&_nc_oc=Adoyaew-h90CZwAOCIO-d6icKoKiDL3yfiFmLBNEqkOdVs2EOGeVlkmn58XtaxU3DYk&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7ea02&oh=00_Af4BRv3pIf3tXqV7nrE6zasEJidyaEJpGJ1qR5exHLkYjQ&oe=6A1C6933',
@@ -2002,7 +1994,6 @@ _IMGS = {
     'royal-breeze-hotel-paramaribo': 'https://royalbreezeparamaribo.com/wp-content/uploads/2022/12/Royal-breeze-HOR-logo.png',
     'royal-spa': 'https://socialsuriname.com/wp-content/uploads/2024/06/Royal-spa.webp',
     'royal-torarica': 'https://royaltorarica.com/uploads/images/page/original/orchid(1).jpg',
-    'royal-tours-suriname-guyana': 'https://img.youtube.com/vi/JbRKcloOTZA/hqdefault.jpg',
     'royal-wellness-lounge': 'https://socialsuriname.com/wp-content/uploads/2024/06/Royal-Wellness-Lounge-v1.webp',
     'sakura': 'https://socialsuriname.com/wp-content/uploads/2024/06/SAKURA-v3.webp',
     'samba-cafe': 'https://socialsuriname.com/wp-content/uploads/2025/04/Samba-Cafe-v1.webp',
@@ -2013,7 +2004,6 @@ _IMGS = {
     'savannah-casino-hotel': 'https://cdn.worldota.net/t/640x400/content/e7/27/e72767fe01b309ca7a9a45352ac1e9041ddd91a2.jpeg',
     'seen-stories': 'https://images.squarespace-cdn.com/content/v1/67d096a1ab6b7b756d0e779b/eb825299-fae9-4c65-9309-cbc5ca4d4bcc/Shell+docu+1.png',
     'sendang-redjo': 'https://socialsuriname.com/wp-content/uploads/2025/10/Sendang-Redjo-v6.webp',
-    'shlx-collection': 'https://shlx.shop/wp-content/uploads/2022/01/maillogo.png',
     'shoebizz-ims': 'https://ims.sr/wp-content/uploads/2023/09/shoebizz_office.jpg',
     'slagerij-stolk': 'https://socialsuriname.com/wp-content/uploads/2024/06/Slagerij-Stolk.webp',
     'sleepstore-suriname': 'https://sleepstore.sr/wp-content/uploads/2025/02/SleepStore-logo-black.png',
@@ -2037,10 +2027,6 @@ _IMGS = {
     'sranan-fowru-tabiki-fowru': 'https://srananfowru.sr/wp-content/uploads/2025/06/SF_Hele-Kip.png',
     'sranan-fowru-tourtonne': 'https://srananfowru.sr/wp-content/uploads/2025/06/SF_Hele-Kip.png',
     'sranan-fowru-zinnia': 'https://srananfowru.sr/wp-content/uploads/2025/06/SF_Hele-Kip.png',
-    'steps-domineestraat': 'https://steps-shop.weblocher.com/img2/about_bg.jpg',
-    'steps-hermitage-mall': 'https://steps-shop.weblocher.com/img2/about_bg.jpg',
-    'steps-noord': 'https://steps-shop.weblocher.com/img2/about_bg.jpg',
-    'steps-wanica': 'https://steps-shop.weblocher.com/img2/about_bg.jpg',
     'stichting-surinaams-museum': 'https://www.surinaamsmuseum.net/wp-content/uploads/2015/08/SurinaamsMuseum-for-web.png',
     'store4u': 'https://cdn.shopify.com/s/files/1/0279/8354/4372/files/9399472_orig_76349385-5be0-462b-b95e-db9bc2cfa0f9.png?v=1594058546',
     'stukaderen-in-nederland': 'https://socialsuriname.com/wp-content/uploads/2024/10/Stukaderen-in-Nederland.webp',
@@ -2052,7 +2038,6 @@ _IMGS = {
     'suran-adventures-tours-travel': 'https://suranadventures.com/uploads/0000/1/2023/07/14/untitled-2.png',
     'suraniyat': 'https://images.squarespace-cdn.com/content/v1/65207f08df58fe10d1fab14f/20be6ae2-e0a4-4f62-a609-dcb80ea7e0ef/IMG_0922.jpg',
     'surgoed-makelaardij': 'https://www.surgoed.com/wp-content/uploads/2023/06/Surgoed-Makelaardij-NV-Paramaribo-Suriname-Homepage-Image.jpg',
-    'surinaamsche-waterleiding-maatschappij': 'https://swm.sr/wp-content/uploads/2023/04/swm-logo.png',
     'surinam-airways': 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PZ-TCN_B737_Surinam_50Years_4x6_6299_%2814223454809%29.jpg/1280px-PZ-TCN_B737_Surinam_50Years_4x6_6299_%2814223454809%29.jpg',
     'sushi-ya': 'https://socialsuriname.com/wp-content/uploads/2024/06/Sushi-Ya-v3.webp',
     'sweetheart-hermitage-mall': 'https://ims.sr/wp-content/uploads/2024/01/Sweetheart-_1-1024x573.png',
@@ -2061,10 +2046,9 @@ _IMGS = {
     'switi-momenti-candles-crafts': 'https://ims.sr/wp-content/uploads/2025/04/switi-momenti-1024x634.jpg',
     'talking-prints-concept-store': 'https://cdn.shopify.com/s/files/1/0114/3016/6587/files/Talkingprints_NewLogo_Final-01_b4c93b19-4415-42a8-8458-e58ede2cb7d4.jpg',
     'talula': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/309618079_1783012918718850_128590507678347779_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=102&ccb=1-7&_nc_sid=f907e8&_nc_ohc=P2oescCpBkgQ7kNvwG23ZO3&_nc_oc=Adr1CNznA_5_QgmJQZPEED2awyplEFjlJHy79preWgXcWW1Ty2dAd6o9-mq5XvgP2w4&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=FhH_MWPnD575NwR3c57RSg&oh=00_Af5jCEjio2as-xOvmv0CVgRvrnGmbRBlvF_PA-k_YvTHTw&oe=6A1C63AA',
-    'taman-indah-resort': 'https://tamanindah.com/wp-content/uploads/2026/04/6307398004_8088be063f_o_4000x2200-1024x563.jpg',
     'tapauku-terras': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/444759569_423856597243024_1240809542841505832_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=f907e8&_nc_ohc=HT_z_DLKgfgQ7kNvwHWGxFm&_nc_oc=Ado_a2wd8o49AqPMZ8Lv-6XnONtDYH-z1LQ-iWcgojvvRdcjXrlZ7USNZEAVin1B8wQ&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=XN7U25Crkv5WGRjShdAnSg&oh=00_Af6YAtPW1gAulFVQq-dRGUMaJ6q-Sap4_p3kgfVSFEWAIA&oe=6A1C6EA2',
     'tasty-fresh-food-coffee-bar': 'https://www.kirpalani.com/media/wysiwyg/Tasty/cafe_2.webp',
-    'tbl-cinemas': 'https://www.tblcinemas.com/storage/backdrops/2TWIlmhE06ghspeQLEX1VmnEBiE.jpg',
+    'tbl-cinemas': 'https://www.tblcinemas.com/assets/img/tbl_logo.png',
     'teasee': 'https://socialsuriname.com/wp-content/uploads/2025/01/Teasee.webp',
     'telesur-centrum': 'https://www.telesur.sr/wp-content/uploads/2025/11/Telesur-Plus-1200-x-1200_17NOV2025-1.jpg',
     'telesur-latour': 'https://www.telesur.sr/wp-content/uploads/2025/11/Telesur-Plus-1200-x-1200_17NOV2025-1.jpg',
@@ -2139,7 +2123,6 @@ _IMGS = {
     'cupcake-fantasy': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/326775447_440713868181672_3294690646530984369_n.jpg?stp=dst-jpg_p200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=f907e8&_nc_ohc=1Y0byOQtP10Q7kNvwGo4UAJ&_nc_oc=AdryrH77UgLVqwnT6hsUAaFldg0TihFYrihZ9jQK1pg_enr_zBKJZy56iLLaitVP_yw&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=m8McYdHahZfVRfoo6rDqAQ&oh=00_Af5W3D1xINvZqSbLr9NWXuxWtr-yyV9w_ovn3dmOKxKrhA&oe=6A1C5E5A',
     'de-vrije-school': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/406447090_7142097652514124_6404772853348311439_n.jpg?stp=c38.0.746.746a_dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=f907e8&_nc_ohc=MqNnJR1w3WYQ7kNvwGm4pya&_nc_oc=AdpCfoBgn7FAiKElgV49n7VXxqVxZ0byrpU5ysRpvXWztSY4pakWC3zfFgeSEaSheNs&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=gYwRHrnBXee9XuNOvpVI8Q&oh=00_Af5ZZYeg553zaUL40nUiKG3zzTYzjsOjDWsFuYyW2Bjjxw&oe=6A1C616F',
     'international-academy-of-suriname': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/359431744_781070083715694_4832813468693594629_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=105&ccb=1-7&_nc_sid=f907e8&_nc_ohc=SNO5nI3Dbn8Q7kNvwGvQjt4&_nc_oc=AdrkQX83dI42lex6ZLDKwzukWfmBsMQbckTTSdHxITQVPoHHwGrnTlwNWVI7RpPobU4&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=m54oZ19tUFyILsBq2xuwEA&oh=00_Af4UO_Z8WwcQNVwvIHpTYY8F8ektPtNih9gZHZ2M3voTPw&oe=6A1C5196',
-    'pannekoek-en-poffertjes-cafe': 'https://scontent.forg3-1.fna.fbcdn.net/v/t1.30497-1/83245568_1845797888897938_3274147281632231424_n.png?stp=c81.0.275.275a_dst-png_s200x200&_nc_cat=1&ccb=1-7&_nc_sid=613f8e&_nc_ohc=xQHbkb-2yPIQ7kNvwFH1YOh&_nc_oc=Adrp2_wwMUoBG5X0tNL136PSZq0z2hcIfHQ3mzlP1YUVVXr1ysq4aj91nGlAdujrCec&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AOf6bZoEAAAA&oh=00_Af4F2ch4vIUuimuAtePzO4XH3fLzLhnkjT9FPwPWas-BYQ&oe=6A3DEE14',
     'raja-ji': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/262966655_119118503914448_4541840387148199687_n.png?stp=dst-png_s200x200&_nc_cat=104&ccb=1-7&_nc_sid=f907e8&_nc_ohc=LqGWCPuCwVQQ7kNvwHafUFH&_nc_oc=AdpIc9AxIcnrLrox7pOGH2EThBdyVkNVlTb68s2n8rEId4K7SBsQxy9mMJxz4z1QBhM&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=wp-DF82j1n_oC00koaTsiw&oh=00_Af7y3PUGuGR19gpOXP-wFrHgoIhJUXzWLIpYoSpqnq7ViA&oe=6A1C4D3E',
     'slagerij-abbas': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/327311360_517793580421527_4640239220671440074_n.png?stp=dst-png_s200x200&_nc_cat=100&ccb=1-7&_nc_sid=f907e8&_nc_ohc=Jz9cSUBrelIQ7kNvwHvYd2x&_nc_oc=Adp_7cvv3OZvbF75Be4i_MvKCX0TbHNirkTmR5QYjJqzgWx2d8NXygYYQEm8dH4-yEQ&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=qruJm4e1knpJhMJf1QacZw&oh=00_Af61VMcW7bMG9ZmXdrq4dj9ZXaWnw_40Jb-2Hz7XDnRzsQ&oe=6A1C6FDA',
     'slagerij-asruf': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/294943688_731602231596671_7298712350898840003_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=111&ccb=1-7&_nc_sid=f907e8&_nc_ohc=Ncpbxj35DKIQ7kNvwFKPggP&_nc_oc=AdodweQjKVTOp9j-_HHu0Gxeb-OIaJvMyjsyQDW_xWbUXOR1C1DZqwn92IdhM4fe0eU&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=Or-LqRp4fviIS3JYtdTxWw&oh=00_Af5GkFhmgMkhWIRmOu_BXNCATT5MDv9kIWQH11jx8vDadA&oe=6A1C6AC2',
@@ -2160,7 +2143,6 @@ _IMGS = {
     'matcha-loft': 'https://scontent.cdninstagram.com/v/t51.75761-19/499542476_17881744206297986_5529898728890905035_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=111&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=13h-or55o7YQ7kNvwHXmwCQ&_nc_oc=AdoMbn9IO0ww7pOHYNgHbojvYCh5Mj0IKjvgOqQNUOKysVVTAJq2lgXrh9-dUykhUko&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=SMfCaxSeidvt7VJQqss1yw&_nc_ss=7ea02&oh=00_Af4d_QPloNLXUwYn-plPC28yUhL1to5itQuD4Goltp2gNw&oe=6A1C6916',
     'mighty-racks': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/362618328_613729240889139_829982698736143104_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=f907e8&_nc_ohc=-dWTHLsv0w0Q7kNvwHGP3kP&_nc_oc=AdrUrw2TBNZu3jRVuxAqCO2e7og4rCJG_4qiPbmGYSYIWaTBWcn47ztOV9BtJraqXiI&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=kMcAxAaCXd20316J9ZiiLg&oh=00_Af5v0vAlUjsKDP6ST-Fr_xjjE3CezPIMzy51TrvaqLWT4Q&oe=6A1C3DF5',
     'petisco-restaurant': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/268491382_2025012084323958_7343603678825597227_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=f907e8&_nc_ohc=VUZz94d2docQ7kNvwGGXpta&_nc_oc=Adq9LP_HDxwEDB4L5Q6D36sNeWFwxZkyHgRvK5JdJzfEULrhMseKTxTunq2gyyf--Ag&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=_P9z8c6IczSM6PQcY1aULg&oh=00_Af5NoAAAI2-5jsRAcqAlW6y1Chtui_aIoLHluXRqJqib7A&oe=6A1C5DB7',
-    'ritas-roti-shop': 'https://scontent.forg3-1.fna.fbcdn.net/v/t1.30497-1/84651925_169662221007140_8424221782919086080_n.png?stp=c81.0.275.275a_dst-png_s200x200&_nc_cat=105&ccb=1-7&_nc_sid=613f8e&_nc_ohc=ml7nwq6-hPsQ7kNvwHvJeT3&_nc_oc=Adp3XVT-gJiQ9METOju7NsGd1cWHOPOShp4s2JHvAFtAjEtOpjJXwKnHCJPgcWXGYO8&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AOf6bZoEAAAA&oh=00_Af6wyZxQFOLmL8dh_cFWulY1XrwDhIcmpHB4K2Oej9hqJw&oe=6A3E09DE',
     'sizzler-midnight-grill': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/374397446_765087548960342_5917725645853689055_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=102&ccb=1-7&_nc_sid=f907e8&_nc_ohc=2Siy2tzuo2YQ7kNvwHQ5OtO&_nc_oc=AdqsdVu84BKN48zPiubsAtpVna5Y6ap2yyf_3o1fVFUggqWkvYR3QpcFmiEt6_S-AYw&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AOf6bZoEAAAA&_nc_gid=Iydd2lVErMR1DSP8IdoXlQ&oh=00_Af7TMS6Uva30_cqlRl-r-vqYWgmJj3IlnMlMGNA7nVdcKA&oe=6A1C6C98',
     'three-little-beans': 'https://scontent.cdninstagram.com/v/t51.2885-19/488040002_631154049840661_4704578629595422265_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=102&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=0gtzkqzTl2YQ7kNvwFtwenk&_nc_oc=Adoxn2ol0acMRmokq_aKI1dR1lSVTXrH7cxppqxT0OMuH3GlN2SK7YcyyuY2zJMQDW4&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7ea02&oh=00_Af5raqVWydROvGM4dlpzo2GSK_4f5djaT6qD6IqDPUMdeQ&oe=6A1C70C1',
     'boekhandel-kasco': 'https://scontent.forg3-1.fna.fbcdn.net/v/t39.30808-1/326771286_562723385875483_4776018666334856255_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=f907e8&_nc_ohc=9o9iNChKJWIQ7kNvwFoOXkf&_nc_oc=AdqSatTvDb256s010pPCHcnGqiex-q4iKUkDzURDERFWetGWwmCOUb7vhUOlQb4qzWk&_nc_zt=24&_nc_ht=scontent.forg3-1.fna&edm=AKsJ254EAAAA&_nc_gid=BmwMCNhI4h3sf0RDHtqnYw&oh=00_Af41_BsGNu4xIF9TWRO94a4k98_bh8Ras7ygNOcs11Mu4w&oe=6A1CC5B4',
@@ -2239,10 +2221,8 @@ _IMGS = {
     'blue-frog-travel': 'https://exploresuriname.com/images/blue-frog-travel.webp',
     'boni-tours': 'https://exploresuriname.com/images/boni-tours.webp',
     'braumuller-nature-resort': 'https://exploresuriname.com/images/braumuller-nature-resort.webp',
-    'brotherhood-security': 'https://exploresuriname.com/images/brotherhood-security.webp',
     'bureau-openbare-gezondheidszorg': 'https://exploresuriname.com/images/bureau-openbare-gezondheidszorg.webp',
     'caribo-beach-resort': 'https://exploresuriname.com/images/caribo-beach-resort.webp',
-    'carline-centrum': 'https://exploresuriname.com/images/carline-centrum.webp',
     'carmelitas-nature-resort': 'https://exploresuriname.com/images/carmelitas-nature-resort.webp',
     'carolina-tours': 'https://exploresuriname.com/images/carolina-tours.webp',
     'casa-blanca-hotel': 'https://exploresuriname.com/images/casa-blanca-hotel.webp',
@@ -2250,15 +2230,12 @@ _IMGS = {
     'chicking': 'https://exploresuriname.com/images/chicking.webp',
     'chotelal-sons-resort': 'https://exploresuriname.com/images/chotelal-sons-resort.webp',
     'clean-it': 'https://exploresuriname.com/images/clean-it.webp',
-    'colonial-resort-n-v': 'https://exploresuriname.com/images/colonial-resort-n-v.webp',
     'connection-gym': 'https://exploresuriname.com/images/connection-gym.webp',
     'cpr-pilates-curves': 'https://exploresuriname.com/images/cpr-pilates-curves.webp',
     'crazy-churros': 'https://exploresuriname.com/images/crazy-churros.webp',
     'cynsational-glam': 'https://exploresuriname.com/images/cynsational-glam.webp',
     'da-kaboera-resort': 'https://exploresuriname.com/images/da-kaboera-resort.webp',
-    'danceclub-tequila': 'https://exploresuriname.com/images/danceclub-tequila.webp',
     'dans-dip-and-detail': 'https://exploresuriname.com/images/dans-dip-and-detail.webp',
-    'discover-suriname-tours': 'https://exploresuriname.com/images/discover-suriname-tours.webp',
     'djinipi-copy-center': 'https://exploresuriname.com/images/djinipi-copy-center.webp',
     'djo-cleaning-service': 'https://exploresuriname.com/images/djo-cleaning-service.webp',
     'dli-travel-consultancy': 'https://exploresuriname.com/images/dli-travel-consultancy.webp',
@@ -2285,7 +2262,6 @@ _IMGS = {
     'gum-air': 'https://exploresuriname.com/images/gum-air.webp',
     'gunsi-eco-resort-tei-wei': 'https://exploresuriname.com/images/gunsi-eco-resort-tei-wei.webp',
     'hairfreak-barbershop': 'https://exploresuriname.com/images/hairfreak-barbershop.webp',
-    'hairstudio-dawson': 'https://exploresuriname.com/images/hairstudio-dawson.webp',
     'handmade-by-farrell-nv': 'https://exploresuriname.com/images/handmade-by-farrell-nv.webp',
     'happy-flower-services': 'https://exploresuriname.com/images/happy-flower-services.webp',
     'harbour-resort-domburg': 'https://exploresuriname.com/images/harbour-resort-domburg.webp',
@@ -2301,7 +2277,7 @@ _IMGS = {
     'kaki-supermarkt': 'https://exploresuriname.com/images/kaki-supermarkt.webp',
     'kana-r-resort': 'https://exploresuriname.com/images/kana-r-resort.webp',
     'kangoeroe-community-school': 'https://exploresuriname.com/images/kangoeroe-community-school.webp',
-    'kekemba-resort-paramaribo': 'https://exploresuriname.com/images/kekemba-resort-paramaribo.webp',
+    'kekemba-resort-paramaribo': 'https://www.kekemba.info/images/swimmingpool_2=swimming%20pool=zwembad=.jpg',
     'kersten-group': 'https://exploresuriname.com/images/kersten-group.webp',
     'kimberlys-vip-resort': 'https://exploresuriname.com/images/kimberlys-vip-resort.webp',
     'kirans-dolfijnen-tours': 'https://exploresuriname.com/images/kirans-dolfijnen-tours.webp',
@@ -2311,43 +2287,35 @@ _IMGS = {
     'krispy': 'https://exploresuriname.com/images/krispy.webp',
     'kwatta-carfix': 'https://exploresuriname.com/images/kwatta-carfix.webp',
     'ladybug-nursery-and-garden-center': 'https://exploresuriname.com/images/ladybug-nursery-and-garden-center.webp',
-    'lalla-rookh-museum': 'https://exploresuriname.com/images/lalla-rookh-museum.webp',
     'lamour-restaurant': 'https://exploresuriname.com/images/lamour-restaurant.webp',
     'lely-hills-casino': 'https://exploresuriname.com/images/lely-hills-casino.webp',
     'lioness-beauty-effects': 'https://exploresuriname.com/images/lioness-beauty-effects.webp',
-    'livorno-snacks-broodjes-winkel': 'https://exploresuriname.com/images/livorno-snacks-broodjes-winkel.webp',
     'luxury-sky-resort': 'https://exploresuriname.com/images/luxury-sky-resort.webp',
     'mantje-bigi-pan-tours': 'https://exploresuriname.com/images/mantje-bigi-pan-tours.webp',
-    'marchand-notariaat': 'https://exploresuriname.com/images/marchand-notariaat.webp',
     'marowijne-resort': 'https://exploresuriname.com/images/marowijne-resort.webp',
     'medische-zending': 'https://exploresuriname.com/images/medische-zending.webp',
     'menimi-eco-resort': 'https://exploresuriname.com/images/menimi-eco-resort.webp',
     'mets-travel-tours': 'https://exploresuriname.com/images/mets-travel-tours.webp',
-    'mgr-aloysius-zichem-sportcomplex': 'https://exploresuriname.com/images/mgr-aloysius-zichem-sportcomplex.webp',
     'mi-gudu-river-cruiser': 'https://exploresuriname.com/images/mi-gudu-river-cruiser.webp',
     'millies-resort': 'https://exploresuriname.com/images/millies-resort.webp',
     'mj-lounge-club': 'https://exploresuriname.com/images/mj-lounge-club.webp',
-    'momo-korean-fried-chicken': 'https://exploresuriname.com/images/momo-korean-fried-chicken.webp',
     'mtc-resort': 'https://exploresuriname.com/images/mtc-resort.webp',
     'muntjes-take-out-juniors-place': 'https://exploresuriname.com/images/muntjes-take-out-juniors-place.webp',
     'myrysji-tours-suriname': 'https://exploresuriname.com/images/myrysji-tours-suriname.webp',
-    'nationaal-vervoer-bedrijf': 'https://exploresuriname.com/images/nationaal-vervoer-bedrijf.webp',
     'naughty-angel-beauty-salon': 'https://exploresuriname.com/images/naughty-angel-beauty-salon.webp',
     'neotropical-butterfly-park': 'https://exploresuriname.com/images/neotropical-butterfly-park.webp',
     'new-babunhol-river-resort': 'https://exploresuriname.com/images/new-babunhol-river-resort.webp',
-    'new-suriname-dream-cafe': 'https://exploresuriname.com/images/new-suriname-dream-cafe.webp',
     'newmont-suriname': 'https://exploresuriname.com/images/newmont-suriname.webp',
-    'nickerie-tennis-club': 'https://exploresuriname.com/images/nickerie-tennis-club.webp',
     'nirvana-business-hotel': 'https://exploresuriname.com/images/nirvana-business-hotel.webp',
     'no-span-eco-tours': 'https://exploresuriname.com/images/no-span-eco-tours.webp',
-    'notariaat-mannes': 'https://exploresuriname.com/images/notariaat-mannes.webp',
+    'notariaat-mannes': 'https://www.notariaatmannes.sr/wp-content/themes/notariaatmannes/images/mannes.jpg',
     'octopus-resort-suriname': 'https://exploresuriname.com/images/octopus-resort-suriname.webp',
     'one-stop-apotheek-drugstore': 'https://exploresuriname.com/images/one-stop-apotheek-drugstore.webp',
     'optiek-eyeplus': 'https://exploresuriname.com/images/optiek-eyeplus.webp',
     'optiek-ligeon': 'https://exploresuriname.com/images/optiek-ligeon.webp',
     'orange-travel-nv': 'https://exploresuriname.com/images/orange-travel-nv.webp',
     'owru-cul-sport-complex': 'https://exploresuriname.com/images/owru-cul-sport-complex.webp',
-    'packed-ready-travel': 'https://exploresuriname.com/images/packed-ready-travel.webp',
+    'packed-ready-travel': 'https://res.cloudinary.com/deaifbnwq/image/upload/v1750255314/logo0_i0jqv5.png',
     'paramaribo-golden-dragon-casino': 'https://exploresuriname.com/images/paramaribo-golden-dragon-casino.webp',
     'pension-asia-inn': 'https://exploresuriname.com/images/pension-asia-inn.webp',
     'places2go-suriname': 'https://exploresuriname.com/images/places2go-suriname.webp',
@@ -2356,7 +2324,6 @@ _IMGS = {
     'pro-fitness-nickerie': 'https://exploresuriname.com/images/pro-fitness-nickerie.webp',
     'q-inn-boutique-hotel-paramaribo': 'https://exploresuriname.com/images/q-inn-boutique-hotel-paramaribo.webp',
     'queens-hotel': 'https://exploresuriname.com/images/queens-hotel.webp',
-    'radiologie-kliniek-halfhide-hofwijk': 'https://exploresuriname.com/images/radiologie-kliniek-halfhide-hofwijk.webp',
     'rasonic-travel': 'https://exploresuriname.com/images/rasonic-travel.webp',
     'rasonic': 'https://exploresuriname.com/images/rasonic.webp',
     'raytjes-kukru': 'https://exploresuriname.com/images/raytjes-kukru.webp',
@@ -2364,7 +2331,6 @@ _IMGS = {
     'regis-hair-therapy': 'https://exploresuriname.com/images/regis-hair-therapy.webp',
     'rhythms-of-nature-ayurveda-wellness-center': 'https://exploresuriname.com/images/rhythms-of-nature-ayurveda-wellness-center.webp',
     'ring-ring-imports': 'https://exploresuriname.com/images/ring-ring-imports.webp',
-    'ring-sport-center': 'https://exploresuriname.com/images/ring-sport-center.webp',
     'rudisa-worldwide-travel-n-v': 'https://exploresuriname.com/images/rudisa-worldwide-travel-n-v.webp',
     'rudisa': 'https://exploresuriname.com/images/rudisa.webp',
     'rustique-grill': 'https://exploresuriname.com/images/rustique-grill.webp',
@@ -2373,7 +2339,6 @@ _IMGS = {
     'scene-beauty-salon': 'https://exploresuriname.com/images/scene-beauty-salon.webp',
     'self-reliance': 'https://exploresuriname.com/images/self-reliance.webp',
     'shiritjo-lodge-tours': 'https://exploresuriname.com/images/shiritjo-lodge-tours.webp',
-    'silver-moon-resort': 'https://exploresuriname.com/images/silver-moon-resort.webp',
     'sint-vincentius-ziekenhuis': 'https://exploresuriname.com/images/sint-vincentius-ziekenhuis.webp',
     'south-america-hot-pot': 'https://exploresuriname.com/images/south-america-hot-pot.webp',
     'special-party-catering-and-cocktails': 'https://exploresuriname.com/images/special-party-catering-and-cocktails.webp',
@@ -2383,15 +2348,12 @@ _IMGS = {
     'sthephany-skincare': 'https://exploresuriname.com/images/sthephany-skincare.webp',
     'stichting-openlucht-museum-fort-nieuw-amsterdam': 'https://exploresuriname.com/images/stichting-openlucht-museum-fort-nieuw-amsterdam.webp',
     'stichting-shiatsu-massage': 'https://exploresuriname.com/images/stichting-shiatsu-massage.webp',
-    'stichting-zwembad-parima': 'https://exploresuriname.com/images/stichting-zwembad-parima.webp',
     'ston-eiland-resort': 'https://exploresuriname.com/images/ston-eiland-resort.webp',
-    'sun-smile-hotel-apartments': 'https://exploresuriname.com/images/sun-smile-hotel-apartments.webp',
     'sundae-bliss': 'https://exploresuriname.com/images/sundae-bliss.webp',
     'supply-solutions-limited-suriname': 'https://exploresuriname.com/images/supply-solutions-limited-suriname.webp',
     'surinaamse-badminton-bond': 'https://exploresuriname.com/images/surinaamse-badminton-bond.webp',
-    'surinaamse-postspaarbank': 'https://exploresuriname.com/images/surinaamse-postspaarbank.webp',
     'suriname-hotel-association': 'https://exploresuriname.com/images/suriname-hotel-association.webp',
-    'suriname-princess-casino': 'https://exploresuriname.com/images/suriname-princess-casino.webp',
+    'suriname-princess-casino': 'https://worldofprincess.com/wp-content/uploads/2019/10/thumbnail-suriname.jpg',
     'suriname-tulip-hotel': 'https://exploresuriname.com/images/suriname-tulip-hotel.webp',
     'suriname-wildlife-sanctuary': 'https://exploresuriname.com/images/suriname-wildlife-sanctuary.webp',
     'surpost': 'https://exploresuriname.com/images/surpost.webp',
@@ -2399,7 +2361,6 @@ _IMGS = {
     'sweets-brews-by-nass': 'https://exploresuriname.com/images/sweets-brews-by-nass.webp',
     'tastelicious': 'https://exploresuriname.com/images/tastelicious.webp',
     'the-bakery-house': 'https://exploresuriname.com/images/the-bakery-house.webp',
-    'the-caterpillar-montessorischool': 'https://exploresuriname.com/images/the-caterpillar-montessorischool.webp',
     'the-coffee-hobbyist': 'https://exploresuriname.com/images/the-coffee-hobbyist.webp',
     'the-freelance-scout': 'https://exploresuriname.com/images/the-freelance-scout.webp',
     'the-solution-property-management': 'https://exploresuriname.com/images/the-solution-property-management.webp',
@@ -2412,7 +2373,6 @@ _IMGS = {
     'tropa-de-elite-paintball-field': 'https://exploresuriname.com/images/tropa-de-elite-paintball-field.webp',
     'tulip-cafeteria': 'https://exploresuriname.com/images/tulip-cafeteria.webp',
     'twenty4-hostel': 'https://exploresuriname.com/images/twenty4-hostel.webp',
-    'unique-package-plan': 'https://exploresuriname.com/images/unique-package-plan.webp',
     'unlock-nature-tours': 'https://exploresuriname.com/images/unlock-nature-maratakka.webp',
     # owner-supplied logos (email 20 Nov 2026), centred on a white 1200x675 canvas
     'sc-reas-nv': 'https://exploresuriname.com/images/sc-reas-nv.webp',
@@ -2420,7 +2380,7 @@ _IMGS = {
     'urusji-lodge': 'https://exploresuriname.com/images/urusji-lodge.webp',
     'varossieau-suriname': 'https://exploresuriname.com/images/varossieau-suriname.webp',
     'victorious-eco-resort': 'https://exploresuriname.com/images/victorious-eco-resort.webp',
-    'volkscredietbank': 'https://exploresuriname.com/images/volkscredietbank.webp',
+    'volkscredietbank': 'https://vcbbank.sr/wp-content/uploads/2024/11/image-1-2.png',
     'warsha-n-v': 'https://exploresuriname.com/images/warsha-n-v.webp',
     'warung-soepy-ann': 'https://exploresuriname.com/images/warung-soepy-ann.webp',
     'waterproof-tours-suriname': 'https://exploresuriname.com/images/waterproof-tours-suriname.webp',
@@ -2502,6 +2462,15 @@ try:
         _IMG_WIDTHS = json.load(_f)
 except Exception:
     _IMG_WIDTHS = {}
+
+def _is_small_logo(img):
+    """True for a picture too small to fill the listing hero (a logo or profile picture of
+    100-350px, or an SVG logo). It is shown as a tile then, not stretched over the page."""
+    if not img:
+        return False
+    if img.split("?")[0].endswith(".svg"):
+        return True
+    return 0 < _IMG_WIDTHS.get(os.path.basename(img), 0) < 360
 
 def _card_srcset(img):
     """srcset/sizes attrs for 400px card imgs when a local -480 variant exists."""
@@ -5464,6 +5433,20 @@ _ALSO_SECTION = {"restaurant": "Eat & Drink", "hotel": "Stay", "shopping": "Shop
 _TYPE_FIX = {
     "4x4-rental": ("Store", {"en": "Rental & Shop", "nl": "Verhuur & winkel", "es": "Alquiler y tienda",
                              "fr": "Location et boutique", "pt": "Aluguel e loja", "zh": "租赁与商店"}),
+    "surinaamsche-waterleiding-maatschappij": ("LocalBusiness", {
+        "en": "Water Company", "nl": "Waterbedrijf", "es": "Empresa de agua", "fr": "Compagnie des eaux", "pt": "Companhia de água", "zh": "自来水公司"}),
+    "energiebedrijven-suriname-ebs": ("LocalBusiness", {
+        "en": "Electricity & Gas Company", "nl": "Energiebedrijf", "es": "Empresa de electricidad y gas",
+        "fr": "Compagnie d’électricité et de gaz", "pt": "Companhia de energia e gás", "zh": "电力与燃气公司"}),
+    "r-k-bisdom-paramaribo": ("CatholicChurch", {
+        "en": "Cathedral", "nl": "Kathedraal", "es": "Catedral", "fr": "Cathédrale", "pt": "Catedral", "zh": "大教堂"}),
+    "readytex-art-gallery": ("ArtGallery", {
+        "en": "Art Gallery", "nl": "Kunstgalerie", "es": "Galería de arte", "fr": "Galerie d’art", "pt": "Galeria de arte", "zh": "艺术画廊"}),
+    "plantage-frederiksdorp": ("Resort", {
+        "en": "Plantation Resort", "nl": "Plantageresort", "es": "Resort en una plantación", "fr": "Plantation et hôtel",
+        "pt": "Resort em antiga plantação", "zh": "种植园度假村"}),
+    "sana-budaya": ("LocalBusiness", {
+        "en": "Cultural Centre", "nl": "Cultureel centrum", "es": "Centro cultural", "fr": "Centre culturel", "pt": "Centro cultural", "zh": "文化中心"}),
 }
 
 
@@ -14949,11 +14932,12 @@ def build_listing_page(slug, b, brand_short=None):
     if brand_short and _brand in _BRAND_STYLE:
         og_img = SITE_URL + "/" + _BRAND_STYLE[_brand]["og"]
 
+    _logo = _is_small_logo(img)
     hero_style = ("background:url(" + html_lib.escape(img) + ") center/cover no-repeat"
-                  if img else "background:var(--forest)")
+                  if img and not _logo else "background:var(--forest)")
     overlay    = ('<div class="absolute inset-0" style="background:linear-gradient('
                   'to top,rgba(0,0,0,.75) 0%,rgba(0,0,0,.3) 60%,transparent 100%)"></div>'
-                  if img else "")
+                  if img and not _logo else "")
 
     def row(icon, content):
         return (
@@ -15234,6 +15218,10 @@ def build_listing_page(slug, b, brand_short=None):
                '\n      <span class="text-white/40">&#8250;</span>\n      <a href="' + _pfx + _BRAND_PAGES[_brand] + '.html" '
                'class="hover:text-white transition" translate="no">' + html_lib.escape(_brand) + '</a>'
                '\n      <span class="text-white/40">&#8250;</span>\n      <span class="text-white font-medium" aria-current="page">', 1)) +
+        ('\n    <div style="align-self:flex-start;display:flex;align-items:center;justify-content:center;height:88px;min-width:88px;'
+         'max-width:220px;padding:8px;margin:14px 0 14px;background:#fff;border-radius:6px;overflow:hidden">'
+         '<img src="' + html_lib.escape(img) + '" alt="" height="72" style="height:72px;width:auto;max-width:204px;object-fit:contain"></div>'
+         if _logo else '') +
         ('\n    <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-3 w-fit"'
          '\n          style="background:var(--coral);color:#fff">' + _hero_tag + '</span>' if _hero_tag else '') +
         '\n    <h1 class="serif text-4xl sm:text-5xl font-bold text-white mb-2">' + name_e + '</h1>'

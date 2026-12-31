@@ -451,6 +451,23 @@ OG_MIN_WIDTH = 400      # link-preview crawlers drop anything smaller
 OG_MAX_WIDTH = 1200
 
 
+def _on_background(img):
+    """Flatten a transparent picture. JPEG has no transparency and a plain convert("RGB")
+    turns it black, so a dark logo vanished in link previews. White, or the site's dark
+    green when the logo itself is white."""
+    img = img.convert("RGBA")
+    small = img.resize((64, 64))
+    light = total = 0
+    for r, g, b, a in small.getdata():
+        if a > 128:
+            total += 1
+            light += min(r, g, b) > 225
+    colour = (22, 48, 37, 255) if total and light / total > 0.9 and total < 0.9 * 64 * 64 else (255, 255, 255, 255)
+    flat = _PILImage.new("RGBA", img.size, colour)
+    flat.alpha_composite(img)
+    return flat.convert("RGB")
+
+
 def _build_og_jpegs():
     """Write a JPEG twin of every cached image into images/og/.
 
@@ -486,16 +503,19 @@ def _build_og_jpegs():
         out = OG_DIR / (p.stem + ".jpg")
         try:
             digest = hashlib.md5(p.read_bytes()).hexdigest()
+            img = _PILImage.open(p)
+            see_through = img.mode in ("RGBA", "LA", "PA") or "transparency" in img.info
+            if see_through:
+                digest += "-bg"       # these twins get a background, see _on_background()
             fresh[p.name] = digest
             if out.exists() and seen.get(p.name) == digest:
                 skipped += 1
                 continue
-            img = _PILImage.open(p)
             if img.size[0] < OG_MIN_WIDTH:
                 if out.exists():
                     out.unlink()      # source shrank below the useful threshold
                 continue
-            img = img.convert("RGB")
+            img = _on_background(img) if see_through else img.convert("RGB")
             if img.size[0] > OG_MAX_WIDTH:
                 w, h = img.size
                 img = img.resize((OG_MAX_WIDTH, round(h * OG_MAX_WIDTH / w)), _PILImage.LANCZOS)
