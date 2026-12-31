@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "fcfc76386b2d2448e6f3ad7f9cc5b21e",
+    "hash": "f761adc5990793302441a77ba94e4357",
     "date": "2026-12-31",
     "v": 3
   },
@@ -39,7 +39,7 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "1af59d0d2a6fff61d8e436f3f37201bc",
+    "hash": "94ec665c0576099d7608f61d916252fc",
     "date": "2026-12-31",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "5e447f99b3c28b660bdfee9c52bf913c",
+    "hash": "c75339b731dc46c7934fa50b61f375ca",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "fb661a43aa74498e7bec147d20fc914c",
+    "hash": "2f722b9f5420836d17244a1ede50053c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "c8e8b7ecc2ffc6ac78ea960fc4d477bd",
+    "hash": "27bc16e20126744bf225387a25c01e3d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "f35072269893d082bd3b9f4000cf6f77",
+    "hash": "891820dc6a81fa8797a5f8b6be51afcd",
     "date": "2026-12-31",
     "v": 3
   },
@@ -34457,7 +34457,7 @@
     "v": 3
   },
   "static:flight-cm319": {
-    "hash": "61b58a535122a1fd56d86e14584de551",
+    "hash": "064a44ebedc73d1e1c7b03a702595cc7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -34502,13 +34502,13 @@
     "v": 3
   },
   "static:flight-py431": {
-    "hash": "db14eb29ca37ce9a822bc2d5b81958d7",
+    "hash": "2b12ee0135b859fc682d0a783a5a2616",
     "date": "2026-12-31",
     "v": 3
   },
   "static:flight-tgy431": {
-    "hash": "b9aaf8841682bf7ff217db59fe2667e8",
-    "date": "2026-12-30",
+    "hash": "683e65171b8d8b55e9c10e5acdde384e",
+    "date": "2026-12-31",
     "v": 3
   },
   "static:flight-tgy441": {
@@ -34532,8 +34532,8 @@
     "v": 3
   },
   "static:flight-bw884": {
-    "hash": "307e55c3241c7bfbbe274203009f876d",
-    "date": "2026-12-30",
+    "hash": "405aab97792673fe567225ae1b1d0002",
+    "date": "2026-12-31",
     "v": 3
   },
   "static:flight-py9913": {
@@ -34557,7 +34557,7 @@
     "v": 3
   },
   "static:flight-do649": {
-    "hash": "f5ab99577182c18a6bdb45bfbf750559",
+    "hash": "2e1b29b71451a99796bef947e351cecb",
     "date": "2026-12-31",
     "v": 3
   },
