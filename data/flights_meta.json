@@ -2,7 +2,7 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1798749094
+   "fetched": 1798750010
   },
   "fr24_EAX": {
    "ok": true,
@@ -14,13 +14,13 @@
   },
   "afkl": {
    "ok": true,
-   "fetched": 1798748185,
-   "calls_today": 39,
+   "fetched": 1798750010,
+   "calls_today": 41,
    "err": ""
   },
   "fr24_hist": {
    "ok": true,
-   "fetched": 1798745517
+   "fetched": 1798750010
   }
  },
  "fl_hist": {
@@ -79,6 +79,6 @@
   "8C2640": 1798077697,
   "VJA507": 1798009303,
   "8W1": 1798714004,
-  "VJT904": 1798677986
+  "VJT904": 1798750010
  }
 }
