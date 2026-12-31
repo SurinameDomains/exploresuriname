@@ -5153,6 +5153,15 @@ if _adm_moved or _adm_typed or _adm_kept:
 # own page. Their first chain member is then an ordinary branch page, and the
 # Eat & Drink card / search entry for the brand point to /<short>.
 _BRAND_PAGES = {"KFC": "kfc", "Pizza Hut": "pizza-hut"}
+# Short text about the brand for the page that lists all its branches, in 6 languages
+# ({brand: {en, nl, es, fr, pt, zh}}). Without an entry the page only says how many there are.
+try:
+    with open("data/hub_texts.json", encoding="utf-8") as _f:
+        _HUB_TEXTS = json.load(_f)
+except Exception as _err:
+    print(f"  Warning: data/hub_texts.json unavailable: {_err}")
+    _HUB_TEXTS = {}
+
 _BRAND_TX = {
     "desc": {
         "KFC": {"en": "KFC serves the Colonel\u2019s Original Recipe fried chicken, by the piece or in buckets to share, plus burgers, wraps, popcorn chicken, strips, boxes and combo meals with fries and other sides. You will find KFC across Paramaribo and in Lelydorp and Meerzorg. Order on WhatsApp and choose delivery or pickup.",
@@ -9579,7 +9588,7 @@ def _hours_of(slug):
 
 
 # OpenStreetMap points that are kilometres away from the address (checked 31 Dec 2026)
-_OSM_PIN_WRONG = {"mets-travel-tours", "perfect-cars", "apotheek-joemmanbaks"}
+_OSM_PIN_WRONG = {"mets-travel-tours", "perfect-cars", "apotheek-joemmanbaks", "rasonic-travel"}
 
 
 def _geo_of(slug):
@@ -15024,6 +15033,10 @@ def build_listing_page(slug, b, brand_short=None):
         desc = _bd["en"]
         desc_block = ('<p class="text-gray-700 leading-relaxed text-base mb-8">'
                       + _l10n_span(_bd) + '</p>')
+    elif _chain and _HUB_TEXTS.get(_brand):
+        desc = _HUB_TEXTS[_brand]["en"]
+        desc_block = ('<p class="text-gray-700 leading-relaxed text-base mb-8">'
+                      + _l10n_span(_HUB_TEXTS[_brand]) + '</p>')
 
     # Heritage sites that are listings (Oct 2026): a listing slug with its own entry
     # in data/things_to_do.json (joden-savanne, fort-zeelandia) gets the same
