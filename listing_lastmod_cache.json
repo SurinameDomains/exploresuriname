@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "3b3ad476bbfbb5babb6de7a70bfbb1b5",
+    "hash": "0a7b7977da423d23ec1129d6c0292705",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "723d5c8902367532149e380c9e839cf8",
+    "hash": "cd3eca5c75e7d67bc468c62488b7300a",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "4b28afa651b895d830eea186e11eaabc",
+    "hash": "ccde62aee3bb10809b249ae61febd504",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "96fb396acf0bfe948bde4261074ba5bd",
+    "hash": "593f4ccaf93f95241fe4c3bd1770977d",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "296771baa057b374965264ba6ccd679c",
+    "hash": "762ecbe89bf17aeb4879d0911d09d229",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34452,7 +34452,7 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "fd3c5bc06108e436c0be14e22f5dba7e",
+    "hash": "5405963118c27bf9d2a36c59afda0bf8",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34502,7 +34502,7 @@
     "v": 3
   },
   "static:flight-py431": {
-    "hash": "f53d899fbc8b8287b5300813a8e57f85",
+    "hash": "e817fd06cfc177766ffd371b7e5efba1",
     "date": "2027-01-01",
     "v": 3
   },
