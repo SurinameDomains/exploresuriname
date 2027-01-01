@@ -504,7 +504,7 @@ C("guesthouse", "Guesthouses & apartments", "Pensions & appartementen", "Casas d
   scope="S", r="hotel")
 C("lodge", "Eco lodges & jungle stays", "Lodges & binnenland", "Ecolodges", "生态小屋", "Écolodges", "Ecolodges",
   "lodge, lodges, ecolodge, eco lodge, eco-lodge, jungle lodge, jungle, binnenland, binnenlandreis, oerwoud, regenwoud, "
-  "rainforest, kamp, camp, camping, hangmat, hammock, kampeerplek, riverside, rivier, river lodge",
+  "rainforest, kamp, camp, camping, kamperen, tent, hangmat, hammock, kampeerplek, riverside, rivier, river lodge",
   sub="eco-lodges", rx=r"\blodge|eco ?resort|jungle|rainforest|regenwoud|binnenland|\bcamp\b|camping|hammock|hangmat",
   scope="SA", r="resort tours")
 C("resort", "Resorts & day recreation", "Resorts & recreatieoorden", "Resorts", "度假村", "Complexes & resorts", "Resorts",
@@ -800,7 +800,8 @@ C("tutoring", "Tutoring & homework help", "Bijles & huiswerkbegeleiding", "Clase
 C("driving-school", "Driving schools", "Rijscholen", "Autoescuelas", "驾校", "Auto-écoles", "Autoescolas",
   "rijschool, rijscholen, rijles, rijlessen, rijopleiding, rijbewijs, rijbewijs halen, theorieles, theorie examen, "
   "rijexamen, driving school, driving lessons, driving license, drivers license, driver's license",
-  rx=r"driving (school|lesson|instruct)|rijschool|rijles|rijopleiding|rijbewijs|theorieles", scope="V")
+  rx=r"driving (school|lesson|instruct)|rijschool|rijles|rijopleiding|rijbewijs|theorieles", scope="V",
+  neg=r"gezondheidscentrum|medical cent(re|er)")
 C("daycare", "Daycare & creche", "Kinderopvang & crèches", "Guarderías", "托儿所", "Crèches & garderies", "Creches",
   "kinderopvang, kinderdagverblijf, kinderdagverblijven, creche, crèche, creches, crèches, opvang, naschoolse opvang, bso, "
   "peuterschool, peuterspeelzaal, peuters, oppas, oppassen, babysitter, babysit, nanny, daycare, day care, nursery, preschool, "
@@ -857,10 +858,13 @@ C("psychologist", "Psychologists & therapy", "Psychologen & therapie", "Psicólo
   sub="mental-health", rx=r"psycholog|psychiat|psychotherap|counsel+ing|mental health|geestelijke gezondheid", scope="V",
   r="doctor physio")
 C("lab", "Medical labs", "Laboratoria", "Laboratorios", "医学检验", "Laboratoires", "Laboratórios",
-  "lab, labs, laboratorium, laboratoria, laboratory, bloed prikken, bloedonderzoek, bloedtest, blood test, bloedafname, "
+  "lab, labs, laboratorium, laboratoria, laboratory, bloed prikken, bloedprikken, bloed laten prikken, prikpunt, prikpunten, bloedonderzoek, bloedtest, blood test, bloedafname, "
   "test, testen, covid test, pcr, röntgen, rontgen, x-ray, xray, echo, ultrasound, mri, ct scan, radiologie, radiology",
-  rx=r"medical lab|laborator(y|ium) (for|services|testing)|medisch laboratorium|bloedonderzoek|blood test|bloedafname|x-?ray|r[oö]ntgen|radiolog|ultrasound|\bmri\b", scope="V",
+  rx=r"medical lab|laborator(y|ium) (for|services|testing)|medisch laboratorium|bloedonderzoek|blood test|bloedafname|prikpunt|x-?ray|r[oö]ntgen|radiolog|ultrasound|\bmri\b", scope="V",
   r="doctor hospital", neg=r"dental lab|tandtechn|mineral|assay|mining|measuring")
+C("blood-bank", "Blood donation", "Bloed doneren", "Donación de sangre", "献血", "Don du sang", "Doação de sangue",
+  "bloedbank, bloed doneren, bloed geven, bloeddonor, donor worden, blood bank, blood donor, blood donation, donate blood",
+  rx=r"blood bank|bloedbank", scope="V", r="hospital lab")
 C("vet", "Vets", "Dierenartsen", "Veterinarios", "兽医", "Vétérinaires", "Veterinários",
   "dierenarts, dierenartsen, dierenkliniek, dierenpoli, dierenartspraktijk, dierendokter, vet, vets, veterinarian, "
   "veterinary, animal clinic, animal hospital, pet clinic, hond, honden, dog, dogs, kat, katten, cat, cats, castreren, "
