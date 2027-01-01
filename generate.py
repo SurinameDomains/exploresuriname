@@ -2695,7 +2695,7 @@ _OG_PAGE_CARDS = {
     "suriname-oil-timeline.html": "suriname-oil-timeline", "suriname-oil-contracts.html": "suriname-oil-contracts",
     "suriname-oil-government.html": "suriname-oil-government", "suriname-oil-jobs.html": "suriname-oil-jobs",
     "korjaal.html": "korjaal", "heiligenweg-jam.html": "heiligenweg-jam", "anaconda.html": "anaconda",
-    "troefcall.html": "troefcall", "radio.html": "radio",
+    "troefcall.html": "troefcall", "radio.html": "radio", "app.html": "app",
     "official-documents-suriname.html": "official-documents", "suriname-passport.html": "official-documents",
     "suriname-id-card.html": "official-documents", "suriname-extracts-certificates.html": "official-documents",
     "suriname-driving-licence.html": "official-documents", "psa-document-suriname.html": "official-documents",
@@ -5845,6 +5845,7 @@ _SI_LIST = [
     {"n": "ATM Finder: Live Status & Which Cards Work", "u": "atms.html", "c": "Guides", "a": "Suriname"},
     {"n": "Gas Cylinder Finder: Refill Points & Prices", "u": "gas-cylinders.html", "c": "Guides", "a": "Suriname"},
     {"n": "Suriname Radio Live: FM Stations Online", "u": "radio.html", "c": "Guides", "a": "Suriname"},
+    {"n": "Explore Suriname App for iPhone and Android", "u": "app.html", "c": "Guides", "a": "Suriname"},
     {"n": "Weather and Tides: 7-Day Forecast", "u": "conditions.html", "c": "Guides", "a": "Suriname"},
     {"n": "Suriname News: Oil, Gas and Finance", "u": "news.html", "c": "Guides", "a": "Suriname"},
     {"n": "Suriname Oil & Gas: Overview", "u": "oil-and-gas.html", "c": "Guides", "a": "Suriname"},
@@ -5942,6 +5943,7 @@ _GUIDE_KW = {
  "daily-notices.html":      "pharmacy pharmacies on call outage water power cinema movies apotheek dienstdoende stroomstoring waterstoring bioscoop films",
  "flights.html":            "flights arrivals departures airport pbm eax zanderij zorg en hoop flight status delay delayed landed klm slm copa gol pickup check-in vluchten aankomst vertrek vliegveld vertraging vertraagd geland ophalen inchecken",
  "atms.html":               "atm atms cash machine withdraw card geldautomaat pinautomaat pinnen geld opnemen bank",
+ "app.html":               "app apps download iphone ipad android app store google play store playstore appstore installeren mobiel telefoon widget widgets",
  "radio.html":              "radio live radio fm station stations zender zenders radiozender radiozenders luisteren "
                             "online radio stream apintie radio 10 abc srs boskopu rapar acme garuda trishul pertjajah "
                             "sangeetmala pipel nio koyeba shalom immanuel rasonic ishara sunrise trending color lpm",
@@ -9506,7 +9508,8 @@ def footer_html(prefix=""):
       <div style="margin-bottom:14px"><span class="serif" style="font-weight:800;font-size:21px;color:#FCF7EC">Explore</span><span class="serif" style="font-weight:800;font-size:21px;color:var(--coral)">Suriname</span></div>
       <p style="font-size:14px;line-height:1.6;max-width:26em;margin:0 0 18px;color:#A7B1A2">Your guide to places to eat, stay, explore and love in Suriname, kept by people who live here, for the people who&#8217;ll wish they did.</p>
       <a class="ftr-cta" href="{prefix}submit-business.html">Add your business</a>
-      <div style="display:flex;gap:16px;font-size:12.5px;font-weight:600;letter-spacing:.04em;margin-top:20px">
+      <div style="display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;font-weight:600;letter-spacing:.04em;margin-top:20px">
+        <a class="ftr-lnk" href="{prefix}app.html" style="color:#FCF7EC" translate="no" data-l10n='{{"nl": "Download de app", "es": "Descargue la app", "zh": "下载 App", "fr": "Télécharger l’app", "pt": "Baixe o app"}}'>Get the app</a>
         <a class="ftr-lnk" href="https://www.facebook.com/exploresurinamecom" target="_blank" rel="noopener">Facebook</a>
         <a class="ftr-lnk" href="https://www.instagram.com/exploresurinamecom/" target="_blank" rel="noopener">Instagram</a>
         <a class="ftr-lnk" href="https://www.tiktok.com/@exploresuriname.com" target="_blank" rel="noopener">TikTok</a>
@@ -33784,6 +33787,7 @@ def build_sitemap(biz_slugs, act_slugs, nat_slugs):
         ("atms.html",       "0.8", "daily"),
         ("gas-cylinders.html", "0.7", "weekly"),
         ("radio.html",      "0.7", "weekly"),
+        ("app.html",        "0.8", "monthly"),
         ("owru-yari.html",  "0.9", "daily"),
         *([("seogs-2027.html", "0.8", "weekly")] if _SEOGS_LIVE else []),
         ("kfc.html",        "0.8", "weekly"),
@@ -33959,6 +33963,7 @@ def build_llms_txt():
 - [Gas Cylinder Finder]({S}/gas-cylinders): the nearest Ogane sale points to swap a 20 or 28 lbs cooking gas cylinder (map and nearest-to-me), the official refill prices, and how to order 40 and 100 lbs cylinders with delivery days per neighbourhood.
 - [ATM Finder]({S}/atms.html): every ATM in Suriname on a map with live up/down status where the bank publishes it, plus which cards each machine accepts (BNETS, Mastercard, Visa, foreign cards).
 - [Live Scores]({S}/matches.html): live scores and fixtures in Suriname time (UTC-3): Natio Suriname internationals (men, women, youth), the Suriname Major League with results and the official table, the Concacaf Caribbean Cup, Oranje and Brazil, world football (Champions League, Premier League, Eredivisie, World Cup when it runs and more), NBA games, India and West Indies cricket, Formula 1 and fight nights (UFC, Glory Kickboxing, boxing), plus recent results.
+- [Explore Suriname App]({S}/app): the free Explore Suriname app for iPhone (App Store) and Android (Google Play): exchange rates, outages, flights, events, places open now, radio, live scores, ATMs and cooking gas. No account, no ads.
 - [Suriname Radio]({S}/radio): live streams of Surinamese FM stations in one player (Radio 10, Apintie, ABC, SRS, Boskopu, Rapar, Garuda, Trishul, Pertjajah, NIO and more), with favourites and the data use per hour.
 
 ## Oil and gas
@@ -38016,6 +38021,19 @@ if __name__ == "__main__":
         }))
     except Exception as _e:
         print(f"  radio page failed: {_e}")
+
+    # ── App page (app_page.py; 1 Jan 2027) ── /app: store links for the iPhone and Android app, the address used in
+    # every post about the app. A failure here only drops this page.
+    try:
+        from app_page import build_app_page
+        pages.update(build_app_page({
+            "PAGE_HEAD":   PAGE_HEAD,
+            "nav_html":    nav_html,
+            "footer_html": footer_html,
+            "SITE_URL":    SITE_URL,
+        }))
+    except Exception as _e:
+        print(f"  app page failed: {_e}")
 
     # ── Official Documents (papers_pages.py + papers_content.py; 3 Dec 2026) ── Plan > Official Documents:
     # hub + passport, ID card, extracts/certificates, driving licence, PSA. Static content in 6 languages.
