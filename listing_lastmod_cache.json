@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "794862120a0abc8786e40e5534ce09d1",
+    "hash": "8afef88df84a2cd46bb6bd1d941a816b",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "08543aedaf8839e66f961c06829e6ae8",
+    "hash": "9a469e3b69aed460a046505e80a64bd8",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "ffea1de7875c78b87ec63bac8ecdf0fa",
+    "hash": "c63a9503401a9435f9f491e58291c57a",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "03cffbc1f3c84d83d2eb388eb28c9bc9",
+    "hash": "456ac18aa50874db1109b8e112f9b52a",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "013ae48fd5f711d37e66bb54fb6d7401",
+    "hash": "5c9c439ea1c4a3f330492e98140bd78a",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "70e4f1fb4c21e6609872e31eaa61661d",
+    "hash": "43164aa109e672fdf815cd263b8f3f2d",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34452,8 +34452,8 @@
     "date": "2026-11-01"
   },
   "static:flight-cm318": {
-    "hash": "735be5dc157d95ef0bd2831db1241d56",
-    "date": "2026-12-31",
+    "hash": "bd7808145fd4246e3f9f0e781b0183c5",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-cm319": {
@@ -34482,7 +34482,7 @@
     "v": 3
   },
   "static:flight-gum43": {
-    "hash": "50d17e483faf4626cdb9d4a5b9bc5eff",
+    "hash": "3f1d7409113d5c34f1d872e62ffad36a",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34542,8 +34542,8 @@
     "v": 3
   },
   "static:flight-py9914": {
-    "hash": "797c597cc29941cbc79eb12ba19a045e",
-    "date": "2026-12-31",
+    "hash": "1f2a084218a37781e3847ca7fd5f7502",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-py993": {
@@ -34588,7 +34588,7 @@
     "date": "2026-10-26"
   },
   "static:flight-8w725": {
-    "hash": "a725895773010a190d4b184db25a08f1",
+    "hash": "2c0ab1190f805da6a5d8313212617545",
     "date": "2027-01-01",
     "v": 3
   },
@@ -35803,8 +35803,8 @@
     "date": "2026-12-13"
   },
   "static:flight-w12495": {
-    "hash": "8dcac19b732290121b050bd6b7599829",
-    "date": "2026-12-28",
+    "hash": "0203e8320ba7af70e5f9b8b3718f695a",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-w12496": {
