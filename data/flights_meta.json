@@ -2,25 +2,25 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1798833707
+   "fetched": 1798834617
   },
   "fr24_EAX": {
    "ok": true,
-   "fetched": 1798831008
+   "fetched": 1798834617
   },
   "bw": {
    "ok": true,
-   "fetched": 1798833707
+   "fetched": 1798834617
   },
   "afkl": {
    "ok": true,
-   "fetched": 1798832802,
-   "calls_today": 37,
+   "fetched": 1798834617,
+   "calls_today": 38,
    "err": ""
   },
   "fr24_hist": {
    "ok": true,
-   "fetched": 1798831008
+   "fetched": 1798834617
   }
  },
  "fl_hist": {
@@ -39,7 +39,7 @@
   "BW884": 1798777905,
   "PY9913": 1798756352,
   "PY994": 1798825595,
-  "PY993": 1798762594,
+  "PY993": 1798834617,
   "PY9914": 1798771593,
   "GUM41": 1798786901,
   "GUM42": 1798786901,
