@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "a59297908a43d5caef8baa8595d06ab7",
+    "hash": "5b5ffe0ac6f4f23a82cbf1ed96b8c008",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "c817e4e43742d06a50cd29dfbcb2e7e5",
+    "hash": "c552e030b97f998dd042ceafbab9ec4b",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "f531da289dc13f982658b231b4fac700",
+    "hash": "178ecf9edab3036f921dd71b745556d7",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "f17425cd3c095ffb606fce6d8654f8c5",
+    "hash": "2a7b5e9e7ed7326462922d9ce52e210d",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "bd24d4ead104f5ed44e003dac933f0cd",
+    "hash": "30329dedc150b2ee4ab6a5456373b019",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34497,7 +34497,7 @@
     "v": 3
   },
   "static:flight-kl714": {
-    "hash": "9be07b8a8fa317820693e211cb60bf4e",
+    "hash": "c0cb86ca6159b597986259b4111c277f",
     "date": "2027-01-01",
     "v": 3
   },
@@ -37742,5 +37742,10 @@
     "date": "2027-01-01",
     "v": 3,
     "first_seen": "2027-01-01"
+  },
+  "static:app.html": {
+    "hash": "d03794f73dcbc15a9ce94f3c1672aaed",
+    "date": "2027-01-01",
+    "v": 3
   }
 }

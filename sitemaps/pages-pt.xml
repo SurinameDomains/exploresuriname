@@ -144,6 +144,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://exploresuriname.com/radio"/>
   </url>
   <url>
+    <loc>https://exploresuriname.com/pt/app</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://exploresuriname.com/app"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://exploresuriname.com/nl/app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://exploresuriname.com/es/app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://exploresuriname.com/zh/app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://exploresuriname.com/fr/app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://exploresuriname.com/pt/app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://exploresuriname.com/app"/>
+  </url>
+  <url>
     <loc>https://exploresuriname.com/pt/owru-yari</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
