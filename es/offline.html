@@ -1474,6 +1474,13 @@ window._CAT_C = {"Eat & Drink": "#CA4E2F", "Stay": "#A56822", "Nature": "#35825C
     return list;
   }
 
+  /* a name as one string: "full" without N.V., "core" also without the/of/Suriname/Paramaribo */
+  function nameKeys(x) {
+    var t = toks(String(x || '').replace(/\b(n\.?\s?v\.?|b\.?\s?v\.?)(?=\s|$|,)/gi, ' '));
+    var c = t.filter(function (w) { return !/^(the|de|het|of|and|en|suriname|paramaribo|sr)$/.test(w); });
+    return {full: t.join(''), core: c.join(''), first: c[0] || '', n: c.length};
+  }
+
   /* opts.concept: a picked suggestion (concept index); the places typed in
      the query still apply ("kapp lelydorp" -> Hairdressers in Lelydorp) */
   function search(q, opts) {
@@ -1550,6 +1557,39 @@ window._CAT_C = {"Eat & Drink": "#CA4E2F", "Stay": "#A56822", "Nature": "#35825C
         add.sort(function (a, b) { return (b.pl >= 1) - (a.pl >= 1) || b.s - a.s; });
         add.slice(0, 6).forEach(function (x) { have.add(x.e); items.push({e: x.e, pl: x.pl >= 1, rel: r}); });
       });
+    }
+    /* the exact name of a business or page always comes first, also when its
+       words mean something else ("golden eye", "combe bazaar", "ez motors") */
+    var qn = nameKeys(q);
+    if (qn.full.length >= 3) {
+      var exact = [], starts = [], firsts = [];
+      for (var ni = 0; ni < IDX.length; ni++) {
+        var ne = IDX[ni]; if (ne._kind === 'species') continue;
+        var nk = ne._nk || (ne._nk = nameKeys(ne.n));
+        if (nk.full === qn.full || (qn.n > 1 && nk.core === qn.core)) exact.push(ne);
+        else if (qn.n === 1 && qn.core.length >= 4 && nk.first === qn.core && ne._kind === 'listing') firsts.push(ne);
+        else if (qn.n > 1 && qn.core.length >= 7 && nk.core.indexOf(qn.core) === 0 && qn.core.length >= nk.core.length * 0.6) starts.push(ne);
+      }
+      var at = function (e) { for (var k = 0; k < items.length; k++) if (items[k].e === e) return k; return -1; };
+      if (exact.length && exact.length <= 4 && !exact.some(function (e) { return at(e) === 0; })) {
+        exact.sort(function (x, y) { var i = at(x), j = at(y); return (i < 0 ? 1e6 : i) - (j < 0 ? 1e6 : j); });
+        items = items.filter(function (x) { return exact.indexOf(x.e) < 0; });
+        items = exact.map(function (e) { return {e: e, pl: false}; }).concat(items);
+        res.gap = []; res.state = '';
+      } else if (!exact.length && firsts.length && !firsts.some(function (e) { var k = at(e); return k >= 0 && k < 8; })) {
+        /* one brand word ("kersten", "borgoe") that also means something else */
+        firsts = firsts.slice(0, 6);
+        items = items.filter(function (x) { return firsts.indexOf(x.e) < 0; });
+        items.splice.apply(items, [Math.min(1, items.length), 0].concat(firsts.map(function (e) { return {e: e, pl: false}; })));
+        res.gap = []; res.state = '';
+      } else if (!exact.length && starts.length && starts.length <= 2) {
+        starts = starts.filter(function (e) { var k = at(e); return k < 0 || k > 4; });
+        if (starts.length) {
+          items = items.filter(function (x) { return starts.indexOf(x.e) < 0; });
+          items.splice.apply(items, [Math.min(1, items.length), 0].concat(starts.map(function (e) { return {e: e, pl: false}; })));
+          if (res.state === 'none') res.state = '';
+        }
+      }
     }
     if (!items.length && !res.state) res.state = 'none';
     res.mode = mode;
