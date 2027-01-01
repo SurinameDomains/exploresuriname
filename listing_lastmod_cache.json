@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "6860ee6c69e5eff6cd6028fa32fa1aac",
+    "hash": "9ea787180f2fc4c0954fa1b310a8b1be",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "a709c561bf279c46d417cb1273eb1281",
+    "hash": "c7cec60e30714c26bb7c6b6a6d3d86fd",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "141c5d0ab6e89a870eefa6d3c8ac53fc",
+    "hash": "f13f96b81eb080eebcc9ad1cfbd2bc39",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "d6655075b32e26e8f044822c0263244a",
+    "hash": "58bc32317d2c68fa1332c69cea0495a6",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "5c9c439ea1c4a3f330492e98140bd78a",
+    "hash": "013ae48fd5f711d37e66bb54fb6d7401",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "af55288d96aaa319b9818e1e9a07d9d2",
+    "hash": "80664c57838fd30849dab1fae5ea20f9",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34492,8 +34492,8 @@
     "v": 3
   },
   "static:flight-kl713": {
-    "hash": "72aaa09a68183c0eea744e625f2101b8",
-    "date": "2026-12-31",
+    "hash": "bf9f5aa77c8dd961ad6005d79c5cb562",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-kl714": {
@@ -34547,8 +34547,8 @@
     "v": 3
   },
   "static:flight-py993": {
-    "hash": "694834135f9aeecdd59d55b7d86869c2",
-    "date": "2026-12-31",
+    "hash": "9278e543e72f10837c07d1758fa908d2",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-py994": {
@@ -34597,8 +34597,8 @@
     "date": "2026-10-24"
   },
   "static:flight-8w726": {
-    "hash": "f3f65cc9f98111a767a167e5fcb542d3",
-    "date": "2026-12-30",
+    "hash": "828432569d4aaac0b503e2c33e70f86b",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-8w629": {
