@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "9dd560b6c31b5155daccdc3f0940f69b",
+    "hash": "ebc5067aa25cbbf23dcd49ebb8a204de",
     "date": "2027-01-01",
     "v": 3
   },
@@ -10,7 +10,7 @@
     "v": 3
   },
   "static:hotels.html": {
-    "hash": "f9c4b72bf6cf6f9fa9795c52e7527de1",
+    "hash": "3d5e970a0ae3cff6b7fcc84a6df2bd45",
     "date": "2027-01-01",
     "v": 3
   },
@@ -29,7 +29,7 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "5d8ff746229854ea58f19f5d191afe62",
+    "hash": "7bdfc86fa91218f0bc29d02b89f328cd",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "04afdb0ae66c55cfcd519b5ace9d277e",
+    "hash": "1282dfa6e6da7b851aa000141f8087e6",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "a8f4291186ba2a5918e96208007d4045",
+    "hash": "a09331aa3d3647e70bb50c6b53b8d193",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "32935ae6eb3cedfc52bc3d0ff4ff86fc",
+    "hash": "b51222e69398f505262648457d01f731",
     "date": "2027-01-01",
     "v": 3
   },
@@ -2247,8 +2247,8 @@
     "v": 3
   },
   "dansclub-danzson": {
-    "hash": "995205f887e06bdf1d67d2ce2bd2cf13",
-    "date": "2026-12-21",
+    "hash": "58495b35bc05deb3ef04be79125e0605",
+    "date": "2027-01-01",
     "v": 3
   },
   "balletschool-marlene": {
@@ -3748,7 +3748,7 @@
     "date": "2026-06-12"
   },
   "static:events.html": {
-    "hash": "f23388d0eb316a222af3d609ac24fa8e",
+    "hash": "f6da53e77bdfab9c8f3679d2bcdb5b23",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "f1085542305fed8b85c977915a42a6e6",
+    "hash": "3fb5472fd77e1a780d3c0c8725aaa634",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "4a22a4b46f00af8cb74c4d2d8542d6ac",
+    "hash": "c6e7ab87f6f048721013f90af3804f9c",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34457,8 +34457,8 @@
     "v": 3
   },
   "static:flight-cm319": {
-    "hash": "064a44ebedc73d1e1c7b03a702595cc7",
-    "date": "2026-12-31",
+    "hash": "bf099703db7ad8b05deebeac8387e4f3",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:flight-g37472": {
@@ -34507,7 +34507,7 @@
     "v": 3
   },
   "static:flight-tgy431": {
-    "hash": "b857b0be284462250766589b68a8255a",
+    "hash": "e3c0ae0a886d51082ced644df4e9d01e",
     "date": "2027-01-01",
     "v": 3
   },
@@ -35963,7 +35963,7 @@
     "date": "2026-12-10"
   },
   "static:events-january": {
-    "hash": "8a7c8e7b9c8c4babcc0e002819958f9e",
+    "hash": "4c59dd264d7ee2ccc5277853e0100fad",
     "date": "2027-01-01",
     "v": 3
   },
@@ -37722,6 +37722,23 @@
   },
   "psychiatrisch-centrum-suriname": {
     "hash": "4809acc8b267ba9397a3001eb7f42161",
+    "date": "2027-01-01",
+    "v": 3,
+    "first_seen": "2027-01-01"
+  },
+  "static:event-zouk-dansen-binnen-1-sessie-20270129": {
+    "hash": "7c8308ebb54b879676031f8edacd51ab",
+    "date": "2027-01-01",
+    "v": 3
+  },
+  "mi-melodi-muziekschool": {
+    "hash": "1777f56ee75ec07dd6f179713c30813c",
+    "date": "2027-01-01",
+    "v": 3,
+    "first_seen": "2027-01-01"
+  },
+  "parakreek-apartments": {
+    "hash": "b7152c7bebff4d0ac89e4fc40752e8ff",
     "date": "2027-01-01",
     "v": 3,
     "first_seen": "2027-01-01"
