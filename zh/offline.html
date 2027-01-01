@@ -718,52 +718,53 @@
   </script>
 <script>
   /* PWA install (29 Oct 2026): phones and tablets only, never on desktop.
-     Android/Chromium: our bar + the browser's own install dialog (beforeinstallprompt).
+     Android 7+ (1 Jan 2027): bar and menu button open Google Play. Devices without the Play Store
+     (Huawei, Amazon) keep the browser's own install dialog (beforeinstallprompt).
      iPhone/iPad (30 Dec 2026): bar and menu button open the App Store (the app needs iOS 16.4).
      Older iPhones, and the rain alert card on the Weather page (web push only works from the
      Home Screen), keep the 3-step Home Screen guide matched to the browser (Safari 26+, older
      Safari, Chrome) with the button names in the phone's language. */
   (function(){
-    var DKEY="esr_pwa_dismiss", STORE="https://apps.apple.com/app/id6846880337", dp=null, bar=null, sheet=null;
+    var DKEY="esr_pwa_dismiss", STORE="https://apps.apple.com/app/id6846880337", PLAY="https://play.google.com/store/apps/details?id=com.exploresuriname.app", dp=null, bar=null, sheet=null;
     var UA=navigator.userAgent||"";
     var PL=((document.documentElement.getAttribute("lang")||"en")+"").toLowerCase().slice(0,2);
     var T={
-      en:{tS:"Get the Explore Suriname app",sS:"Rates, weather, events and radio. Free in the App Store.",
+      en:{tS:"Get the Explore Suriname app",sS:"Rates, weather, events and radio. Free in the App Store.",sP:"Rates, weather, events and radio. Free on Google Play.",
           tA:"Install Explore Suriname",sA:"Live SRD rates and offline access on your home screen.",go:"Install",
           tI:"Put Explore Suriname on your Home Screen",sI:"Opens full screen like an app. Free, no App Store.",how:"Show me how",
           hd:"Add to your Home Screen in 3 taps",ok:"Got it",x:"Close",
           s26:["Tap {dots} next to the address bar, then tap {share}.","Scroll down and tap {add}.","Keep the web app switch on and tap {addbtn}."],
           sOld:["Tap the Share button {shareic} in the toolbar.","Scroll down and tap {add}.","Tap {addbtn}. The icon now sits on your Home Screen."],
           sCr:["Tap the Share button {shareic} next to the address bar.","Tap {add} (scroll down if needed).","Tap {addbtn}."]},
-      nl:{tS:"Download de Explore Suriname-app",sS:"Koersen, weer, events en radio. Gratis in de App Store.",
+      nl:{tS:"Download de Explore Suriname-app",sS:"Koersen, weer, events en radio. Gratis in de App Store.",sP:"Koersen, weer, events en radio. Gratis op Google Play.",
           tA:"Installeer Explore Suriname",sA:"Live SRD-koersen en offline toegang op je beginscherm.",go:"Installeren",
           tI:"Zet Explore Suriname op je beginscherm",sI:"Opent schermvullend als een app. Gratis, zonder App Store.",how:"Laat zien hoe",
           hd:"In 3 tikken op je beginscherm",ok:"Begrepen",x:"Sluiten",
           s26:["Tik op {dots} naast de adresbalk en daarna op {share}.","Scroll omlaag en tik op {add}.","Laat de webapp-schakelaar aan en tik op {addbtn}."],
           sOld:["Tik op de deelknop {shareic} in de werkbalk.","Scroll omlaag en tik op {add}.","Tik op {addbtn}. Het icoon staat nu op je beginscherm."],
           sCr:["Tik op de deelknop {shareic} naast de adresbalk.","Tik op {add} (scroll zo nodig omlaag).","Tik op {addbtn}."]},
-      es:{tS:"Descarga la app de Explore Suriname",sS:"Tipos de cambio, clima, eventos y radio. Gratis en el App Store.",
+      es:{tS:"Descarga la app de Explore Suriname",sS:"Tipos de cambio, clima, eventos y radio. Gratis en el App Store.",sP:"Tipos de cambio, clima, eventos y radio. Gratis en Google Play.",
           tA:"Instala Explore Suriname",sA:"Tipos de cambio del SRD en vivo y acceso sin conexión en tu pantalla de inicio.",go:"Instalar",
           tI:"Pon Explore Suriname en tu pantalla de inicio",sI:"Se abre a pantalla completa como una app. Gratis, sin App Store.",how:"Muéstrame cómo",
           hd:"En tu pantalla de inicio en 3 toques",ok:"Entendido",x:"Cerrar",
           s26:["Toca {dots} junto a la barra de direcciones y luego {share}.","Desplázate hacia abajo y toca {add}.","Deja activado el interruptor de app web y toca {addbtn}."],
           sOld:["Toca el botón Compartir {shareic} en la barra de herramientas.","Desplázate hacia abajo y toca {add}.","Toca {addbtn}. El icono aparecerá en tu pantalla de inicio."],
           sCr:["Toca el botón Compartir {shareic} junto a la barra de direcciones.","Toca {add} (desplázate hacia abajo si hace falta).","Toca {addbtn}."]},
-      fr:{tS:"Téléchargez l’app Explore Suriname",sS:"Taux, météo, événements et radio. Gratuit sur l’App Store.",
+      fr:{tS:"Téléchargez l’app Explore Suriname",sS:"Taux, météo, événements et radio. Gratuit sur l’App Store.",sP:"Taux, météo, événements et radio. Gratuit sur Google Play.",
           tA:"Installer Explore Suriname",sA:"Taux du SRD en direct et accès hors ligne sur votre écran d’accueil.",go:"Installer",
           tI:"Ajoutez Explore Suriname à votre écran d’accueil",sI:"S’ouvre en plein écran comme une app. Gratuit, sans App Store.",how:"Comment faire",
           hd:"Sur votre écran d’accueil en 3 gestes",ok:"Compris",x:"Fermer",
           s26:["Touchez {dots} à côté de la barre d’adresse, puis {share}.","Faites défiler et touchez {add}.","Laissez l’option app web activée et touchez {addbtn}."],
           sOld:["Touchez le bouton Partager {shareic} dans la barre d’outils.","Faites défiler et touchez {add}.","Touchez {addbtn}. L’icône apparaît sur votre écran d’accueil."],
           sCr:["Touchez le bouton Partager {shareic} à côté de la barre d’adresse.","Touchez {add} (faites défiler si besoin).","Touchez {addbtn}."]},
-      pt:{tS:"Baixe o app Explore Suriname",sS:"Câmbio, clima, eventos e rádio. Grátis na App Store.",
+      pt:{tS:"Baixe o app Explore Suriname",sS:"Câmbio, clima, eventos e rádio. Grátis na App Store.",sP:"Câmbio, clima, eventos e rádio. Grátis no Google Play.",
           tA:"Instale o Explore Suriname",sA:"Câmbio do SRD ao vivo e acesso offline na sua tela de início.",go:"Instalar",
           tI:"Coloque o Explore Suriname na sua tela de início",sI:"Abre em tela cheia como um app. Grátis, sem App Store.",how:"Mostrar como",
           hd:"Na sua tela de início em 3 toques",ok:"Entendi",x:"Fechar",
           s26:["Toque em {dots} ao lado da barra de endereço e depois em {share}.","Role para baixo e toque em {add}.","Deixe a opção de app web ativada e toque em {addbtn}."],
           sOld:["Toque no botão Compartilhar {shareic} na barra de ferramentas.","Role para baixo e toque em {add}.","Toque em {addbtn}. O ícone aparece na sua tela de início."],
           sCr:["Toque no botão Compartilhar {shareic} ao lado da barra de endereço.","Toque em {add} (role para baixo se precisar).","Toque em {addbtn}."]},
-      zh:{tS:"下载 Explore Suriname App",sS:"汇率、天气、活动和电台。可在 App Store 免费下载。",
+      zh:{tS:"下载 Explore Suriname App",sS:"汇率、天气、活动和电台。可在 App Store 免费下载。",sP:"汇率、天气、活动和电台。可在 Google Play 免费下载。",
           tA:"安装 Explore Suriname",sA:"在主屏幕上查看实时 SRD 汇率，离线也能用。",go:"安装",
           tI:"把 Explore Suriname 添加到主屏幕",sI:"像 App 一样全屏打开。免费，无需 App Store。",how:"查看步骤",
           hd:"三步添加到主屏幕",ok:"知道了",x:"关闭",
@@ -814,12 +815,20 @@
       var m=/ OS ([0-9]+)_([0-9]+)/.exec(UA)||/Version[/]([0-9]+)[.]([0-9]+)/.exec(UA);
       return !m||+m[1]>16||(+m[1]===16&&+m[2]>=4);
     }
+    /* Android 7+ with Google Play. A plain WebView (wv) that is no known in-app browser is our own app: nothing there */
+    function androidStore(){
+      if(isAppleTouch())return false;
+      var m=/Android ([0-9]+)/.exec(UA);
+      if(!m||+m[1]<7||/HuaweiBrowser|HMSCore|HarmonyOS|ArkWeb|Silk|; KF[A-Z]/.test(UA))return false;
+      return !/; wv[)]/.test(UA)||/FBAN|FBAV|FB_IAB|Instagram|musical_ly|Bytedance|TikTok|trill|Snapchat|Line[/]|LinkedInApp|Twitter|WhatsApp|Pinterest/i.test(UA);
+    }
     /* pages opened inside our own app carry this style tag: never offer the app there */
     function inApp(){return !!document.getElementById("esr-app-css");}
-    var MOBILE=isMobile(), IOSK=iosKind(), IOSS=iosStore();
-    if(IOSS)DKEY="esr_app_dismiss";
+    var MOBILE=isMobile(), IOSK=iosKind(), IOSS=iosStore(), ANDS=androidStore();
+    if(ANDS){STORE=PLAY;t.sS=t.sP;}
+    if(IOSS||ANDS)DKEY="esr_app_dismiss";
     function track(n,p){
-      p=p||{};p.pwa_platform=IOSS?"ios-store":IOSK?("ios-"+IOSK):(/Android/i.test(UA)?"android":"other");
+      p=p||{};p.pwa_platform=ANDS?"android-store":IOSS?"ios-store":IOSK?("ios-"+IOSK):(/Android/i.test(UA)?"android":"other");
       var tries=0;
       (function send(){
         var d=window.dataLayer||[],ok=false;
@@ -837,7 +846,7 @@
               .replace("{add}",IC_ADD+"<b>"+lb.add+"</b>")
               .replace("{addbtn}","<b>"+lb.addbtn+"</b>");
     }
-    /* someone who went to the App Store is not asked again for half a year */
+    /* someone who went to the store is not asked again for half a year */
     function toStore(from){track("pwa_install_click",{pwa_from:from});try{localStorage.setItem(DKEY,String(Date.now()+14342400000));}catch(e){}remove();}
     function openSheet(){
       if(sheet||!IOSK)return;
@@ -887,19 +896,21 @@
     function hideNav(){var n=navEl();if(n)n.style.display="none";}
     window.pwaInstall=function(){
       if(dp){track("pwa_install_click",{pwa_from:"menu"});dp.prompt();dp.userChoice.then(function(c){track("pwa_install_choice",{pwa_outcome:(c&&c.outcome)||""});setDismissed();dp=null;hideNav();}).catch(function(){});return;}
-      if(IOSS){toStore("menu");window.location.href=STORE;return;}
+      if(IOSS||ANDS){toStore("menu");window.location.href=STORE;return;}
       if(IOSK){openSheet();}
     };
     window.pwaGuide=openSheet;   /* Home Screen steps, for the rain alert card */
     window.addEventListener("beforeinstallprompt",function(e){
       if(!MOBILE)return; /* desktop: leave Chrome/Edge's own address-bar install icon alone */
-      e.preventDefault();dp=e;revealNav();show("android");
+      e.preventDefault();
+      if(ANDS)return; /* the Play Store app instead */
+      dp=e;revealNav();show("android");
     });
     window.addEventListener("appinstalled",function(){track("pwa_installed");setDismissed();hideNav();remove();});
     if(isStandalone()){
       try{if(!sessionStorage.getItem("esr_pwa_launch")){sessionStorage.setItem("esr_pwa_launch","1");track("pwa_launch");}}catch(e){}
-    }else if(IOSS||IOSK){
-      var iosInit=function(){revealNav();setTimeout(function(){show(IOSS?"store":"ios");},1400);};
+    }else if(IOSS||IOSK||ANDS){
+      var iosInit=function(){revealNav();setTimeout(function(){show(IOSS||ANDS?"store":"ios");},1400);};
       if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",iosInit);}
       else{iosInit();}
     }
@@ -919,7 +930,7 @@
 <meta content="离线 | Explore Suriname" property="og:title"/>
 <style>nav button,nav a{white-space:nowrap}</style><link href="https://exploresuriname.com/offline.html" hreflang="en" rel="alternate"/><link href="https://exploresuriname.com/nl/offline.html" hreflang="nl" rel="alternate"/><link href="https://exploresuriname.com/es/offline.html" hreflang="es" rel="alternate"/><link href="https://exploresuriname.com/zh/offline.html" hreflang="zh-Hans" rel="alternate"/><link href="https://exploresuriname.com/fr/offline.html" hreflang="fr" rel="alternate"/><link href="https://exploresuriname.com/pt/offline.html" hreflang="pt-BR" rel="alternate"/><link href="https://exploresuriname.com/offline.html" hreflang="x-default" rel="alternate"/></head>
 <body class="bg-gray-50 overflow-x-hidden">
-<div class="util-rail"><div class="util-in"><div class="util-l"><a href="currency" title="CME cash rate: we buy / we sell">USD <strong>37.25</strong> / <strong>37.65</strong></a><a href="conditions">29° Paramaribo</a><a href="daily-notices">今日无停电停水</a></div><div class="util-r"><span data-srdate="2027-01-01">1月1日 周五</span></div></div></div>
+<div class="util-rail"><div class="util-in"><div class="util-l"><a href="currency" title="CME cash rate: we buy / we sell">USD <strong>37.25</strong> / <strong>37.65</strong></a><a href="conditions">28° Paramaribo</a><a href="daily-notices">今日无停电停水</a></div><div class="util-r"><span data-srdate="2027-01-01">1月1日 周五</span></div></div></div>
 <nav class="w-full z-50" style="position:sticky;top:0;background:rgba(251,245,233,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(123,103,61,.14)">
 <div class="site-navin max-w-7xl mx-auto px-5 flex items-center justify-between gap-4" style="height:57px">
 <a class="flex flex-col justify-center flex-shrink-0" href="./">
