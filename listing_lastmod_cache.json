@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "8ec2a97307cbe5f39d5ee2f82caa00bd",
+    "hash": "9a866ed885fb110238d54de174ed99c0",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "3580dc36e5a7f3627ed6a30a931b84ec",
+    "hash": "00abbc14e3735f056e46c4b2e8e5c0e2",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "005701c9274ab20b1151501ed90c9441",
+    "hash": "898d896b74a3c4368383f9e974aba9de",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "45037d1e5d8bc536feece46be25cedcd",
+    "hash": "f6eb3fef887a27a888a70760057a47d3",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "d88e86d7c9485d2bb67b3d536fc0309a",
+    "hash": "eae3148ba75ae23022f88fdf17737b0a",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3816,8 +3816,8 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "3422ec9976beaae3ede23ce9d28333a8",
-    "date": "2026-12-31",
+    "hash": "cf41f8afed60164929e6d47d76566d1b",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:suriname-oil-blocks.html": {
@@ -34643,8 +34643,8 @@
     "first_seen": "2026-10-23"
   },
   "static:flight-8w630": {
-    "hash": "6fd25f8634cf6da735887c1efef6eb34",
-    "date": "2026-12-30",
+    "hash": "d60b0e5b7cec5a09d014ee39faa530ec",
+    "date": "2027-01-01",
     "v": 3
   },
   "static:suriname-entry-requirements.html": {
