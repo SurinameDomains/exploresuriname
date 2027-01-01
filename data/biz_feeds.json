@@ -195,16 +195,16 @@
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
-   "ok": "2027-01-01T14:34-03:00",
+   "ok": "2027-01-01T20:50-03:00",
    "fails": 0,
    "error": ""
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2027-01-01T14:34-03:00",
+   "ok": "2027-01-01T20:50-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2027-01-01T14:34-03:00"
+ "updated": "2027-01-01T20:50-03:00"
 }
