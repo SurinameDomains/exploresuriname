@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "3cdb35562d9d24a1a6167503f05af1a3",
+    "hash": "6aceeec36ed7deba329a72aafdf23f76",
     "date": "2027-01-01",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "631a7477c00581abeefd6230de2e2f1d",
+    "hash": "d2d54ebcbfe9797a1d9ff209aee2109a",
     "date": "2027-01-01",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "ca4950e665fa4801d0bef1ec43780691",
+    "hash": "bb0e566311273f5a991d0a1011931542",
     "date": "2027-01-01",
     "v": 3
   },
   "static:services.html": {
-    "hash": "68bb68d0914eddc67fb13c87b1637e67",
+    "hash": "cf3b6430df7b539f3e5ae09bbc717899",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "9284e4ff3af0691e29818f4cea2e5684",
+    "hash": "4fd644c217f0d0398b624848effaf7f5",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "f9731f66a94d269ab9519f4be096b4e4",
+    "hash": "fdb15047eb730044392b4ff038af4920",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "8b10f926f249db3782c9113c2744789c",
+    "hash": "667b96be1a99fd6c3358ebc6c1bc0ca5",
     "date": "2027-01-01",
     "v": 3
   },
@@ -382,8 +382,8 @@
     "v": 3
   },
   "moments-restaurant": {
-    "hash": "db667d3cf4806e2bf7944e4696c6e9a5",
-    "date": "2026-12-31",
+    "hash": "98ab6c21ef61ff57592bb243fb7308ef",
+    "date": "2027-01-01",
     "v": 3
   },
   "nv-threefold-quality-system-support": {
@@ -1053,28 +1053,28 @@
     "v": 3
   },
   "popeyes-centrum": {
-    "hash": "a6ca688c048431efa51c76523d5a50bc",
-    "date": "2026-12-31",
+    "hash": "f890a70d6b33b471a88935dcc89da940",
+    "date": "2027-01-01",
     "v": 3
   },
   "popeyes-lelydorp": {
-    "hash": "a9376ad5d70d4b7242f0b0a51f30021c",
-    "date": "2026-12-03",
+    "hash": "909149355ee94d6051e7f0b3100ae5f7",
+    "date": "2027-01-01",
     "v": 3
   },
   "popeyes-tbl": {
-    "hash": "6013e8df674b2228ccdb7c3a54cca765",
-    "date": "2026-12-03",
+    "hash": "bf510d761688357bede19654f2ff04d3",
+    "date": "2027-01-01",
     "v": 3
   },
   "popeyes-wilhelminastraat": {
-    "hash": "11921fe0066f576c38348d6c552cd7a2",
-    "date": "2026-12-31",
+    "hash": "84e374c7a7c61d447befbd0d94f99ecb",
+    "date": "2027-01-01",
     "v": 3
   },
   "restaurant-lhermitage": {
-    "hash": "3e42add09e4981a7d8feafc441658e3c",
-    "date": "2026-12-31",
+    "hash": "01e22b8132f2ee45a0ae1282cb5bdd72",
+    "date": "2027-01-01",
     "v": 3
   },
   "restaurant-sarinah": {
@@ -2019,8 +2019,8 @@
     "v": 3
   },
   "surinaamsche-waterleiding-maatschappij": {
-    "hash": "e52d93a1f657ec5c3c0fa1a5508a1514",
-    "date": "2026-12-31",
+    "hash": "c41aba8d6e84d9578e884fca791f83ab",
+    "date": "2027-01-01",
     "v": 3
   },
   "tomahawk-outdoor-adventures": {
@@ -2172,8 +2172,8 @@
     "v": 3
   },
   "glambox": {
-    "hash": "f3e63a1d7da826ff897c82937e30c0e5",
-    "date": "2026-12-30",
+    "hash": "6c51ed126510d278e8c17ca88d4174a1",
+    "date": "2027-01-01",
     "v": 3
   },
   "glam-curves": {
@@ -2197,8 +2197,8 @@
     "v": 3
   },
   "cinnagirl": {
-    "hash": "14485f277603e240cdb478ab729d0466",
-    "date": "2026-12-31",
+    "hash": "f4890eec52badd77a159eb1490c932f3",
+    "date": "2027-01-01",
     "v": 3
   },
   "curl-babes": {
@@ -2447,7 +2447,7 @@
     "v": 3
   },
   "carvision-paramaribo": {
-    "hash": "6de8df9d11911ee06887de001a125467",
+    "hash": "91912c70746ae47313ac20fce1acbbe4",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3167,8 +3167,8 @@
     "v": 3
   },
   "tastelicious": {
-    "hash": "47642a05aa4324aa0134a1e391ecc1b9",
-    "date": "2026-12-03",
+    "hash": "a228f1970bf8334c345d74ca4e8792de",
+    "date": "2027-01-01",
     "v": 3
   },
   "teasee": {
@@ -3231,8 +3231,8 @@
     "v": 3
   },
   "wollys-2": {
-    "hash": "54f2409d95dff53795e657bccb53962b",
-    "date": "2026-12-31",
+    "hash": "f15c1ebb5392de43b16b0fa6143dfa91",
+    "date": "2027-01-01",
     "v": 3
   },
   "wollys-3": {
@@ -3539,7 +3539,7 @@
     "v": 3
   },
   "paramaribo-zoo": {
-    "hash": "f90e10fa513a9f3fa12db7f047a23e7e",
+    "hash": "2f9399d598bc20e71504124fe5a19979",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "4a4bba88dde3cb5103a271bb07b45b0a",
+    "hash": "4ec1914225934632bea7c1a85432ba09",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3949,8 +3949,8 @@
     "v": 3
   },
   "babel-food-resort": {
-    "hash": "c6316fa1bf89d155f99d7b9796caf97a",
-    "date": "2026-12-31",
+    "hash": "4952a853af5ff7cd6c7725ee739f35dd",
+    "date": "2027-01-01",
     "v": 3
   },
   "baitali-group": {
@@ -4273,8 +4273,8 @@
     "v": 3
   },
   "hotel-perola": {
-    "hash": "ed04e1306fbeca64f8495bda4d4586c0",
-    "date": "2026-12-31",
+    "hash": "051fcf6a815508afe155f5d00c27a8ff",
+    "date": "2027-01-01",
     "v": 3
   },
   "hotel-tyche": {
@@ -4481,8 +4481,8 @@
     "v": 3
   },
   "naughty-angel-beauty-salon": {
-    "hash": "1ddbdfb0eb4771c0f8ca37e03d1c5d50",
-    "date": "2026-12-30",
+    "hash": "c83980d083e3f50ec6fbf256aa8abc01",
+    "date": "2027-01-01",
     "v": 3
   },
   "new-babunhol-river-resort": {
@@ -4545,8 +4545,8 @@
     "v": 3
   },
   "places2go-suriname": {
-    "hash": "c781cbb17e634633e6037250d359fe18",
-    "date": "2026-12-31",
+    "hash": "7a8cfd796d6c31586d99f15a63d394c8",
+    "date": "2027-01-01",
     "v": 3
   },
   "planet-casino": {
@@ -4650,13 +4650,13 @@
     "v": 3
   },
   "savoie-hotel-apartments": {
-    "hash": "34e6b205ee0b93b0c9493bc2a9893d3f",
-    "date": "2026-12-31",
+    "hash": "7864892bf2ad4246c50db81e771bb28c",
+    "date": "2027-01-01",
     "v": 3
   },
   "self-reliance": {
-    "hash": "775feded1069675021beefa99a7917f0",
-    "date": "2026-12-31",
+    "hash": "5afa812784ff7efcdc66cc06231f363e",
+    "date": "2027-01-01",
     "v": 3
   },
   "shiritjo-lodge-tours": {
@@ -4670,8 +4670,8 @@
     "v": 3
   },
   "silver-moon-resort": {
-    "hash": "26baf39c24074c88f72fdde77e9fb205",
-    "date": "2026-12-31",
+    "hash": "35fc25f63b19c91ad46b4c5cb4d0aba4",
+    "date": "2027-01-01",
     "v": 3
   },
   "sint-vincentius-ziekenhuis": {
@@ -4828,8 +4828,8 @@
     "v": 3
   },
   "trustbank-amanah": {
-    "hash": "b3f60ecf33db610dabcaa8388f29548c",
-    "date": "2026-12-31",
+    "hash": "d8f05e71e616e1e002ad928fecf37341",
+    "date": "2027-01-01",
     "v": 3
   },
   "tulip-cafeteria": {
@@ -4883,8 +4883,8 @@
     "v": 3
   },
   "volkscredietbank": {
-    "hash": "1b4104bb3785254be8d05246b6c67c82",
-    "date": "2026-12-31",
+    "hash": "15ae507e742c484007b5a22be9a3b4d2",
+    "date": "2027-01-01",
     "v": 3
   },
   "vsh-united": {
@@ -4962,8 +4962,8 @@
     "v": 3
   },
   "first-class-gym": {
-    "hash": "93bfcb37005ed88a7377fa27f70f7c68",
-    "date": "2026-12-31",
+    "hash": "950722d8cf42c2f1c6c0a9a7b7eb943d",
+    "date": "2027-01-01",
     "v": 3
   },
   "fred-eco-tours": {
@@ -5111,8 +5111,8 @@
     "v": 3
   },
   "zwemschool-tukunari": {
-    "hash": "f5dbe71d8d5967f556f9dd20034df271",
-    "date": "2026-12-31",
+    "hash": "6dfd0540e6833e1f25c3b8f770bbf3b2",
+    "date": "2027-01-01",
     "v": 3
   },
   "suundergrnd": {
@@ -5154,8 +5154,8 @@
     "v": 3
   },
   "locacion-lounge-bar": {
-    "hash": "8dc48ccdefc2dce463454b84ec32f94c",
-    "date": "2026-12-31",
+    "hash": "4973b4afdbda5d44803f3bf8aea606ac",
+    "date": "2027-01-01",
     "v": 3
   },
   "meat-at-midnight": {
@@ -5174,8 +5174,8 @@
     "v": 3
   },
   "op-smaak-food-services": {
-    "hash": "665997c9d3331f3e5e2b2f08a0587c66",
-    "date": "2026-12-31",
+    "hash": "b24084551392acf9688cbddbe046f4cd",
+    "date": "2027-01-01",
     "v": 3
   },
   "mobile-king": {
@@ -5234,8 +5234,8 @@
     "v": 3
   },
   "friendly-cab-suriname": {
-    "hash": "09cb8a63efe5681573b49fd07932b9f8",
-    "date": "2026-12-31",
+    "hash": "1d6b4bc9ca4a3e8744ba0e1cecd91af5",
+    "date": "2027-01-01",
     "v": 3
   },
   "newtech-rainville": {
@@ -5318,8 +5318,8 @@
     "v": 3
   },
   "82-trading": {
-    "hash": "71ebf61af677dfebc778e653f0f3bd31",
-    "date": "2026-12-31",
+    "hash": "d724add5325ed030875f204cb15c3247",
+    "date": "2027-01-01",
     "v": 3
   },
   "a-bouwmaterialen": {
@@ -5836,8 +5836,8 @@
     "v": 3
   },
   "ckc-machinehandel-surmac-nv": {
-    "hash": "c664e4784e654d49fd053cb3d7a97e28",
-    "date": "2026-12-31",
+    "hash": "2190736131f3b2276e5922c61ecf3281",
+    "date": "2027-01-01",
     "v": 3
   },
   "cm-japan-car-sales": {
@@ -5871,8 +5871,8 @@
     "v": 3
   },
   "compagroup-nv": {
-    "hash": "b279217f3c8013e4c8cc577ac4b2a2f7",
-    "date": "2026-12-31",
+    "hash": "26413e9eb501737e4193ab552923af0e",
+    "date": "2027-01-01",
     "v": 3
   },
   "computers-repairs": {
@@ -5970,8 +5970,8 @@
     "v": 3
   },
   "datasur": {
-    "hash": "b1d71ead8981e91ffdc4134f90255b2d",
-    "date": "2026-12-31",
+    "hash": "875700c03694722fe3da6765294759e4",
+    "date": "2027-01-01",
     "v": 3
   },
   "datsun-suriname-nv": {
@@ -6194,8 +6194,8 @@
     "v": 3
   },
   "fernandes-autohandel": {
-    "hash": "4e4f3dc8d1128972489cc73a3c8f6c24",
-    "date": "2026-12-31",
+    "hash": "170aee661114d9f9e937b1f834b0a7f0",
+    "date": "2027-01-01",
     "v": 3
   },
   "fernandes-bakkery-nv": {
@@ -6279,8 +6279,8 @@
     "v": 3
   },
   "godo-bank": {
-    "hash": "de7ac840d7549c341bc5199e5709bcef",
-    "date": "2026-12-31",
+    "hash": "d67e22893509d2fa6c7a545c5dde9988",
+    "date": "2027-01-01",
     "v": 3
   },
   "golden-exotic-cars-nv": {
@@ -6289,8 +6289,8 @@
     "v": 3
   },
   "gom-food-industries-nv": {
-    "hash": "32233814c50f22c9faade1c51d5b29fe",
-    "date": "2026-12-31",
+    "hash": "dfcf245cea24b931eb8ad166f808db6f",
+    "date": "2027-01-01",
     "v": 3
   },
   "gpa-automotive": {
@@ -6393,8 +6393,8 @@
     "v": 3
   },
   "hertog-taxi-airport-shuttle-service": {
-    "hash": "a06777f21a4ab93f0ff69ca8deb34c99",
-    "date": "2026-12-31",
+    "hash": "f84fb2051f486bd249b724ce54463d6f",
+    "date": "2027-01-01",
     "v": 3
   },
   "higher-heights-imports": {
@@ -6443,8 +6443,8 @@
     "v": 3
   },
   "ieshaan-taxi-services": {
-    "hash": "a33aafcfcdb390aa1b982161d545a2f4",
-    "date": "2026-12-31",
+    "hash": "2c92613a950647916aa21de2037f420b",
+    "date": "2027-01-01",
     "v": 3
   },
   "imit-suriname": {
@@ -6533,8 +6533,8 @@
     "v": 3
   },
   "isotherm-suriname-nv": {
-    "hash": "c3a6d839c9a93ada6c1a8c2772a876ab",
-    "date": "2026-12-31",
+    "hash": "8a825fa3ca751d57a23163b527f6d9d5",
+    "date": "2027-01-01",
     "v": 3
   },
   "itee-nv": {
@@ -7353,8 +7353,8 @@
     "v": 3
   },
   "ptc-university-of-applied-sciences": {
-    "hash": "a1decd04a693939b669a361edd7f5455",
-    "date": "2026-12-31",
+    "hash": "9b565267f56fb1dd36cd417da1083076",
+    "date": "2027-01-01",
     "v": 3
   },
   "purity-tours-services": {
@@ -7498,8 +7498,8 @@
     "v": 3
   },
   "rudisa-motors": {
-    "hash": "391c7eacd6181226ebab84dd48ff1298",
-    "date": "2026-12-31",
+    "hash": "a3ff2964c826aea47cf587360e620c72",
+    "date": "2027-01-01",
     "v": 3
   },
   "rudra-vastgoed-suriname-nv": {
@@ -7761,7 +7761,7 @@
     "v": 3
   },
   "surinaamse-brouwerij-nv": {
-    "hash": "7f2254836ccd28eb73e120dda8ad36bb",
+    "hash": "c654d7449770fce849ee7ad13d2e165b",
     "date": "2027-01-01",
     "v": 3
   },
@@ -34497,7 +34497,7 @@
     "v": 3
   },
   "static:flight-kl714": {
-    "hash": "0e5a3ffd01c5deca2e746ab622f1b64b",
+    "hash": "5fa4aa020c70aed759a0bfbeabffa4e7",
     "date": "2027-01-01",
     "v": 3
   },
