@@ -1,21 +1,21 @@
 {
   "static:index.html": {
-    "hash": "6a7613e0a5b5799719fc6ef5b2537bd5",
+    "hash": "b40679ac8e3af426392b6cfbc61aeb01",
     "date": "2026-12-31",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "f18778732d7bf7b12664a45692bf524b",
+    "hash": "4cd71ee04f149afde4702da1952dc4da",
     "date": "2026-12-31",
     "v": 3
   },
   "static:hotels.html": {
-    "hash": "feec350a3b7da0e9ac265c9bafa5aafc",
+    "hash": "d454cc37f05a0d65814c87215b74dbc2",
     "date": "2026-12-31",
     "v": 3
   },
   "static:activities.html": {
-    "hash": "7f50f6f2b317469deee7f67a371570b9",
+    "hash": "07464cc0071fc73e33834859887549b5",
     "date": "2026-12-31",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "310a47502a525d35de6b8b1f37184c30",
+    "hash": "fdcd0162853122b5c20f01f1a5814f0d",
     "date": "2026-12-31",
     "v": 3
   },
   "static:services.html": {
-    "hash": "a4ddd20dc226ce8feea254969c6293a8",
+    "hash": "6bf47f472423a1e426b090e421c76a6c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -44,7 +44,7 @@
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "70d707f0635463d79bb14635b804b83a",
+    "hash": "4bbb0c9f8588188174468b1a078d62f8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -64,13 +64,13 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "1ba1775602fa15acc8e448900075812b",
+    "hash": "908d95d1693197387d87c76ea9cd584c",
     "date": "2026-12-31",
     "v": 3
   },
   "static:about.html": {
-    "hash": "731edffa2aa2b77fee603fcb284388d3",
-    "date": "2026-12-28",
+    "hash": "cc077f516b710b70873db84a15c7a9e3",
+    "date": "2026-12-31",
     "v": 3
   },
   "static:contact.html": {
@@ -112,7 +112,7 @@
     "v": 3
   },
   "bitdynamics": {
-    "hash": "99698b8b7235d4d06f0bc62d9c66d46b",
+    "hash": "cd6d762010167e140621ee785b823e8f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -167,7 +167,7 @@
     "v": 3
   },
   "dj-liquor-store": {
-    "hash": "653f1ec2645f9080938901b32bb015ab",
+    "hash": "ab22177c82009baa83648d8461e146ca",
     "date": "2026-12-31",
     "v": 3
   },
@@ -207,7 +207,7 @@
     "v": 3
   },
   "elines-pizza": {
-    "hash": "e0058c5fbc82d3ab7bae1294146b0fea",
+    "hash": "24504627dd825f1b6e036981fec6d8a2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -217,7 +217,7 @@
     "v": 3
   },
   "fly-allways": {
-    "hash": "a30cc26d4705c7dbc9004b07a25bb170",
+    "hash": "70f9b9f73ae65002206162a0232f48b2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -227,7 +227,7 @@
     "v": 3
   },
   "galaxy": {
-    "hash": "ca62894d7e21969d90549fea233af407",
+    "hash": "fd256f87179988f0a75559af527c9b05",
     "date": "2026-12-31",
     "v": 3
   },
@@ -247,7 +247,7 @@
     "v": 3
   },
   "hairstudio-32": {
-    "hash": "162895f21e5556a5177bd79ddde7b315",
+    "hash": "84c0d53b41ba1e0cb477919a3b18de18",
     "date": "2026-12-31",
     "v": 3
   },
@@ -282,7 +282,7 @@
     "v": 3
   },
   "hotel-peperpot": {
-    "hash": "2a3cf83abe395db1eada01283adf1d1c",
+    "hash": "7629c90aecc9ea1f03a2cabb23b7e012",
     "date": "2026-12-31",
     "v": 3
   },
@@ -297,7 +297,7 @@
     "v": 3
   },
   "ineffable": {
-    "hash": "a0999346cd008dde3118c94e19a3171c",
+    "hash": "abaace65ce7fa822167347239f522ac2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -307,7 +307,7 @@
     "v": 3
   },
   "international-mall-of-suriname": {
-    "hash": "c420e400f5fb2ad5ff1278342f6fe420",
+    "hash": "d5f6d5e3350726c3d22a8a4d142bd1c1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -367,7 +367,7 @@
     "v": 3
   },
   "mickis-palace-zuid": {
-    "hash": "3e632d823765c9215693b6ea06d335fd",
+    "hash": "1eff0e11e2bb033297b52347216b46f6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -382,7 +382,7 @@
     "v": 3
   },
   "moments-restaurant": {
-    "hash": "3b23d85e6d3aaf1e673ecdae7d05f610",
+    "hash": "db667d3cf4806e2bf7944e4696c6e9a5",
     "date": "2026-12-31",
     "v": 3
   },
@@ -406,7 +406,7 @@
     "v": 3
   },
   "pannekoek-en-poffertjes-cafe": {
-    "hash": "7e58142870384734909ef0169dadaff2",
+    "hash": "30fd32c8dceb1865c3f87407972747ac",
     "date": "2026-12-31",
     "v": 3
   },
@@ -430,13 +430,13 @@
     "v": 3
   },
   "rich-skin": {
-    "hash": "e427c41d4e8855a1d505410f78613e64",
+    "hash": "12f3a9f493feb5793eaef254ea5ed707",
     "date": "2026-12-31",
     "v": 3
   },
   "rock-fitness-paramaribo": {
-    "hash": "ff7d7f1c2a3dc6a73961feca95a89a60",
-    "date": "2026-12-30",
+    "hash": "f742dbbc7bae071c6500e2d110209532",
+    "date": "2026-12-31",
     "v": 3
   },
   "rogom-farm-nv": {
@@ -450,7 +450,7 @@
     "v": 3
   },
   "royal-breeze-hotel-paramaribo": {
-    "hash": "b9b494d011555e055de8394a0aba84d8",
+    "hash": "67da3a233ef41c63adbd64e8a2f35638",
     "date": "2026-12-31",
     "v": 3
   },
@@ -533,7 +533,7 @@
     "v": 3
   },
   "talking-prints-concept-store": {
-    "hash": "cdbc4c73a7c205cbb148d6859b779384",
+    "hash": "654b2a199a071e920cd85d8feffe6e9c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -553,7 +553,7 @@
     "v": 3
   },
   "the-freelance-scout": {
-    "hash": "0b05dc9e2078b4b4d26f011cdead0c67",
+    "hash": "101317dc793a7990856961d3002b1c67",
     "date": "2026-12-31",
     "v": 3
   },
@@ -568,7 +568,7 @@
     "v": 3
   },
   "the-old-attic": {
-    "hash": "7bce4e5b38fdc98ff9d8ea2a716f6f49",
+    "hash": "b0c8bfc0047e040cf4b7910b4718bb7f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -588,7 +588,7 @@
     "v": 3
   },
   "thermen-hermitage-turkish-bath-beautycenter": {
-    "hash": "a807efc5d0ad4531571e157b69f337d1",
+    "hash": "07f4c881bcce7cd3a0423984395d0269",
     "date": "2026-12-31",
     "v": 3
   },
@@ -633,7 +633,7 @@
     "v": 3
   },
   "zeelandia-suites": {
-    "hash": "5ab5101996e9ca170c9be27f7757ca2b",
+    "hash": "384dc6b13888b6beea66f951ac855535",
     "date": "2026-12-31",
     "v": 3
   },
@@ -658,7 +658,7 @@
     "v": 3
   },
   "danpaati-river-lodge": {
-    "hash": "d6a978d846a8c9b17cd6f5f146118cfa",
+    "hash": "9b8cd70e3022ee198b6f322f699238a2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -673,17 +673,17 @@
     "v": 3
   },
   "overbridge-river-resort": {
-    "hash": "49aa22f86dcd74e2ba52260d2081d7f1",
+    "hash": "a02759096966c74c904783f42a8572bd",
     "date": "2026-12-31",
     "v": 3
   },
   "marina-resort-waterland": {
-    "hash": "1f291b4c489e97ec3467d45d9dff9c2d",
+    "hash": "f17f765808eaa7da1f111e90411dd715",
     "date": "2026-12-31",
     "v": 3
   },
   "villa-zapakara": {
-    "hash": "ed22af99c2670c43560c9e46ea7984c0",
+    "hash": "e46244cd85dd9fdfb3ecd093ff67b2e3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -703,12 +703,12 @@
     "v": 3
   },
   "savannah-casino-hotel": {
-    "hash": "7b7101a33c20d6204dba1a4616a27b72",
+    "hash": "31a593058db7cc35737ca17f8b4a15ff",
     "date": "2026-12-31",
     "v": 3
   },
   "radisson-hotel": {
-    "hash": "307cb2792977108a5060240065b0a6fe",
+    "hash": "1d28ffe9a4600917d26bf0a4ec7ef1e1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -718,7 +718,7 @@
     "v": 3
   },
   "greenheart-boutique-hotel": {
-    "hash": "98777b18657e3b43b98a6c41475fb738",
+    "hash": "a5d984e07764544199eb2a2033f25d93",
     "date": "2026-12-31",
     "v": 3
   },
@@ -728,17 +728,17 @@
     "v": 3
   },
   "guesthouse-albina": {
-    "hash": "e38fbe3b3637e7507aa753ca4d4befc8",
+    "hash": "066a6354c867b37a2fe5b804d74bb14b",
     "date": "2026-12-31",
     "v": 3
   },
   "hotel-north-resort": {
-    "hash": "fa608f2ff86ce4ae154d7ee34f9a7cc5",
+    "hash": "2c67cf9b0f5793cde51a316bb4cf376e",
     "date": "2026-12-31",
     "v": 3
   },
   "residence-inn-paramaribo": {
-    "hash": "c8b3f97f067e57122d50860e6dfdc966",
+    "hash": "8724772babbcd00304ff20f6830407ed",
     "date": "2026-12-31",
     "v": 3
   },
@@ -758,7 +758,7 @@
     "v": 3
   },
   "ace-restaurant-lounge": {
-    "hash": "bba71ed1fc3b64f20b09da8997543e03",
+    "hash": "704db61efb7306e470f35aef2d6d4fe9",
     "date": "2026-12-31",
     "v": 3
   },
@@ -813,7 +813,7 @@
     "v": 3
   },
   "coffee-mama": {
-    "hash": "411117be9e55df19493c3231db2ffffa",
+    "hash": "ee8a6433eed96d038890c865cbbb3e35",
     "date": "2026-12-31",
     "v": 3
   },
@@ -823,7 +823,7 @@
     "v": 3
   },
   "d-mighty-view-lounge": {
-    "hash": "cb7ced07d811bdb3f6237a77244d5b00",
+    "hash": "b5bfaea0cd80404fc81d152eb0dce3dd",
     "date": "2026-12-31",
     "v": 3
   },
@@ -838,7 +838,7 @@
     "v": 3
   },
   "ettores-pizza-kitchen": {
-    "hash": "ffab6c82411f0b7f34ef757ef00da884",
+    "hash": "11030135a3a480efc7392bfd2398f468",
     "date": "2026-12-31",
     "v": 3
   },
@@ -863,7 +863,7 @@
     "v": 3
   },
   "jadore-cafe-grill": {
-    "hash": "8c51fb2a4290f331ebfc15116096b95b",
+    "hash": "2316a0d2205ec11e99d53e205cd1ceb4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -873,17 +873,17 @@
     "v": 3
   },
   "kfc-ims": {
-    "hash": "b4d75e205b073a513e68d6bb6bf7e18d",
+    "hash": "03afd9adc329860008f2569961f74acb",
     "date": "2026-12-31",
     "v": 3
   },
   "kfc-kwatta": {
-    "hash": "b461da10b492037c99cee6a3c8f01b6d",
+    "hash": "334bdd8fefb5fa8b910eb0228132287a",
     "date": "2026-12-31",
     "v": 3
   },
   "kfc-lallarookh": {
-    "hash": "213c7ba2696733cb2031bf32087f4dc5",
+    "hash": "bc111ff516fbd2ab2e4434ef990caef4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -923,7 +923,7 @@
     "v": 3
   },
   "kyu-pho-grill": {
-    "hash": "0945d08aabc4789aab44853db7c68c84",
+    "hash": "17eacf6f3f0d811dff814224bc8757a1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -953,12 +953,12 @@
     "v": 3
   },
   "mcdonalds-hermitage-mall": {
-    "hash": "dc2030ef0e11320e635e88b3062792b7",
+    "hash": "87e2873fed7fbb36708ab7b62b834151",
     "date": "2026-12-31",
     "v": 3
   },
   "mingle-sushi": {
-    "hash": "a500cd1fa10cca115cbf8873f7fd28cf",
+    "hash": "c69f254c34426d519344b4f067982a18",
     "date": "2026-12-31",
     "v": 3
   },
@@ -978,7 +978,7 @@
     "v": 3
   },
   "naskip-3": {
-    "hash": "bc91c2362eefdb7f007114840175a370",
+    "hash": "dad52646eb3ebe0f3b0c297f38b96faa",
     "date": "2026-12-31",
     "v": 3
   },
@@ -988,7 +988,7 @@
     "v": 3
   },
   "naskip-5": {
-    "hash": "f85cea3eee5e71bb4e73ffd01205ccad",
+    "hash": "ad424a47d4e7c74421fa8d5dc1cef693",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1013,7 +1013,7 @@
     "v": 3
   },
   "okopipi-tropical-grill": {
-    "hash": "647f7454c1966016a628ae27f5ef79d5",
+    "hash": "5cc579d297e0ce55c474a0c1ab3de3ab",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1023,7 +1023,7 @@
     "v": 3
   },
   "padre-nostro-italian-restaurant": {
-    "hash": "1a428f5e41fd1cf2077d40ac8d51eabf",
+    "hash": "82590ec7b9abf343a9cb4016e46dcc51",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1078,7 +1078,7 @@
     "v": 3
   },
   "restaurant-sarinah": {
-    "hash": "21a4718c9f72ff3e833f106babd1ca72",
+    "hash": "a1dbdaed41ef4444e684f685194867e8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1108,7 +1108,7 @@
     "v": 3
   },
   "squeezy-hot-pot-restaurant": {
-    "hash": "49f6bd1d5e5e7a41d5e2af34092f9e0d",
+    "hash": "a7a613386e875ecde43f7740802f44f7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1118,8 +1118,8 @@
     "v": 3
   },
   "sranan-fowru-boni": {
-    "hash": "1b589ac1e5bcd109557ecefce47ae2f9",
-    "date": "2026-12-30",
+    "hash": "c84c637524f04b247771c86eebb6ea26",
+    "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-combe": {
@@ -1128,33 +1128,33 @@
     "v": 3
   },
   "sranan-fowru-flu": {
-    "hash": "07cceec08a5cf089cd9eceeafdaafd72",
-    "date": "2026-12-30",
+    "hash": "5ebf88c4128315544695987fcd70aab4",
+    "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-leiding": {
-    "hash": "4c45f6ac6cb65b5179409279dd0a9902",
+    "hash": "5ae042a36f49e8d673ccd3d26ae5845b",
     "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-lelydorp": {
-    "hash": "1ac3e9b1f4f54810a11788655ba63f56",
-    "date": "2026-12-30",
+    "hash": "4d6e0663e0d5af677fbc2f75a47de4fb",
+    "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-meursweg": {
-    "hash": "c0d26d3697af2dcac80fa78894723f1b",
-    "date": "2026-12-30",
+    "hash": "f23bcf8ca19450c44ef8cdf362d7f4da",
+    "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-tabiki-fowru": {
-    "hash": "7ddea257f180c53db622b0fc89eeae64",
+    "hash": "d2982cc4dbf794c10be8839e1cbc6bcf",
     "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-tourtonne": {
-    "hash": "8ee9685ff9103a1a8644c9cb539b48fe",
-    "date": "2026-12-30",
+    "hash": "fcc8bb10e1a1fbcaf241689288ef66fb",
+    "date": "2026-12-31",
     "v": 3
   },
   "sranan-fowru-zinnia": {
@@ -1173,7 +1173,7 @@
     "v": 3
   },
   "subway-3": {
-    "hash": "93f8a73ca5d9e8de5d82e9ce4093de85",
+    "hash": "3340f6e48e671853eba2b340f19140d7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1198,17 +1198,17 @@
     "v": 3
   },
   "the-beauty-bar-south": {
-    "hash": "eacda43e7e01b8012b1f334379d1ad52",
-    "date": "2026-12-30",
+    "hash": "52932aaf5a2c90c1efc4770cc7cbd802",
+    "date": "2026-12-31",
     "v": 3
   },
   "the-coffee-box-north": {
-    "hash": "dc472ca06cbe94c74eef86179e6e125a",
+    "hash": "41c8b9e59be81a9f30ebfb1506be988b",
     "date": "2026-12-31",
     "v": 3
   },
   "the-coffee-hobbyist": {
-    "hash": "f4bb3d78d19a7193d232c88acd553930",
+    "hash": "e5a3e2e211e1e703d631ad391c0509c6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1318,7 +1318,7 @@
     "v": 3
   },
   "digital-world-ims": {
-    "hash": "0b8c9885ba01a71bcabf922a1c478d8f",
+    "hash": "2670959f831ebbe5f75e4ded5006cd03",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1332,12 +1332,12 @@
     "date": "2026-08-16"
   },
   "flex-phones": {
-    "hash": "27e3079e2eba675969cf7c1cf0c2bfe3",
-    "date": "2026-12-29",
+    "hash": "ed733ec7eadf0c622e19741eb4b53efd",
+    "date": "2026-12-31",
     "v": 3
   },
   "computer-hardware-services": {
-    "hash": "2701ad1c8b91fba9cb244a5b901af920",
+    "hash": "e56d57c3d772eb0a9152d1829511c7c2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1347,13 +1347,13 @@
     "v": 3
   },
   "computronics-south": {
-    "hash": "4841573fee684710d9425940c74b19a2",
+    "hash": "cfc4994e1a31bd2ac78188ed2ebe2d8e",
     "date": "2026-12-31",
     "v": 3
   },
   "ring-ring-imports": {
-    "hash": "97d5c39847f89a731172c154ef51c89f",
-    "date": "2026-12-30",
+    "hash": "dd2b5debe3cdfbf06dbc82d9067213aa",
+    "date": "2026-12-31",
     "v": 3
   },
   "vifa-trading": {
@@ -1367,7 +1367,7 @@
     "v": 3
   },
   "dojo-couture-hermitage-mall": {
-    "hash": "7ac71c915d8650594b94e9d62ab95348",
+    "hash": "f58112a092e9ff536738448659be26ba",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1377,17 +1377,17 @@
     "v": 3
   },
   "dojo-couture-ims": {
-    "hash": "dda8caaa46d9f2b1f51bfca952490d5b",
+    "hash": "a7e2f658cc49b807cea9d66c7e812da3",
     "date": "2026-12-31",
     "v": 3
   },
   "sash-fashion-hermitage-mall": {
-    "hash": "09d1edf22c6d0496331fde050f7c1ca1",
+    "hash": "2502ab43e6932597dc64548bf8097c39",
     "date": "2026-12-31",
     "v": 3
   },
   "footcandy-hermitage-mall": {
-    "hash": "ffe2e084c895085bfed0fbc46941d9ec",
+    "hash": "48845feea7d87f3076682585a331c2e8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1397,12 +1397,12 @@
     "v": 3
   },
   "crocs-ims": {
-    "hash": "40eac2b2743b628ac9bc1a4dacda4df8",
+    "hash": "6c4c6482052c730975b120addbfcfd90",
     "date": "2026-12-31",
     "v": 3
   },
   "steps-hermitage-mall": {
-    "hash": "e58272fa157c48b0fc7609b7f47436e5",
+    "hash": "418bdd473dd0bde708099111efa5a105",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1472,7 +1472,7 @@
     "v": 3
   },
   "ochama-hermitage-mall": {
-    "hash": "6c1bf35686961cb1b461f4db81e31115",
+    "hash": "39cc181960162f3f1cac304c7868039c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1482,7 +1482,7 @@
     "v": 3
   },
   "miniso-hermitage-mall": {
-    "hash": "a7efb5e10d63f912343d7a82fc118c28",
+    "hash": "2917a89452c3006e7a8ddb2080134314",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1497,8 +1497,8 @@
     "v": 3
   },
   "sleepstore-suriname": {
-    "hash": "24e33d04dd1dfe8c55697fdda21661a1",
-    "date": "2026-12-23",
+    "hash": "01a07b98efa571ba2edeea6053a069a5",
+    "date": "2026-12-31",
     "v": 3
   },
   "building-depot": {
@@ -1542,17 +1542,17 @@
     "v": 3
   },
   "da-drogisterij-hermitage": {
-    "hash": "71821d553585bb0ec4d0c9127cea4043",
+    "hash": "5bafb2fedbf831e6bd8aea44515a28ca",
     "date": "2026-12-31",
     "v": 3
   },
   "da-drogisterij-ims-mall": {
-    "hash": "14437dd38c897cc1e20b6e3fa21ed868",
+    "hash": "6b4059c56a3c8e2371133511f14d8031",
     "date": "2026-12-31",
     "v": 3
   },
   "da-drogisterij-lelydorp": {
-    "hash": "d1d6c9a9de473674dde97c26e0e81a49",
+    "hash": "1d31ea695143a66e88ff9527f8df5ffd",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1592,12 +1592,12 @@
     "v": 3
   },
   "vcm-slagerij-johannes-mungrastraat": {
-    "hash": "2f75d821fc4fd1d7aa6fdafc0cc1c00b",
+    "hash": "687ead1ce8e7f738e344152c5786b746",
     "date": "2026-12-31",
     "v": 3
   },
   "vcm-slagerij-verl-gemenelandsweg": {
-    "hash": "10283fd26db9040dc09f6b2d844ac809",
+    "hash": "555fe1bab1a4170f2c4ba34b7947978b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1617,12 +1617,12 @@
     "v": 3
   },
   "rossignol-geyersvlijt": {
-    "hash": "f1ef7fbf31dba2ed171fd74ce828c45b",
+    "hash": "ca01ea99b1a8299b89d8ad09f9bbe654",
     "date": "2026-12-31",
     "v": 3
   },
   "rossignol-linda": {
-    "hash": "a531040a6793b2c99dbc269791d8544c",
+    "hash": "9fe646c7c24f4851615e173334659e63",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1637,7 +1637,7 @@
     "v": 3
   },
   "office-world-lelydorp": {
-    "hash": "080e8d9d328212666779b8030d8f0152",
+    "hash": "37eac0fdc9065accff28862de75753a1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1652,12 +1652,12 @@
     "v": 3
   },
   "deto-handelmaatschappij": {
-    "hash": "43e59598b39c0353fb3d34dbfa246b9a",
+    "hash": "37c3e948fd5e581e3c2cea523f9988f5",
     "date": "2026-12-31",
     "v": 3
   },
   "soengngie-mega-store": {
-    "hash": "47099e2b4b337ca779a1fe36dafd2479",
+    "hash": "134ef0d7f0fd7bfcac5ea2c9201c2ad3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1692,22 +1692,22 @@
     "v": 3
   },
   "optiek-all-vision-albina": {
-    "hash": "d555a3bf83dcd8f0b90a911bc7b08ae2",
+    "hash": "40e879847430c7054fc2320a46354f4e",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-all-vision-lelydorp": {
-    "hash": "cb871960efbf8d255514cb4acc6d75be",
+    "hash": "eab6a346d16f6d256f7e27a6a9e5ac1d",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-all-vision-nickerie": {
-    "hash": "1015a3ce941bee4d16a51798a0eea4d8",
+    "hash": "7b36a9559b2cd69358abf5184b57e547",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-marisa": {
-    "hash": "1940bdad95794c1faba7b5b0e9bd8e97",
+    "hash": "2a3a1f10d98a8d47d32109377dd86ed2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1717,27 +1717,27 @@
     "v": 3
   },
   "optiek-ninon-hermitage-mall": {
-    "hash": "9aa26ae9894204980355552f47e3a040",
+    "hash": "547306ce018f8aba92af9f2c0b9e8797",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-ninon-ims": {
-    "hash": "6711aa2eb9845f87b2b63e5d463cb2b4",
+    "hash": "adeed8b3a45cea2e87a714d61087dab9",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-ninon-lelydorp": {
-    "hash": "eff30a7f9414ae061eb376f13665832b",
+    "hash": "0abd0b89cd7d0a6f3ae2aa29bca99ec6",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-ninon-meerzorg": {
-    "hash": "690f3e190fa44577d3261733a8184abd",
+    "hash": "c253506edaf05588e893aa6bab4117f3",
     "date": "2026-12-31",
     "v": 3
   },
   "optiek-ninon-nickerie": {
-    "hash": "c641d64225eec4949f05b0e8b13a197f",
+    "hash": "28bc08bb47d7a5de2e426a0edf9e7af9",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1762,37 +1762,37 @@
     "v": 3
   },
   "hakrinbank-flora": {
-    "hash": "6cc45fb54476f0ec9348cabb447ec0d5",
+    "hash": "03139cfbd68b855f15c3764a3713b149",
     "date": "2026-12-31",
     "v": 3
   },
   "hakrinbank-latour": {
-    "hash": "0efd018c58b988ff3b244b8455ae11db",
+    "hash": "94883c01fe0991bb257ffd1ae422fc06",
     "date": "2026-12-31",
     "v": 3
   },
   "hakrinbank-nickerie": {
-    "hash": "f96b6823b568d3321d35b957dd069e4f",
+    "hash": "f15370c633bbba10a0f70b064d992632",
     "date": "2026-12-31",
     "v": 3
   },
   "hakrinbank-nieuwe-haven": {
-    "hash": "cc2108a5aae8da2b624425f44b2e50ad",
+    "hash": "c1ed2ecc76debd7df131df3260505294",
     "date": "2026-12-31",
     "v": 3
   },
   "hakrinbank-tamanredjo": {
-    "hash": "04215edaab03a5ee2b1faa0127da0841",
+    "hash": "b16dc9c57af0491e219e83d6b64e85a1",
     "date": "2026-12-31",
     "v": 3
   },
   "hakrinbank-tourtonne": {
-    "hash": "cc2d761ee038765c2d0edfde4b6d8941",
+    "hash": "eccae3b34213d82d50c4f386ad29d915",
     "date": "2026-12-31",
     "v": 3
   },
   "de-surinaamsche-bank-hermitage-mall": {
-    "hash": "d6ede6fd0d9ed933e51eb0c4de7f4479",
+    "hash": "116ea1448f39cf91adefd4bbfa0534dd",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1802,12 +1802,12 @@
     "v": 3
   },
   "de-surinaamsche-bank-lelydorp": {
-    "hash": "232cb5b51a2591270161d5b642e56e7e",
+    "hash": "afdfe4ceedee2ca950fd7c2b9f70989a",
     "date": "2026-12-31",
     "v": 3
   },
   "de-surinaamsche-bank-ma-retraite": {
-    "hash": "f259e6ee92c92cccc0965794e14d478c",
+    "hash": "f01ea5538fe6ba37f2f76457e3b0afdb",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1816,7 +1816,7 @@
     "date": "2026-08-16"
   },
   "de-surinaamsche-bank-nickerie": {
-    "hash": "6aa3d4825ce17bbfe35e0c7f538fa07a",
+    "hash": "77d58800c9a4b49188f3c08404c08ee4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1825,7 +1825,7 @@
     "date": "2026-08-16"
   },
   "de-surinaamsche-bank-nieuwe-haven": {
-    "hash": "d909a9c2567da20f3da7792597135251",
+    "hash": "9b335f4978f895aad4056fc4f0b16b86",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1835,62 +1835,62 @@
     "v": 3
   },
   "republic-bank-jozef-israelstraat": {
-    "hash": "2d1274132d5109a7bae116c1841a0531",
+    "hash": "e8d7490f8be87261cfab7896c30f04e0",
     "date": "2026-12-31",
     "v": 3
   },
   "republic-bank-kernkampweg": {
-    "hash": "8bd7d3041f70647a5877daa55bddede0",
+    "hash": "6e5c852a6c8966bb88342a22d52270a4",
     "date": "2026-12-31",
     "v": 3
   },
   "republic-bank-nickerie": {
-    "hash": "bb48c17972f58a80cd91c512cc2db242",
+    "hash": "1ca45c3bf55df089724f9ce8edd5c7fb",
     "date": "2026-12-31",
     "v": 3
   },
   "republic-bank-vant-hogerhuysstraat": {
-    "hash": "42a8d8a0c7c1c1fb35fd0970722f4f58",
+    "hash": "547de1690cf22e26d157b8822c9d9dda",
     "date": "2026-12-31",
     "v": 3
   },
   "republic-bank-zorg-en-hoop": {
-    "hash": "486dfc576651efbbd00b5a03fb736b60",
+    "hash": "a2069910c866ba7e4af03c58e4f58405",
     "date": "2026-12-31",
     "v": 3
   },
   "finabank-centrum": {
-    "hash": "4306141593861fd5f9883be1f25dc54d",
+    "hash": "e9b69db0973f722a274ed794c13eb5da",
     "date": "2026-12-31",
     "v": 3
   },
   "finabank-nickerie": {
-    "hash": "d5a76b6a2973f29c5b81c9965d46e53c",
+    "hash": "f64a77ae00d393fcdf10b7b7de627c10",
     "date": "2026-12-31",
     "v": 3
   },
   "finabank-noord": {
-    "hash": "a29e4793916f0aeedb66a617c172f179",
+    "hash": "00e8e4bb345f11e2c686d8ba5bf97e5f",
     "date": "2026-12-31",
     "v": 3
   },
   "finabank-wanica": {
-    "hash": "f5285bb99e46e04ed6e8b1f56edb4406",
+    "hash": "449c7e64c829bdeb3e4a022beed24035",
     "date": "2026-12-31",
     "v": 3
   },
   "finabank-zuid": {
-    "hash": "820a8c5f5deb59a491855bf0165abedb",
+    "hash": "73a417218f5aab9cd775e3166255a810",
     "date": "2026-12-31",
     "v": 3
   },
   "southern-commercial-bank": {
-    "hash": "1cd015df3e808446fc4e318f6a57ec14",
+    "hash": "016f2a1dd59ebad8fca131ff8ecdf558",
     "date": "2026-12-31",
     "v": 3
   },
   "assuria-hermitage-high-rise": {
-    "hash": "ccbc742629c5f30427a160b3acb7bb75",
+    "hash": "8e13521011a6717e329b3a75a65afccc",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1910,12 +1910,12 @@
     "v": 3
   },
   "assuria-insurance-walk-in-nickerie": {
-    "hash": "5b99ad1b763c58d8b306067dad2fcec4",
+    "hash": "bdd8217e5c760f5dcfc1746a3fb4fafe",
     "date": "2026-12-31",
     "v": 3
   },
   "assuria-insurance-walk-in-noord": {
-    "hash": "a77f40b56e0ca0ad1043cd237f368892",
+    "hash": "0fcc2b941b7bcc44ca6a8a68d8c12b05",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1929,12 +1929,12 @@
     "date": "2026-10-01"
   },
   "fatum-schadeverzekering-kwatta": {
-    "hash": "058d5144fb6b488d4e27b0e6e7dffd9e",
+    "hash": "38aeb36c4731464e1dbca103cc252f94",
     "date": "2026-12-31",
     "v": 3
   },
   "fatum-schadeverzekering-nickerie": {
-    "hash": "099238222187ee889e6aa5bbdb3dcbd4",
+    "hash": "f3d69f2727ee5642292d370661c8fd73",
     "date": "2026-12-31",
     "v": 3
   },
@@ -1954,13 +1954,13 @@
     "v": 3
   },
   "digicel-hermitage": {
-    "hash": "6bc5d3052f330b0d0bfae24f188c41ca",
+    "hash": "023d5f212d0272315c57d20efb103152",
     "date": "2026-12-31",
     "v": 3
   },
   "digicel-latour": {
-    "hash": "101cd600d96bf682272fd5a09d21f32f",
-    "date": "2026-12-29",
+    "hash": "9e661211ca405f90596c41e53d0e75cf",
+    "date": "2026-12-31",
     "v": 3
   },
   "digicel-lelydorp": {
@@ -1989,12 +1989,12 @@
     "v": 3
   },
   "telesur-lelydorp": {
-    "hash": "0c9610ce543c47979106cec2f2ca1355",
+    "hash": "4a936d19a4d3b6fa8ab18ce281e085cd",
     "date": "2026-12-31",
     "v": 3
   },
   "telesur-nickerie": {
-    "hash": "7eb0e7b8fee131f53f9872ba9fa7dcb2",
+    "hash": "3e5e1fc267a180d04805d50821c96e62",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2009,17 +2009,17 @@
     "v": 3
   },
   "smart-connexxionz": {
-    "hash": "0db01e576ce38f229d919d4aed082a57",
+    "hash": "a1474486910378641de8450bc41ba551",
     "date": "2026-12-31",
     "v": 3
   },
   "energiebedrijven-suriname-ebs": {
-    "hash": "5f5bebf6bfb3eb6deaf9ad574b42267d",
+    "hash": "3549e19274ef98f82870a501910c7375",
     "date": "2026-12-31",
     "v": 3
   },
   "surinaamsche-waterleiding-maatschappij": {
-    "hash": "9a933f4227768623b6ec175f4e6b4e8d",
+    "hash": "e52d93a1f657ec5c3c0fa1a5508a1514",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2029,12 +2029,12 @@
     "v": 3
   },
   "tomahawk-outdoor-adventures-hermitage-mall": {
-    "hash": "6b09d1a327ff2de1b427096b0cd97351",
+    "hash": "76b788fbb6cd4745e6015a083a08d28f",
     "date": "2026-12-31",
     "v": 3
   },
   "tomahawk-outdoor-adventures-ims": {
-    "hash": "d194cac46512ca8c4d3cc766957db6ce",
+    "hash": "68335b08411dbf22f7324ef07c0aaf2d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2079,8 +2079,8 @@
     "v": 3
   },
   "invictus-brazilian-jiu-jitsu": {
-    "hash": "a507218024cc28a9e0e7e60329772cad",
-    "date": "2026-12-03",
+    "hash": "ab578f4f725680edf8b9c467a8ca157a",
+    "date": "2026-12-31",
     "v": 3
   },
   "fish-finder-fishing-and-outdoors": {
@@ -2132,7 +2132,7 @@
     "date": "2026-10-01"
   },
   "cpr-pilates-curves": {
-    "hash": "e52bf0a976c8cba7883f84776d4cf3ce",
+    "hash": "151418a21be4aa880f83ccbedb28d0ff",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2167,7 +2167,7 @@
     "v": 3
   },
   "gaby-april-beauty-clinic": {
-    "hash": "50f0d49d44e856f6bb8c3e36acfd2b60",
+    "hash": "0a89b3a051b5115f6714cc3a2310098e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2187,12 +2187,12 @@
     "v": 3
   },
   "organic-skincare": {
-    "hash": "e240a2547cdacfa7c830fd5d7a25a68f",
+    "hash": "30266c0ad3359739fe0715e6ab9abaa0",
     "date": "2026-12-31",
     "v": 3
   },
   "house-of-pureness": {
-    "hash": "08d1f6e7d4df00521f7c50336030f306",
+    "hash": "38d9b41bfc388a0e408340b735244934",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2217,7 +2217,7 @@
     "v": 3
   },
   "just-curlss": {
-    "hash": "06e92e293905e9643f8e6f29a4b42abd",
+    "hash": "ac1711b7bdb7ce443afcaf3e513a06b0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2262,7 +2262,7 @@
     "v": 3
   },
   "mokisa-wellness": {
-    "hash": "70fc9cd103be27e64c8732ea8f617b4b",
+    "hash": "38e881498a7be2caf94934e6ccf94879",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2292,8 +2292,8 @@
     "v": 3
   },
   "scene-beauty-salon": {
-    "hash": "05771c8a88b87d704ef3184bfbb8542c",
-    "date": "2026-12-03",
+    "hash": "c7086e45c7897e94ae6eb2bc254d396e",
+    "date": "2026-12-31",
     "v": 3
   },
   "hsds-lifestyle-noord": {
@@ -2302,8 +2302,8 @@
     "v": 3
   },
   "hsds-lifestyle-wanica": {
-    "hash": "c4f97e0b15976969573393a2bca8564e",
-    "date": "2026-12-30",
+    "hash": "8e603404bda6f9d3a29e5e22b3eff67f",
+    "date": "2026-12-31",
     "v": 3
   },
   "101-real-estate": {
@@ -2317,7 +2317,7 @@
     "v": 3
   },
   "keller-williams-suriname": {
-    "hash": "b5c1bdf70b5dedcdebf5c4566bcbac1c",
+    "hash": "ee8b98c438817ece6c9af43441318715",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2352,7 +2352,7 @@
     "v": 3
   },
   "intervast": {
-    "hash": "0b64b19dad2b83950b87537c78f9d364",
+    "hash": "7b53c1a931982a327b1d55a3728b8cd4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2362,7 +2362,7 @@
     "v": 3
   },
   "fhr-lim-a-po-institute-for-higher-education": {
-    "hash": "dde03d15349ba28e5b17ef6c6160b28e",
+    "hash": "4492213ce2eacd59f5b45fe7c6a976c3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2372,7 +2372,7 @@
     "v": 3
   },
   "arthur-alex-hoogendoorn-atheneum": {
-    "hash": "d2bd33c4035c19c56c20c268857d1d8e",
+    "hash": "870ec168bf285123eeb71f6a01bf02f7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2382,22 +2382,22 @@
     "v": 3
   },
   "nassy-brouwer-school": {
-    "hash": "91e805c7ca7b41b82d799349393e8db9",
+    "hash": "e8d03a4e636957987e5d304b26456d1d",
     "date": "2026-12-31",
     "v": 3
   },
   "de-cederboom-school": {
-    "hash": "204453a006554913d43f3c3d9087be3d",
+    "hash": "a0c979827d281a52344b8b5d6a34fe49",
     "date": "2026-12-31",
     "v": 3
   },
   "de-nederlandse-basisschool-het-kleurenorkest": {
-    "hash": "c646a95dde60124e43991f9dac39d52f",
+    "hash": "81645a7873f566fc20816b851ac43acd",
     "date": "2026-12-31",
     "v": 3
   },
   "de-vrije-school": {
-    "hash": "b8e4055a96075c76e106cf59be64a890",
+    "hash": "e9cacf2ee8267e7ecdc8384b408e1884",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2417,7 +2417,7 @@
     "v": 3
   },
   "creative-q": {
-    "hash": "c3a0031c74d50ba214e8a20ba28370ba",
+    "hash": "9c6aa4b31074564c2d80cf68ef4a446c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2427,7 +2427,7 @@
     "v": 3
   },
   "mon-plaisir-nursery": {
-    "hash": "b638c0b2eab92f3cfb54b5f83e7d580b",
+    "hash": "a52fe034f91a0c1e9320b25cc2b6e29d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2452,7 +2452,7 @@
     "v": 3
   },
   "garage-d-a-ashruf": {
-    "hash": "b95184dd6de14a78fd8954360b565733",
+    "hash": "327f5ed4956a2bfb2f16d0064be49bab",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2462,17 +2462,17 @@
     "v": 3
   },
   "car-rental-city": {
-    "hash": "c12bc35a00280248444da5d08dd6e95b",
+    "hash": "f734ad0a17c9874eba838be8dcb118c9",
     "date": "2026-12-31",
     "v": 3
   },
   "dcars-rental": {
-    "hash": "a5bf6ed4bee76c91955f525bc385ea76",
+    "hash": "5cadb462ad45f8005b4a163d08ed0685",
     "date": "2026-12-31",
     "v": 3
   },
   "ross-rental-cars": {
-    "hash": "c268668a85c07d955ef9b9c99c18491a",
+    "hash": "05d2cc801edc65af166fb45f2a3f1862",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2482,7 +2482,7 @@
     "v": 3
   },
   "carline-kwatta": {
-    "hash": "a2fb1310e219f9bdf6ce03252bb5c6db",
+    "hash": "04453ee77c20401504bcb2735c4921e8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2492,12 +2492,12 @@
     "v": 3
   },
   "auto-style-franchepanestraat": {
-    "hash": "20cbf4614d3a902188893ab287ec72b3",
+    "hash": "cbb61d2604f026431ad0114e206317f5",
     "date": "2026-12-31",
     "v": 3
   },
   "auto-style-johannes-mungrastraat": {
-    "hash": "7d949e0038807b9beac0c1a4b2e4ede1",
+    "hash": "497f9b182aee1fdca0c223064a20b546",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2517,17 +2517,17 @@
     "v": 3
   },
   "abrix-cleaning-services": {
-    "hash": "e66d674ecd0270d0125106eb37458992",
+    "hash": "75c7a927833a09f369cbb9e8fe513391",
     "date": "2026-12-31",
     "v": 3
   },
   "bright-cleaning": {
-    "hash": "591d3436f657bc5d1e53f9176248bb95",
+    "hash": "03ff9bb2ffe55e329bc36b016971d92b",
     "date": "2026-12-31",
     "v": 3
   },
   "clean-it": {
-    "hash": "c9c977c840e153530cc24d8fda431c31",
+    "hash": "e5a4c5dd14298763bf558a8335ce1dd8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2542,7 +2542,7 @@
     "v": 3
   },
   "rif-cleaning-service": {
-    "hash": "7cd2d89cc3d804d57a94fe9bf7538da0",
+    "hash": "5256675142da35a0cce50e6dcd1348e0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2562,17 +2562,17 @@
     "v": 3
   },
   "the-laundry-spot": {
-    "hash": "9c8aa87f9e34ac83aa31115992a40c66",
-    "date": "2026-12-03",
+    "hash": "c729926e4fb12d98e142ea2157c1367a",
+    "date": "2026-12-31",
     "v": 3
   },
   "marchand-notariaat": {
-    "hash": "0475cf10289b5a166cfcba938ac8816d",
+    "hash": "591e255f0de0d059306c6e6d8c85ca18",
     "date": "2026-12-31",
     "v": 3
   },
   "notariaat-mannes": {
-    "hash": "24317f31d5dd79f507a347ab9f07a00f",
+    "hash": "54cd46bcb6b7d0fe1db7f465a6d2afa5",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2587,12 +2587,12 @@
     "v": 3
   },
   "brotherhood-security": {
-    "hash": "9b1a5e29d5d970d6bc105ee1044468c0",
+    "hash": "5e30e19bfaa968bf1e0c395d03bdf993",
     "date": "2026-12-31",
     "v": 3
   },
   "professional-private-security": {
-    "hash": "ce1440606347a95697f183737143632b",
+    "hash": "e8e3583c479c72357c2c7ad1a9266376",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2602,7 +2602,7 @@
     "v": 3
   },
   "camex-suriname": {
-    "hash": "c515813c94a11f1b1127a397357d6f61",
+    "hash": "1ca8b8d855b674458b64c696c4625cf4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2612,8 +2612,8 @@
     "v": 3
   },
   "buro-workspaces": {
-    "hash": "a584da519e0ac655ce4fcae36e4a138f",
-    "date": "2026-12-30",
+    "hash": "72dd3fd2be05b0dcaaa70507608e4509",
+    "date": "2026-12-31",
     "v": 3
   },
   "typing-nomad-nv": {
@@ -2622,7 +2622,7 @@
     "v": 3
   },
   "ondernemershuis": {
-    "hash": "d219e2ba88932002991b87e639c56f56",
+    "hash": "daa74b50b93e5c8efe10b5eaa9b7329f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2632,7 +2632,7 @@
     "v": 3
   },
   "red-century-party-shop-kwatta": {
-    "hash": "628afab51adee672e380fd11de4c7c2e",
+    "hash": "fb9d879774791ee052e5cc5cd0a35567",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2642,17 +2642,17 @@
     "v": 3
   },
   "red-century-party-shop-north": {
-    "hash": "1eea00e4f035f2e72d0c928d63192adc",
+    "hash": "57b3b34864d9b201740a97d69b1f55e4",
     "date": "2026-12-31",
     "v": 3
   },
   "red-century-party-shop-zorg-en-hoop": {
-    "hash": "37b23bfcacbde84622380e8072b1baab",
+    "hash": "424dcc53e2ff3af44f091cc1a715bc11",
     "date": "2026-12-31",
     "v": 3
   },
   "grounded-botanical-studio": {
-    "hash": "11e65dd290727db2068ab848c5607216",
+    "hash": "dded650f1658da6a96ae25ab3b69cfa7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2667,12 +2667,12 @@
     "v": 3
   },
   "cookie-closet": {
-    "hash": "ceb644d52ebffb29034d4461d31cfb2f",
+    "hash": "4667da1ab7f3c9c0d8ee487289e6933e",
     "date": "2026-12-31",
     "v": 3
   },
   "the-sweetest-thing": {
-    "hash": "525fba93f1f8677b7a4ca41ca8c4a34e",
+    "hash": "9537bba4c0de32076b4ae5e05a39d5c3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2682,7 +2682,7 @@
     "v": 3
   },
   "overdoughsed-suriname": {
-    "hash": "f82bc23b6b501a7bb940ab6c1f5cf5f3",
+    "hash": "63e5d09f9a1c93df285e962dc2bda7c2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2717,13 +2717,13 @@
     "v": 3
   },
   "protrade-international": {
-    "hash": "4751194e9e9fdf77ea3f14dcbe56b8cb",
+    "hash": "c23d5e7f10f646aa5728c5b511ada473",
     "date": "2026-12-31",
     "v": 3
   },
   "secas": {
-    "hash": "dc18879eb7571c9df129f5e03b4a9efc",
-    "date": "2026-12-03",
+    "hash": "32a9b392d4704d4279a943c2a0e0b9e0",
+    "date": "2026-12-31",
     "v": 3
   },
   "infinity-holding": {
@@ -2732,7 +2732,7 @@
     "v": 3
   },
   "eucon": {
-    "hash": "f49c56fc66a5efa313048eefb112e4e1",
+    "hash": "f285f4ad1b825aa2e9475655379497bd",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2747,7 +2747,7 @@
     "v": 3
   },
   "apotheek-karis": {
-    "hash": "385054c22e601893ace0d3e6c51adf14",
+    "hash": "6ed43fb58fe3650df058739179ac7a0c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2757,17 +2757,17 @@
     "v": 3
   },
   "apotheek-mac-donald-south": {
-    "hash": "57b8ad4da011d98d9fb6c2548bbb136f",
+    "hash": "dd74325dff38f76f9c79bd3674037834",
     "date": "2026-12-31",
     "v": 3
   },
   "apotheek-rafeka": {
-    "hash": "00b87151dfc64986d0c2e592a4c732b8",
-    "date": "2026-12-29",
+    "hash": "2ac4b4d3cc92de0a9d33bb7c3ede18cf",
+    "date": "2026-12-31",
     "v": 3
   },
   "apotheek-sibilo": {
-    "hash": "ff1aa9f1d7548e836330bc23865c7dd9",
+    "hash": "872ac0363924e41dbf806a2473244f58",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2777,7 +2777,7 @@
     "v": 3
   },
   "apotheek-soma-ringweg": {
-    "hash": "19e9d9b81f2d2fe419f416d3400c48cf",
+    "hash": "2d04e01f66fe499528f60bebe1a15c59",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2787,7 +2787,7 @@
     "v": 3
   },
   "one-stop-apotheek-drugstore": {
-    "hash": "addbbc6126c5cbf574bcab46a081c246",
+    "hash": "d492ea84298d5afa8e60895512cb5eea",
     "date": "2026-12-31",
     "v": 3
   },
@@ -2905,8 +2905,8 @@
     "v": 3
   },
   "club-oase": {
-    "hash": "a05398faafaae6b9a1b4181e6dff0765",
-    "date": "2026-12-03",
+    "hash": "3dedfda8a1e57251492057078408682f",
+    "date": "2026-12-31",
     "v": 3
   },
   "dlish": {
@@ -2945,8 +2945,8 @@
     "v": 3
   },
   "jage-caffe-2": {
-    "hash": "fb54504ef19e2a015324ce3d277ddf14",
-    "date": "2026-12-29",
+    "hash": "fe8acdc6c67de35f1fd00d7a7fce4a46",
+    "date": "2026-12-31",
     "v": 3
   },
   "jjs-place-zuid": {
@@ -2998,17 +2998,17 @@
     "v": 3
   },
   "matcha-loft": {
-    "hash": "c3c4efa4185dd98a20fc4192fb99ff17",
+    "hash": "b25f22bda4d64da5add1d264dfe4f513",
     "date": "2026-12-31",
     "v": 3
   },
   "max-n-co": {
-    "hash": "2c025a954f2849e35eb8a98b1c871d9c",
-    "date": "2026-12-03",
+    "hash": "ac253632fc6a8eb527282d82d6858843",
+    "date": "2026-12-31",
     "v": 3
   },
   "maze": {
-    "hash": "b46ce2259d9a2717f29b3762486ce330",
+    "hash": "d09092b0184e040b1fc5b4485429f380",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3028,7 +3028,7 @@
     "v": 3
   },
   "mn-international-kwatta": {
-    "hash": "3a3f8d36a609f55ba40911b92606f1f6",
+    "hash": "d76bb658bd4679198b08690aa022f8ee",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3058,12 +3058,12 @@
     "v": 3
   },
   "norrii-zushii": {
-    "hash": "28f46cbc382e12012427c49760ec5241",
+    "hash": "fb2c9c79ebdd3b0c92b29e3600c9e424",
     "date": "2026-12-31",
     "v": 3
   },
   "nr-1-spot": {
-    "hash": "6ca8f95109f88f88be8035832caaa5d5",
+    "hash": "e4d46fb3a13d38958a0197452252340a",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3077,12 +3077,12 @@
     "v": 3
   },
   "paramaribo-princess-casino": {
-    "hash": "45faa34a342c164c82d7d80ea98b0beb",
+    "hash": "b5f97318e8e7ec9d5561d25538e1638b",
     "date": "2026-12-31",
     "v": 3
   },
   "petit-bouchon": {
-    "hash": "91bc11e679cc0d88fdec9c2bbee6abdc",
+    "hash": "b42f603fcae17aac35eeafbd76e06b60",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3112,7 +3112,7 @@
     "v": 3
   },
   "savage-den": {
-    "hash": "457df5cc9177713223f44234a0314a60",
+    "hash": "feb2225322500e04bdc4d23c389ab361",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3127,7 +3127,7 @@
     "v": 3
   },
   "south-america-hot-pot": {
-    "hash": "0c6b84051658314b956f79476d1ce001",
+    "hash": "7eb9f50fb2e953a4fb1b6609c57eec09",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3137,7 +3137,7 @@
     "v": 3
   },
   "sugar": {
-    "hash": "f6e9397f1b2fd3ba2bfc79abc0de784e",
+    "hash": "d932a55a2fdf4f04950169a45b9d85ec",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3152,7 +3152,7 @@
     "v": 3
   },
   "sweetheart-ims": {
-    "hash": "45b3fa9be851746d20c2348729e525e7",
+    "hash": "689929e8a649951380d6bfc3fdc3b2e6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3201,7 +3201,7 @@
     "v": 3
   },
   "three-little-beans": {
-    "hash": "bc6c713ad519240d9e5d35371baec9d2",
+    "hash": "a15a819759a43d8d820a13e878242af0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3231,7 +3231,7 @@
     "v": 3
   },
   "wollys-2": {
-    "hash": "9ce10419ce40ff8c40cf21537d9dd2d5",
+    "hash": "54f2409d95dff53795e657bccb53962b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3276,7 +3276,7 @@
     "v": 3
   },
   "chm-nickerie": {
-    "hash": "9161234f14749ea8a33b3fac7f550239",
+    "hash": "c005145e6f5bc08165535c90f8d00730",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3300,12 +3300,12 @@
     "v": 3
   },
   "brahma-noord": {
-    "hash": "6e6b624641f94e715a14e1cdab288eb3",
+    "hash": "80f01d3b35da66a40ba8c9336434642f",
     "date": "2026-12-31",
     "v": 3
   },
   "brahma-zuid": {
-    "hash": "f4dd6e4969d0a94e837619937a2c453d",
+    "hash": "b3227a742f626604ba098bdc62e1bdc3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3330,8 +3330,8 @@
     "v": 3
   },
   "mirage-casino": {
-    "hash": "838a82ed102575f1c721a0efabff33d7",
-    "date": "2026-12-03",
+    "hash": "af8133e2bf923ff85847e6b80d5faaff",
+    "date": "2026-12-31",
     "v": 3
   },
   "suriname-princess-casino": {
@@ -3355,8 +3355,8 @@
     "v": 3
   },
   "kasco-customs-solutions": {
-    "hash": "45ecdcf51e0eacd24fa99d73be2b75d6",
-    "date": "2026-12-29",
+    "hash": "fa8c51687e31b94b3de43b813a44d195",
+    "date": "2026-12-31",
     "v": 3
   },
   "4x4-rental": {
@@ -3395,13 +3395,13 @@
     "v": 3
   },
   "akira-overwater-resort": {
-    "hash": "88f2d7820a6130b95a642a855f25a00e",
+    "hash": "4d46a56543f7c05819a6dddc35a73250",
     "date": "2026-12-31",
     "v": 3
   },
   "clevia-park": {
-    "hash": "f032e2f959a6e2d47b77713245461796",
-    "date": "2026-12-30",
+    "hash": "bc9d2e382a22f58c90ad8e5564bd3feb",
+    "date": "2026-12-31",
     "v": 3
   },
   "folo-nature-tours": {
@@ -3430,7 +3430,7 @@
     "v": 3
   },
   "knini-paati": {
-    "hash": "f99d62953a635ded1b015868923236d1",
+    "hash": "7ad3c2eb2b51930f228a067268c87e7d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3440,7 +3440,7 @@
     "v": 3
   },
   "messias-tours": {
-    "hash": "9b13b114de9ef8b848a0d40c0918223e",
+    "hash": "3e4453eb23d0b4a6738be792996cebf7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3455,7 +3455,7 @@
     "v": 3
   },
   "okido-tours-travel": {
-    "hash": "c1982dd829798c235689e48d7dd94cc0",
+    "hash": "372080b81e400c9437a5a89e6e1532db",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3465,7 +3465,7 @@
     "v": 3
   },
   "pineapple-tours": {
-    "hash": "1c247047eb2efea4933ffba1aac6f760",
+    "hash": "cea51aa749916d0627459f09b222e09f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3480,17 +3480,17 @@
     "v": 3
   },
   "sendang-redjo": {
-    "hash": "f5a9ce80be2358bd83aa23995df6201c",
+    "hash": "024393845bca3662cf4aa75718ccd050",
     "date": "2026-12-31",
     "v": 3
   },
   "suran-adventures-tours-travel": {
-    "hash": "3ca796c1d92df890eebd862c61573abc",
+    "hash": "cded4d9ea02e0388f5111a531203b298",
     "date": "2026-12-31",
     "v": 3
   },
   "tio-boto-eco-resort": {
-    "hash": "ed7852d80ea2a6b4c437e4601b6bd5a5",
+    "hash": "f276c10a745188c75bdd7bed9b940a1c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3519,7 +3519,7 @@
     "date": "2026-06-01"
   },
   "golf-club-paramaribo": {
-    "hash": "938516988c5390d108d4b45dfab5534d",
+    "hash": "55138a11ece212f9a250f3e9696e6ec4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3534,7 +3534,7 @@
     "v": 3
   },
   "museum-bakkie": {
-    "hash": "b0d911ab730368536cc9d01861572685",
+    "hash": "877d776df352a97d0d12c6d946f63cec",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3569,7 +3569,7 @@
     "v": 3
   },
   "tbl-cinemas": {
-    "hash": "3bfc40115af74283cea43853a488dfd8",
+    "hash": "d078e5238b7b16802d44995f0651956a",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "2a00d72b5832942b6545bd2d9b01556e",
+    "hash": "e8e0173c2c7b09dde92d7c24c9510f9c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3861,7 +3861,7 @@
     "v": 3
   },
   "cafe-amsterdam": {
-    "hash": "7e889dbcaa042e861ceed6c85e8c57bf",
+    "hash": "24c5253dd7e1fdd2feaeb43fa9a0367a",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3876,7 +3876,7 @@
     "v": 3
   },
   "proplan-vastgoed": {
-    "hash": "b4c486b6cf8fc9bcd07e5e01c9cea41b",
+    "hash": "c43d98f83caf3d8dd2a382116b5eebb7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3929,12 +3929,12 @@
     "v": 3
   },
   "apintie": {
-    "hash": "c64c66a27474148ce0653783f41b6e40",
+    "hash": "e7a2f2478fcbaee68f8f647a5fefff83",
     "date": "2026-12-31",
     "v": 3
   },
   "asomena-travel-tours": {
-    "hash": "180ba54be85875e5521e436777d73807",
+    "hash": "97480b74325cbd9d672b0576c9384a4c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3954,8 +3954,8 @@
     "v": 3
   },
   "baitali-group": {
-    "hash": "9953df1add0884ad8f30a5814e4d9320",
-    "date": "2026-12-30",
+    "hash": "9fb65e51c1e0d7d25c9a04dcec11dfd9",
+    "date": "2026-12-31",
     "v": 3
   },
   "bakaaboto-nature-resort": {
@@ -3969,7 +3969,7 @@
     "v": 3
   },
   "bbq-bar-hermitage": {
-    "hash": "b0f32d84fbf7362f33356a63b53f450d",
+    "hash": "4ba19bef20767aa75185657096d05098",
     "date": "2026-12-31",
     "v": 3
   },
@@ -3984,7 +3984,7 @@
     "v": 3
   },
   "biharies-resort": {
-    "hash": "edbc9f33e7fe4cdccc96f754fb3d53c6",
+    "hash": "f742c1c3ab16472ef356a779fc4b4c6f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4004,12 +4004,12 @@
     "v": 3
   },
   "blue-wing-airlines": {
-    "hash": "f5c303a35348cbda0bd71ecaa42726ed",
+    "hash": "caf752431c29d06a35d096aa436aa1f5",
     "date": "2026-12-31",
     "v": 3
   },
   "boni-tours": {
-    "hash": "48540605ce277ce05786505d7c88b4a2",
+    "hash": "41e3bd8d175cacbf4446b086f5b3e0c7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4028,7 +4028,7 @@
     "v": 3
   },
   "calvin-klein": {
-    "hash": "0470b10d514bb391ebd38e769edb3a6b",
+    "hash": "57fe4930dcc2332b935064f8f6c597d1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4078,7 +4078,7 @@
     "v": 3
   },
   "chicking": {
-    "hash": "f81faa59994d1be3b228f85b5df74dc6",
+    "hash": "62204213d589a6297dbeada9dc93f0e9",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4103,7 +4103,7 @@
     "v": 3
   },
   "diakonessenhuis": {
-    "hash": "fa246661e6f6d68daf2aed22ea6679e3",
+    "hash": "4a6080f43d3f1915196eb8d557b972ba",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4113,7 +4113,7 @@
     "v": 3
   },
   "does-travel-cadushi-tours": {
-    "hash": "794b98cbbd15bed37ef498779bd2341a",
+    "hash": "9c67ad859c5b3ee025e75a0e90ab2025",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4128,7 +4128,7 @@
     "v": 3
   },
   "elegance-hotel-casino": {
-    "hash": "77749615e8ec3f786da497d2e42618bc",
+    "hash": "9d87b8eb87d0696eb8e50f41e0cfcf50",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4142,7 +4142,7 @@
     "v": 3
   },
   "fallawatra-green-resort": {
-    "hash": "c3911354f6fb43e283962f82760c60b4",
+    "hash": "0ae45b6df1fddbaa212d596690e452b7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4156,12 +4156,12 @@
     "date": "2026-10-09"
   },
   "genade-hairstyle": {
-    "hash": "54c80440120f302dcfd529ad054dd649",
+    "hash": "2063b0ae88f49510b56010d574b36aad",
     "date": "2026-12-31",
     "v": 3
   },
   "gess-hotel": {
-    "hash": "8e98e86e7c7cac96ca7bf0a520894e3f",
+    "hash": "5a0d673e2837ee9072f0ac26c8e4db40",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4180,12 +4180,12 @@
     "v": 3
   },
   "gow2-energy": {
-    "hash": "5607467af10f5f607aea6576daed54a2",
+    "hash": "483ea11aaf750cfece632ccf7423e56e",
     "date": "2026-12-31",
     "v": 3
   },
   "grassalco": {
-    "hash": "e8fd7a1d14c658a0aad932a0b82c59c9",
+    "hash": "215798c596b1c75494cb0aa8f5972a54",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4194,7 +4194,7 @@
     "date": "2026-10-15"
   },
   "green-village-resort": {
-    "hash": "4cd94c841aa1cb1e98661161fae08620",
+    "hash": "23ad758594ea1cb55f822bc23b2e59a2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4203,7 +4203,7 @@
     "date": "2026-10-15"
   },
   "guesthouse-amice": {
-    "hash": "8074ab22d3ac3b87f858cf5aa762ae11",
+    "hash": "22e20631c332623850b897ebcea179c0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4238,12 +4238,12 @@
     "v": 3
   },
   "harbour-resort-domburg": {
-    "hash": "04c8ae6cc2b45aa8446c2f71ae35864d",
+    "hash": "37b85a8838cbd222db76f939839d58a4",
     "date": "2026-12-31",
     "v": 3
   },
   "havenbeheer-suriname": {
-    "hash": "d5742e807d7a5e5214c6e874a480778e",
+    "hash": "65f40294794f4c99579b47204095ec8d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4268,7 +4268,7 @@
     "v": 3
   },
   "hotel-paramuru": {
-    "hash": "685935d5740983df51b996fff9e133d6",
+    "hash": "c6f68156cd5a6b5527acb50d19e13d66",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4283,7 +4283,7 @@
     "v": 3
   },
   "hugo-boss-ims": {
-    "hash": "4c172af18e89c56d33051926e10645e7",
+    "hash": "8e1ff047dfbf69325c80533fde8b7124",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4298,7 +4298,7 @@
     "v": 3
   },
   "jazmine-cosmetics": {
-    "hash": "72560936139482ed2357538072439232",
+    "hash": "9d462c2a6f8c4fab5d72612f30a07925",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4313,8 +4313,8 @@
     "v": 3
   },
   "jungle-resort-pingpe-suriname": {
-    "hash": "81495b5db08f8f077e0fcbfe15a95702",
-    "date": "2026-12-03",
+    "hash": "21180ca6d036eba3a7d403ab6e57c101",
+    "date": "2026-12-31",
     "v": 3
   },
   "kana-r-resort": {
@@ -4333,7 +4333,7 @@
     "v": 3
   },
   "kekemba-resort-paramaribo": {
-    "hash": "f941cd8e3c5c2bec74ae834936f0596c",
+    "hash": "be81196acaf696ab77d694cad5c117ea",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4353,7 +4353,7 @@
     "v": 3
   },
   "kirans-dolfijnen-tours": {
-    "hash": "f3c6ab8248f395da325d51d6c47d1cc0",
+    "hash": "d078181475ffd8751459414c3a8854c9",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4406,7 +4406,7 @@
     "v": 3
   },
   "luxury-resort-surinat": {
-    "hash": "f785dc7887ac4d8ff15e56c348ec575d",
+    "hash": "a1b5438c1f9765ab552dd89235a8173b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4431,7 +4431,7 @@
     "v": 3
   },
   "medische-zending": {
-    "hash": "68f38f834118b6a8d2aca5e4307bb467",
+    "hash": "f5379ceaffc9d4e87a08a056cb8faab4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4441,7 +4441,7 @@
     "v": 3
   },
   "menimi-eco-resort": {
-    "hash": "0b8b30621beea67479070d748b55cf63",
+    "hash": "b6a50e5d96b23e621e43ba0b1349a089",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4490,7 +4490,7 @@
     "date": "2026-10-15"
   },
   "newmont-suriname": {
-    "hash": "8b8565375cec49f395f0853750a13085",
+    "hash": "2305b430d37e264be50ab1a3318b06e3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4505,7 +4505,7 @@
     "v": 3
   },
   "optiek-eyeplus": {
-    "hash": "24eabf1826ab6e87ecea53b9b935e5f9",
+    "hash": "e52d5e3a028e0e2d1ab3aba597ac337d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4525,7 +4525,7 @@
     "v": 3
   },
   "packed-ready-travel": {
-    "hash": "f25929ffc3c633d0bddb8a285402998f",
+    "hash": "7b0b5b0b8ea94c13aec80c12620a8e91",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4540,7 +4540,7 @@
     "v": 3
   },
   "pension-asia-inn": {
-    "hash": "c5a3f3eb1e155724e2c7944509971647",
+    "hash": "bf35d2c05c6c2124ddfdfb42130a1646",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4565,7 +4565,7 @@
     "v": 3
   },
   "queens-hotel": {
-    "hash": "ee640cf80a60e98efac06af69fd622a2",
+    "hash": "380e9f3e6402c553d9763306e6df567b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4600,12 +4600,12 @@
     "v": 3
   },
   "regionale-gezondheidsdienst": {
-    "hash": "65a845b8656be5db856b2d8121bfbab4",
+    "hash": "926929e56e709c9968d3fadf4a6b7c37",
     "date": "2026-12-31",
     "v": 3
   },
   "regis-hair-therapy": {
-    "hash": "43d6df0d789bdf1e9dd9be8f08bddf8a",
+    "hash": "a2661452cbedadda60a757ee7f49acbc",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4635,8 +4635,8 @@
     "v": 3
   },
   "rudisa-worldwide-travel-n-v": {
-    "hash": "df1d485ab1dafb28c42c1e15b3d01cb5",
-    "date": "2026-12-29",
+    "hash": "e859aef956af715ddfca215597369b72",
+    "date": "2026-12-31",
     "v": 3
   },
   "rustique-grill": {
@@ -4645,12 +4645,12 @@
     "v": 3
   },
   "s-lands-hospitaal": {
-    "hash": "ebdbdae80c2fadbfdc742dce2c5b5725",
-    "date": "2026-12-03",
+    "hash": "6589fcbf9eb11b5da6b674d3c7038637",
+    "date": "2026-12-31",
     "v": 3
   },
   "savoie-hotel-apartments": {
-    "hash": "8f1e3e811b23868c08cd1b93b41be2d2",
+    "hash": "34e6b205ee0b93b0c9493bc2a9893d3f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4670,7 +4670,7 @@
     "v": 3
   },
   "silver-moon-resort": {
-    "hash": "fbbc55ebd7a35200bea9247ed0cd8001",
+    "hash": "26baf39c24074c88f72fdde77e9fb205",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4680,7 +4680,7 @@
     "v": 3
   },
   "skechers-hermitage": {
-    "hash": "2501c0dec8865c21571bb3f3a2f697b9",
+    "hash": "e1aba08f6de91743e32efcceefbf9c81",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4744,12 +4744,12 @@
     "v": 3
   },
   "sundae-bliss": {
-    "hash": "8d191ecee9c5acc1aaa90ef48bf70123",
+    "hash": "3f78c9a5fcd0a28b24ad8105d41ebcad",
     "date": "2026-12-31",
     "v": 3
   },
   "surinaamse-postspaarbank": {
-    "hash": "76fc43e9507b7ab1bc380abb1b2e5785",
+    "hash": "8a2a73643c4d802aca604c4491d22879",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4759,12 +4759,12 @@
     "v": 3
   },
   "suriname-hotel-association": {
-    "hash": "c577f89bc39c077bd4ea218b12b41a16",
+    "hash": "cdcf92099a7513cddd274a62a9497f71",
     "date": "2026-12-31",
     "v": 3
   },
   "suriname-tuk-tuk-tours": {
-    "hash": "24a88e4d6b421aa354ff4d4597b79e0f",
+    "hash": "009b7cc25162d526f724c1419958a5b4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4773,12 +4773,12 @@
     "date": "2026-10-15"
   },
   "surpost": {
-    "hash": "0956f2a1f951a0cbeda54fb2e3611ba1",
+    "hash": "35211db4c4824fb8468a9b0275f867de",
     "date": "2026-12-31",
     "v": 3
   },
   "sutopia-resort": {
-    "hash": "2d2132fb1e25f82b18b5f249df558c21",
+    "hash": "3ec56429aea2c0d35614037c726351e3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4808,7 +4808,7 @@
     "v": 3
   },
   "tourbox-suriname": {
-    "hash": "63b6d9c1bf40440f4513fc084a25ae27",
+    "hash": "4212c749d1d602c6423366f42207bf9e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4818,7 +4818,7 @@
     "v": 3
   },
   "travel-the-guianas": {
-    "hash": "b04f28dfd8286b9baf3897f21f82f791",
+    "hash": "ec4555820fe6aac728ff7fddbdb20a6f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4828,7 +4828,7 @@
     "v": 3
   },
   "trustbank-amanah": {
-    "hash": "4cffb6a11651bbd6d1fcc475e96f6f1e",
+    "hash": "b3f60ecf33db610dabcaa8388f29548c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4843,12 +4843,12 @@
     "v": 3
   },
   "unique-package-plan": {
-    "hash": "c7e1a9b2515293bb06ee995a46d74d1f",
+    "hash": "bbcdb79a804bbebf0731c95f7e47def5",
     "date": "2026-12-31",
     "v": 3
   },
   "unlock-nature-tours": {
-    "hash": "6b3043721fe730378a322d3b26cbfb36",
+    "hash": "fc2456a11c5666415750c7b3e3a4af9f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4883,12 +4883,12 @@
     "v": 3
   },
   "volkscredietbank": {
-    "hash": "9f8e877dba46575a4aabc7d19521487f",
+    "hash": "1b4104bb3785254be8d05246b6c67c82",
     "date": "2026-12-31",
     "v": 3
   },
   "vsh-united": {
-    "hash": "befa325671f037e4b3e662c983bd54a2",
+    "hash": "55e3a725df43308d5aaa87def139fc36",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4898,8 +4898,8 @@
     "v": 3
   },
   "warung-blauwtjie": {
-    "hash": "f2a52040c24b9cb4c4596e9311e15726",
-    "date": "2026-12-29",
+    "hash": "2a0957538d25d97d65a3c5abe8ddbc9c",
+    "date": "2026-12-31",
     "v": 3
   },
   "warung-oetomo": {
@@ -4908,7 +4908,7 @@
     "v": 3
   },
   "waterproof-tours-suriname": {
-    "hash": "d53daa49d96b0f06ec7b385a09e4c493",
+    "hash": "944c1942e21fef5241c135c733e60dc2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4928,7 +4928,7 @@
     "v": 3
   },
   "cardy-adventures-bike-rental": {
-    "hash": "3db41ff9e60fd2703cb5a51b0fb78476",
+    "hash": "1903110ed97a4c2785e2bbbb726b7752",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4942,7 +4942,7 @@
     "v": 3
   },
   "danceclub-tequila": {
-    "hash": "979587708ff327d1be88bd373cd927e8",
+    "hash": "676783ca794a160519d331fdfbafcbd0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -4991,7 +4991,7 @@
     "v": 3
   },
   "kombat-sports-suriname": {
-    "hash": "eee49fca080b3a99e70094cb81a70f59",
+    "hash": "10771e630b40b3ee3a4c19cea45b730d",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5021,8 +5021,8 @@
     "v": 3
   },
   "neotropical-butterfly-park": {
-    "hash": "6e6fa92a8935a0e9a5286dc3e63273d4",
-    "date": "2026-12-28",
+    "hash": "ac73474fe327065d01881d68e1beb1d8",
+    "date": "2026-12-31",
     "v": 3
   },
   "next-club-suriname": {
@@ -5144,7 +5144,7 @@
     "v": 3
   },
   "fast-fresh-beekhuizen": {
-    "hash": "7b2f9a7d6e8ec146a3b30e26c486b8ce",
+    "hash": "c15ca1dd4006746479d909b2b9868f59",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5159,7 +5159,7 @@
     "v": 3
   },
   "meat-at-midnight": {
-    "hash": "647ec3d5dd75c96b353c8df20914f29d",
+    "hash": "9ef9052ccfd2b8ec7ea5a6eb67046d48",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5219,17 +5219,17 @@
     "v": 3
   },
   "optica-wilhelminastraat": {
-    "hash": "31e6bf78b130d6c1c2f5c13f78876153",
+    "hash": "5b0eb9e8783fb1680155396e76f909d9",
     "date": "2026-12-31",
     "v": 3
   },
   "optica-lalla-rookhweg": {
-    "hash": "513c50473a60950c0cb67e320bc65084",
+    "hash": "9921100958e2c5623fdd9e655492a5df",
     "date": "2026-12-31",
     "v": 3
   },
   "optica-verlengde-gemenelandsweg": {
-    "hash": "d88e349df286a4235c018e7514ed8d4b",
+    "hash": "0d63790fef2306929fab5d465b921aa8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5244,7 +5244,7 @@
     "v": 3
   },
   "newtech-zwartenhovenbrug": {
-    "hash": "28262ec4a3796433e76cd522f740566c",
+    "hash": "6e0f574fa5b9eb0a0ffb15889742bd63",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5254,7 +5254,7 @@
     "v": 3
   },
   "surshipp": {
-    "hash": "624182d69988ceeee29fab81fd6671cf",
+    "hash": "7d97f62890e76a4dcb7c877a1f932b91",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5338,7 +5338,7 @@
     "v": 3
   },
   "aatrios-management-consultancy-bv": {
-    "hash": "750343251e8bacc2d50b833a1dfe388f",
+    "hash": "d2ef4c352b757b9296b2f14a28591f14",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5348,12 +5348,12 @@
     "v": 3
   },
   "abs-carhouse": {
-    "hash": "db422c969394cb1af0277eebb72318e5",
+    "hash": "df7e0170ca1c790bdcc9599a8546c6e7",
     "date": "2026-12-31",
     "v": 3
   },
   "academie-voor-hoger-kunst-en-cultuuronderwijs-ahkco": {
-    "hash": "3f87d06ac0d896617abff0ccffccfa41",
+    "hash": "cf499ff10aaebe96a4592034ffc769c1",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5378,7 +5378,7 @@
     "v": 3
   },
   "actioninvest-caribbean-inc": {
-    "hash": "547177acc66d49bc7e3a47b59057e61c",
+    "hash": "dce779ba3d05c0b2d11b6b2e1da466a2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5442,7 +5442,7 @@
     "v": 3
   },
   "alphamax-academy": {
-    "hash": "b13323bc36cfe25a29f41ac2f0d2cd6a",
+    "hash": "f91a7528e8f08663ac1832586bef45f4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5452,7 +5452,7 @@
     "v": 3
   },
   "an-shun-international-nv": {
-    "hash": "1c0892dc8179e258dfd428253ee3e9e8",
+    "hash": "58bb8346022739d2491a4f1685d93e6b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5551,7 +5551,7 @@
     "v": 3
   },
   "b-fit-sportschool": {
-    "hash": "c73902373e612fefd45707aebc03ee7b",
+    "hash": "a8597ae5a98ae36fbe8e5e7e14cfd90e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5576,7 +5576,7 @@
     "v": 3
   },
   "banking-network-suriname-nv": {
-    "hash": "362d686a1abd8b626992b041805f95f0",
+    "hash": "bdc1df82390e1b8cf141726b5b21aa74",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5606,7 +5606,7 @@
     "v": 3
   },
   "beta-group": {
-    "hash": "d35ae06384d06b5ce9945c6b22a0f173",
+    "hash": "324756beabf87e3225a4ae6d91c330dc",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5621,17 +5621,17 @@
     "v": 3
   },
   "bhaggoes-car-palace": {
-    "hash": "855ac8925e46adf8edaa55d9f1b4e79d",
+    "hash": "ea14087ef8e8c1fd8bce0cf7f3bacab8",
     "date": "2026-12-31",
     "v": 3
   },
   "bhondoekhan-s-nv": {
-    "hash": "63ac588542e47cac1d77b2ce640bd024",
+    "hash": "ca587c399aaec001b626c4afc9c27a95",
     "date": "2026-12-31",
     "v": 3
   },
   "biharies-car-center-nv": {
-    "hash": "24bb9b15f9a6294fda12ca1552590bd5",
+    "hash": "454115697b431eb2ef025dfb642ee342",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5676,7 +5676,7 @@
     "v": 3
   },
   "bouwbedrijf-ramlal": {
-    "hash": "b5afc57578ad17feeba10c82a62262a4",
+    "hash": "085bdb19863b24767d886338bdd00926",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5701,7 +5701,7 @@
     "v": 3
   },
   "brunel-suriname-nv": {
-    "hash": "5f48087c74c331aa0638f68d2b3a57d1",
+    "hash": "7b1ec5f04145ec87899badd61097f535",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5746,7 +5746,7 @@
     "v": 3
   },
   "carib-computers": {
-    "hash": "78e7c806691a7e569de668b335be65d0",
+    "hash": "3b2f2286ea8bfd56df7afdec481b2d3e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5776,17 +5776,17 @@
     "v": 3
   },
   "cdwe-suriname": {
-    "hash": "5761f08a8f9a75cc0d235b0e4508b844",
+    "hash": "8beb510423fa528e533216065da35572",
     "date": "2026-12-31",
     "v": 3
   },
   "cead-nv": {
-    "hash": "f6f29c0cf7fe1d5c38ea4154da8bd475",
+    "hash": "d7f7a50c219ee0d32040101dda5abc17",
     "date": "2026-12-31",
     "v": 3
   },
   "celery-online-payroll-hrm": {
-    "hash": "d56862eb11cabe2a54dfda7cc0769747",
+    "hash": "f0c2e7458a90cd358260b4ea2fb14b27",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5796,7 +5796,7 @@
     "v": 3
   },
   "centradesur-nv": {
-    "hash": "26bf00a53a866713700766be6a9f8e5e",
+    "hash": "9b10700cd0cc9b3a55742da66d48dd34",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5841,7 +5841,7 @@
     "v": 3
   },
   "cm-japan-car-sales": {
-    "hash": "b38ddc4b450d68f7c03df6a67e650d28",
+    "hash": "e868273c0b547daa5a7356eba83c2b81",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5851,7 +5851,7 @@
     "v": 3
   },
   "cobo-holding-nv": {
-    "hash": "4a5c7b30209780db90d2e11d02c9cecb",
+    "hash": "3d745e723906b76c87ff5e5f6dc77c9b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5881,7 +5881,7 @@
     "v": 3
   },
   "consulytic-nv": {
-    "hash": "67b995db013bcb1bfb62d3b3284d8734",
+    "hash": "ba4eb61fc62d9225ffbef37daf1a29ce",
     "date": "2026-12-31",
     "v": 3
   },
@@ -5911,7 +5911,7 @@
     "v": 3
   },
   "crystal-bouwmaterialen": {
-    "hash": "507c7cfaac304eb9babd25d793b2c7fb",
+    "hash": "50d6f7dc37daf9bcd2306d1aaf39a6f4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6035,12 +6035,12 @@
     "v": 3
   },
   "djimo-nv": {
-    "hash": "d5061b0cace182b2b44988c52c8253c5",
+    "hash": "1770adfa698a0c9f2a115973bb3afb9b",
     "date": "2026-12-31",
     "v": 3
   },
   "dorff-design": {
-    "hash": "a026bfb0c751bfcf64e087d47faa953b",
+    "hash": "7ed58fabbec54b282aa53bb840f3214b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6070,12 +6070,12 @@
     "v": 3
   },
   "edso-home-finishing": {
-    "hash": "f2b35938b77e5ad107f2f351c9dce2ff",
+    "hash": "231d9116716793aacc3a793d27bf8a65",
     "date": "2026-12-31",
     "v": 3
   },
   "efs-college-covab": {
-    "hash": "262f56fa5efcf61cf0153b12a2698fdf",
+    "hash": "47f722c8f120d82f621d4719a9f834bc",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6090,12 +6090,12 @@
     "v": 3
   },
   "elevate-real-estate": {
-    "hash": "d482e64fe32cc188231312f340686745",
+    "hash": "fb6174251a0c68eb6c307d4551be7f1a",
     "date": "2026-12-31",
     "v": 3
   },
   "elgawa-nv": {
-    "hash": "f0b7910ba34adb8744a337030d564183",
+    "hash": "eb2187f0cd117ea3653f9346fdb253a3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6110,7 +6110,7 @@
     "v": 3
   },
   "energy-power-works-suriname": {
-    "hash": "5811d72a0988624a0956783a6bf36662",
+    "hash": "8efe5d16f6d938f925c5898c3f634118",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6140,7 +6140,7 @@
     "v": 3
   },
   "exonotch-nv": {
-    "hash": "7eb0da9983dcf116ba19c6b8760fdb07",
+    "hash": "a656fc241cb3250800aa23092c8065a5",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6155,7 +6155,7 @@
     "v": 3
   },
   "ey": {
-    "hash": "15618a158319114e4f468115441a2c7c",
+    "hash": "cef50874b514b0132eb4076b57edf708",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6189,7 +6189,7 @@
     "v": 3
   },
   "fedex": {
-    "hash": "b4bca952c9f1ea2b9aa1d5ad95544308",
+    "hash": "e4477a2df2008f5ea330629d421a3f98",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6254,7 +6254,7 @@
     "v": 3
   },
   "geo-survey-nv": {
-    "hash": "f5744f737af81e25d010f9ba3bb67ed4",
+    "hash": "66f5e720be6239db744e54cefce89394",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6348,7 +6348,7 @@
     "v": 3
   },
   "haselhoef-md-solutions": {
-    "hash": "c2c2cc91c80572f2faafb67d531eadae",
+    "hash": "46c35d368fe0e3f039c27e552ee1af0a",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6358,7 +6358,7 @@
     "v": 3
   },
   "hcms-nv": {
-    "hash": "ed7b8a384c6f96d44a877f0318952dc7",
+    "hash": "11ca337f4f2675c3f68bff7d848e6626",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6373,7 +6373,7 @@
     "v": 3
   },
   "heavy-construction-academy-suriname-nv": {
-    "hash": "1ff40b9e9cff5e0ef59728c7bb06d629",
+    "hash": "6348d8b8588807e7334cf44da0fdebb4",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6453,7 +6453,7 @@
     "v": 3
   },
   "impressive-suriname-travel-nv": {
-    "hash": "be08f73872ff5326e1678ab8efe70f4f",
+    "hash": "4b9abbaec069d9da34653145bff72a41",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6468,7 +6468,7 @@
     "v": 3
   },
   "innovative-driven-nv": {
-    "hash": "7a2622f576dfe64f5266830e391bb66d",
+    "hash": "6bd933c1e4d2fcd1bb0ef1c645f24aff",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6493,12 +6493,12 @@
     "v": 3
   },
   "integrated-professional-services-nv": {
-    "hash": "f231e40de1bc50422a10a4e2d0a8536d",
+    "hash": "4fff01cc3ecfab421a3ac08f9cef541f",
     "date": "2026-12-31",
     "v": 3
   },
   "interdeco": {
-    "hash": "c6734145cffbbbf9426b4cdcf0162345",
+    "hash": "228def09ccea11d6d919b73fb6344bbe",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6518,7 +6518,7 @@
     "v": 3
   },
   "intramar-nv": {
-    "hash": "14ac86b71b3ad97ce7fa417241f89343",
+    "hash": "c63128efee7a821e865761415d62ec5e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6528,7 +6528,7 @@
     "v": 3
   },
   "ires-property-agency-nv": {
-    "hash": "e5ead28d7988af5ea1d60459ed02f28d",
+    "hash": "0937f2892caff7ae890fe563154e5729",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6548,7 +6548,7 @@
     "v": 3
   },
   "jaconsultancy": {
-    "hash": "eee2930d0c980fa1c8c8aa864a8f0e29",
+    "hash": "b59ba0a4712ccef0a18b2960ae2dee72",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6563,7 +6563,7 @@
     "v": 3
   },
   "jamz-lounge": {
-    "hash": "f1554512d156de8d86ab8e9be6f184c2",
+    "hash": "acc2690c4ddd852365576ae86c76e4a7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6588,7 +6588,7 @@
     "v": 3
   },
   "jewell-yoga": {
-    "hash": "747fe1482da44cdba705757e1ce6caa8",
+    "hash": "f6677920319199a82b08a22e07908b78",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6613,7 +6613,7 @@
     "v": 3
   },
   "jv-engineering": {
-    "hash": "fa2d25d0eaf3b41e8311ec3893265655",
+    "hash": "5f7bb8a5253eccdd0d0b0a3ac568d1fe",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6623,7 +6623,7 @@
     "v": 3
   },
   "karima-invest-nv": {
-    "hash": "46efef1e77d85f01b242b7f563c33415",
+    "hash": "6a3ff2fc50e00485b4d60914d2975173",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6633,7 +6633,7 @@
     "v": 3
   },
   "kepler-group": {
-    "hash": "77bb985bd1988b810c8121f44bc50874",
+    "hash": "975b3392b40676a64eb9700d7dd56f5e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6663,7 +6663,7 @@
     "v": 3
   },
   "keyhouse-consultancy": {
-    "hash": "55fd57126d81a88e53a57e68a42e9105",
+    "hash": "b2b7cf622d11c12fa6ae95314c889fb6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6683,7 +6683,7 @@
     "v": 3
   },
   "knol-bio-cleaning-solutions-nv": {
-    "hash": "bce4fdc48119727d213e17879a445c62",
+    "hash": "889b368c7ca579c81367ea0ebf1ce901",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6752,7 +6752,7 @@
     "v": 3
   },
   "leduc-business-academy-nv": {
-    "hash": "3b3abd865972dcafff2d4a86b2638863",
+    "hash": "efa5bb5c8e41b377deba56ff01bc57ef",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6772,7 +6772,7 @@
     "v": 3
   },
   "loyals-caribbean": {
-    "hash": "eb78ef0762c7ad9282d7237d1a878602",
+    "hash": "83013672dacd8f5b55f5eef4ab440f44",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6782,7 +6782,7 @@
     "v": 3
   },
   "lybra-training-coaching-consulting-nv": {
-    "hash": "c700439848cb0e8cbcbd882db59787c4",
+    "hash": "243b3947e0607246d810c75b6f02f323",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6797,7 +6797,7 @@
     "v": 3
   },
   "manglies-rijstbedrijf": {
-    "hash": "f3fdd7a23272ccbdbe0db21a7993c769",
+    "hash": "0965466d02165602e7eca9fdfb066224",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6812,7 +6812,7 @@
     "v": 3
   },
   "mavis-taxi": {
-    "hash": "0c51c4cd801eff95d2112721125e34bc",
+    "hash": "e5c9d1e760671d56ff003077c3d4eec0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6851,7 +6851,7 @@
     "v": 3
   },
   "michi-natural-foods-nv": {
-    "hash": "0575e6c1b88ede639c909b01697b758a",
+    "hash": "1567eca32a2ca0952bdb2a0e5a4c708f",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6861,7 +6861,7 @@
     "v": 3
   },
   "mikes-autoparts-accessories-repair": {
-    "hash": "b638eeba1aac490d2459b43cfcd025e0",
+    "hash": "c022442586b4a2075f0d36d214f26e8e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6896,7 +6896,7 @@
     "v": 3
   },
   "mns-notarissen": {
-    "hash": "cd307a723a9092d4d853b4b91acf080c",
+    "hash": "7a7f12695e8496d7b8fbda88ab392285",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6971,7 +6971,7 @@
     "v": 3
   },
   "netwave-nv": {
-    "hash": "cc17721f539478a57237da3df04b6680",
+    "hash": "3a6a5f0398b017e9aaf5192deb7ac766",
     "date": "2026-12-31",
     "v": 3
   },
@@ -6986,7 +6986,7 @@
     "v": 3
   },
   "noah-tree-yoga-wellness": {
-    "hash": "7567651bf649d68874bf705b9eb2b9fd",
+    "hash": "b3fb4262872d39a08b4ca25dafa5afa0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7021,12 +7021,12 @@
     "v": 3
   },
   "notariaat-calor-gangaram-panday": {
-    "hash": "faf264b9931a7ae9d76e2071b998a26d",
+    "hash": "cd2d99b6c1231a4b9f28ee25b4d2d1fe",
     "date": "2026-12-31",
     "v": 3
   },
   "notariaat-chin-a-lin-oord": {
-    "hash": "56f30a2fb03cc5f3f48899ee4b416dc7",
+    "hash": "147f6ad0b49792cf4c67af71acad8f55",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7041,7 +7041,7 @@
     "v": 3
   },
   "notariaat-huang": {
-    "hash": "9a3542f6aec6d30a1cef1615c5f8f358",
+    "hash": "9fc9cbca1f32f2a2b7487e726456b8f6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7061,7 +7061,7 @@
     "v": 3
   },
   "notariaat-kitty-a-derby": {
-    "hash": "414bd346b7a06bde860a1a82641de955",
+    "hash": "39bd20bec631b7a19793c42c409f3c7e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7096,7 +7096,7 @@
     "v": 3
   },
   "notariaat-seetal": {
-    "hash": "e22b63afcac32278ebe70768a0ba582f",
+    "hash": "108fdc68cbdda06d25b71c3e2212f93e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7126,7 +7126,7 @@
     "v": 3
   },
   "nv-chemco": {
-    "hash": "0766d6b781e270faba7ec8f00bf4c713",
+    "hash": "c4448c571861f6f39a8b2633880c9b2e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7171,7 +7171,7 @@
     "v": 3
   },
   "nv-luchthavenbeheer-airport-management-ltd": {
-    "hash": "9e680b86d1614fa2349bddc8b2ef0905",
+    "hash": "b1b983f368279bc9838f19dd8e75ef28",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7195,7 +7195,7 @@
     "v": 3
   },
   "nvgraniet": {
-    "hash": "b6b70f0d1e97931675e3fbc5ba7dbdea",
+    "hash": "93a9e6b80f8d65b1395098991bed0bcf",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7225,7 +7225,7 @@
     "v": 3
   },
   "oso-nanga-djari-nv": {
-    "hash": "99267f2a77d3031f3ff675e8a3b7e95f",
+    "hash": "997794a6b7f9a04bf3c032c41e64625b",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7305,7 +7305,7 @@
     "v": 3
   },
   "powerful-automotive": {
-    "hash": "ab6c71c50c63f023635f2ebe3b6b71f0",
+    "hash": "2666f6257da22d86a2bc7155848450bb",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7353,7 +7353,7 @@
     "v": 3
   },
   "ptc-university-of-applied-sciences": {
-    "hash": "5aa4dc6b7ecbfd26a19f501388f46f30",
+    "hash": "a1decd04a693939b669a361edd7f5455",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7413,12 +7413,12 @@
     "v": 3
   },
   "rapid-import-export-nv": {
-    "hash": "063f10071ee99fdc3a59efb458da2d33",
+    "hash": "771aadd2047b741d1f84197269068492",
     "date": "2026-12-31",
     "v": 3
   },
   "rekemo-international-suriname": {
-    "hash": "77abcde5152bc1b676c42a5bb8c0f143",
+    "hash": "60f867509a1e965cf4282b05a9476d36",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7428,7 +7428,7 @@
     "v": 3
   },
   "renaissance-realty-nv": {
-    "hash": "3f57ba3cbd4a6cd69df3bdc8cb563e15",
+    "hash": "20d874f137c10cd1f257d7d4d55e4248",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7542,7 +7542,7 @@
     "v": 3
   },
   "sbt-suriname": {
-    "hash": "89cd11837fcee371cf4e04c7ed9e51ce",
+    "hash": "87d725f3f3eabaa87b08447b8b6ee630",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7621,7 +7621,7 @@
     "date": "2026-10-04"
   },
   "sib-signs-designs": {
-    "hash": "d98e49f2481031fa881ca95227f3b109",
+    "hash": "525c593257b7eaf3ec8c63519e124a96",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7651,7 +7651,7 @@
     "v": 3
   },
   "smart-suriname-business-academy": {
-    "hash": "cc49f0352bccd81b67adf5d74f1da7d1",
+    "hash": "4c64f24bce42d5e333468ef83c3816ce",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7686,7 +7686,7 @@
     "v": 3
   },
   "spang-makandra-nv": {
-    "hash": "1ac2ae218480ca154dd678ef085566fa",
+    "hash": "cc7985b1007668c896e8cf86cee1ad9c",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7736,7 +7736,7 @@
     "v": 3
   },
   "super-merchandise-motors": {
-    "hash": "bc34b378b8b6292537131b72f0ec72ff",
+    "hash": "1a8d16737b3af2a8dd1eafa07ad8069e",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7806,7 +7806,7 @@
     "v": 3
   },
   "suriname-motors-nv": {
-    "hash": "bb89f08ffc02c30e11c9810d5c6f355a",
+    "hash": "c6671e1fe1e69c9e221180e82d7c6c77",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7816,12 +7816,12 @@
     "v": 3
   },
   "suriname-sea-catch-nv": {
-    "hash": "0b1a6ea9ffee5f77f42bcb36ad6588d7",
+    "hash": "049eef6e6623fb20b9ea2b15e19ef4a6",
     "date": "2026-12-31",
     "v": 3
   },
   "suritech-nv": {
-    "hash": "7bf8726281ed7731dabeec4326132dbf",
+    "hash": "6bd5d862b30191699079f227c807f403",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7831,7 +7831,7 @@
     "v": 3
   },
   "t-h-groep-accountants-belastingadviseurs": {
-    "hash": "b452d9671c7f0946c75f7cfec08c3d70",
+    "hash": "411536ad8b94a92305b35be786936fec",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7845,7 +7845,7 @@
     "date": "2026-10-04"
   },
   "tcf-nv": {
-    "hash": "a36a8c7537abf5ce53ab783e9bac8b78",
+    "hash": "96f05c4a08e59c61e1f5f7be5c2ee705",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7865,7 +7865,7 @@
     "v": 3
   },
   "terraform-engineering-design-nv-ted-nv": {
-    "hash": "e9c238902c427586dfc70748726335e1",
+    "hash": "f605d0f8e5defbe9d3a68ed680837386",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7890,12 +7890,12 @@
     "v": 3
   },
   "tilburg-tours-rentals-suriname": {
-    "hash": "d543b0fe6883ffee63b8c4d7f1009ec5",
+    "hash": "fc943743aa0c179df74185a1cd5538c9",
     "date": "2026-12-31",
     "v": 3
   },
   "tjong-a-hung-accountants-consultants": {
-    "hash": "d7efd24eab3063a3d12e5c04ea76a9f7",
+    "hash": "d3981e7accaef38fcb6dbc072514a5d8",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7925,12 +7925,12 @@
     "v": 3
   },
   "total-surveying": {
-    "hash": "cde744feb87149ebc71962d7ab9cf568",
+    "hash": "71f7a58fd032c686654c4de2f8b2ef37",
     "date": "2026-12-31",
     "v": 3
   },
   "totalenergies-ep-suriname-bv": {
-    "hash": "e856306199bb10b459263b826cdffab2",
+    "hash": "2bf3d6fd2f4e53a556d2de1d5af8a880",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7955,7 +7955,7 @@
     "v": 3
   },
   "traymore-nv-moengo-port": {
-    "hash": "57d87a00531ffed3c5d3c72b867e28c2",
+    "hash": "c27bf7f1cc060338307d34572dcf15a6",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7974,7 +7974,7 @@
     "date": "2026-10-01"
   },
   "tucker-energy-services-limited": {
-    "hash": "efe69fe6669f232e3fb7c56f73ce34b3",
+    "hash": "8ab70d85acf1aec92fda7a81fc0d2d82",
     "date": "2026-12-31",
     "v": 3
   },
@@ -7999,7 +7999,7 @@
     "v": 3
   },
   "united-caribbean-contractors-ucc": {
-    "hash": "f4fea4e45797eafc2adf47b0b8f1d3f8",
+    "hash": "22075777deecb3c41064c937ddc226c0",
     "date": "2026-12-31",
     "v": 3
   },
@@ -8014,12 +8014,12 @@
     "v": 3
   },
   "vabi-nv": {
-    "hash": "51660bc0965e7de7ea2b506d37833376",
+    "hash": "2a0542b9c9fa3abb3ef674d7bff61b65",
     "date": "2026-12-31",
     "v": 3
   },
   "valconx": {
-    "hash": "4182b7864d1c570d0117a6900a16f82d",
+    "hash": "cba8030af02ec8bb655d6abcf0b3fed3",
     "date": "2026-12-31",
     "v": 3
   },
@@ -8029,7 +8029,7 @@
     "v": 3
   },
   "vasilda-nv": {
-    "hash": "1427144f4deab0dbddb363f326d81aae",
+    "hash": "46a3cb328c0d3947f798f824a6c18809",
     "date": "2026-12-31",
     "v": 3
   },
@@ -8049,7 +8049,7 @@
     "v": 3
   },
   "vj-partners": {
-    "hash": "959a03b17942280bf9d29dcdd0380d3e",
+    "hash": "0c440786f969c4ca0c1d89b46dc15852",
     "date": "2026-12-31",
     "v": 3
   },
@@ -8094,7 +8094,7 @@
     "v": 3
   },
   "wengage-suriname": {
-    "hash": "8422ca590ca28ad028596baab4b5c9e4",
+    "hash": "f7b28737c76d756bbeb5d59022f45cde",
     "date": "2026-12-31",
     "v": 3
   },
@@ -8147,7 +8147,7 @@
     "v": 3
   },
   "passie-food-and-wines": {
-    "hash": "98f8d266144565ee5455c1b59166ac1e",
+    "hash": "5c1db7a39d0ec2f7eb5936d01bc02413",
     "date": "2026-12-31",
     "v": 3
   },
@@ -8157,7 +8157,7 @@
     "v": 3
   },
   "tulip-supermarket-verlengde-gemenelandsweg": {
-    "hash": "b1d1688cee8c236418fcf558101983f0",
+    "hash": "403474aa0726ef76558e938ba3305fc7",
     "date": "2026-12-31",
     "v": 3
   },
@@ -34022,7 +34022,7 @@
     "v": 3
   },
   "de-pier-torarica": {
-    "hash": "61d7615974b4f96c271230e962620df4",
+    "hash": "76e00982122a7651a16d44473ab446e2",
     "date": "2026-12-31",
     "v": 3
   },
@@ -35308,7 +35308,7 @@
     "date": "2026-11-25"
   },
   "eva-s-events-hospitality-academy": {
-    "hash": "0110450e9e061b5a94669a80dcf153e5",
+    "hash": "e594ea565cecc2c5e8a642eb2305fb50",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-11-18"
@@ -35346,7 +35346,7 @@
     "v": 3
   },
   "van-axel-dongen-revalidatie-service": {
-    "hash": "1de81922c844ff49e0e3937e35d61478",
+    "hash": "97cfa3d68e6fb27cb6c9f54210e9d5fc",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-11-19"
@@ -35396,13 +35396,13 @@
     "date": "2026-11-20"
   },
   "sc-reas-nv": {
-    "hash": "7a3463cbcdb571db052986288866c7cc",
+    "hash": "046ff80e80fdb36db5961fdfb109ee8b",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-11-20"
   },
   "pam-nv": {
-    "hash": "8b5e098004e89bdb6d95fc4f7188e458",
+    "hash": "ed7473f1231e3a40a62a66cb32b63ed4",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-11-20"
@@ -35416,7 +35416,7 @@
     "date": "2026-12-24"
   },
   "keekestudio": {
-    "hash": "a1e451a52e3f2faf7602e47ff06a7745",
+    "hash": "f1c6c10ca86b74ad99050dea4bc0e56d",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-11-23"
@@ -35500,7 +35500,7 @@
     "first_seen": "2026-11-28"
   },
   "jungle-jive-travel": {
-    "hash": "78e0077910482084c1c3a51f8b6f1082",
+    "hash": "fcfd68064c0be112f26db44ad938168b",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-11-28"
@@ -35772,7 +35772,7 @@
     "first_seen": "2026-12-06"
   },
   "orga-nice-n-v": {
-    "hash": "d71139e6c7ca0ef9523823234a880006",
+    "hash": "76f323b7c3d20eb17e2b7c7f1b9d7663",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-07"
@@ -36125,7 +36125,7 @@
     "v": 3
   },
   "teasee-tea-house": {
-    "hash": "d4c82f3d1e21084d24f4336c9493fa14",
+    "hash": "f5c3cdb7c155d5a273da6d1da5dff5d7",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-11"
@@ -36499,7 +36499,7 @@
     "date": "2026-12-21"
   },
   "rashiv-onroerendgoed-mij-n-v": {
-    "hash": "e1a8241fc6e92d43ffbcf65a1835449e",
+    "hash": "3c2695147ee9ec5bf7ce56bcd82c6008",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-18"
@@ -36896,7 +36896,7 @@
     "first_seen": "2026-12-22"
   },
   "artko-masuma-auto-parts": {
-    "hash": "96a356542568293b9a50f1be352823c3",
+    "hash": "e327416802368645fe3f8a1b4b5f3865",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-22"
@@ -36917,7 +36917,7 @@
     "first_seen": "2026-12-23"
   },
   "de-hoeksteen-basisschool-college": {
-    "hash": "2388b7248dc7c239f33e07641c081b6e",
+    "hash": "a0032b59da1de4cfde6cfb3e6b1b3857",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-23"
@@ -37195,7 +37195,7 @@
     "first_seen": "2026-12-28"
   },
   "ingas-nv": {
-    "hash": "de8583f4144bbd29a2fbb2be6b980282",
+    "hash": "4e4fdd9ba1f3ef3eda231c5cf9cad9f0",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-28"
@@ -37212,7 +37212,7 @@
     "first_seen": "2026-12-29"
   },
   "jodenbree-mall": {
-    "hash": "3f289c345cfc0fb8143a5baf6b795752",
+    "hash": "e6cbc5aef6a831b1ceeed2f1a4e183e6",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-30"
@@ -37236,7 +37236,7 @@
     "first_seen": "2026-12-30"
   },
   "auto-style-kristalstraat": {
-    "hash": "0c8058d3ba60d51c61e9643ec92a6137",
+    "hash": "b6d72c911fc52c3f8e80190e604e9657",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-30"
@@ -37260,19 +37260,19 @@
     "first_seen": "2026-12-30"
   },
   "carline-gompertstraat": {
-    "hash": "a734b688169564bccbc95064818999f0",
+    "hash": "2de35cb7bb27e18dbe72964cc4e7b140",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-30"
   },
   "finabank-commewijne": {
-    "hash": "6d216aa562156dafb4dd27ad215535b4",
-    "date": "2026-12-30",
+    "hash": "fec651925f0134a6f3fa88fb4beb5651",
+    "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-30"
   },
   "handelmaatschappij-kuldipsingh": {
-    "hash": "f1e81496fc24cec6ee4ee4d1980ae45a",
+    "hash": "bb06b7d28ada639d537acd060783345a",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-30"
@@ -37361,7 +37361,349 @@
     "first_seen": "2026-12-31"
   },
   "enterprise-rent-a-car-paramaribo": {
-    "hash": "9c2dc72f617bec072f6620917a5d1006",
+    "hash": "8c5b04410a4e7c2030956965fe755d62",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "mungra-medisch-centrum": {
+    "hash": "9596f2e93c4eef0a6b66d688a4cef73e",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "mylab": {
+    "hash": "e0d0449389fbabe9702757ecca49b872",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "frimangron-health-center-plus": {
+    "hash": "6475604164784802fb8855e408c31a53",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "essed-sohansingh": {
+    "hash": "cdc5911e7de70ddc6ecf702f840d2339",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "innovative-security-systems": {
+    "hash": "76b1f0766337f076b9f448e0520298c2",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "prosco-nv": {
+    "hash": "818ec25bd0b5347748ca3217906160c8",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "kings-enterprises": {
+    "hash": "94291835d033223bd251a7b5fa65f817",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "johnnys-auto-parts-center": {
+    "hash": "4d52908e86486b1ff777e7d5549bd73e",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "benis-group": {
+    "hash": "7118e4d52bf0685125669961bc11e6ca",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "felisa-apartments": {
+    "hash": "20a19fcf19094caa364929ac1ca6a4cc",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "edesse-suites": {
+    "hash": "d2a07cdd824465d8683d04ed704fb226",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "palulu-nature-lodging": {
+    "hash": "ea6931bbb1d780bbfd0ca22807a48aa9",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "villa-nieuw-amsterdam": {
+    "hash": "2e9fa4c6242ca06196265cfaa6890dbc",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-noord": {
+    "hash": "2555cb564dcd62dadea52d2f9a5724d2",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-ausan": {
+    "hash": "3efecdd27af54abaa534e54ff214c185",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-ads-core-pharmaceuticals": {
+    "hash": "b0ec7bc19cf3fa85aa7284843117a507",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-centra": {
+    "hash": "26c8de7561d101f6332805fd2942c0b9",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-centra-richardstraat": {
+    "hash": "08c8c532cd1150843e33b7dfad999de9",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-centra-meerzorg": {
+    "hash": "9010b6e379c282ff4fb05d0529d3e2f3",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-connection": {
+    "hash": "5a06b845d6c28a881e2280fbd1d3b93c",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-dessa": {
+    "hash": "cb6ee8806af5d21b04f2191094bd8d94",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-dresibong": {
+    "hash": "5efed71a40698661c631074a4f97338d",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-esculaap": {
+    "hash": "a8e020a6dd1ef560f1ad12ae5a1554b2",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-farmsur": {
+    "hash": "c3c10056d8b49666fd7e46263ce700ae",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-fung": {
+    "hash": "13f08e8345192232eaf45123c4b52040",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-jamaludin": {
+    "hash": "81c90f563484453608525b085025f479",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-jong-a-liem": {
+    "hash": "0b3b786c274e6e4ffe0b7cba0696c427",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-karis-de-nieuwe-grond": {
+    "hash": "2ad1a7f48a70d641301b2b1ecf2d39d7",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-laurence": {
+    "hash": "f8ea7c87a582babe871401fcd529e7fb",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-lelyzorg": {
+    "hash": "f4d7f1c27d0859c9aa285690339657a8",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-ligeon": {
+    "hash": "743bb781a22bef42c8294683f03b19ea",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-polanen": {
+    "hash": "737a571ade8e5830d41c24e1c3286c6f",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-seetal": {
+    "hash": "ea5d6691e46de51007e7d0c0356309c5",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-soma-wanica": {
+    "hash": "500aa29b0e39fce5200612e10efc6ec6",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-sharfa": {
+    "hash": "862810d47f43b749c799a162e2698138",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "spectrum-apotheken-hermitage-mall": {
+    "hash": "3354cc8637e47c7062bdf6a50793a1ef",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "spectrum-apotheken-commewijnestraat": {
+    "hash": "4d0cb382883f7e2ceefbd77a77181317",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-tjong-akiet": {
+    "hash": "f8a7a41e6410fc24377117ac780ed059",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-wong": {
+    "hash": "f130278f26bb7a3098fc7db0f3705471",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-ziekenzorg": {
+    "hash": "e7a06f2c3ef6a7b89e0d83717beed7d1",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "city-pharmacy": {
+    "hash": "6b5ab7e4f75893f4fc79d75b6bacca71",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-shammah": {
+    "hash": "e4a2900e8a46c71c0fa1eb28937f4e71",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "apotheek-de-bereider": {
+    "hash": "cee6f1df7939941f7310e2ddaa768230",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "physio-care": {
+    "hash": "35281a3c665f5e3fad08db1f2468fbe1",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "activehealth-rehab-physio-clinic": {
+    "hash": "dbe3d49916ca29f4d451798ffea97d92",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "boeroeswing-paramedische-praktijk": {
+    "hash": "3d423153a60cf5e08fd18a022eaf7229",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "impulse-physio-clinic": {
+    "hash": "328cd84abe196d0eb458958699e8fd2b",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "fysioclinic": {
+    "hash": "726fb3b99b922436e93fe099a61ca0c3",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "healthy-balance-clinic": {
+    "hash": "987839c7c497966575e789347e97f63d",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "motions-fysiotherapiepraktijk": {
+    "hash": "4e9b5c1a7d745bb477bdfd2045d317f6",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "szf-hoofdapotheek": {
+    "hash": "5f37be67f2dcf07752745e49fd8297f6",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "medilab": {
+    "hash": "c5f93a9bd4fd94d4a04954340bcb7783",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "kamer-van-koophandel-en-fabrieken-kkf": {
+    "hash": "a418d85c7750c2182ad63860ac1b408e",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "natin": {
+    "hash": "809fed92a283bd8151f9fc63b13e8edb",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "surinaams-rode-kruis": {
+    "hash": "bd5df4a313584076e6927314ae7314b1",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "janssen-university-of-applied-sciences": {
+    "hash": "41d28ce5f0c26ca19b562498355bbbaf",
+    "date": "2026-12-31",
+    "v": 3,
+    "first_seen": "2026-12-31"
+  },
+  "molemann-suriname": {
+    "hash": "599df175304cd003bc51362c99d7a878",
     "date": "2026-12-31",
     "v": 3,
     "first_seen": "2026-12-31"
