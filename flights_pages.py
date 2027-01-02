@@ -138,6 +138,21 @@ def _l10n_attr(key_fn):
     return esc(json.dumps({lg: key_fn(lg) for lg in LANGS}, ensure_ascii=False), quote=True)
 
 
+def _times_text(pat, lang):
+    """'14:30', or per day when the day decides: '18:20 (Wed), 23:00 (Fri)'."""
+    by = pat.get("bywd") or {}
+    mins = [int(t[:2]) * 60 + int(t[3:]) for t in by.values()]
+    if len(set(by.values())) < 2 or max(mins) - min(mins) <= 10:
+        return pat.get("time") or ""
+    groups = {}
+    for d in sorted(by):
+        groups.setdefault(by[d], []).append(d)
+    zh = lang == "zh"
+    return ("、" if zh else ", ").join(
+        t + ("（" if zh else " (") + ("、" if zh else ", ").join(WD[lang][d] for d in ds) + ("）" if zh else ")")
+        for t, ds in groups.items())
+
+
 def _days_text(wd, lang):
     if not wd:
         return ""
@@ -431,11 +446,11 @@ def _airline_stats(groups, now, days=30):
         for r in L:
             if not (now - days * 86400 <= r["s"] <= now - 1800):
                 continue
-            key = (ap, r.get("al") or fn[:2])
+            key = (ap, r.get("al") or F.airline_info(r.get("ai") or fn[:2]).get("name") or fn[:2])
             a = agg.setdefault(key, {"n": 0, "ok": 0, "dl": 0, "canc": 0})
             if r.get("st") == "cancelled":
                 a["canc"] += 1
-            elif r.get("st") in ("landed", "departed") and r.get("dl") is not None:
+            elif r.get("st") in ("landed", "departed") and r.get("dl") is not None and r.get("a"):
                 a["n"] += 1
                 a["ok"] += 1 if r["dl"] <= F.ON_TIME_MIN else 0
                 a["dl"] += max(r["dl"], 0)
@@ -448,13 +463,14 @@ def _destinations(groups, boards, now):
         if any(r.get("cg") for r in L) or ap != "PBM":
             continue
         recent = [r for r in L if now - 28 * 86400 <= r["s"] <= now + 3 * 86400]
-        if not recent:
+        # a route = a flight number seen on at least three days; one-off charters are not routes
+        if len({F._sr(r["s"]).date() for r in recent}) < 3:
             continue
         last = recent[-1]
         k = last.get("oi") or "?"
         x = dest.setdefault(k, {"city": last.get("on") or k, "country": last.get("occ") or "", "airlines": set(),
                                 "fns": set(), "dep_n": 0, "durs": [], "first": now})
-        x["airlines"].add(last.get("al") or fn[:2])
+        x["airlines"].add(last.get("al") or F.airline_info(last.get("ai") or fn[:2]).get("name") or fn[:2])
         x["fns"].add(fn)
         x["first"] = min(x["first"], min(r["s"] for r in recent))
         if d == "D":
@@ -1147,15 +1163,15 @@ def build_flight_page(ctx, c, fn):
         q_en = _l(qk, "en", **kw)
         a_en = _l(ak, "en", **kw)
         q_l = _l10n_attr(lambda lg: _l(qk, lg, **{**kw, **({"route": _route_text(rt, lg)} if "route" in kw else {}),
-                                                     **({"days": _days_text(pat.get("wd"), lg)} if "days" in kw else {}),
+                                                     **({"days": _days_text(pat.get("wd"), lg), "t": _times_text(pat, lg)} if "days" in kw else {}),
                                                      **({"dur": _dur_text(pat.get("dur"), lg)} if "dur" in kw else {})}))
         a_l = _l10n_attr(lambda lg: _l(ak, lg, **{**kw, **({"route": _route_text(rt, lg)} if "route" in kw else {}),
-                                                     **({"days": _days_text(pat.get("wd"), lg)} if "days" in kw else {}),
+                                                     **({"days": _days_text(pat.get("wd"), lg), "t": _times_text(pat, lg)} if "days" in kw else {}),
                                                      **({"dur": _dur_text(pat.get("dur"), lg)} if "dur" in kw else {})}))
         faq.append((q_en, a_en, q_l, a_l))
     add("faq_live_q", "faq_live_a", fn=fn, al=al)
     if pat.get("wd"):
-        add("faq_days_q", "faq_days_a", fn=fn, route=route_en, days=_days_text(pat["wd"], "en"), t=pat.get("time", ""), al=al)
+        add("faq_days_q", "faq_days_a", fn=fn, route=route_en, days=_days_text(pat["wd"], "en"), t=_times_text(pat, "en"), al=al)
     if st.get("n", 0) >= 5:
         add("faq_ot_q", "faq_ot_a", fn=fn, d=st["days"], p=st["ontime"], n=st["n"], avg=st["avg"])
     if pat.get("dur"):
@@ -1202,8 +1218,10 @@ def build_flight_page(ctx, c, fn):
         chips = "".join(f'<span class="{"on" if i in wd else ""}" data-l10n="{_l10n_attr(lambda lg, i=i: WD[lg][i])}" translate="no">{WD["en"][i]}</span>' for i in range(7))
         kv = []
         if p.get("time"):
-            kv.append(f'<dt>{dir_lbl} <span translate="no">{l["ap"]}</span></dt><dd translate="no">{p["time"]}</dd>')
-        hist_last = l["hist"][-1]
+            kv.append(f'<dt>{dir_lbl} <span translate="no">{l["ap"]}</span></dt><dd translate="no" data-l10n="{_l10n_attr(lambda lg, p=p: _times_text(p, lg))}">{esc(_times_text(p, "en"))}</dd>')
+        # the other end's time must belong to the time shown; with a time per day it is left out
+        same = [r for r in l["hist"] if F._sr(r["s"]).strftime("%H:%M") == p.get("time")]
+        hist_last = same[-1] if same and _times_text(p, "en") == p.get("time") else {}
         other_t = hist_last.get("sa") if l["d"] == "D" else hist_last.get("sd")
         if other_t:
             oz = hist_last.get("oz")
@@ -1294,7 +1312,16 @@ def build_flight_page(ctx, c, fn):
     return head + body
 
 
-def _stub(SITE):
+def _stub(SITE, moved=""):
+    if moved:                                      # a number that was only a callsign: on to the real flight
+        return ('<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">'
+                '<meta name="viewport" content="width=device-width, initial-scale=1">'
+                f'<meta name="esr-stub" content="/{moved}">'
+                f'<meta http-equiv="refresh" content="0;url=/{moved}">'
+                f'<link rel="canonical" href="{SITE}/{moved}">'
+                '<title>Flight status | Explore Suriname</title></head><body>'
+                f'<p>This page has moved. <a href="/{moved}">See the flight</a>.</p>'
+                '</body></html>')
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<meta name="robots" content="noindex,follow">'
@@ -1325,7 +1352,8 @@ def build_flight_pages(ctx, c, existing_files=()):
     built = set(pages)
     for name in existing_files:
         if name not in built and name.startswith("flight-") and name.endswith(".html"):
-            pages[name] = _stub(ctx["SITE_URL"])
+            to = next((F.slug_of(b) for a, b in F.CALLSIGN_OF.items() if F.slug_of(a) + ".html" == name), "")
+            pages[name] = _stub(ctx["SITE_URL"], to if to + ".html" in built else "")
     pages["flights.html"] = build_board(ctx, c)
     try:
         F.write_live(c)      # now with the final page list

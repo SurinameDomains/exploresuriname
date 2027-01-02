@@ -85,6 +85,8 @@ AIRLINES = {
     "M6": {"name": "Amerijet", "site": "https://www.amerijet.com/", "cargo": True},
     "W8": {"name": "Cargojet", "site": "https://www.cargojet.com/", "cargo": True},
     "5Y": {"name": "Atlas Air", "cargo": True},
+    "8C": {"name": "Amazon Air", "cargo": True},
+    "DO": {"name": "SKYhigh Dominicana", "site": "https://www.skyhighdominicana.com/"},
     "AA": {"name": "American Airlines", "site": "https://www.aa.com/"},
     "B6": {"name": "JetBlue", "site": "https://www.jetblue.com/"},
     "TX": {"name": "Air Caraïbes", "site": "https://www.aircaraibes.com/"},
@@ -103,6 +105,15 @@ AIRLINES_ICAO = {
     "KLM": {"name": "KLM"}, "SLM": {"name": "Surinam Airways"}, "CMP": {"name": "Copa Airlines"},
     "BWA": {"name": "Caribbean Airlines"}, "GLO": {"name": "GOL"},
 }
+# Private jets (charter by the seat owner, nobody can book them): not on the board.
+PRIVATE_ICAO = {"VJT", "VJA", "EJA", "NJE", "EJM", "LXJ", "FLX", "JTL", "GLJ", "XSR", "TWY", "WUP"}
+PRIVATE_WORDS = re.compile(r"vistajet|vista america|netjets|flexjet|executive jet|wheels up|global jet|jet linx|jet aviation", re.I)
+# Numbers Flightradar24 shows for a KLM flight that flies under another callsign:
+# the same aircraft is then listed twice (KL713 and KL195, KL714 and KL268).
+CALLSIGN_OF = {"KL195": "KL713", "KLM195": "KL713", "KL268": "KL714", "KLM268": "KL714"}
+# AF-KLM knows Surinam Airways' Amsterdam flights from the Schiphol side only and
+# repeats that one time for both ends. Flight time used to get our end: seconds.
+ONE_END_BLOCK = {("AMS", "A"): 34200, ("AMS", "D"): 32400}
 CARGO_WORDS = re.compile(r"cargo|freight|express|amerijet|cargojet|atlas air|fedex|ups\b|dhl", re.I)
 
 # Place names people actually use (FR24 gives airport names / odd cities).
@@ -345,6 +356,8 @@ def parse_fr24(item, our_iata, now=None):
     if not ai and not aicao:
         m = re.match(r"^([A-Z0-9]{2})\d", fn)
         ai = m.group(1) if m else ""
+    if is_private(ai or aicao, fn, al.get("name") or "") or aicao in PRIVATE_ICAO:
+        return None
     info = airline_info(ai, aicao, al.get("name") or "")
     ac = _g(fl, "aircraft", "model", "text") or ""
     rec = {
@@ -375,6 +388,109 @@ def parse_fr24(item, our_iata, now=None):
         rec["belt"] = str(belt)[:6]
     rec["known"] = bool(info.get("name"))
     return rec
+
+
+def is_private(ai, fn, name=""):
+    return (ai or "") in PRIVATE_ICAO or (fn or "")[:3] in PRIVATE_ICAO or bool(PRIVATE_WORDS.search(name or ""))
+
+
+def drop_callsign_twins(recs):
+    """One aircraft listed under two numbers -> one row. Same direction, airport,
+    airline and other end, and the same aircraft within 6 h or the same take-off /
+    landing within 5 min. The number people book (airline data, else the number that
+    is not a known callsign) stays and takes over what only the other row knew."""
+    drop = set()
+    for i, r in enumerate(recs):
+        real = CALLSIGN_OF.get(r["fn"])
+        for j, q in enumerate(recs):
+            if i == j or i in drop or j in drop or q["fn"] == r["fn"] or q["d"] != r["d"] or q["ap"] != r["ap"] \
+                    or q.get("oi") != r.get("oi") or (q.get("ai") or "")[:2] != (r.get("ai") or "")[:2] \
+                    or abs(q["s"] - r["s"]) > 6 * 3600:
+                continue
+            same = (r.get("rg") and r.get("rg") == q.get("rg")) or (r.get("a") and q.get("a") and abs(r["a"] - q["a"]) <= 300)
+            if not (real == q["fn"] or (same and not real and q["fn"] not in CALLSIGN_OF
+                                        and q.get("src") == "airline" and r.get("src") != "airline")):
+                continue
+            for k in ("ao", "rg", "ac", "belt", "gate"):
+                if r.get(k) and not q.get(k):
+                    q[k] = r[k]
+            if r.get("a") and not q.get("a") and same:
+                q["a"] = r["a"]
+                q.pop("e", None)
+                q["st"], q["dl"] = classify(q["d"], q["s"], None, q["a"], "", "")
+            elif r.get("e") and not q.get("a") and not q.get("e"):
+                q["e"] = r["e"]
+                q["st"], q["dl"] = classify(q["d"], q["s"], q["e"], None, "", "", r.get("st") == "enroute")
+            drop.add(i)
+            break
+    out = [r for i, r in enumerate(recs) if i not in drop]
+    for r in out:                                  # only the callsign row exists: show the number people book
+        if r["fn"] in CALLSIGN_OF:
+            r["fn"] = CALLSIGN_OF[r["fn"]]
+    return out
+
+
+def repair_history(hist):
+    """Keep the history clean (runs every build, changes nothing once clean):
+    private jets out, callsign twins merged, one-ended airline times corrected."""
+    f = hist.get("f") or {}
+    n = 0
+    for k, r in list(f.items()):
+        if is_private(r.get("ai"), r["fn"], r.get("al") or ""):
+            del f[k]
+            n += 1
+            continue
+        if not r.get("cg") and (AIRLINES.get(r.get("ai") or "") or {}).get("cargo"):
+            r["cg"] = 1
+            n += 1
+        if r.get("src") == "airline" and one_end_fix(r):
+            del f[k]
+            n += 1
+            for x in ("e", "a", "dl"):
+                r.pop(x, None)
+            if r.get("st") != "cancelled":
+                r["st"] = "scheduled"
+            k2 = rec_key(r)
+            if k2 not in f:
+                f[k2] = r
+            else:
+                for x in ("rg", "ac"):
+                    if r.get(x) and not f[k2].get(x):
+                        f[k2][x] = r[x]
+    if any(r["fn"] in CALLSIGN_OF for r in f.values()):
+        keep = [r for r in f.values() if (r.get("ai") or "") == "KL"]
+        rest = {k: r for k, r in f.items() if (r.get("ai") or "") != "KL"}
+        before = len(f)
+        for r in drop_callsign_twins(sorted(keep, key=lambda r: r["s"])):
+            rest.setdefault(rec_key(r), r)
+        hist["f"] = rest
+        n += max(1, before - len(rest))
+    return n
+
+
+def one_end_fix(o):
+    """AF-KLM leg or history row with the same (or an impossible) time at both ends
+    (Surinam Airways Amsterdam flights): only Schiphol's end is right. Work out ours. True when changed."""
+    blk = ONE_END_BLOCK.get((o.get("oi"), o["d"]))
+    if not blk or not o.get("sd") or not o.get("sa") or not (o.get("fn") or "").startswith("PY"):
+        return False
+    if abs(o["sa"] - o["sd"] - blk) <= 5400:
+        return False
+    t = o["sd"] if o["d"] == "A" else o["sa"]      # the Schiphol end
+    if o["d"] == "A":
+        o["sd"], o["sa"] = t, t + blk
+        o["s"] = o["sa"]
+    else:
+        o["sa"], o["sd"] = t, t - blk
+        if _sr(o["sd"]).strftime("%H:%M") == "00:00":
+            o["sd"] -= 60                          # published as 23:59
+        o["s"] = o["sd"]
+    # its times and status words are about Schiphol too; only a cancellation counts
+    o["e"] = o["a"] = None
+    if o.get("ast") and o["ast"] != "CANCELLED":
+        o["ast"] = ""
+    o["one"] = 1
+    return True
 
 
 def rec_key(r):
@@ -652,6 +768,7 @@ def parse_afkl(data, our_iata):
                 o["chk"] = ols.get("acceptanceStatus") or ""
                 if gate:
                     o["gate"] = gate[0] if isinstance(gate, list) else str(gate)
+            one_end_fix(o)
             out.append(o)
     return out
 
@@ -669,7 +786,12 @@ def _afkl_state(o, now=None):
 def afkl_apply(boards, afkl, now):
     """Overlay stored AF-KLM legs on board records (every build, also between calls)."""
     legs = list((afkl.get("legs") or {}).values())
+    for o in legs:
+        one_end_fix(o)
+    legs = [o for o in legs if not (o.get("sd") and o.get("sd") == o.get("sa"))]
     n = 0
+    for iata in list(boards):                      # rows saved by an earlier build with Schiphol's time
+        boards[iata] = [r for r in boards[iata] if not (r.get("src") == "airline" and r.get("sd") and r.get("sd") == r.get("sa"))]
     for iata, recs in boards.items():
         for r in recs:
             cand = [o for o in legs if o["fn"] == r["fn"] and o["d"] == r["d"] and o["ap"] == iata
@@ -677,6 +799,15 @@ def afkl_apply(boards, afkl, now):
             if not cand:
                 continue
             o = min(cand, key=lambda x: abs(x["s"] - r["s"]))
+            if o.get("one"):                       # only the aircraft and a cancellation are about our side
+                for k in ("ac", "rg"):
+                    if o.get(k) and not r.get(k):
+                        r[k] = o[k]
+                if o.get("ast") == "CANCELLED":
+                    r["st"], r["dl"] = "cancelled", None
+                o["_used"] = 1
+                n += 1
+                continue
             fr24_act = r.get("a") if not o.get("a") else None   # FR24 saw it land/leave after our last AF-KLM call
             r["s"] = o["s"]
             for k in ("a", "e"):
@@ -727,7 +858,9 @@ def afkl_apply(boards, afkl, now):
         r["st"], r["dl"] = _afkl_state(o, now)
         pbm.append(r)
         n += 1
-    pbm.sort(key=lambda r: r["s"])
+    for iata in list(boards):
+        boards[iata] = drop_callsign_twins([r for r in boards[iata] if not is_private(r.get("ai"), r["fn"], r.get("al") or "")])
+        boards[iata].sort(key=lambda r: r["s"])
     return n
 
 
@@ -845,7 +978,7 @@ def flight_stats(hist_list, now=None, days=30):
     now = now or _now()
     since = now - days * 86400
     past = [r for r in hist_list if since <= r["s"] <= now - 1800]
-    flown = [r for r in past if r.get("st") in ("landed", "departed") and r.get("dl") is not None]
+    flown = [r for r in past if r.get("st") in ("landed", "departed") and r.get("dl") is not None and r.get("a")]
     canc = [r for r in past if r.get("st") == "cancelled"]
     n = len(flown)
     out = {"n": n, "cancelled": len(canc), "days": days}
@@ -865,12 +998,25 @@ def schedule_pattern(hist_list, now=None, weeks=4):
     rows = [r for r in hist_list if lo <= r["s"] <= hi and r.get("st") != "cancelled"]
     if not rows:
         return {}
-    wd = sorted({_sr(r["s"]).weekday() for r in rows})
+    cnt = {}
+    for r in rows:
+        cnt[_sr(r["s"]).weekday()] = cnt.get(_sr(r["s"]).weekday(), 0) + 1
+    # one flight moved to another day is not a new operating day
+    wd = sorted(d for d, c in cnt.items() if c >= 2 or max(cnt.values()) < 3)
     times = {}
     for r in rows:
         t = _sr(r["s"]).strftime("%H:%M")
         times[t] = times.get(t, 0) + 1
     typical = max(times.items(), key=lambda kv: kv[1])[0]
+    bywd = {}                                      # usual time per operating day (ties: the latest seen)
+    for d in wd:
+        c, seen = {}, {}
+        for i, r in enumerate(rows):
+            if _sr(r["s"]).weekday() == d:
+                t = _sr(r["s"]).strftime("%H:%M")
+                c[t] = c.get(t, 0) + 1
+                seen[t] = r["s"]
+        bywd[d] = max(c, key=lambda t: (c[t], seen[t]))
     acs = {}
     for r in rows:
         if r.get("ac"):
@@ -880,7 +1026,7 @@ def schedule_pattern(hist_list, now=None, weeks=4):
     past = [r for r in rows if r["s"] <= now]
     span_days = (now - min(r["s"] for r in past)) / 86400 if past else 0
     per_week = (min(round(len(past) * 7 / span_days), 7) if span_days >= 6.5 else None)
-    return {"wd": wd, "time": typical, "ac": (max(acs.items(), key=lambda kv: kv[1])[0] if acs else ""),
+    return {"wd": wd, "time": typical, "bywd": bywd, "ac": (max(acs.items(), key=lambda kv: kv[1])[0] if acs else ""),
             "dur": (dur[len(dur) // 2] if dur else None), "per_week": per_week, "seen": len(rows),
             "since": min(r["s"] for r in rows)}
 
@@ -995,6 +1141,13 @@ def collect(log=print, now=None, network=True):
                 meta["sources"]["fr24_hist"] = {"ok": False, "fetched": now, "err": str(e)[:120]}
                 log(f"  flights history {k}: {e}")
             time.sleep(1.5)
+
+    try:
+        fixed = repair_history(hist)
+        if fixed:
+            log(f"  flights history: {fixed} rows cleaned")
+    except Exception as e:                           # never fatal
+        log(f"  !! flights history repair: {e}")
 
     try:
         _save(HISTORY_PATH, hist)
