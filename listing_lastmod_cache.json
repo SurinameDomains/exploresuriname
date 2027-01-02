@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "7f3f9cec0f94bcb924399624cb19a9d0",
+    "hash": "f104c3ddc8dfcaeb54521c160ff5c06c",
     "date": "2027-01-02",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "92a5b5f5e2b0debfe755f2d68fcbf2af",
+    "hash": "7a9cfcf7571e8319533d698d33106a75",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,22 +24,22 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "4b3d77e1616103dcf9017d9fd77bdde8",
+    "hash": "ef80b67663f5c7cdc512b424c4ac85dc",
     "date": "2027-01-02",
     "v": 3
   },
   "static:services.html": {
-    "hash": "100119a6f84855a5510182568ab2eda9",
+    "hash": "1066b2e5d63b6a8abf5ee9d7c8e764b3",
     "date": "2027-01-02",
     "v": 3
   },
   "static:currency.html": {
-    "hash": "7e98220db5548cb61cde47d6d0ee34b9",
+    "hash": "fabc16034224f9a7b23bf4d3ac978a43",
     "date": "2027-01-02",
     "v": 3
   },
   "static:flights.html": {
-    "hash": "e54df2cbaad321225cb03df9501e4d94",
+    "hash": "c8fbe09268700acb2c902314ecbfc8b8",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "c1fd1f9df649d532de8910e24cf91c9e",
+    "hash": "91b3a241729bc45198685dba1bdf3c9f",
     "date": "2027-01-02",
     "v": 3
   },
@@ -2652,7 +2652,7 @@
     "v": 3
   },
   "grounded-botanical-studio": {
-    "hash": "75e63048376d384b816d73e40c8d91ee",
+    "hash": "1c464268874f87e748138647a19a2f69",
     "date": "2027-01-02",
     "v": 3
   },
@@ -2940,13 +2940,13 @@
     "v": 3
   },
   "jage-caffe": {
-    "hash": "ec65207202f77bd4bdeb04165a7756c1",
-    "date": "2026-12-31",
+    "hash": "9f9aa2a396012eb859fe68b351b978bd",
+    "date": "2027-01-02",
     "v": 3
   },
   "jage-caffe-2": {
-    "hash": "fe8acdc6c67de35f1fd00d7a7fce4a46",
-    "date": "2026-12-31",
+    "hash": "c46fdf1c76c0e22f61202dc3a0f4f413",
+    "date": "2027-01-02",
     "v": 3
   },
   "jjs-place-zuid": {
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "faec82e29e03c9c3a94267a21236e262",
+    "hash": "8c3c724988342ebc0d73078fb2199289",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "5539fe9489af6bd7ecffd302018ee3f0",
+    "hash": "2a61cfafd11e939f6e81f6b384a18799",
     "date": "2027-01-02",
     "v": 3
   },
@@ -4283,8 +4283,8 @@
     "v": 3
   },
   "hugo-boss-ims": {
-    "hash": "8e1ff047dfbf69325c80533fde8b7124",
-    "date": "2026-12-31",
+    "hash": "1869ffbe136f4beee164b5fa6ac71d4c",
+    "date": "2027-01-02",
     "v": 3
   },
   "intertravel": {
@@ -34472,7 +34472,7 @@
     "v": 3
   },
   "static:flight-gum41": {
-    "hash": "54fa3c0dcd20f32eaac0cca0a0f176cd",
+    "hash": "fb07181fc66b64ae9a19a8df9fcce50a",
     "date": "2027-01-02",
     "v": 3
   },
@@ -36068,7 +36068,7 @@
     "date": "2026-12-20"
   },
   "static:flight-w12491": {
-    "hash": "8663523b61efa2dc71362f8a803f6a32",
+    "hash": "f9f80e4c4d26b44fa20543b9c428b406",
     "date": "2027-01-02",
     "v": 3
   },
@@ -38728,6 +38728,132 @@
   },
   "gow2-coronie": {
     "hash": "45d0c76c492545da6f77d8f0a1ddfad0",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "bbm-ims": {
+    "hash": "33c34429a69784bc40dc980200a92a0a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "mango-suriname": {
+    "hash": "0eb3b497dc824c2b0077d6256e97e91f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "carmen-steffens-suriname": {
+    "hash": "7f582a76d3eb856caad456a8c526e055",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "jack-jones-ims": {
+    "hash": "40c77ac173c2e56f3c1b128d761c97f6",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "skechers-ims": {
+    "hash": "7974d1a63985a67d2d1287760cf98550",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kidz-suriname": {
+    "hash": "88ef52f918306e6292c6345e7c0e8037",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "adore-suriname": {
+    "hash": "4a26bda4bff9fcc53d63ef3810129b7c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "cx-jewelry": {
+    "hash": "343c2cc0a2dd2aed6ef6906d28baee5c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "dk-beauty-salon": {
+    "hash": "f8a9b14483c7d38177573e860d0daf9a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "birkenstock-suriname": {
+    "hash": "264fc57d623da79fde149b1317616f74",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "swarovski-suriname": {
+    "hash": "1f89549d383d2d788856778e94c88963",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "o-boticario-suriname": {
+    "hash": "69d28a3b34368d095a71461984379f44",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "art-and-jewels-from-colombia-ims": {
+    "hash": "d0ee69a8346836332b932586d1181e9a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "mini-market-ims": {
+    "hash": "eb7a94e517fb46f43197de51fc93ff74",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "baron-liquors": {
+    "hash": "fa6f16e34b7ff45b2622bdc5caf2ed2d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gastrobar-zen": {
+    "hash": "07ca771274fcc1b358bf6d6d2b558873",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sabores-da-amazonia-ice-cream": {
+    "hash": "e415d8e8b02b1a3f6c0df838175b145b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "pannenkoekje-hoekje": {
+    "hash": "824e942eee78697ae4f5e0d0a1245ddd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-shoarma-box": {
+    "hash": "4e49e99edcb4bebd2dbe306debc29323",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "levis-ims": {
+    "hash": "5932871f28788642c5b2ee18c1503c84",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "skystream-aviation": {
+    "hash": "b0d4b3423d83c33850ac57a9f6538e18",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
