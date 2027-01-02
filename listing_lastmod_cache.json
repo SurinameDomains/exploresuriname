@@ -1,21 +1,21 @@
 {
   "static:index.html": {
-    "hash": "6df2f3e6fdd4603be0b6fa722545e4eb",
+    "hash": "20f38951b99509407eeb8d0555091a05",
     "date": "2027-01-01",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "d2d54ebcbfe9797a1d9ff209aee2109a",
+    "hash": "6a2130e5e1da4442b49c8f221331478d",
     "date": "2027-01-01",
     "v": 3
   },
   "static:hotels.html": {
-    "hash": "538476c12617a850041ceedfafdfd7e8",
+    "hash": "2bc7f29821ec6933b9e742dca56a8ad9",
     "date": "2027-01-01",
     "v": 3
   },
   "static:activities.html": {
-    "hash": "8d70294181a49e01f8b0b027137be898",
+    "hash": "7cd781ed5a13cc5dc5e64b9df4cbf2a7",
     "date": "2027-01-01",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "bb0e566311273f5a991d0a1011931542",
+    "hash": "4dd4298bac5b53ff6fa1fd63bb452f99",
     "date": "2027-01-01",
     "v": 3
   },
   "static:services.html": {
-    "hash": "409a69ebc79653010a182394a28171aa",
+    "hash": "2b5f77cfd1e0a32323375bf38fb6a077",
     "date": "2027-01-01",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "7c1666d9f3be75746d1ad722ef0ec565",
+    "hash": "9b64cfe87b48f2fb5e6e62133a345ff2",
     "date": "2027-01-01",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "08e824bff9b711724c5a74bb32b47102",
+    "hash": "a51525cf85122bab67fa7725f1e96b81",
     "date": "2027-01-01",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "c8c2ab985a7ccf158cd0a233c12eb1f0",
+    "hash": "d76bbe8fb15dd3717e2aa1bbc26ea93b",
     "date": "2027-01-01",
     "v": 3
   },
@@ -332,7 +332,7 @@
     "v": 3
   },
   "kirpalani": {
-    "hash": "80a34d7b75afe14439d560aa49628bf7",
+    "hash": "752d204c9388228f76711e6a5c2a9104",
     "date": "2027-01-01",
     "v": 3
   },
@@ -518,8 +518,8 @@
     "date": "2026-06-12"
   },
   "surinam-airways": {
-    "hash": "c31200e14837bdb6d2a28dacfc109f59",
-    "date": "2026-12-31",
+    "hash": "9e3fce27d76408d63b511ff6bd7b2879",
+    "date": "2027-01-01",
     "v": 3
   },
   "sushi-ya": {
@@ -538,8 +538,8 @@
     "v": 3
   },
   "taman-indah-resort": {
-    "hash": "d2fd909981cc67472a4d5b12b794729b",
-    "date": "2026-12-31",
+    "hash": "e9f00bc038eb69349fe843bda14dcf07",
+    "date": "2027-01-01",
     "v": 3
   },
   "the-beauty-bar": {
@@ -628,8 +628,8 @@
     "v": 3
   },
   "yoga-peetha-happiness-centre": {
-    "hash": "eb00b99d63a898be569682ad2c4a8a9d",
-    "date": "2026-12-31",
+    "hash": "570da29a6de5d61c1c021c26d016f53e",
+    "date": "2027-01-01",
     "v": 3
   },
   "zeelandia-suites": {
@@ -663,8 +663,8 @@
     "v": 3
   },
   "kabalebo-nature-resort": {
-    "hash": "088ded375d5d4293d2e452a8bb996f41",
-    "date": "2026-12-31",
+    "hash": "e2e01e655649bc0335ab0a28a2177b0b",
+    "date": "2027-01-01",
     "v": 3
   },
   "kimboto": {
@@ -813,8 +813,8 @@
     "v": 3
   },
   "coffee-mama": {
-    "hash": "ee8a6433eed96d038890c865cbbb3e35",
-    "date": "2026-12-31",
+    "hash": "85e10c0eb21888efecae3e3bf6cd3e2f",
+    "date": "2027-01-01",
     "v": 3
   },
   "cy-coffee": {
@@ -953,7 +953,7 @@
     "v": 3
   },
   "mcdonalds-hermitage-mall": {
-    "hash": "bb9d420152a188fa45cfefe63c813916",
+    "hash": "7bc5d6e35ea5bf2347a7e1f109707238",
     "date": "2027-01-01",
     "v": 3
   },
@@ -1183,8 +1183,8 @@
     "v": 3
   },
   "tasty-fresh-food-coffee-bar": {
-    "hash": "1bf6ade889b4bff5f0cfc121f4ad3ff2",
-    "date": "2026-12-31",
+    "hash": "82921e1fc1f85bcd2c70169014191a62",
+    "date": "2027-01-01",
     "v": 3
   },
   "the-bakery-house": {
@@ -1243,17 +1243,17 @@
     "v": 3
   },
   "kirpalani-domineestraat": {
-    "hash": "696cbdef63ccd333668a715da3d38045",
+    "hash": "de450bf28010f3dc5cc913847a05b99e",
     "date": "2027-01-01",
     "v": 3
   },
   "kirpalani-maagdenstraat": {
-    "hash": "b6e11dcc5e7436e81398f47f9e7dd3cf",
+    "hash": "8fb6e38eddd0af5f8115745f1153a05a",
     "date": "2027-01-01",
     "v": 3
   },
   "kirpalani-super-store": {
-    "hash": "8acd852ec00234bcff988b4bee49f88f",
+    "hash": "5b15144eb822c50614c012224f61b979",
     "date": "2027-01-01",
     "v": 3
   },
@@ -1313,18 +1313,18 @@
     "v": 3
   },
   "digital-world-hermitage-mall": {
-    "hash": "538c811dab250a82ea0807d31dbe69ea",
-    "date": "2026-12-31",
+    "hash": "4d988a31b19cc7862aaf5e6c2df4e7cf",
+    "date": "2027-01-01",
     "v": 3
   },
   "digital-world-ims": {
-    "hash": "2670959f831ebbe5f75e4ded5006cd03",
-    "date": "2026-12-31",
+    "hash": "9a8d5a30d91668e2f96a8944c58ee3a9",
+    "date": "2027-01-01",
     "v": 3
   },
   "digital-world-maretraite-mall": {
-    "hash": "83c1a43c4f287ed9cb5ff6bde45d07d3",
-    "date": "2026-12-31",
+    "hash": "b5ff7d2859a9fa5a07fb14ee1d1bdc76",
+    "date": "2027-01-01",
     "v": 3
   },
   "digital-world-maretraite-mall-2": {
@@ -2049,7 +2049,7 @@
     "v": 3
   },
   "satyam-holidays": {
-    "hash": "97ee8fa21eceb2dbf837bd1ca20403e9",
+    "hash": "9a89f93df529f1e29df8bda171ffd109",
     "date": "2027-01-01",
     "v": 3
   },
@@ -2084,8 +2084,8 @@
     "v": 3
   },
   "fish-finder-fishing-and-outdoors": {
-    "hash": "c0ea38a46f78c11768190252b0b0a22c",
-    "date": "2026-12-31",
+    "hash": "42cf9f9c07bb53899bf6b937c21d7c32",
+    "date": "2027-01-01",
     "v": 3
   },
   "4r-gym": {
@@ -2113,7 +2113,7 @@
     "v": 3
   },
   "fit-factory": {
-    "hash": "ac1b48789a182d05ed8d9deb1d24ba73",
+    "hash": "a2131bdf30778d6b00c0b67cc9b41a00",
     "date": "2027-01-01",
     "v": 3
   },
@@ -2357,13 +2357,13 @@
     "v": 3
   },
   "qsi-international-school-of-suriname": {
-    "hash": "b9cfc24a34a3c0efd7831279bc668f71",
-    "date": "2026-12-31",
+    "hash": "3ec858ddee5d5f05bb733090c6fb485e",
+    "date": "2027-01-01",
     "v": 3
   },
   "fhr-lim-a-po-institute-for-higher-education": {
-    "hash": "4492213ce2eacd59f5b45fe7c6a976c3",
-    "date": "2026-12-31",
+    "hash": "509185f9c96ccefa40218943193de29b",
+    "date": "2027-01-01",
     "v": 3
   },
   "international-academy-of-suriname": {
@@ -2532,8 +2532,8 @@
     "v": 3
   },
   "dream-clean-suriname": {
-    "hash": "8cc9cb28140cdaa06f5ca6b93d328abe",
-    "date": "2026-12-31",
+    "hash": "02255e0a6ed1212399c547b40f93ebf4",
+    "date": "2027-01-01",
     "v": 3
   },
   "djo-cleaning-service": {
@@ -3063,8 +3063,8 @@
     "v": 3
   },
   "nr-1-spot": {
-    "hash": "e4d46fb3a13d38958a0197452252340a",
-    "date": "2026-12-31",
+    "hash": "968bd0bc39de9cdaac60812e16e374bb",
+    "date": "2027-01-01",
     "v": 3
   },
   "orchid": {
@@ -3072,8 +3072,8 @@
     "date": "2026-10-01"
   },
   "pandie": {
-    "hash": "30a43f4b635b246ce1303e8ed9cc48d4",
-    "date": "2026-12-31",
+    "hash": "e884db5fb51c298ed4f9574e60a0400f",
+    "date": "2027-01-01",
     "v": 3
   },
   "paramaribo-princess-casino": {
@@ -3574,8 +3574,8 @@
     "v": 3
   },
   "theater-thalia": {
-    "hash": "25e063b95d171de56c1c4792cc5d43e8",
-    "date": "2026-12-14",
+    "hash": "8454e6d3eeaabc9564a0d10041205364",
+    "date": "2027-01-01",
     "v": 3
   },
   "activity-jungle-trekking": {
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "f17743a481bbbea36451c528febcccbd",
+    "hash": "3290564294b827b5101f93894f199641",
     "date": "2027-01-01",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "ed3b7ae5579d548aabbb4e25be645c6e",
+    "hash": "94ac6dbaaaa77f36c6c251a0a0f209ed",
     "date": "2027-01-01",
     "v": 3
   },
@@ -4194,8 +4194,8 @@
     "date": "2026-10-15"
   },
   "green-village-resort": {
-    "hash": "23ad758594ea1cb55f822bc23b2e59a2",
-    "date": "2026-12-31",
+    "hash": "811137e5ac7a879c79e52d1a4a7b7fa5",
+    "date": "2027-01-01",
     "v": 3
   },
   "greentour": {
@@ -4555,8 +4555,8 @@
     "v": 3
   },
   "pristine-rainforest-tours": {
-    "hash": "ed74e9c7e4c311c74becd0b7c7355c8c",
-    "date": "2026-12-31",
+    "hash": "02cd3d3e979883b8f8a2b07cda347cbe",
+    "date": "2027-01-01",
     "v": 3
   },
   "q-inn-boutique-hotel-paramaribo": {
@@ -4764,8 +4764,8 @@
     "v": 3
   },
   "suriname-tuk-tuk-tours": {
-    "hash": "009b7cc25162d526f724c1419958a5b4",
-    "date": "2026-12-31",
+    "hash": "af6d832941a9beb97a90b6f9d89b50ba",
+    "date": "2027-01-01",
     "v": 3
   },
   "suriname-tulip-hotel": {
@@ -5234,7 +5234,7 @@
     "v": 3
   },
   "friendly-cab-suriname": {
-    "hash": "1d6b4bc9ca4a3e8744ba0e1cecd91af5",
+    "hash": "0a972e0857d0cb6adff29c43fceb4597",
     "date": "2027-01-01",
     "v": 3
   },
@@ -5388,8 +5388,8 @@
     "v": 3
   },
   "adex-nv": {
-    "hash": "c59e9d97bd77afaf63ddd7535e2d6945",
-    "date": "2026-12-31",
+    "hash": "44d9e11e43a770f31763a462d67dfa3c",
+    "date": "2027-01-01",
     "v": 3
   },
   "advanced-geodetic-solutions": {
@@ -6025,7 +6025,7 @@
     "v": 3
   },
   "dian-tong-bouwmaterial": {
-    "hash": "2ef5312eafce63949cdd8c06b9025efd",
+    "hash": "98217be50cdf5761827613f20c4691d9",
     "date": "2027-01-01",
     "v": 3
   },
@@ -6448,7 +6448,7 @@
     "v": 3
   },
   "imit-suriname": {
-    "hash": "da3462356be0c71de1a9372093d3f91a",
+    "hash": "3d87273a2d38020540702084af3e336c",
     "date": "2027-01-01",
     "v": 3
   },
@@ -6568,8 +6568,8 @@
     "v": 3
   },
   "japan-motors": {
-    "hash": "dc9d059d9b4c67eb4df8dd1546a9eed6",
-    "date": "2026-12-31",
+    "hash": "4a2e1365784ac2a0025369ca38f8140b",
+    "date": "2027-01-01",
     "v": 3
   },
   "jd-building-civil-works": {
@@ -6698,8 +6698,8 @@
     "v": 3
   },
   "kuldipsingh-oilfield-services-nv": {
-    "hash": "f07b4a277c3a356900e0048a5d8557e0",
-    "date": "2026-12-31",
+    "hash": "1ff43eb52399f9b3bb4937f744dbd3f0",
+    "date": "2027-01-01",
     "v": 3
   },
   "kuldipsingh-total-concrete-nv": {
@@ -6807,7 +6807,7 @@
     "v": 3
   },
   "matesa-tegels": {
-    "hash": "364f96f29b2b2ef82df6e801c4af6336",
+    "hash": "88a11b98f24bbb8dce53ecff99cdee36",
     "date": "2027-01-01",
     "v": 3
   },
@@ -6881,7 +6881,7 @@
     "v": 3
   },
   "mirosso": {
-    "hash": "56f86ebdef33ef67cc03ff934c7e0a14",
+    "hash": "6f2c25f85e427150eeb9bde8994b9625",
     "date": "2027-01-01",
     "v": 3
   },
@@ -7225,8 +7225,8 @@
     "v": 3
   },
   "oso-nanga-djari-nv": {
-    "hash": "997794a6b7f9a04bf3c032c41e64625b",
-    "date": "2026-12-31",
+    "hash": "0b0e539581f615a68714790af5f2e0e0",
+    "date": "2027-01-01",
     "v": 3
   },
   "ox88-it-solutions": {
@@ -7636,7 +7636,7 @@
     "v": 3
   },
   "ska-solution": {
-    "hash": "d6a304d097c154298333e32625fdfeac",
+    "hash": "27de799688bb4e5a29477d2bf8d9f233",
     "date": "2027-01-01",
     "v": 3
   },
@@ -7796,8 +7796,8 @@
     "v": 3
   },
   "suriname-guyana-chamber-of-commerce": {
-    "hash": "047893ade37f462a5429850c630e7437",
-    "date": "2026-12-31",
+    "hash": "64fc1f1b322aa3cd130705ae8e3824e7",
+    "date": "2027-01-01",
     "v": 3
   },
   "suriname-hospitality-and-tourism-training-centre-shttc": {
@@ -7870,8 +7870,8 @@
     "v": 3
   },
   "terzol-vastgoed-nv": {
-    "hash": "40335908baa60187fbc081a534b32231",
-    "date": "2026-12-31",
+    "hash": "88367e13c70abd0e5763a7c8b02912b7",
+    "date": "2027-01-01",
     "v": 3
   },
   "the-ramada-rooftop-lounge-bar": {
@@ -8108,8 +8108,8 @@
     "date": "2026-10-01"
   },
   "xinli-glas-aluminium": {
-    "hash": "4dd589d26abefc2928f9ef2e9ade51ed",
-    "date": "2026-12-31",
+    "hash": "f180c9324438f697e45bc1f46349862e",
+    "date": "2027-01-01",
     "v": 3
   },
   "xinli-wood-processing": {
@@ -35892,7 +35892,7 @@
     "v": 3
   },
   "static:flight-kl268": {
-    "hash": "e954b54fadf359890a620d4ee18d8b06",
+    "hash": "0f501c6fc33f0ff096fd5a4987a1d7ea",
     "date": "2027-01-01",
     "v": 3
   },
@@ -37397,8 +37397,8 @@
     "first_seen": "2026-12-31"
   },
   "prosco-nv": {
-    "hash": "818ec25bd0b5347748ca3217906160c8",
-    "date": "2026-12-31",
+    "hash": "c4b976d5c7761d21e924f21f24352aa9",
+    "date": "2027-01-01",
     "v": 3,
     "first_seen": "2026-12-31"
   },
@@ -37673,8 +37673,8 @@
     "first_seen": "2026-12-31"
   },
   "medilab": {
-    "hash": "c5f93a9bd4fd94d4a04954340bcb7783",
-    "date": "2026-12-31",
+    "hash": "50af342f2935d59a46fc3258453124e4",
+    "date": "2027-01-01",
     "v": 3,
     "first_seen": "2026-12-31"
   },
@@ -37747,5 +37747,11 @@
     "hash": "d03794f73dcbc15a9ce94f3c1672aaed",
     "date": "2027-01-01",
     "v": 3
+  },
+  "digital-world-saramaccastraat": {
+    "hash": "1216ec3cb174a3b1f90dca710bbd24b8",
+    "date": "2027-01-01",
+    "v": 3,
+    "first_seen": "2027-01-01"
   }
 }
