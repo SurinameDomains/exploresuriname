@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "9baec986cb590a7d526d66fea13703ce",
+    "hash": "bf49d44096bedbb2cb82f8d60c969ca3",
     "date": "2027-01-02",
     "v": 3
   },
@@ -29,22 +29,22 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "52d6535f19046c61bc95bbed4272c885",
+    "hash": "56e594e5a5b02cddfa1788e6182bd003",
     "date": "2027-01-02",
     "v": 3
   },
   "static:currency.html": {
-    "hash": "0e44fdb8fe8033318d352b01de38d711",
-    "date": "2026-12-31",
+    "hash": "7e98220db5548cb61cde47d6d0ee34b9",
+    "date": "2027-01-02",
     "v": 3
   },
   "static:flights.html": {
-    "hash": "c5d8448900a3c4d5dcd3bcd161fc901d",
+    "hash": "fb10ad849f2449568550f41bf01b9664",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "a11d2b8f3f4a8a89f9065b7c43a79876",
+    "hash": "76f12b1f5c248420b774e41e84ddf67f",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "d14b195f34c47ded791958f0da5cfeba",
+    "hash": "74d54a79b8e72787b27caef2b6e35679",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "7ebe1f10e6a79fd0357a5e1766d02ea7",
+    "hash": "faec82e29e03c9c3a94267a21236e262",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "9eecb9b39de4cbc17a941fc1c9f624c5",
+    "hash": "ba890784abd6a671b1d3448158746b4a",
     "date": "2027-01-02",
     "v": 3
   },
@@ -37715,8 +37715,8 @@
     "first_seen": "2027-01-01"
   },
   "hj-exchange": {
-    "hash": "f02dfda0711130b8241c9e853c082edb",
-    "date": "2027-01-01",
+    "hash": "3f6d9ea4afb07f671ead913945e4ac8e",
+    "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-01"
   },
@@ -38500,6 +38500,42 @@
   },
   "joy-supermarket": {
     "hash": "69ecf1867ea7899b79d592b912e71aa0",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "central-money-exchange": {
+    "hash": "802c834310b49218a1b40a802efc2306",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "cme-drive-thru": {
+    "hash": "5cb7afedcc046e9ab304dea0475b14aa",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sunedo-wisselkantoor": {
+    "hash": "dc7c4055cb4a3525df7e71660f066dc5",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "multi-track-exchange": {
+    "hash": "316500a2a0f864297309c3a7dc02103e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "imt-western-union": {
+    "hash": "ef8516eae521be578e8d072cbcaff125",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "eight-tails-dog-and-cat-clinic": {
+    "hash": "3f8504fe57479f3e1f834955c77d57a3",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
