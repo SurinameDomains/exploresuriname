@@ -1,21 +1,21 @@
 {
   "static:index.html": {
-    "hash": "4ac96df43ff861dd70c942a0c18ebcd8",
+    "hash": "6fc234ad0413882ff394dc2fa1f4a484",
     "date": "2027-01-02",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "489d2d36380105288c151c6301f38e5c",
+    "hash": "e32fb87fb2b2d2066991ea2fcc92cecc",
     "date": "2027-01-02",
     "v": 3
   },
   "static:hotels.html": {
-    "hash": "ee65c6cc95878204b860ec88d96c1cec",
+    "hash": "b82ffdaad9a0e2bedbe5d8a93ebe4cf6",
     "date": "2027-01-02",
     "v": 3
   },
   "static:activities.html": {
-    "hash": "5d65291ea3c8b77e44ef49c43614566d",
+    "hash": "7aa30f20cfacad164a21456ddb39c33c",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "2a4487a9c474db083d019a59c9909ec1",
+    "hash": "2b5a6667bdba7528d4475e456eb16690",
     "date": "2027-01-02",
     "v": 3
   },
   "static:services.html": {
-    "hash": "c66cdfa146249bfc537073433ad8b0f8",
+    "hash": "9a9f3ffc1e3179a9c4cf58748507eaf9",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,7 +39,7 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "57133c3b4e5bdb697e70c38dc3e6b3e0",
+    "hash": "85ca5f2ae0665ad52092eab92d02eb6d",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "d31a2ff199741a9c1289c39523eaa5a8",
+    "hash": "bd39af5e3416d63b57bfb3e122c9c971",
     "date": "2027-01-02",
     "v": 3
   },
@@ -543,7 +543,7 @@
     "v": 3
   },
   "the-beauty-bar": {
-    "hash": "b19f92eb490090bc67c3dde58c7158e6",
+    "hash": "07097a362fc05f12b4b1ce0ae6906f59",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3748,7 +3748,7 @@
     "date": "2026-06-12"
   },
   "static:events.html": {
-    "hash": "2069367f9bfcb822ab6222ba472b230b",
+    "hash": "e9040ec9f1ebff46c8cb467e622e5b8a",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "b2847c358c3817df9436f2e2da9705a5",
+    "hash": "74824b825ee85fd9894d63bb8b6ea052",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34047,7 +34047,7 @@
     "v": 3
   },
   "static:events-this-weekend": {
-    "hash": "55717b6fdfe71fe2cf7a42ee1c4c95ff",
+    "hash": "8414188fd85158bfd4feb695a1a16f53",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34477,7 +34477,7 @@
     "v": 3
   },
   "static:flight-gum42": {
-    "hash": "69c29635dc907ffd7318db351f7147e4",
+    "hash": "2352a5589d4cc2ec18a2e8995c9bdd02",
     "date": "2027-01-02",
     "v": 3
   },
@@ -35541,7 +35541,7 @@
     "v": 3
   },
   "static:events-march": {
-    "hash": "d2eddc3ca236e5f71ae8da762e15e562",
+    "hash": "df28d4be1065b016c930c310392878ce",
     "date": "2027-01-02",
     "v": 3
   },
@@ -35963,7 +35963,7 @@
     "date": "2026-12-10"
   },
   "static:events-january": {
-    "hash": "61681094f8dcfd12aa8f52a527190e42",
+    "hash": "8da64be8a5a23cce33cf05d43e57d970",
     "date": "2027-01-02",
     "v": 3
   },
@@ -36073,7 +36073,7 @@
     "v": 3
   },
   "static:flight-w12492": {
-    "hash": "2f3aede4230597ce3354e5e1314bce4b",
+    "hash": "ec659f207e7de8dad4dd05a9a9b6121b",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39135,12 +39135,210 @@
     "first_seen": "2027-01-02"
   },
   "static:event-soul-night-broki": {
-    "hash": "ff239beb2b4ce04c0e93bb943d790f5a",
+    "hash": "0f342cde31fee9399c910e23620a0b86",
     "date": "2027-01-02",
     "v": 3
   },
   "momentum-lease-rental-n-v": {
     "hash": "5971e341c977b681c92834addf8898b8",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "foodhub-suriname": {
+    "hash": "1bc232b521ad0b55aa8ca2bf49d6526b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "warung-chaz": {
+    "hash": "346b15ccfc7718bcd700f34de827aa7f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "uncle-robs-eethuis": {
+    "hash": "7561b551c2b7c09c8fa7dad7c99ace1e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "bamboo-lux-restaurant": {
+    "hash": "5a26d24b90f047e04e40bcbc8f379f22",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "biris-piri-piri": {
+    "hash": "a856a1f4b84343730a4eff3f75fb6681",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "best-baked-at-home": {
+    "hash": "a0f8179f3605ba6d28f258bdac8d8eab",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "club-100-suriname": {
+    "hash": "50be262e31ef15070ec513ae3bd9dcc8",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "lobi-lafu": {
+    "hash": "6946a456d6c7d9f2ea2b8b61d7e64d3b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "beauty-and-the-beat": {
+    "hash": "b76de733e007702bcf2ceff335bf62d7",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "giftedsar-beauty-studio": {
+    "hash": "4144d4288a010fa689f67b8099a8db18",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-plug-beauty-fashion": {
+    "hash": "5fd58289b2591d3a2662fe31eab1c0ed",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "beauty-institute-webecos": {
+    "hash": "192cd4cbe5ed360defd1640427064e76",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "auping-store-suriname": {
+    "hash": "46d36f429eb9f02aa4aac386ad678be0",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "happy-store-suriname": {
+    "hash": "934ce937ad234a8b50d765e52b5fad6e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "bibi-suriname": {
+    "hash": "2c4f9f3621d45509739a1d4ab66910ca",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "new-libanon-store": {
+    "hash": "d26cefee72a929fe0afddb1dee7b7eb2",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "i-love-su": {
+    "hash": "423ca13e77d73d61c2a17aa69905cd14",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "mr-phone-suriname": {
+    "hash": "8a16ce464fc064dd52798e036b327d16",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "digital-shop-suriname": {
+    "hash": "12d928130f278c2c7a9b35750b2bf4c8",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kids-mode-suriname": {
+    "hash": "1520280d5e83d9a69500380bc3157321",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kamaliyah-nickerie": {
+    "hash": "f5bf54d40bd514aa845db9b62a0d8338",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "shop-simpel-suriname": {
+    "hash": "9c88a09e0d8163a6ea2ec84a16629a68",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-bridal-garden-suriname": {
+    "hash": "6e11b37ab730b9f4c0404e75c9036729",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kids-fun-city-suriname": {
+    "hash": "e324ad8c9dc0a3b94da223c4791a7aed",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kidsclinic-paramaribo": {
+    "hash": "36804bf64fd653dced5eed38d3ecfe28",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-hotel-nanny-service": {
+    "hash": "afd574d1a94f3da1a3664e329f61a2bd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "thanayas-auto-airco": {
+    "hash": "f97b6dff8f1c084edaeebeb44e20bef9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "parsoe-autoverhuur": {
+    "hash": "974bf496ddb9c669f41a22431e53f29f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "blanche-marie-falls": {
+    "hash": "9b615748810773c85abda75ee3b4507c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kasikasima-mountain": {
+    "hash": "6a7e04dac4d7242880f308d1dde68553",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "matapica-beach": {
+    "hash": "e1da5ff56eecf3d189d7aefae543a039",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "warappa-creek": {
+    "hash": "f00931c87aa7c5f5f2bc0f063b50a345",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "werehpai-petroglyphs": {
+    "hash": "ac87bb5dafe4efb7cb65e8beff2d60a5",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
