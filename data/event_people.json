@@ -146,22 +146,6 @@
 "k": "artist",
 "n": "Andy Safado"
 },
-"artist:aptijd": {
-"e": {
-"pagara-estafette-lelydorp-2026-20261231": [
-"Pagara Estafette Lelydorp 2026",
-"2026-12-31",
-"2026-12-31"
-],
-"santigron-festival-comeback-prins-g-pangi-ed-20270102": [
-"Santigron Festival Comeback Prins G - Pangi Edition",
-"2027-01-02",
-"2027-01-02"
-]
-},
-"k": "artist",
-"n": "Aptijd"
-},
 "artist:aptijt": {
 "e": {
 "ala-nan-wan-festival-20261219": [
@@ -188,6 +172,16 @@
 "MP Tapyari",
 "2026-12-28",
 "2026-12-28"
+],
+"pagara-estafette-lelydorp-2026-20261231": [
+"Pagara Estafette Lelydorp 2026",
+"2026-12-31",
+"2026-12-31"
+],
+"santigron-festival-comeback-prins-g-pangi-ed-20270102": [
+"Santigron Festival Comeback Prins G - Pangi Edition",
+"2027-01-02",
+"2027-01-02"
 ],
 "tap-yari-fest-colour-cup-edition-20261231": [
 "Tap Yari Fest - Colour Cup Edition",
@@ -268,34 +262,22 @@
 "k": "artist",
 "n": "Asylum en 5plus"
 },
-"artist:avion-boys": {
-"e": {
-"santigron-festival-comeback-prins-g-pangi-ed-20270102": [
-"Santigron Festival Comeback Prins G - Pangi Edition",
-"2027-01-02",
-"2027-01-02"
-]
-},
-"k": "artist",
-"n": "Avion Boys"
-},
-"artist:avion-boyz": {
-"e": {
-"loyal-fest-20261230": [
-"Loyal Fest",
-"2026-12-30",
-"2026-12-30"
-]
-},
-"k": "artist",
-"n": "Avion Boyz"
-},
 "artist:avionboyz": {
 "e": {
 "bigi-opo-yari-pangi-festival-20270103": [
 "Bigi Opo Yari Pangi Festival",
 "2027-01-03",
 "2027-01-03"
+],
+"loyal-fest-20261230": [
+"Loyal Fest",
+"2026-12-30",
+"2026-12-30"
+],
+"santigron-festival-comeback-prins-g-pangi-ed-20270102": [
+"Santigron Festival Comeback Prins G - Pangi Edition",
+"2027-01-02",
+"2027-01-02"
 ]
 },
 "k": "artist",
@@ -415,13 +397,7 @@
 "All-White Old-Skool Ripped Jeans Party: X-Mass Edition",
 "2026-12-25",
 "2026-12-25"
-]
-},
-"k": "artist",
-"n": "Booster and The Message Band"
-},
-"artist:booster-and-tmb": {
-"e": {
+],
 "tap-yari-fest-colour-cup-edition-20261231": [
 "Tap Yari Fest - Colour Cup Edition",
 "2026-12-31",
@@ -429,7 +405,7 @@
 ]
 },
 "k": "artist",
-"n": "Booster & TMB"
+"n": "Booster & The Message Band"
 },
 "artist:bose-krioro": {
 "e": {
@@ -557,13 +533,7 @@
 "Owru Yari Party at Het Park",
 "2026-12-31",
 "2026-12-31"
-]
-},
-"k": "artist",
-"n": "Carlos Aaron"
-},
-"artist:carlos-aron": {
-"e": {
+],
 "welkomsparty-sabakoe-45-jaar-kaseko-20261226": [
 "Welkomsparty Sabakoe: 45 jaar kaseko",
 "2026-12-26",
@@ -571,7 +541,7 @@
 ]
 },
 "k": "artist",
-"n": "Carlos Aron"
+"n": "Carlos Aaron"
 },
 "artist:cava": {
 "e": {
@@ -639,17 +609,6 @@
 "k": "artist",
 "n": "Cobra Jack"
 },
-"artist:cojunto-pomos": {
-"e": {
-"owru-yari-party-20261231": [
-"Owru Yari Party at Het Park",
-"2026-12-31",
-"2026-12-31"
-]
-},
-"k": "artist",
-"n": "Cojunto Pomos"
-},
 "artist:conjunto-pomos": {
 "e": {
 "end-of-the-year-kaseko-live-broki-20261230": [
@@ -666,6 +625,11 @@
 "Kaseko countdown @Broki",
 "2026-12-29",
 "2026-12-29"
+],
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
 ]
 },
 "k": "artist",
@@ -677,6 +641,11 @@
 "Difrenti Kimona Party",
 "2026-12-25",
 "2026-12-25"
+],
+"douane-owu-yari-fesa-20261229": [
+"Douane Owu Yari Fesa",
+"2026-12-29",
+"2026-12-29"
 ],
 "mp-tapyari-20261228": [
 "MP Tapyari",
@@ -701,17 +670,6 @@
 },
 "k": "artist",
 "n": "Corona Band"
-},
-"artist:coronaband": {
-"e": {
-"douane-owu-yari-fesa-20261229": [
-"Douane Owu Yari Fesa",
-"2026-12-29",
-"2026-12-29"
-]
-},
-"k": "artist",
-"n": "Coronaband"
 },
 "artist:cosmo-stars": {
 "e": {
@@ -871,17 +829,6 @@
 "2026-12-25",
 "2026-12-25"
 ],
-"welcome-corona-band-20261218": [
-"Welcome Corona Band",
-"2026-12-18",
-"2026-12-18"
-]
-},
-"k": "artist",
-"n": "Damaru & The Love Messengers"
-},
-"artist:damaru-and-tlm": {
-"e": {
 "latour-end-of-the-year-streetparty-part-2-20261227": [
 "Latour End of the Year Streetparty Part 2",
 "2026-12-27",
@@ -891,10 +838,15 @@
 "Tap Yari Fest - Colour Cup Edition",
 "2026-12-31",
 "2026-12-31"
+],
+"welcome-corona-band-20261218": [
+"Welcome Corona Band",
+"2026-12-18",
+"2026-12-18"
 ]
 },
 "k": "artist",
-"n": "Damaru & TLM"
+"n": "Damaru & The Love Messengers"
 },
 "artist:damsco": {
 "e": {
@@ -982,13 +934,7 @@
 "Brazilian Christmas Feast",
 "2026-12-25",
 "2026-12-25"
-]
-},
-"k": "artist",
-"n": "Dennis Sewberath Misser"
-},
-"artist:dennis-sewerath-misser": {
-"e": {
+],
 "let-s-dance-20261218": [
 "Let's Dance!",
 "2026-12-18",
@@ -996,7 +942,7 @@
 ]
 },
 "k": "artist",
-"n": "Dennis Sewerath Misser"
+"n": "Dennis Sewberath Misser"
 },
 "artist:derril": {
 "e": {
@@ -1130,6 +1076,11 @@
 },
 "artist:dj-crazy-needle": {
 "e": {
+"guyanese-chutney-soca-all-white-guyanese-chu": [
+"Guyanese Chutney Soca All White Guyanese Chutney Soca",
+"2026-12-29",
+"2026-12-29"
+],
 "nach-balliye-mania-5th-edition-biggest-bolly-20261227": [
 "Nach Balliye Mania 5th Edition - Biggest Bollywood Dance Party of the Year",
 "2026-12-27",
@@ -1148,17 +1099,6 @@
 },
 "k": "artist",
 "n": "DJ Crazy Needle"
-},
-"artist:dj-crazyneedle": {
-"e": {
-"guyanese-chutney-soca-all-white-guyanese-chu": [
-"Guyanese Chutney Soca All White Guyanese Chutney Soca",
-"2026-12-29",
-"2026-12-29"
-]
-},
-"k": "artist",
-"n": "DJ Crazyneedle"
 },
 "artist:dj-faried": {
 "e": {
@@ -1197,33 +1137,6 @@
 },
 "k": "artist",
 "n": "DJ G-Ralphy"
-},
-"artist:dj-gian-dani": {
-"e": {
-"party-night-with-kasimex-houseband-20261212": [
-"Party night with kasimex houseband",
-"2026-12-12",
-"2026-12-12"
-],
-"run-to-the-beat-2-0-20270109": [
-"Run to the Beat 2.0",
-"2027-01-09",
-"2027-01-09"
-]
-},
-"k": "artist",
-"n": "DJ Gian Dani"
-},
-"artist:dj-gini-grey": {
-"e": {
-"kwai-kresneti-streetparty-20261226": [
-"Kwai Kresneti Streetparty",
-"2026-12-26",
-"2026-12-26"
-]
-},
-"k": "artist",
-"n": "DJ Gini Grey"
 },
 "artist:dj-insane": {
 "e": {
@@ -1275,6 +1188,21 @@
 },
 "artist:dj-jerry-jay": {
 "e": {
+"70-80-90-s-xmas-edition-owru-yari-heads-up-20261223": [
+"70 80 90's Xmas Edition & Owru Yari Heads Up!",
+"2026-12-23",
+"2026-12-23"
+],
+"old-skool-20261230": [
+"Old Skool",
+"2026-12-30",
+"2026-12-30"
+],
+"old-skool-short-party-20261220": [
+"Old Skool Short Party",
+"2026-12-20",
+"2026-12-20"
+],
 "x-mas-celebrations-20261225": [
 "X-Mas Celebrations",
 "2026-12-25",
@@ -1283,17 +1211,6 @@
 },
 "k": "artist",
 "n": "DJ Jerry Jay"
-},
-"artist:dj-jerry-jay-on-fire": {
-"e": {
-"70-80-90-s-xmas-edition-owru-yari-heads-up-20261223": [
-"70 80 90's Xmas Edition & Owru Yari Heads Up!",
-"2026-12-23",
-"2026-12-23"
-]
-},
-"k": "artist",
-"n": "DJ Jerry Jay on Fire"
 },
 "artist:dj-jessy": {
 "e": {
@@ -1414,17 +1331,6 @@
 },
 "k": "artist",
 "n": "DJ PAC"
-},
-"artist:dj-phelix-ace": {
-"e": {
-"bollywood-ghar-afros-house-edition-20261219": [
-"Bollywood \"Ghar\" Afros House Edition",
-"2026-12-19",
-"2026-12-19"
-]
-},
-"k": "artist",
-"n": "DJ Phelix Ace"
 },
 "artist:dj-purry": {
 "e": {
@@ -1665,13 +1571,7 @@
 "Blues Brothers",
 "2026-12-12",
 "2026-12-12"
-]
-},
-"k": "artist",
-"n": "Eduwaiti"
-},
-"artist:eduwaiti-band": {
-"e": {
+],
 "let-the-holidays-begin-20261219": [
 "Let the Holidays Begin",
 "2026-12-19",
@@ -1679,7 +1579,7 @@
 ]
 },
 "k": "artist",
-"n": "Eduwaiti Band"
+"n": "Eduwaiti"
 },
 "artist:effe-anders": {
 "e": {
@@ -1717,6 +1617,11 @@
 "Tap Yari Fest - Colour Cup Edition",
 "2026-12-31",
 "2026-12-31"
+],
+"the-gold-x-mas-20261224": [
+"The Gold X-Mas",
+"2026-12-24",
+"2026-12-24"
 ]
 },
 "k": "artist",
@@ -1916,17 +1821,6 @@
 "k": "artist",
 "n": "Fernando"
 },
-"artist:ff-anders": {
-"e": {
-"the-gold-x-mas-20261224": [
-"The Gold X-Mas",
-"2026-12-24",
-"2026-12-24"
-]
-},
-"k": "artist",
-"n": "FF ANDERS"
-},
 "artist:flash-montana": {
 "e": {
 "new-year-s-party-at-t-vat-20270101": [
@@ -2063,6 +1957,16 @@
 "2026-12-24",
 "2026-12-24"
 ],
+"party-night-with-kasimex-houseband-20261212": [
+"Party night with kasimex houseband",
+"2026-12-12",
+"2026-12-12"
+],
+"run-to-the-beat-2-0-20270109": [
+"Run to the Beat 2.0",
+"2027-01-09",
+"2027-01-09"
+],
 "wavez-20261221": [
 "Wavez",
 "2026-12-21",
@@ -2116,6 +2020,11 @@
 },
 "artist:gini-grey": {
 "e": {
+"kwai-kresneti-streetparty-20261226": [
+"Kwai Kresneti Streetparty",
+"2026-12-26",
+"2026-12-26"
+],
 "tipsy-tuesday-20261215": [
 "Tipsy Tuesday",
 "2026-12-15",
@@ -2189,7 +2098,7 @@
 "k": "artist",
 "n": "Goodvibezz"
 },
-"artist:gowtu-money": {
+"artist:gowtu-moni": {
 "e": {
 "difrenti-kimona-party-20261225": [
 "Difrenti Kimona Party",
@@ -2200,13 +2109,7 @@
 "Douane Owu Yari Fesa",
 "2026-12-29",
 "2026-12-29"
-]
-},
-"k": "artist",
-"n": "Gowtu Money"
-},
-"artist:gowtu-moni": {
-"e": {
+],
 "mp-tapyari-20261228": [
 "MP Tapyari",
 "2026-12-28",
@@ -2226,13 +2129,7 @@
 "TAP YARI PRISIRI",
 "2026-12-13",
 "2026-12-13"
-]
-},
-"k": "artist",
-"n": "Gowtu Moni"
-},
-"artist:gowtu-monie": {
-"e": {
+],
 "welkom-in-su-kankantrie-december-tour-20261220": [
 "Welkom in SU: Kankantrie December Tour",
 "2026-12-20",
@@ -2240,7 +2137,7 @@
 ]
 },
 "k": "artist",
-"n": "Gowtu Monie"
+"n": "Gowtu Moni"
 },
 "artist:gustavo-mota": {
 "e": {
@@ -2291,28 +2188,17 @@
 "k": "artist",
 "n": "Highguest"
 },
-"artist:hot-fire": {
-"e": {
-"commissariaat-brokopondo-jaarafsluiting-fees-20261229": [
-"Commissariaat Brokopondo Jaarafsluiting Feest",
-"2026-12-29",
-"2026-12-29"
-],
-"welkom-beeka-sexi-muyee-neti-20261224": [
-"Welkom Beeka: Sexi Muyee Neti",
-"2026-12-24",
-"2026-12-24"
-]
-},
-"k": "artist",
-"n": "Hot Fire"
-},
 "artist:hotfire": {
 "e": {
 "bigi-opo-yari-pangi-festival-20270103": [
 "Bigi Opo Yari Pangi Festival",
 "2027-01-03",
 "2027-01-03"
+],
+"commissariaat-brokopondo-jaarafsluiting-fees-20261229": [
+"Commissariaat Brokopondo Jaarafsluiting Feest",
+"2026-12-29",
+"2026-12-29"
 ],
 "pakaa-pangi-feest-20261226": [
 "Pakaa & Pangi Feest",
@@ -2323,6 +2209,11 @@
 "Tapyari Djugu Djugu",
 "2026-12-29",
 "2026-12-29"
+],
+"welkom-beeka-sexi-muyee-neti-20261224": [
+"Welkom Beeka: Sexi Muyee Neti",
+"2026-12-24",
+"2026-12-24"
 ]
 },
 "k": "artist",
@@ -2587,28 +2478,6 @@
 "k": "artist",
 "n": "Jerry & Zafir"
 },
-"artist:jerry-jay": {
-"e": {
-"old-skool-short-party-20261220": [
-"Old Skool Short Party",
-"2026-12-20",
-"2026-12-20"
-]
-},
-"k": "artist",
-"n": "Jerry Jay"
-},
-"artist:jerryjay": {
-"e": {
-"old-skool-20261230": [
-"Old Skool",
-"2026-12-30",
-"2026-12-30"
-]
-},
-"k": "artist",
-"n": "JerryJay"
-},
 "artist:jessy": {
 "e": {
 "let-s-start-the-countdown-20261221": [
@@ -2712,19 +2581,13 @@
 "k": "artist",
 "n": "Kadensi"
 },
-"artist:kankantri": {
+"artist:kankantrie": {
 "e": {
 "balin-festival-20270109": [
 "Balin Festival",
 "2027-01-09",
 "2027-01-10"
-]
-},
-"k": "artist",
-"n": "Kankantri"
-},
-"artist:kankantrie": {
-"e": {
+],
 "douane-owu-yari-fesa-20261229": [
 "Douane Owu Yari Fesa",
 "2026-12-29",
@@ -2794,17 +2657,6 @@
 "2026-12-27",
 "2026-12-27"
 ],
-"winter-party-20261227": [
-"Winter Party",
-"2026-12-27",
-"2026-12-27"
-]
-},
-"k": "artist",
-"n": "Kasimex"
-},
-"artist:kasimex-houseband": {
-"e": {
 "owruyari-na-strati-20261231": [
 "OwruYari na Strati",
 "2026-12-31",
@@ -2814,10 +2666,15 @@
 "Party night with kasimex houseband",
 "2026-12-12",
 "2026-12-12"
+],
+"winter-party-20261227": [
+"Winter Party",
+"2026-12-27",
+"2026-12-27"
 ]
 },
 "k": "artist",
-"n": "Kasimex Houseband"
+"n": "Kasimex"
 },
 "artist:kater-karma": {
 "e": {
@@ -2933,6 +2790,11 @@
 },
 "artist:konsensi": {
 "e": {
+"kaseko-soul-party-20270109": [
+"Kaseko Soul Party",
+"2027-01-09",
+"2027-01-09"
+],
 "mp-tapyari-20261228": [
 "MP Tapyari",
 "2026-12-28",
@@ -2957,34 +2819,17 @@
 "k": "artist",
 "n": "Konsensi"
 },
-"artist:konsensie": {
-"e": {
-"kaseko-soul-party-20270109": [
-"Kaseko Soul Party",
-"2027-01-09",
-"2027-01-09"
-]
-},
-"k": "artist",
-"n": "Konsensie"
-},
-"artist:kries-ramkhelawan": {
-"e": {
-"sikandar-20270109": [
-"Sikandar",
-"2027-01-09",
-"2027-01-09"
-]
-},
-"k": "artist",
-"n": "Kries Ramkhelawan"
-},
 "artist:kriesh-ramkhelawan": {
 "e": {
 "mega-chutney-x-baithak-fest-2026-20261219": [
 "Mega Chutney x Baithak Fest 2026",
 "2026-12-19",
 "2026-12-19"
+],
+"sikandar-20270109": [
+"Sikandar",
+"2027-01-09",
+"2027-01-09"
 ]
 },
 "k": "artist",
@@ -3030,6 +2875,11 @@
 },
 "artist:la-rouge": {
 "e": {
+"bollywood-kawina-vibes-20261228": [
+"Bollywood Kawina Vibes",
+"2026-12-28",
+"2026-12-28"
+],
 "new-year-s-party-at-t-vat-20270101": [
 "New Year's Party at 't Vat",
 "2027-01-01",
@@ -3038,17 +2888,6 @@
 },
 "k": "artist",
 "n": "La Rouge"
-},
-"artist:larouge": {
-"e": {
-"bollywood-kawina-vibes-20261228": [
-"Bollywood Kawina Vibes",
-"2026-12-28",
-"2026-12-28"
-]
-},
-"k": "artist",
-"n": "Larouge"
 },
 "artist:lb-boys": {
 "e": {
@@ -3121,6 +2960,11 @@
 "Latour End of the Year Streetparty Part 2",
 "2026-12-27",
 "2026-12-27"
+],
+"mos-boy-party-3rd-edition-20261229": [
+"Mos Boy Party: 3rd Edition",
+"2026-12-29",
+"2026-12-29"
 ]
 },
 "k": "artist",
@@ -3136,17 +2980,6 @@
 },
 "k": "artist",
 "n": "Lil Young & Baad Jury"
-},
-"artist:lilvybz": {
-"e": {
-"mos-boy-party-3rd-edition-20261229": [
-"Mos Boy Party: 3rd Edition",
-"2026-12-29",
-"2026-12-29"
-]
-},
-"k": "artist",
-"n": "Lilvybz"
 },
 "artist:linda": {
 "e": {
@@ -3517,13 +3350,7 @@
 "Kwai Kresneti Streetparty",
 "2026-12-26",
 "2026-12-26"
-]
-},
-"k": "artist",
-"n": "MC Dani Minino"
-},
-"artist:mc-danni-minino": {
-"e": {
+],
 "wavez-20261221": [
 "Wavez",
 "2026-12-21",
@@ -3531,7 +3358,7 @@
 ]
 },
 "k": "artist",
-"n": "MC Danni Minino"
+"n": "MC Dani Minino"
 },
 "artist:mc-dust": {
 "e": {
@@ -3649,6 +3476,11 @@
 },
 "artist:mc-vuure": {
 "e": {
+"ala-nan-wan-festival-20261219": [
+"Ala Nan Wan Festival",
+"2026-12-19",
+"2026-12-19"
+],
 "all-white-old-skool-ripped-jeans-party-x-mas-20261225": [
 "All-White Old-Skool Ripped Jeans Party: X-Mass Edition",
 "2026-12-25",
@@ -3662,17 +3494,6 @@
 },
 "k": "artist",
 "n": "MC Vuure"
-},
-"artist:mc-vuurre": {
-"e": {
-"ala-nan-wan-festival-20261219": [
-"Ala Nan Wan Festival",
-"2026-12-19",
-"2026-12-19"
-]
-},
-"k": "artist",
-"n": "MC Vuurre"
 },
 "artist:mclaco": {
 "e": {
@@ -3712,34 +3533,22 @@
 "k": "artist",
 "n": "Mellak"
 },
-"artist:melodie-travellers": {
-"e": {
-"welkom-in-su-kankantrie-december-tour-20261220": [
-"Welkom in SU: Kankantrie December Tour",
-"2026-12-20",
-"2026-12-20"
-]
-},
-"k": "artist",
-"n": "Melodie Travellers"
-},
-"artist:melody-travelers": {
-"e": {
-"melody-travelers-uit-coronie-20261212": [
-"Melody Travelers Uit Coronie",
-"2026-12-12",
-"2026-12-12"
-]
-},
-"k": "artist",
-"n": "Melody Travelers"
-},
 "artist:melody-travellers": {
 "e": {
 "balin-festival-20270109": [
 "Balin Festival",
 "2027-01-09",
 "2027-01-10"
+],
+"melody-travelers-uit-coronie-20261212": [
+"Melody Travelers Uit Coronie",
+"2026-12-12",
+"2026-12-12"
+],
+"welkom-in-su-kankantrie-december-tour-20261220": [
+"Welkom in SU: Kankantrie December Tour",
+"2026-12-20",
+"2026-12-20"
 ]
 },
 "k": "artist",
@@ -3875,35 +3684,13 @@
 "k": "artist",
 "n": "NAKS"
 },
-"artist:naks-kaseko": {
-"e": {
-"naks-kaseko-loco-met-pila-wan-prisiri-met-en-20261229": [
-"Naks Kaseko Loco met Pila & Wan Prisiri met Enver",
-"2026-12-29",
-"2026-12-29"
-],
-"owru-yari-party-20261231": [
-"Owru Yari Party at Het Park",
-"2026-12-31",
-"2026-12-31"
-]
-},
-"k": "artist",
-"n": "Naks Kaseko"
-},
 "artist:naks-kaseko-loco": {
 "e": {
-"opo-yari-prisiri-20270102": [
-"Opo Yari Prisiri",
-"2027-01-02",
-"2027-01-02"
-]
-},
-"k": "artist",
-"n": "Naks Kaseko Loco"
-},
-"artist:naks-kaseko-loko-ft-carlos-aaron": {
-"e": {
+"balin-festival-20270109": [
+"Balin Festival",
+"2027-01-09",
+"2027-01-10"
+],
 "kaseko-countdown-broki-20261228": [
 "Kaseko countdown @Broki",
 "2026-12-28",
@@ -3913,21 +3700,25 @@
 "Kaseko countdown @Broki",
 "2026-12-29",
 "2026-12-29"
+],
+"naks-kaseko-loco-met-pila-wan-prisiri-met-en-20261229": [
+"Naks Kaseko Loco met Pila & Wan Prisiri met Enver",
+"2026-12-29",
+"2026-12-29"
+],
+"opo-yari-prisiri-20270102": [
+"Opo Yari Prisiri",
+"2027-01-02",
+"2027-01-02"
+],
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
 ]
 },
 "k": "artist",
-"n": "NAKS Kaseko Loko ft. Carlos Aaron"
-},
-"artist:naks-kaseko-loko-met-carlos-aaron": {
-"e": {
-"balin-festival-20270109": [
-"Balin Festival",
-"2027-01-09",
-"2027-01-10"
-]
-},
-"k": "artist",
-"n": "Naks Kaseko Loko met Carlos Aaron"
+"n": "NAKS Kaseko Loco"
 },
 "artist:naks-kwanzaa": {
 "e": {
@@ -4061,6 +3852,11 @@
 "2026-12-25",
 "2026-12-25"
 ],
+"christmas-madness-party-20261222": [
+"Christmas Madness Party",
+"2026-12-22",
+"2026-12-22"
+],
 "douane-owu-yari-fesa-20261229": [
 "Douane Owu Yari Fesa",
 "2026-12-29",
@@ -4085,6 +3881,11 @@
 "Santigron Festival Comeback Prins G - Pangi Edition",
 "2027-01-02",
 "2027-01-02"
+],
+"smfl-jaar-afsluiting-20261230": [
+"SMFL Jaar Afsluiting",
+"2026-12-30",
+"2026-12-30"
 ],
 "sunday-tequila-exclusive-20261227": [
 "Sunday Tequila Exclusive",
@@ -4181,22 +3982,6 @@
 },
 "k": "artist",
 "n": "New Style"
-},
-"artist:newstars": {
-"e": {
-"christmas-madness-party-20261222": [
-"Christmas Madness Party",
-"2026-12-22",
-"2026-12-22"
-],
-"smfl-jaar-afsluiting-20261230": [
-"SMFL Jaar Afsluiting",
-"2026-12-30",
-"2026-12-30"
-]
-},
-"k": "artist",
-"n": "The Newstars"
 },
 "artist:next-boys": {
 "e": {
@@ -4313,6 +4098,11 @@
 "2026-12-29",
 "2026-12-29"
 ],
+"dreamcafe-presents-qemar-squadz-with-faziel-20261223": [
+"Dreamcafe presents Oemar & Squadz with Faziel",
+"2026-12-23",
+"2026-12-23"
+],
 "oemar-squadz-live-in-nickerie-20261226": [
 "Oemar & Squadz Live in Nickerie",
 "2026-12-26",
@@ -4351,6 +4141,11 @@
 "2026-12-19",
 "2026-12-19"
 ],
+"balin-festival-20270109": [
+"Balin Festival",
+"2027-01-09",
+"2027-01-10"
+],
 "difrenti-kimona-party-20261225": [
 "Difrenti Kimona Party",
 "2026-12-25",
@@ -4359,17 +4154,6 @@
 },
 "k": "artist",
 "n": "OG Sensation"
-},
-"artist:og-sensation-met-enver": {
-"e": {
-"balin-festival-20270109": [
-"Balin Festival",
-"2027-01-09",
-"2027-01-10"
-]
-},
-"k": "artist",
-"n": "OG Sensation met Enver"
 },
 "artist:ondrofeni-na-reti": {
 "e": {
@@ -4482,6 +4266,11 @@
 },
 "artist:phelix-ace": {
 "e": {
+"bollywood-ghar-afros-house-edition-20261219": [
+"Bollywood \"Ghar\" Afros House Edition",
+"2026-12-19",
+"2026-12-19"
+],
 "bubu-end-year-2026-20261228": [
 "BUBU End Year 2026",
 "2026-12-28",
@@ -4569,6 +4358,11 @@
 "2026-12-25",
 "2026-12-25"
 ],
+"jaii-festival-20270101": [
+"Jaii Festival",
+"2027-01-01",
+"2027-01-01"
+],
 "mos-boy-party-3rd-edition-20261229": [
 "Mos Boy Party: 3rd Edition",
 "2026-12-29",
@@ -4577,17 +4371,6 @@
 },
 "k": "artist",
 "n": "Prin6 Danie"
-},
-"artist:prin6-dannie": {
-"e": {
-"jaii-festival-20270101": [
-"Jaii Festival",
-"2027-01-01",
-"2027-01-01"
-]
-},
-"k": "artist",
-"n": "Prin6 Dannie"
 },
 "artist:pruberi": {
 "e": {
@@ -4646,17 +4429,6 @@
 },
 "k": "artist",
 "n": "Q Time"
-},
-"artist:qemar-and-squadz": {
-"e": {
-"dreamcafe-presents-qemar-squadz-with-faziel-20261223": [
-"Dreamcafe presents Oemar & Squadz with Faziel",
-"2026-12-23",
-"2026-12-23"
-]
-},
-"k": "artist",
-"n": "Qemar & Squadz"
 },
 "artist:rabinder-bholasing": {
 "e": {
@@ -4867,6 +4639,11 @@
 },
 "artist:royalz": {
 "e": {
+"douane-owu-yari-fesa-20261229": [
+"Douane Owu Yari Fesa",
+"2026-12-29",
+"2026-12-29"
+],
 "x-mas-with-rainbow-pure-water-20261225": [
 "X-Mas with Rainbow Pure Water",
 "2026-12-25",
@@ -4875,17 +4652,6 @@
 },
 "k": "artist",
 "n": "Royalz"
-},
-"artist:royalz-musicband": {
-"e": {
-"douane-owu-yari-fesa-20261229": [
-"Douane Owu Yari Fesa",
-"2026-12-29",
-"2026-12-29"
-]
-},
-"k": "artist",
-"n": "Royalz Musicband"
 },
 "artist:ruffriders-cowboy": {
 "e": {
@@ -4909,23 +4675,17 @@
 "k": "artist",
 "n": "Ryan Abdoelaziz"
 },
-"artist:s-and-b-band": {
-"e": {
-"santigron-festival-comeback-prins-g-pangi-ed-20270102": [
-"Santigron Festival Comeback Prins G - Pangi Edition",
-"2027-01-02",
-"2027-01-02"
-]
-},
-"k": "artist",
-"n": "S&B Band"
-},
 "artist:s-and-b-music-band": {
 "e": {
 "bigi-opo-yari-pangi-festival-20270103": [
 "Bigi Opo Yari Pangi Festival",
 "2027-01-03",
 "2027-01-03"
+],
+"santigron-festival-comeback-prins-g-pangi-ed-20270102": [
+"Santigron Festival Comeback Prins G - Pangi Edition",
+"2027-01-02",
+"2027-01-02"
 ]
 },
 "k": "artist",
@@ -4980,13 +4740,7 @@
 "Jaii Festival",
 "2027-01-01",
 "2027-01-01"
-]
-},
-"k": "artist",
-"n": "Sabana Toewa"
-},
-"artist:sabana-tuwa": {
-"e": {
+],
 "welkom-beeka-sexi-muyee-neti-20261224": [
 "Welkom Beeka: Sexi Muyee Neti",
 "2026-12-24",
@@ -4994,7 +4748,7 @@
 ]
 },
 "k": "artist",
-"n": "Sabana Tuwa"
+"n": "Sabana Toewa"
 },
 "artist:saffou": {
 "e": {
@@ -5006,27 +4760,6 @@
 },
 "k": "artist",
 "n": "Saffou"
-},
-"artist:sangrafoe": {
-"e": {
-"tap-yari-streetparty-20261230": [
-"Tap Yari Streetparty",
-"2026-12-30",
-"2026-12-30"
-],
-"tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": [
-"Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
-"2026-12-30",
-"2026-12-30"
-],
-"welkom-in-su-kankantrie-december-tour-20261220": [
-"Welkom in SU: Kankantrie December Tour",
-"2026-12-20",
-"2026-12-20"
-]
-},
-"k": "artist",
-"n": "Sangrafoe"
 },
 "artist:sangrafu": {
 "e": {
@@ -5050,10 +4783,25 @@
 "2026-12-13",
 "2026-12-13"
 ],
+"tap-yari-streetparty-20261230": [
+"Tap Yari Streetparty",
+"2026-12-30",
+"2026-12-30"
+],
+"tap-yari-streetparty-met-sangrafu-konsensi-k-20261230": [
+"Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
+"2026-12-30",
+"2026-12-30"
+],
 "welcome-corona-band-20261218": [
 "Welcome Corona Band",
 "2026-12-18",
 "2026-12-18"
+],
+"welkom-in-su-kankantrie-december-tour-20261220": [
+"Welkom in SU: Kankantrie December Tour",
+"2026-12-20",
+"2026-12-20"
 ]
 },
 "k": "artist",
@@ -5081,19 +4829,13 @@
 "k": "artist",
 "n": "Sara"
 },
-"artist:season-band": {
+"artist:seasonband": {
 "e": {
 "ala-na-wan-festival-20261220": [
 "Ala Na Wan Festival",
 "2026-12-20",
 "2026-12-20"
-]
-},
-"k": "artist",
-"n": "The Season Band"
-},
-"artist:seasonband": {
-"e": {
+],
 "all-white-old-skool-ripped-jeans-party-x-mas-20261225": [
 "All-White Old-Skool Ripped Jeans Party: X-Mass Edition",
 "2026-12-25",
@@ -5502,6 +5244,11 @@
 "2026-12-25",
 "2026-12-25"
 ],
+"latour-end-of-the-year-streetparty-part-2-20261227": [
+"Latour End of the Year Streetparty Part 2",
+"2026-12-27",
+"2026-12-27"
+],
 "loyal-fest-20261230": [
 "Loyal Fest",
 "2026-12-30",
@@ -5515,17 +5262,6 @@
 },
 "k": "artist",
 "n": "TNB"
-},
-"artist:tnb-the-new-boys": {
-"e": {
-"latour-end-of-the-year-streetparty-part-2-20261227": [
-"Latour End of the Year Streetparty Part 2",
-"2026-12-27",
-"2026-12-27"
-]
-},
-"k": "artist",
-"n": "TNB The New Boys"
 },
 "artist:tranga-rugie": {
 "e": {
@@ -5545,21 +5281,15 @@
 },
 "artist:tranga-rugie-and-the-music-lovers": {
 "e": {
-"tequila-red-christmas-20261225": [
-"Tequila Red Christmas",
-"2026-12-25",
-"2026-12-25"
-]
-},
-"k": "artist",
-"n": "Tranga Rugie & The Music Lovers"
-},
-"artist:tranga-rugie-and-tml": {
-"e": {
 "tap-a-yari-fesa-20261229": [
 "Tap A Yari Fesa",
 "2026-12-29",
 "2026-12-29"
+],
+"tequila-red-christmas-20261225": [
+"Tequila Red Christmas",
+"2026-12-25",
+"2026-12-25"
 ],
 "welcome-corona-band-20261218": [
 "Welcome Corona Band",
@@ -5568,7 +5298,7 @@
 ]
 },
 "k": "artist",
-"n": "Tranga Rugie & TML"
+"n": "Tranga Rugie & The Music Lovers"
 },
 "artist:uria-gad": {
 "e": {
@@ -5695,17 +5425,6 @@
 "k": "artist",
 "n": "Wang Ede"
 },
-"artist:wi-sani": {
-"e": {
-"matawai-opo-jari-chille-party-20270101": [
-"Matawai Opo Jari Chille Party",
-"2027-01-01",
-"2027-01-01"
-]
-},
-"k": "artist",
-"n": "Wi Sani"
-},
 "artist:williams-dj": {
 "e": {
 "karaoke-hetpark": [
@@ -5735,6 +5454,11 @@
 "2027-01-03",
 "2027-01-03"
 ],
+"matawai-opo-jari-chille-party-20270101": [
+"Matawai Opo Jari Chille Party",
+"2027-01-01",
+"2027-01-01"
+],
 "pakaa-pangi-feest-20261226": [
 "Pakaa & Pangi Feest",
 "2026-12-26",
@@ -5755,13 +5479,7 @@
 "Ala Nan Wan Festival",
 "2026-12-19",
 "2026-12-19"
-]
-},
-"k": "artist",
-"n": "Xessionz"
-},
-"artist:xessionz-live-music-band": {
-"e": {
+],
 "dreamcafe-presents-qemar-squadz-with-faziel-20261223": [
 "Dreamcafe presents Oemar & Squadz with Faziel",
 "2026-12-23",
@@ -5769,7 +5487,7 @@
 ]
 },
 "k": "artist",
-"n": "Xessionz Live Music Band"
+"n": "Xessionz"
 },
 "artist:xsessions-petje-ft-joggaman": {
 "e": {
@@ -5856,13 +5574,7 @@
 "Giving Back 2 The Community - Vuurwerkspektakel",
 "2026-12-27",
 "2026-12-27"
-]
-},
-"k": "artist",
-"n": "Young Final Step"
-},
-"artist:young-finalstep": {
-"e": {
+],
 "tap-a-yari-party-tamanredjo-20261227": [
 "Tap A Yari Party Tamanredjo",
 "2026-12-27",
@@ -5870,7 +5582,7 @@
 ]
 },
 "k": "artist",
-"n": "Young Finalstep"
+"n": "Young Final Step"
 },
 "artist:young-sariboys": {
 "e": {
@@ -6047,17 +5759,6 @@
 "k": "org",
 "n": "Black & Sexy The Black Affair"
 },
-"org:buitensocieteit-het-park": {
-"e": {
-"owru-yari-party-20261231": [
-"Owru Yari Party at Het Park",
-"2026-12-31",
-"2026-12-31"
-]
-},
-"k": "org",
-"n": "Buitensociëteit Het Park"
-},
 "org:cafe-friendz-with-sultan-events": {
 "e": {
 "opo-jari-streetparty-at-cafe-friendz-20270101": [
@@ -6225,13 +5926,7 @@
 "D'Fuego: Payaso x Ley, Christmas Edition",
 "2026-12-24",
 "2026-12-24"
-]
-},
-"k": "org",
-"n": "D Venue"
-},
-"org:d-venue-suriname": {
-"e": {
+],
 "tap-yari-prisiri-20261213": [
 "TAP YARI PRISIRI",
 "2026-12-13",
@@ -6239,7 +5934,7 @@
 ]
 },
 "k": "org",
-"n": "D'Venue Suriname"
+"n": "D'Venue"
 },
 "org:dance-devotion": {
 "e": {
@@ -6597,6 +6292,11 @@
 "KARAOKE@HETPARK",
 "2027-01-05",
 "2027-01-05"
+],
+"owru-yari-party-20261231": [
+"Owru Yari Party at Het Park",
+"2026-12-31",
+"2026-12-31"
 ]
 },
 "k": "org",
@@ -6719,6 +6419,16 @@
 "2026-12-28",
 "2026-12-28"
 ],
+"bigisma-pokoe-20261220": [
+"Bigisma Pokoe",
+"2026-12-20",
+"2026-12-20"
+],
+"esse-friends-met-iwan-esseboom-20261226": [
+"Esse & Friends met Iwan Esseboom",
+"2026-12-26",
+"2026-12-26"
+],
 "gowtu-moni-met-rocky-20261227": [
 "Gowtu Moni met Rocky",
 "2026-12-27",
@@ -6763,29 +6473,7 @@
 "Tap Yari Streetparty met Sangrafu, Konsensi & Kankantrie",
 "2026-12-30",
 "2026-12-30"
-]
-},
-"k": "org",
-"n": "Lien & Wim"
-},
-"org:lien-and-wim-cafe-restaurant": {
-"e": {
-"bigisma-pokoe-20261220": [
-"Bigisma Pokoe",
-"2026-12-20",
-"2026-12-20"
 ],
-"esse-friends-met-iwan-esseboom-20261226": [
-"Esse & Friends met Iwan Esseboom",
-"2026-12-26",
-"2026-12-26"
-]
-},
-"k": "org",
-"n": "Lien en Wim Cafe Restaurant"
-},
-"org:lien-and-wim-restaurant": {
-"e": {
 "thursday-tmf-reloaded-20261210": [
 "Thursday TMF Reloaded",
 "2026-12-10",
@@ -6793,7 +6481,7 @@
 ]
 },
 "k": "org",
-"n": "Lien & Wim Restaurant"
+"n": "Lien & Wim"
 },
 "org:little-hands": {
 "e": {
