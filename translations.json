@@ -33335,8 +33335,8 @@
 "pt": "Martin Luther Kingweg 335"
 },
 "Coesewijnestraat 18 to 25": {
-"nl": "Coesewijnestraat 18 to 25",
-"es": "Coesewijnestraat 18 to 25",
+"nl": "Coesewijnestraat 18 t/m 25",
+"es": "Coesewijnestraat 18 a 25",
 "zh": "Coesewijnestraat 18 至 25",
 "fr": "Coesewijnestraat 18 à 25",
 "pt": "Coesewijnestraat 18 a 25"
@@ -34305,8 +34305,8 @@
 "pt": "Fontes e status ao vivo:"
 },
 "Hakrinbank, SPSB and GODO": {
-"nl": "Hakrinbank, SPSB and GODO",
-"es": "Hakrinbank, SPSB and GODO",
+"nl": "Hakrinbank, SPSB en GODO",
+"es": "Hakrinbank, SPSB y GODO",
 "zh": "Hakrinbank、SPSB 和 GODO",
 "fr": "Hakrinbank, SPSB et GODO",
 "pt": "Hakrinbank, SPSB e GODO"
@@ -92147,15 +92147,24 @@
 },
 "▼ {#} vs previous list ({#})": {
 "nl": "▼ {#} t.o.v. vorige lijst ({#})",
-"es": "▼ {#} frente a la lista anterior ({#})"
+"es": "▼ {#} frente a la lista anterior ({#})",
+"fr": "▼ {#} par rapport à la liste précédente ({#})",
+"pt": "▼ {#} em relação à lista anterior ({#})",
+"zh": "▼ {#}（上期 {#}）"
 },
 "▲ {#} vs previous list ({#})": {
 "nl": "▲ {#} t.o.v. vorige lijst ({#})",
-"es": "▲ {#} frente a la lista anterior ({#})"
+"es": "▲ {#} frente a la lista anterior ({#})",
+"fr": "▲ {#} par rapport à la liste précédente ({#})",
+"pt": "▲ {#} em relação à lista anterior ({#})",
+"zh": "▲ {#}（上期 {#}）"
 },
 "Unchanged vs previous list": {
 "nl": "Ongewijzigd t.o.v. vorige lijst",
-"es": "Sin cambios frente a la lista anterior"
+"es": "Sin cambios frente a la lista anterior",
+"fr": "Inchangé par rapport à la liste précédente",
+"pt": "Sem alteração em relação à lista anterior",
+"zh": "与上期相同"
 },
 "All {#} currencies": {
 "nl": "Alle {#} valuta",
@@ -93269,7 +93278,9 @@
 "· {#} machines, {#} open": {
 "zh": "· {#} 台机器，{#} 台可用",
 "fr": "· {#} distributeurs, {#} ouverts",
-"pt": "· {#} máquinas, {#} funcionando"
+"pt": "· {#} máquinas, {#} funcionando",
+"nl": "· {#} automaten, {#} open",
+"es": "· {#} cajeros, {#} operativos"
 },
 "— ten offices across seven districts; SRD {#} a day (max SRD {#} per transaction).": {
 "zh": "— 分布在七个区的十个网点；每日 SRD {#}（每笔最高 SRD {#}）。",
@@ -144165,5 +144176,838 @@
 "fr": "Agence de voyages du centre commercial IMS qui représente des compagnies aériennes, dont GOL. On y réserve…",
 "pt": "Agência de viagens no shopping IMS que representa companhias aéreas, entre elas a GOL. Lá dá para reservar…",
 "zh": "IMS 商场内的旅行办事处，代理 GOL 等航空公司。可在此订票、改签或咨询航班。"
+},
+"Women’s fashion store with party dresses, everyday outfits and accessories in the Hermitage Mall. There is a second Shana in the Ma Retraite Mall. On WhatsApp: 740-5123 for Hermitage, 813-6500 for Ma Retraite.": {
+"nl": "Damesmodezaak met feestjurken, dagelijkse outfits en accessoires in de Hermitage Mall. Er is een tweede Shana in de Ma Retraite Mall. Op WhatsApp: 740-5123 voor Hermitage, 813-6500 voor Ma Retraite.",
+"es": "Tienda de moda femenina con vestidos de fiesta, ropa de diario y accesorios en el Hermitage Mall. Hay otra Shana en el Ma Retraite Mall. Por WhatsApp: 740-5123 para Hermitage, 813-6500 para Ma Retraite.",
+"fr": "Boutique de mode féminine avec robes de fête, tenues de tous les jours et accessoires au Hermitage Mall. Une deuxième boutique Shana se trouve au Ma Retraite Mall. Sur WhatsApp : 740-5123 pour Hermitage, 813-6500 pour Ma Retraite.",
+"pt": "Loja de moda feminina com vestidos de festa, looks do dia a dia e acessórios no Hermitage Mall. Há outra Shana no Ma Retraite Mall. No WhatsApp: 740-5123 para Hermitage, 813-6500 para Ma Retraite.",
+"zh": "Hermitage Mall 内的女装店，有派对礼服、日常穿搭和配饰。Ma Retraite Mall 还有一家分店。WhatsApp：Hermitage 店 740-5123，Ma Retraite 店 813-6500。"
+},
+"Women’s fashion store with party dresses, everyday outfits and accessories in the Hermitage Mall. There is a second Shana in the Ma Retraite Mall. On WhatsApp: 740-5123 for Hermitage, 813-6500 for Ma Retraite": {
+"nl": "Damesmodezaak met feestjurken, dagelijkse outfits en accessoires in de Hermitage Mall. Er is een tweede Shana in de Ma Retraite Mall. Op WhatsApp: 740-5123 voor Hermitage, 813-6500 voor Ma Retraite",
+"es": "Tienda de moda femenina con vestidos de fiesta, ropa de diario y accesorios en el Hermitage Mall. Hay otra Shana en el Ma Retraite Mall. Por WhatsApp: 740-5123 para Hermitage, 813-6500 para Ma Retraite",
+"fr": "Boutique de mode féminine avec robes de fête, tenues de tous les jours et accessoires au Hermitage Mall. Une deuxième boutique Shana se trouve au Ma Retraite Mall. Sur WhatsApp : 740-5123 pour Hermitage, 813-6500 pour Ma Retraite",
+"pt": "Loja de moda feminina com vestidos de festa, looks do dia a dia e acessórios no Hermitage Mall. Há outra Shana no Ma Retraite Mall. No WhatsApp: 740-5123 para Hermitage, 813-6500 para Ma Retraite",
+"zh": "Hermitage Mall 内的女装店，有派对礼服、日常穿搭和配饰。Ma Retraite Mall 还有一家分店。WhatsApp：Hermitage 店 740-5123，Ma Retraite 店 813-6500"
+},
+"Women’s fashion store with party dresses, everyday outfits and accessories in the Hermitage Mall. There is a second Shana in the Ma Retraite Mall. On…": {
+"nl": "Damesmodezaak met feestjurken, dagelijkse outfits en accessoires in de Hermitage Mall. Er is een tweede Shana in de Ma Retraite Mall. Op WhatsApp: 740-5123…",
+"es": "Tienda de moda femenina con vestidos de fiesta, ropa de diario y accesorios en el Hermitage Mall. Hay otra Shana en el Ma Retraite Mall. Por WhatsApp…",
+"fr": "Boutique de mode féminine avec robes de fête, tenues de tous les jours et accessoires au Hermitage Mall. Une deuxième boutique Shana se trouve au Ma…",
+"pt": "Loja de moda feminina com vestidos de festa, looks do dia a dia e acessórios no Hermitage Mall. Há outra Shana no Ma Retraite Mall. No WhatsApp: 740-5123…",
+"zh": "Hermitage Mall 内的女装店，有派对礼服、日常穿搭和配饰。Ma Retraite Mall 还有一家分店。WhatsApp：Hermitage …"
+},
+"Women’s fashion store with party dresses, everyday outfits and accessories in the Hermitage Mall. There is a…": {
+"nl": "Damesmodezaak met feestjurken, dagelijkse outfits en accessoires in de Hermitage Mall. Er is een tweede Shana…",
+"es": "Tienda de moda femenina con vestidos de fiesta, ropa de diario y accesorios en el Hermitage Mall. Hay otra…",
+"fr": "Boutique de mode féminine avec robes de fête, tenues de tous les jours et accessoires au Hermitage Mall. Une…",
+"pt": "Loja de moda feminina com vestidos de festa, looks do dia a dia e acessórios no Hermitage Mall. Há outra Shana…",
+"zh": "Hermitage Mall 内的女装店，有派对礼服、日常穿搭和配饰。Ma Retraite Mall 还有…"
+},
+"Sneakers, sportswear and caps from Nike, Under Armour and New Era. Besides the Hermitage Mall there are All Star stores in the Ma Retraite Mall, Domineestraat, Saramaccastraat and Lelydorp, just past the SWM. WhatsApp for Hermitage: 821-3121.": {
+"nl": "Sneakers, sportkleding en petten van Nike, Under Armour en New Era. Naast de Hermitage Mall zijn er All Star-winkels in de Ma Retraite Mall, de Domineestraat, de Saramaccastraat en Lelydorp, net voorbij de SWM. WhatsApp voor Hermitage: 821-3121.",
+"es": "Zapatillas, ropa deportiva y gorras de Nike, Under Armour y New Era. Además del Hermitage Mall hay tiendas All Star en el Ma Retraite Mall, Domineestraat, Saramaccastraat y Lelydorp, justo después de la SWM. WhatsApp de Hermitage: 821-3121.",
+"fr": "Baskets, vêtements de sport et casquettes Nike, Under Armour et New Era. Outre le Hermitage Mall, All Star a des magasins au Ma Retraite Mall, Domineestraat, Saramaccastraat et à Lelydorp, juste après la SWM. WhatsApp pour Hermitage : 821-3121.",
+"pt": "Tênis, roupas esportivas e bonés da Nike, Under Armour e New Era. Além do Hermitage Mall, há lojas All Star no Ma Retraite Mall, na Domineestraat, na Saramaccastraat e em Lelydorp, logo depois da SWM. WhatsApp da Hermitage: 821-3121.",
+"zh": "出售 Nike、Under Armour 和 New Era 的运动鞋、运动服和帽子。除 Hermitage Mall 外，在 Ma Retraite Mall、Domineestraat、Saramaccastraat 以及 Lelydorp（过 SWM 不远）也有门店。Hermitage 店 WhatsApp：821-3121。"
+},
+"Sneakers, sportswear and caps from Nike, Under Armour and New Era. Besides the Hermitage Mall there are All Star stores in the Ma Retraite Mall, Domineestraat, Saramaccastraat and Lelydorp, just past the SWM. WhatsApp for Hermitage: 821-3121": {
+"nl": "Sneakers, sportkleding en petten van Nike, Under Armour en New Era. Naast de Hermitage Mall zijn er All Star-winkels in de Ma Retraite Mall, de Domineestraat, de Saramaccastraat en Lelydorp, net voorbij de SWM. WhatsApp voor Hermitage: 821-3121",
+"es": "Zapatillas, ropa deportiva y gorras de Nike, Under Armour y New Era. Además del Hermitage Mall hay tiendas All Star en el Ma Retraite Mall, Domineestraat, Saramaccastraat y Lelydorp, justo después de la SWM. WhatsApp de Hermitage: 821-3121",
+"fr": "Baskets, vêtements de sport et casquettes Nike, Under Armour et New Era. Outre le Hermitage Mall, All Star a des magasins au Ma Retraite Mall, Domineestraat, Saramaccastraat et à Lelydorp, juste après la SWM. WhatsApp pour Hermitage : 821-3121",
+"pt": "Tênis, roupas esportivas e bonés da Nike, Under Armour e New Era. Além do Hermitage Mall, há lojas All Star no Ma Retraite Mall, na Domineestraat, na Saramaccastraat e em Lelydorp, logo depois da SWM. WhatsApp da Hermitage: 821-3121",
+"zh": "出售 Nike、Under Armour 和 New Era 的运动鞋、运动服和帽子。除 Hermitage Mall 外，在 Ma Retraite Mall、Domineestraat、Saramaccastraat 以及 Lelydorp（过 SWM 不远）也有门店。Hermitage 店 WhatsApp：821-3121"
+},
+"Sneakers, sportswear and caps from Nike, Under Armour and New Era. Besides the Hermitage Mall there are All Star stores in the Ma Retraite Mall…": {
+"nl": "Sneakers, sportkleding en petten van Nike, Under Armour en New Era. Naast de Hermitage Mall zijn er All Star-winkels in de Ma Retraite Mall, de…",
+"es": "Zapatillas, ropa deportiva y gorras de Nike, Under Armour y New Era. Además del Hermitage Mall hay tiendas All Star en el Ma Retraite Mall, Domineestraat…",
+"fr": "Baskets, vêtements de sport et casquettes Nike, Under Armour et New Era. Outre le Hermitage Mall, All Star a des magasins au Ma Retraite Mall…",
+"pt": "Tênis, roupas esportivas e bonés da Nike, Under Armour e New Era. Além do Hermitage Mall, há lojas All Star no Ma Retraite Mall, na Domineestraat, na…",
+"zh": "出售 Nike、Under Armour 和 New Era 的运动鞋、运动服和帽子。除 Hermitage Mall 外，在 Ma Retraite Ma…"
+},
+"Sneakers, sportswear and caps from Nike, Under Armour and New Era. Besides the Hermitage Mall there are All…": {
+"nl": "Sneakers, sportkleding en petten van Nike, Under Armour en New Era. Naast de Hermitage Mall zijn er All…",
+"es": "Zapatillas, ropa deportiva y gorras de Nike, Under Armour y New Era. Además del Hermitage Mall hay tiendas All…",
+"fr": "Baskets, vêtements de sport et casquettes Nike, Under Armour et New Era. Outre le Hermitage Mall, All Star a…",
+"pt": "Tênis, roupas esportivas e bonés da Nike, Under Armour e New Era. Além do Hermitage Mall, há lojas All Star no…",
+"zh": "出售 Nike、Under Armour 和 New Era 的运动鞋、运动服和帽子。除 Hermitage…"
+},
+"Consoles, video games and mobile phones, plus the controllers, cases and chargers that go with them. Next to Shana in the Hermitage Mall. WhatsApp 821-3129.": {
+"nl": "Spelcomputers, games en mobiele telefoons, met de controllers, hoesjes en opladers die erbij horen. Naast Shana in de Hermitage Mall. WhatsApp 821-3129.",
+"es": "Consolas, videojuegos y teléfonos móviles, con sus mandos, fundas y cargadores. Junto a Shana en el Hermitage Mall. WhatsApp 821-3129.",
+"fr": "Consoles, jeux vidéo et téléphones portables, avec les manettes, coques et chargeurs qui vont avec. À côté de Shana au Hermitage Mall. WhatsApp 821-3129.",
+"pt": "Consoles, videogames e celulares, com os controles, capinhas e carregadores. Ao lado da Shana no Hermitage Mall. WhatsApp 821-3129.",
+"zh": "出售游戏机、电子游戏和手机，以及配套的手柄、手机壳和充电器。位于 Hermitage Mall，Shana 隔壁。WhatsApp 821-3129。"
+},
+"Consoles, video games and mobile phones, plus the controllers, cases and chargers that go with them. Next to Shana in the Hermitage Mall. WhatsApp 821-3129": {
+"nl": "Spelcomputers, games en mobiele telefoons, met de controllers, hoesjes en opladers die erbij horen. Naast Shana in de Hermitage Mall. WhatsApp 821-3129",
+"es": "Consolas, videojuegos y teléfonos móviles, con sus mandos, fundas y cargadores. Junto a Shana en el Hermitage Mall. WhatsApp 821-3129",
+"fr": "Consoles, jeux vidéo et téléphones portables, avec les manettes, coques et chargeurs qui vont avec. À côté de Shana au Hermitage Mall. WhatsApp 821-3129",
+"pt": "Consoles, videogames e celulares, com os controles, capinhas e carregadores. Ao lado da Shana no Hermitage Mall. WhatsApp 821-3129",
+"zh": "出售游戏机、电子游戏和手机，以及配套的手柄、手机壳和充电器。位于 Hermitage Mall，Shana 隔壁。WhatsApp 821-3129"
+},
+"Consoles, video games and mobile phones, plus the controllers, cases and chargers that go with them. Next to…": {
+"nl": "Spelcomputers, games en mobiele telefoons, met de controllers, hoesjes en opladers die erbij horen. Naast…",
+"es": "Consolas, videojuegos y teléfonos móviles, con sus mandos, fundas y cargadores. Junto a Shana en el Hermitage…",
+"fr": "Consoles, jeux vidéo et téléphones portables, avec les manettes, coques et chargeurs qui vont avec. À côté de…",
+"pt": "Consoles, videogames e celulares, com os controles, capinhas e carregadores. Ao lado da Shana no Hermitage…",
+"zh": "出售游戏机、电子游戏和手机，以及配套的手柄、手机壳和充电器。位于 Hermitage Mall，Shana …"
+},
+"Clothing shop for original DIESEL, DSTREZZED and INIMIGO, across from Shana in the Hermitage Mall. The number shown is also on WhatsApp.": {
+"nl": "Kledingzaak voor originele DIESEL, DSTREZZED en INIMIGO, tegenover Shana in de Hermitage Mall. Het nummer werkt ook op WhatsApp.",
+"es": "Tienda de ropa original de DIESEL, DSTREZZED e INIMIGO, frente a Shana en el Hermitage Mall. El número también funciona en WhatsApp.",
+"fr": "Boutique de vêtements DIESEL, DSTREZZED et INIMIGO d’origine, en face de Shana au Hermitage Mall. Le numéro fonctionne aussi sur WhatsApp.",
+"pt": "Loja de roupas originais DIESEL, DSTREZZED e INIMIGO, em frente à Shana no Hermitage Mall. O número também atende no WhatsApp.",
+"zh": "出售 DIESEL、DSTREZZED 和 INIMIGO 正品服装，位于 Hermitage Mall，Shana 对面。该号码也可用 WhatsApp 联系。"
+},
+"Clothing shop for original DIESEL, DSTREZZED and INIMIGO, across from Shana in the Hermitage Mall. The number shown is also on WhatsApp": {
+"nl": "Kledingzaak voor originele DIESEL, DSTREZZED en INIMIGO, tegenover Shana in de Hermitage Mall. Het nummer werkt ook op WhatsApp",
+"es": "Tienda de ropa original de DIESEL, DSTREZZED e INIMIGO, frente a Shana en el Hermitage Mall. El número también funciona en WhatsApp",
+"fr": "Boutique de vêtements DIESEL, DSTREZZED et INIMIGO d’origine, en face de Shana au Hermitage Mall. Le numéro fonctionne aussi sur WhatsApp",
+"pt": "Loja de roupas originais DIESEL, DSTREZZED e INIMIGO, em frente à Shana no Hermitage Mall. O número também atende no WhatsApp",
+"zh": "出售 DIESEL、DSTREZZED 和 INIMIGO 正品服装，位于 Hermitage Mall，Shana 对面。该号码也可用 WhatsApp 联系"
+},
+"Clothing shop for original DIESEL, DSTREZZED and INIMIGO, across from Shana in the Hermitage Mall. The number…": {
+"nl": "Kledingzaak voor originele DIESEL, DSTREZZED en INIMIGO, tegenover Shana in de Hermitage Mall. Het nummer…",
+"es": "Tienda de ropa original de DIESEL, DSTREZZED e INIMIGO, frente a Shana en el Hermitage Mall. El número también…",
+"fr": "Boutique de vêtements DIESEL, DSTREZZED et INIMIGO d’origine, en face de Shana au Hermitage Mall. Le numéro…",
+"pt": "Loja de roupas originais DIESEL, DSTREZZED e INIMIGO, em frente à Shana no Hermitage Mall. O número também…",
+"zh": "出售 DIESEL、DSTREZZED 和 INIMIGO 正品服装，位于 Hermitage Mall，S…"
+},
+"Household shop with pans, bakeware, knives, storage boxes, bathroom accessories and small kitchen appliances. You can also browse and order in the web shop.": {
+"nl": "Huishoudzaak met pannen, bakvormen, messen, opbergdozen, badkameraccessoires en kleine keukenapparaten. Je kunt ook rondkijken en bestellen in de webshop.",
+"es": "Tienda del hogar con ollas, moldes, cuchillos, cajas de almacenaje, accesorios de baño y pequeños electrodomésticos. También se puede mirar y pedir en la tienda en línea.",
+"fr": "Magasin d’articles ménagers : casseroles, moules, couteaux, boîtes de rangement, accessoires de salle de bain et petit électroménager. On peut aussi commander dans la boutique en ligne.",
+"pt": "Loja de utilidades domésticas com panelas, formas, facas, caixas organizadoras, acessórios de banheiro e pequenos eletrodomésticos. Também dá para ver e pedir na loja on-line.",
+"zh": "家居用品店，有锅具、烘焙模具、刀具、收纳盒、浴室用品和小厨电，也可在网店浏览和下单。"
+},
+"Household shop with pans, bakeware, knives, storage boxes, bathroom accessories and small kitchen appliances. You can also browse and order in the web shop": {
+"nl": "Huishoudzaak met pannen, bakvormen, messen, opbergdozen, badkameraccessoires en kleine keukenapparaten. Je kunt ook rondkijken en bestellen in de webshop",
+"es": "Tienda del hogar con ollas, moldes, cuchillos, cajas de almacenaje, accesorios de baño y pequeños electrodomésticos. También se puede mirar y pedir en la tienda en línea",
+"fr": "Magasin d’articles ménagers : casseroles, moules, couteaux, boîtes de rangement, accessoires de salle de bain et petit électroménager. On peut aussi commander dans la boutique en ligne",
+"pt": "Loja de utilidades domésticas com panelas, formas, facas, caixas organizadoras, acessórios de banheiro e pequenos eletrodomésticos. Também dá para ver e pedir na loja on-line",
+"zh": "家居用品店，有锅具、烘焙模具、刀具、收纳盒、浴室用品和小厨电，也可在网店浏览和下单"
+},
+"Household shop with pans, bakeware, knives, storage boxes, bathroom accessories and small kitchen appliances…": {
+"nl": "Huishoudzaak met pannen, bakvormen, messen, opbergdozen, badkameraccessoires en kleine keukenapparaten. Je…",
+"es": "Tienda del hogar con ollas, moldes, cuchillos, cajas de almacenaje, accesorios de baño y pequeños…",
+"fr": "Magasin d’articles ménagers : casseroles, moules, couteaux, boîtes de rangement, accessoires de salle de bain…",
+"pt": "Loja de utilidades domésticas com panelas, formas, facas, caixas organizadoras, acessórios de banheiro e…",
+"zh": "家居用品店，有锅具、烘焙模具、刀具、收纳盒、浴室用品和小厨电，也可在网店浏览和下单。"
+},
+"Shoe shop for men and women, from casual pairs to dress shoes. It also carries the Mori Jvon label.": {
+"nl": "Schoenenzaak voor dames en heren, van casual tot netjes. Ook het merk Mori Jvon is er te koop.",
+"es": "Zapatería para mujer y hombre, desde calzado informal hasta de vestir. También tiene la marca Mori Jvon.",
+"fr": "Magasin de chaussures pour femmes et hommes, du décontracté à l’habillé. On y trouve aussi la marque Mori Jvon.",
+"pt": "Loja de calçados femininos e masculinos, do casual ao social. Também tem a marca Mori Jvon.",
+"zh": "男女鞋店，从休闲鞋到正装鞋都有，也出售 Mori Jvon 品牌。"
+},
+"Shoe shop for men and women, from casual pairs to dress shoes. It also carries the Mori Jvon label": {
+"nl": "Schoenenzaak voor dames en heren, van casual tot netjes. Ook het merk Mori Jvon is er te koop",
+"es": "Zapatería para mujer y hombre, desde calzado informal hasta de vestir. También tiene la marca Mori Jvon",
+"fr": "Magasin de chaussures pour femmes et hommes, du décontracté à l’habillé. On y trouve aussi la marque Mori Jvon",
+"pt": "Loja de calçados femininos e masculinos, do casual ao social. Também tem a marca Mori Jvon",
+"zh": "男女鞋店，从休闲鞋到正装鞋都有，也出售 Mori Jvon 品牌"
+},
+"Shoe shop for men and women, from casual pairs to dress shoes. It also carries the Mori Jvon label. Hermitage Mall, Unit 107, Lalla Rookhweg, Paramaribo": {
+"nl": "Schoenenzaak voor dames en heren, van casual tot netjes. Ook het merk Mori Jvon is er te koop. Hermitage Mall, Unit 107, Lalla Rookhweg, Paramaribo",
+"es": "Zapatería para mujer y hombre, desde calzado informal hasta de vestir. También tiene la marca Mori Jvon. Hermitage Mall, Unit 107, Lalla Rookhweg, Paramaribo",
+"fr": "Magasin de chaussures pour femmes et hommes, du décontracté à l’habillé. On y trouve aussi la marque Mori Jvon. Hermitage Mall, Unit 107, Lalla Rookhweg…",
+"pt": "Loja de calçados femininos e masculinos, do casual ao social. Também tem a marca Mori Jvon. Hermitage Mall, Unit 107, Lalla Rookhweg, Paramaribo",
+"zh": "男女鞋店，从休闲鞋到正装鞋都有，也出售 Mori Jvon 品牌。Hermitage Mall, Unit 107, Lalla Rookhweg, Paramaribo"
+},
+"Surinamese fashion label of designer Glenn, sold in its own store. New pieces come out in limited editions.": {
+"nl": "Surinaams modemerk van ontwerper Glenn, verkocht in de eigen winkel. Nieuwe stukken komen in beperkte oplage uit.",
+"es": "Marca de moda surinamesa del diseñador Glenn, a la venta en su propia tienda. Las piezas nuevas salen en ediciones limitadas.",
+"fr": "Marque de mode surinamaise du créateur Glenn, vendue dans sa propre boutique. Les nouvelles pièces sortent en édition limitée.",
+"pt": "Marca de moda surinamesa do estilista Glenn, vendida em loja própria. As peças novas saem em edição limitada.",
+"zh": "设计师 Glenn 创立的苏里南时装品牌，在自家门店出售，新款限量发售。"
+},
+"Surinamese fashion label of designer Glenn, sold in its own store. New pieces come out in limited editions": {
+"nl": "Surinaams modemerk van ontwerper Glenn, verkocht in de eigen winkel. Nieuwe stukken komen in beperkte oplage uit",
+"es": "Marca de moda surinamesa del diseñador Glenn, a la venta en su propia tienda. Las piezas nuevas salen en ediciones limitadas",
+"fr": "Marque de mode surinamaise du créateur Glenn, vendue dans sa propre boutique. Les nouvelles pièces sortent en édition limitée",
+"pt": "Marca de moda surinamesa do estilista Glenn, vendida em loja própria. As peças novas saem em edição limitada",
+"zh": "设计师 Glenn 创立的苏里南时装品牌，在自家门店出售，新款限量发售"
+},
+"Surinamese fashion label of designer Glenn, sold in its own store. New pieces come out in limited editions. Hermitage Mall, Unit 117, Lalla Rookhweg…": {
+"nl": "Surinaams modemerk van ontwerper Glenn, verkocht in de eigen winkel. Nieuwe stukken komen in beperkte oplage uit. Hermitage Mall, Unit 117, Lalla Rookhweg…",
+"es": "Marca de moda surinamesa del diseñador Glenn, a la venta en su propia tienda. Las piezas nuevas salen en ediciones limitadas. Hermitage Mall, Unit 117…",
+"fr": "Marque de mode surinamaise du créateur Glenn, vendue dans sa propre boutique. Les nouvelles pièces sortent en édition limitée. Hermitage Mall, Unit 117…",
+"pt": "Marca de moda surinamesa do estilista Glenn, vendida em loja própria. As peças novas saem em edição limitada. Hermitage Mall, Unit 117, Lalla Rookhweg…",
+"zh": "设计师 Glenn 创立的苏里南时装品牌，在自家门店出售，新款限量发售。Hermitage Mall, Unit 117, Lalla Rookhweg…"
+},
+"Clothes, shoes and toys for babies and children, and a good place to find a birthday or baby shower present.": {
+"nl": "Kleding, schoenen en speelgoed voor baby’s en kinderen, en handig voor een verjaardags- of kraamcadeau.",
+"es": "Ropa, zapatos y juguetes para bebés y niños, y un buen lugar para encontrar un regalo de cumpleaños o de nacimiento.",
+"fr": "Vêtements, chaussures et jouets pour bébés et enfants, et une bonne adresse pour un cadeau d’anniversaire ou de naissance.",
+"pt": "Roupas, calçados e brinquedos para bebês e crianças, e um bom lugar para achar presente de aniversário ou de nascimento.",
+"zh": "婴儿和儿童的服装、鞋子和玩具，也适合挑选生日或满月礼物。"
+},
+"Clothes, shoes and toys for babies and children, and a good place to find a birthday or baby shower present": {
+"nl": "Kleding, schoenen en speelgoed voor baby’s en kinderen, en handig voor een verjaardags- of kraamcadeau",
+"es": "Ropa, zapatos y juguetes para bebés y niños, y un buen lugar para encontrar un regalo de cumpleaños o de nacimiento",
+"fr": "Vêtements, chaussures et jouets pour bébés et enfants, et une bonne adresse pour un cadeau d’anniversaire ou de naissance",
+"pt": "Roupas, calçados e brinquedos para bebês e crianças, e um bom lugar para achar presente de aniversário ou de nascimento",
+"zh": "婴儿和儿童的服装、鞋子和玩具，也适合挑选生日或满月礼物"
+},
+"Clothes, shoes and toys for babies and children, and a good place to find a birthday or baby shower present. Hermitage Mall, Unit 198, Lalla Rookhweg…": {
+"nl": "Kleding, schoenen en speelgoed voor baby’s en kinderen, en handig voor een verjaardags- of kraamcadeau. Hermitage Mall, Unit 198, Lalla Rookhweg…",
+"es": "Ropa, zapatos y juguetes para bebés y niños, y un buen lugar para encontrar un regalo de cumpleaños o de nacimiento. Hermitage Mall, Unit 198, Lalla…",
+"fr": "Vêtements, chaussures et jouets pour bébés et enfants, et une bonne adresse pour un cadeau d’anniversaire ou de naissance. Hermitage Mall, Unit 198, Lalla…",
+"pt": "Roupas, calçados e brinquedos para bebês e crianças, e um bom lugar para achar presente de aniversário ou de nascimento. Hermitage Mall, Unit 198, Lalla…",
+"zh": "婴儿和儿童的服装、鞋子和玩具，也适合挑选生日或满月礼物。Hermitage Mall, Unit 198, Lalla Rookhweg…"
+},
+"ALDO store in the Hermitage Mall with heels, sandals, sneakers and men’s shoes, plus handbags and jewellery. WhatsApp 745-2025.": {
+"nl": "ALDO-winkel in de Hermitage Mall met hakken, sandalen, sneakers en herenschoenen, en ook tassen en sieraden. WhatsApp 745-2025.",
+"es": "Tienda ALDO en el Hermitage Mall con tacones, sandalias, zapatillas y zapatos de hombre, además de bolsos y bisutería. WhatsApp 745-2025.",
+"fr": "Boutique ALDO au Hermitage Mall : talons, sandales, baskets et chaussures pour hommes, ainsi que sacs et bijoux. WhatsApp 745-2025.",
+"pt": "Loja ALDO no Hermitage Mall com saltos, sandálias, tênis e sapatos masculinos, além de bolsas e bijuterias. WhatsApp 745-2025.",
+"zh": "Hermitage Mall 内的 ALDO 专卖店，有高跟鞋、凉鞋、运动鞋和男鞋，也有手袋和首饰。WhatsApp 745-2025。"
+},
+"ALDO store in the Hermitage Mall with heels, sandals, sneakers and men’s shoes, plus handbags and jewellery. WhatsApp 745-2025": {
+"nl": "ALDO-winkel in de Hermitage Mall met hakken, sandalen, sneakers en herenschoenen, en ook tassen en sieraden. WhatsApp 745-2025",
+"es": "Tienda ALDO en el Hermitage Mall con tacones, sandalias, zapatillas y zapatos de hombre, además de bolsos y bisutería. WhatsApp 745-2025",
+"fr": "Boutique ALDO au Hermitage Mall : talons, sandales, baskets et chaussures pour hommes, ainsi que sacs et bijoux. WhatsApp 745-2025",
+"pt": "Loja ALDO no Hermitage Mall com saltos, sandálias, tênis e sapatos masculinos, além de bolsas e bijuterias. WhatsApp 745-2025",
+"zh": "Hermitage Mall 内的 ALDO 专卖店，有高跟鞋、凉鞋、运动鞋和男鞋，也有手袋和首饰。WhatsApp 745-2025"
+},
+"ALDO store in the Hermitage Mall with heels, sandals, sneakers and men’s shoes, plus handbags and jewellery…": {
+"nl": "ALDO-winkel in de Hermitage Mall met hakken, sandalen, sneakers en herenschoenen, en ook tassen en sieraden…",
+"es": "Tienda ALDO en el Hermitage Mall con tacones, sandalias, zapatillas y zapatos de hombre, además de bolsos y…",
+"fr": "Boutique ALDO au Hermitage Mall : talons, sandales, baskets et chaussures pour hommes, ainsi que sacs et…",
+"pt": "Loja ALDO no Hermitage Mall com saltos, sandálias, tênis e sapatos masculinos, além de bolsas e bijuterias…",
+"zh": "Hermitage Mall 内的 ALDO 专卖店，有高跟鞋、凉鞋、运动鞋和男鞋，也有手袋和首饰。What…"
+},
+"Menswear shop and official seller of Armani, HUGO, BOSS and JACK & JONES in Suriname. The company also runs the separate brand stores in the Hermitage and IMS malls.": {
+"nl": "Herenmodezaak en officiële verkoper van Armani, HUGO, BOSS en JACK & JONES in Suriname. Het bedrijf heeft ook de aparte merkwinkels in de Hermitage Mall en de IMS-mall.",
+"es": "Tienda de moda masculina y vendedor oficial de Armani, HUGO, BOSS y JACK & JONES en Surinam. La empresa lleva también las tiendas de marca en los centros comerciales Hermitage e IMS.",
+"fr": "Boutique de mode masculine et revendeur officiel d’Armani, HUGO, BOSS et JACK & JONES au Suriname. L’entreprise gère aussi les boutiques de marque des centres commerciaux Hermitage et IMS.",
+"pt": "Loja de moda masculina e revendedora oficial de Armani, HUGO, BOSS e JACK & JONES no Suriname. A empresa também cuida das lojas dessas marcas nos shoppings Hermitage e IMS.",
+"zh": "男装店，Armani、HUGO、BOSS 和 JACK & JONES 在苏里南的官方销售商，并经营 Hermitage 和 IMS 两家商场内的品牌专卖店。"
+},
+"Menswear shop and official seller of Armani, HUGO, BOSS and JACK & JONES in Suriname. The company also runs the separate brand stores in the Hermitage and IMS malls": {
+"nl": "Herenmodezaak en officiële verkoper van Armani, HUGO, BOSS en JACK & JONES in Suriname. Het bedrijf heeft ook de aparte merkwinkels in de Hermitage Mall en de IMS-mall",
+"es": "Tienda de moda masculina y vendedor oficial de Armani, HUGO, BOSS y JACK & JONES en Surinam. La empresa lleva también las tiendas de marca en los centros comerciales Hermitage e IMS",
+"fr": "Boutique de mode masculine et revendeur officiel d’Armani, HUGO, BOSS et JACK & JONES au Suriname. L’entreprise gère aussi les boutiques de marque des centres commerciaux Hermitage et IMS",
+"pt": "Loja de moda masculina e revendedora oficial de Armani, HUGO, BOSS e JACK & JONES no Suriname. A empresa também cuida das lojas dessas marcas nos shoppings Hermitage e IMS",
+"zh": "男装店，Armani、HUGO、BOSS 和 JACK & JONES 在苏里南的官方销售商，并经营 Hermitage 和 IMS 两家商场内的品牌专卖店"
+},
+"Menswear shop and official seller of Armani, HUGO, BOSS and JACK & JONES in Suriname. The company also runs the separate brand stores in the Hermitage and…": {
+"nl": "Herenmodezaak en officiële verkoper van Armani, HUGO, BOSS en JACK & JONES in Suriname. Het bedrijf heeft ook de aparte merkwinkels in de Hermitage Mall en…",
+"es": "Tienda de moda masculina y vendedor oficial de Armani, HUGO, BOSS y JACK & JONES en Surinam. La empresa lleva también las tiendas de marca en los centros…",
+"fr": "Boutique de mode masculine et revendeur officiel d’Armani, HUGO, BOSS et JACK & JONES au Suriname. L’entreprise gère aussi les boutiques de marque des…",
+"pt": "Loja de moda masculina e revendedora oficial de Armani, HUGO, BOSS e JACK & JONES no Suriname. A empresa também cuida das lojas dessas marcas nos shoppings…",
+"zh": "男装店，Armani、HUGO、BOSS 和 JACK & JONES 在苏里南的官方销售商，并经营 Hermitage 和 IMS 两家商场内的品牌专卖店…"
+},
+"Menswear shop and official seller of Armani, HUGO, BOSS and JACK & JONES in Suriname. The company also runs…": {
+"nl": "Herenmodezaak en officiële verkoper van Armani, HUGO, BOSS en JACK & JONES in Suriname. Het bedrijf heeft ook…",
+"es": "Tienda de moda masculina y vendedor oficial de Armani, HUGO, BOSS y JACK & JONES en Surinam. La empresa lleva…",
+"fr": "Boutique de mode masculine et revendeur officiel d’Armani, HUGO, BOSS et JACK & JONES au Suriname…",
+"pt": "Loja de moda masculina e revendedora oficial de Armani, HUGO, BOSS e JACK & JONES no Suriname. A empresa…",
+"zh": "男装店，Armani、HUGO、BOSS 和 JACK & JONES 在苏里南的官方销售商，并经营 Her…"
+},
+"BOSS store for suits, shirts, polos and shoes, run by MLINE.": {
+"nl": "BOSS-winkel voor pakken, overhemden, polo’s en schoenen, van MLINE.",
+"es": "Tienda BOSS de trajes, camisas, polos y zapatos, gestionada por MLINE.",
+"fr": "Boutique BOSS pour costumes, chemises, polos et chaussures, tenue par MLINE.",
+"pt": "Loja BOSS de ternos, camisas, polos e sapatos, administrada pela MLINE.",
+"zh": "MLINE 经营的 BOSS 专卖店，有西装、衬衫、Polo 衫和鞋子。"
+},
+"BOSS store for suits, shirts, polos and shoes, run by MLINE": {
+"nl": "BOSS-winkel voor pakken, overhemden, polo’s en schoenen, van MLINE",
+"es": "Tienda BOSS de trajes, camisas, polos y zapatos, gestionada por MLINE",
+"fr": "Boutique BOSS pour costumes, chemises, polos et chaussures, tenue par MLINE",
+"pt": "Loja BOSS de ternos, camisas, polos e sapatos, administrada pela MLINE",
+"zh": "MLINE 经营的 BOSS 专卖店，有西装、衬衫、Polo 衫和鞋子"
+},
+"BOSS store for suits, shirts, polos and shoes, run by MLINE. Hermitage Mall, Unit 104, Lalla Rookhweg, Paramaribo": {
+"nl": "BOSS-winkel voor pakken, overhemden, polo’s en schoenen, van MLINE. Hermitage Mall, Unit 104, Lalla Rookhweg, Paramaribo",
+"es": "Tienda BOSS de trajes, camisas, polos y zapatos, gestionada por MLINE. Hermitage Mall, Unit 104, Lalla Rookhweg, Paramaribo",
+"fr": "Boutique BOSS pour costumes, chemises, polos et chaussures, tenue par MLINE. Hermitage Mall, Unit 104, Lalla Rookhweg, Paramaribo",
+"pt": "Loja BOSS de ternos, camisas, polos e sapatos, administrada pela MLINE. Hermitage Mall, Unit 104, Lalla Rookhweg, Paramaribo",
+"zh": "MLINE 经营的 BOSS 专卖店，有西装、衬衫、Polo 衫和鞋子。Hermitage Mall, Unit 104, Lalla Rookhweg, Paramaribo"
+},
+"Jeans, T-shirts, jackets and shoes for men from the Danish brand, sold here by MLINE.": {
+"nl": "Jeans, T-shirts, jassen en schoenen voor heren van het Deense merk, hier verkocht door MLINE.",
+"es": "Vaqueros, camisetas, chaquetas y zapatos de hombre de la marca danesa, que vende aquí MLINE.",
+"fr": "Jeans, t-shirts, vestes et chaussures pour hommes de la marque danoise, vendus ici par MLINE.",
+"pt": "Jeans, camisetas, jaquetas e calçados masculinos da marca dinamarquesa, vendidos aqui pela MLINE.",
+"zh": "丹麦品牌男装，有牛仔裤、T 恤、外套和鞋子，由 MLINE 销售。"
+},
+"Jeans, T-shirts, jackets and shoes for men from the Danish brand, sold here by MLINE": {
+"nl": "Jeans, T-shirts, jassen en schoenen voor heren van het Deense merk, hier verkocht door MLINE",
+"es": "Vaqueros, camisetas, chaquetas y zapatos de hombre de la marca danesa, que vende aquí MLINE",
+"fr": "Jeans, t-shirts, vestes et chaussures pour hommes de la marque danoise, vendus ici par MLINE",
+"pt": "Jeans, camisetas, jaquetas e calçados masculinos da marca dinamarquesa, vendidos aqui pela MLINE",
+"zh": "丹麦品牌男装，有牛仔裤、T 恤、外套和鞋子，由 MLINE 销售"
+},
+"Jeans, T-shirts, jackets and shoes for men from the Danish brand, sold here by MLINE. Hermitage Mall, Unit 118, Lalla Rookhweg, Paramaribo": {
+"nl": "Jeans, T-shirts, jassen en schoenen voor heren van het Deense merk, hier verkocht door MLINE. Hermitage Mall, Unit 118, Lalla Rookhweg, Paramaribo",
+"es": "Vaqueros, camisetas, chaquetas y zapatos de hombre de la marca danesa, que vende aquí MLINE. Hermitage Mall, Unit 118, Lalla Rookhweg, Paramaribo",
+"fr": "Jeans, t-shirts, vestes et chaussures pour hommes de la marque danoise, vendus ici par MLINE. Hermitage Mall, Unit 118, Lalla Rookhweg, Paramaribo",
+"pt": "Jeans, camisetas, jaquetas e calçados masculinos da marca dinamarquesa, vendidos aqui pela MLINE. Hermitage Mall, Unit 118, Lalla Rookhweg, Paramaribo",
+"zh": "丹麦品牌男装，有牛仔裤、T 恤、外套和鞋子，由 MLINE 销售。Hermitage Mall, Unit 118, Lalla Rookhweg, Paramaribo"
+},
+"The Levi’s store in the Hermitage Mall: jeans in the well-known fits, denim jackets, T-shirts and belts.": {
+"nl": "De Levi’s-winkel in de Hermitage Mall: jeans in de bekende modellen, spijkerjassen, T-shirts en riemen.",
+"es": "La tienda Levi’s del Hermitage Mall: vaqueros en los cortes de siempre, cazadoras vaqueras, camisetas y cinturones.",
+"fr": "La boutique Levi’s du Hermitage Mall : jeans aux coupes bien connues, vestes en jean, t-shirts et ceintures.",
+"pt": "A loja Levi’s do Hermitage Mall: jeans nos modelos conhecidos, jaquetas jeans, camisetas e cintos.",
+"zh": "Hermitage Mall 内的 Levi’s 专卖店：经典版型牛仔裤、牛仔外套、T 恤和皮带。"
+},
+"The Levi’s store in the Hermitage Mall: jeans in the well-known fits, denim jackets, T-shirts and belts": {
+"nl": "De Levi’s-winkel in de Hermitage Mall: jeans in de bekende modellen, spijkerjassen, T-shirts en riemen",
+"es": "La tienda Levi’s del Hermitage Mall: vaqueros en los cortes de siempre, cazadoras vaqueras, camisetas y cinturones",
+"fr": "La boutique Levi’s du Hermitage Mall : jeans aux coupes bien connues, vestes en jean, t-shirts et ceintures",
+"pt": "A loja Levi’s do Hermitage Mall: jeans nos modelos conhecidos, jaquetas jeans, camisetas e cintos",
+"zh": "Hermitage Mall 内的 Levi’s 专卖店：经典版型牛仔裤、牛仔外套、T 恤和皮带"
+},
+"The Levi’s store in the Hermitage Mall: jeans in the well-known fits, denim jackets, T-shirts and belts. Hermitage Mall, Unit 17-18, Lalla Rookhweg…": {
+"nl": "De Levi’s-winkel in de Hermitage Mall: jeans in de bekende modellen, spijkerjassen, T-shirts en riemen. Hermitage Mall, Unit 17-18, Lalla Rookhweg…",
+"es": "La tienda Levi’s del Hermitage Mall: vaqueros en los cortes de siempre, cazadoras vaqueras, camisetas y cinturones. Hermitage Mall, Unit 17-18, Lalla…",
+"fr": "La boutique Levi’s du Hermitage Mall : jeans aux coupes bien connues, vestes en jean, t-shirts et ceintures. Hermitage Mall, Unit 17-18, Lalla Rookhweg…",
+"pt": "A loja Levi’s do Hermitage Mall: jeans nos modelos conhecidos, jaquetas jeans, camisetas e cintos. Hermitage Mall, Unit 17-18, Lalla Rookhweg…",
+"zh": "Hermitage Mall 内的 Levi’s 专卖店：经典版型牛仔裤、牛仔外套、T 恤和皮带。Hermitage Mall, Unit 17-18, Lalla Rookhweg…"
+},
+"Casual clothes for young men from the ONLY & SONS brand: jeans, hoodies, shirts and shorts.": {
+"nl": "Casual kleding voor jonge mannen van het merk ONLY & SONS: jeans, hoodies, overhemden en korte broeken.",
+"es": "Ropa informal para hombres jóvenes de la marca ONLY & SONS: vaqueros, sudaderas, camisas y pantalones cortos.",
+"fr": "Vêtements décontractés pour jeunes hommes de la marque ONLY & SONS : jeans, sweats à capuche, chemises et shorts.",
+"pt": "Roupas casuais para homens jovens da marca ONLY & SONS: jeans, moletons, camisas e bermudas.",
+"zh": "ONLY & SONS 品牌的年轻男士休闲装：牛仔裤、连帽衫、衬衫和短裤。"
+},
+"Casual clothes for young men from the ONLY & SONS brand: jeans, hoodies, shirts and shorts": {
+"nl": "Casual kleding voor jonge mannen van het merk ONLY & SONS: jeans, hoodies, overhemden en korte broeken",
+"es": "Ropa informal para hombres jóvenes de la marca ONLY & SONS: vaqueros, sudaderas, camisas y pantalones cortos",
+"fr": "Vêtements décontractés pour jeunes hommes de la marque ONLY & SONS : jeans, sweats à capuche, chemises et shorts",
+"pt": "Roupas casuais para homens jovens da marca ONLY & SONS: jeans, moletons, camisas e bermudas",
+"zh": "ONLY & SONS 品牌的年轻男士休闲装：牛仔裤、连帽衫、衬衫和短裤"
+},
+"Casual clothes for young men from the ONLY & SONS brand: jeans, hoodies, shirts and shorts. Hermitage Mall, Unit 223, Lalla Rookhweg, Paramaribo": {
+"nl": "Casual kleding voor jonge mannen van het merk ONLY & SONS: jeans, hoodies, overhemden en korte broeken. Hermitage Mall, Unit 223, Lalla Rookhweg, Paramaribo",
+"es": "Ropa informal para hombres jóvenes de la marca ONLY & SONS: vaqueros, sudaderas, camisas y pantalones cortos. Hermitage Mall, Unit 223, Lalla Rookhweg…",
+"fr": "Vêtements décontractés pour jeunes hommes de la marque ONLY & SONS : jeans, sweats à capuche, chemises et shorts. Hermitage Mall, Unit 223, Lalla Rookhweg…",
+"pt": "Roupas casuais para homens jovens da marca ONLY & SONS: jeans, moletons, camisas e bermudas. Hermitage Mall, Unit 223, Lalla Rookhweg, Paramaribo",
+"zh": "ONLY & SONS 品牌的年轻男士休闲装：牛仔裤、连帽衫、衬衫和短裤。Hermitage Mall, Unit 223, Lalla Rookhweg, Paramaribo"
+},
+"The store for the polo with the crocodile, in the Hermitage Mall. There is clothing, shoes and accessories next to the polos.": {
+"nl": "De winkel voor de polo met het krokodilletje, in de Hermitage Mall. Naast polo’s zijn er kleding, schoenen en accessoires.",
+"es": "La tienda del polo con el cocodrilo, en el Hermitage Mall. Además de polos hay ropa, zapatos y accesorios.",
+"fr": "La boutique du polo au crocodile, au Hermitage Mall. Outre les polos, on y trouve vêtements, chaussures et accessoires.",
+"pt": "A loja da polo com o crocodilo, no Hermitage Mall. Além das polos há roupas, calçados e acessórios.",
+"zh": "鳄鱼标志 Polo 衫专卖店，位于 Hermitage Mall，另有服装、鞋子和配饰。"
+},
+"The store for the polo with the crocodile, in the Hermitage Mall. There is clothing, shoes and accessories next to the polos": {
+"nl": "De winkel voor de polo met het krokodilletje, in de Hermitage Mall. Naast polo’s zijn er kleding, schoenen en accessoires",
+"es": "La tienda del polo con el cocodrilo, en el Hermitage Mall. Además de polos hay ropa, zapatos y accesorios",
+"fr": "La boutique du polo au crocodile, au Hermitage Mall. Outre les polos, on y trouve vêtements, chaussures et accessoires",
+"pt": "A loja da polo com o crocodilo, no Hermitage Mall. Além das polos há roupas, calçados e acessórios",
+"zh": "鳄鱼标志 Polo 衫专卖店，位于 Hermitage Mall，另有服装、鞋子和配饰"
+},
+"The store for the polo with the crocodile, in the Hermitage Mall. There is clothing, shoes and accessories…": {
+"nl": "De winkel voor de polo met het krokodilletje, in de Hermitage Mall. Naast polo’s zijn er kleding, schoenen en…",
+"es": "La tienda del polo con el cocodrilo, en el Hermitage Mall. Además de polos hay ropa, zapatos y accesorios.",
+"fr": "La boutique du polo au crocodile, au Hermitage Mall. Outre les polos, on y trouve vêtements, chaussures et…",
+"pt": "A loja da polo com o crocodilo, no Hermitage Mall. Além das polos há roupas, calçados e acessórios.",
+"zh": "鳄鱼标志 Polo 衫专卖店，位于 Hermitage Mall，另有服装、鞋子和配饰。"
+},
+"Handbags, wallets, watches and shoes from Michael Kors. The store belongs to BB&M, which also sells the brand in the IMS mall.": {
+"nl": "Handtassen, portemonnees, horloges en schoenen van Michael Kors. De winkel is van BB&M, dat het merk ook in de IMS-mall verkoopt.",
+"es": "Bolsos, carteras, relojes y zapatos de Michael Kors. La tienda es de BB&M, que también vende la marca en el centro comercial IMS.",
+"fr": "Sacs, portefeuilles, montres et chaussures Michael Kors. La boutique appartient à BB&M, qui vend aussi la marque au centre commercial IMS.",
+"pt": "Bolsas, carteiras, relógios e sapatos Michael Kors. A loja é da BB&M, que também vende a marca no shopping IMS.",
+"zh": "出售 Michael Kors 手袋、钱包、手表和鞋子。门店属于 BB&M，IMS 商场内也有该品牌出售。"
+},
+"Handbags, wallets, watches and shoes from Michael Kors. The store belongs to BB&M, which also sells the brand in the IMS mall": {
+"nl": "Handtassen, portemonnees, horloges en schoenen van Michael Kors. De winkel is van BB&M, dat het merk ook in de IMS-mall verkoopt",
+"es": "Bolsos, carteras, relojes y zapatos de Michael Kors. La tienda es de BB&M, que también vende la marca en el centro comercial IMS",
+"fr": "Sacs, portefeuilles, montres et chaussures Michael Kors. La boutique appartient à BB&M, qui vend aussi la marque au centre commercial IMS",
+"pt": "Bolsas, carteiras, relógios e sapatos Michael Kors. A loja é da BB&M, que também vende a marca no shopping IMS",
+"zh": "出售 Michael Kors 手袋、钱包、手表和鞋子。门店属于 BB&M，IMS 商场内也有该品牌出售"
+},
+"Handbags, wallets, watches and shoes from Michael Kors. The store belongs to BB&M, which also sells the brand…": {
+"nl": "Handtassen, portemonnees, horloges en schoenen van Michael Kors. De winkel is van BB&M, dat het merk ook in de…",
+"es": "Bolsos, carteras, relojes y zapatos de Michael Kors. La tienda es de BB&M, que también vende la marca en el…",
+"fr": "Sacs, portefeuilles, montres et chaussures Michael Kors. La boutique appartient à BB&M, qui vend aussi la…",
+"pt": "Bolsas, carteiras, relógios e sapatos Michael Kors. A loja é da BB&M, que também vende a marca no shopping IMS.",
+"zh": "出售 Michael Kors 手袋、钱包、手表和鞋子。门店属于 BB&M，IMS 商场内也有该品牌出售。"
+},
+"Shoes for the whole family in the Hermitage Mall: sneakers, heels, sandals and dress shoes, with bags to match.": {
+"nl": "Schoenen voor het hele gezin in de Hermitage Mall: sneakers, hakken, sandalen en nette schoenen, met bijpassende tassen.",
+"es": "Zapatos para toda la familia en el Hermitage Mall: zapatillas, tacones, sandalias y calzado de vestir, con bolsos a juego.",
+"fr": "Chaussures pour toute la famille au Hermitage Mall : baskets, talons, sandales et souliers habillés, avec sacs assortis.",
+"pt": "Calçados para toda a família no Hermitage Mall: tênis, saltos, sandálias e sapatos sociais, com bolsas que combinam.",
+"zh": "Hermitage Mall 内的全家鞋店：运动鞋、高跟鞋、凉鞋和正装鞋，并有搭配的包。"
+},
+"Shoes for the whole family in the Hermitage Mall: sneakers, heels, sandals and dress shoes, with bags to match": {
+"nl": "Schoenen voor het hele gezin in de Hermitage Mall: sneakers, hakken, sandalen en nette schoenen, met bijpassende tassen",
+"es": "Zapatos para toda la familia en el Hermitage Mall: zapatillas, tacones, sandalias y calzado de vestir, con bolsos a juego",
+"fr": "Chaussures pour toute la famille au Hermitage Mall : baskets, talons, sandales et souliers habillés, avec sacs assortis",
+"pt": "Calçados para toda a família no Hermitage Mall: tênis, saltos, sandálias e sapatos sociais, com bolsas que combinam",
+"zh": "Hermitage Mall 内的全家鞋店：运动鞋、高跟鞋、凉鞋和正装鞋，并有搭配的包"
+},
+"Shoes for the whole family in the Hermitage Mall: sneakers, heels, sandals and dress shoes, with bags to match. Hermitage Mall, Unit 8-9, Lalla Rookhweg…": {
+"nl": "Schoenen voor het hele gezin in de Hermitage Mall: sneakers, hakken, sandalen en nette schoenen, met bijpassende tassen. Hermitage Mall, Unit 8-9, Lalla…",
+"es": "Zapatos para toda la familia en el Hermitage Mall: zapatillas, tacones, sandalias y calzado de vestir, con bolsos a juego. Hermitage Mall, Unit 8-9, Lalla…",
+"fr": "Chaussures pour toute la famille au Hermitage Mall : baskets, talons, sandales et souliers habillés, avec sacs assortis. Hermitage Mall, Unit 8-9, Lalla…",
+"pt": "Calçados para toda a família no Hermitage Mall: tênis, saltos, sandálias e sapatos sociais, com bolsas que combinam. Hermitage Mall, Unit 8-9, Lalla…",
+"zh": "Hermitage Mall 内的全家鞋店：运动鞋、高跟鞋、凉鞋和正装鞋，并有搭配的包。Hermitage Mall, Unit 8-9, Lalla Rookhweg…"
+},
+"Shoes for the whole family in the Hermitage Mall: sneakers, heels, sandals and dress shoes, with bags to…": {
+"nl": "Schoenen voor het hele gezin in de Hermitage Mall: sneakers, hakken, sandalen en nette schoenen, met…",
+"es": "Zapatos para toda la familia en el Hermitage Mall: zapatillas, tacones, sandalias y calzado de vestir, con…",
+"fr": "Chaussures pour toute la famille au Hermitage Mall : baskets, talons, sandales et souliers habillés, avec sacs…",
+"pt": "Calçados para toda a família no Hermitage Mall: tênis, saltos, sandálias e sapatos sociais, com bolsas que…",
+"zh": "Hermitage Mall 内的全家鞋店：运动鞋、高跟鞋、凉鞋和正装鞋，并有搭配的包。"
+},
+"Women’s shoes and bags from Sash Fashion, close to the clothing store.": {
+"nl": "Damesschoenen en tassen van Sash Fashion, vlak bij de kledingzaak.",
+"es": "Zapatos y bolsos de mujer de Sash Fashion, muy cerca de la tienda de ropa.",
+"fr": "Chaussures et sacs pour femmes de Sash Fashion, tout près de la boutique de vêtements.",
+"pt": "Sapatos e bolsas femininas da Sash Fashion, bem perto da loja de roupas.",
+"zh": "Sash Fashion 旗下的女鞋和手袋店，紧邻其服装店。"
+},
+"Women’s shoes and bags from Sash Fashion, close to the clothing store": {
+"nl": "Damesschoenen en tassen van Sash Fashion, vlak bij de kledingzaak",
+"es": "Zapatos y bolsos de mujer de Sash Fashion, muy cerca de la tienda de ropa",
+"fr": "Chaussures et sacs pour femmes de Sash Fashion, tout près de la boutique de vêtements",
+"pt": "Sapatos e bolsas femininas da Sash Fashion, bem perto da loja de roupas",
+"zh": "Sash Fashion 旗下的女鞋和手袋店，紧邻其服装店"
+},
+"Women’s shoes and bags from Sash Fashion, close to the clothing store. Hermitage Mall, Unit 221, Lalla Rookhweg, Paramaribo": {
+"nl": "Damesschoenen en tassen van Sash Fashion, vlak bij de kledingzaak. Hermitage Mall, Unit 221, Lalla Rookhweg, Paramaribo",
+"es": "Zapatos y bolsos de mujer de Sash Fashion, muy cerca de la tienda de ropa. Hermitage Mall, Unit 221, Lalla Rookhweg, Paramaribo",
+"fr": "Chaussures et sacs pour femmes de Sash Fashion, tout près de la boutique de vêtements. Hermitage Mall, Unit 221, Lalla Rookhweg, Paramaribo",
+"pt": "Sapatos e bolsas femininas da Sash Fashion, bem perto da loja de roupas. Hermitage Mall, Unit 221, Lalla Rookhweg, Paramaribo",
+"zh": "Sash Fashion 旗下的女鞋和手袋店，紧邻其服装店。Hermitage Mall, Unit 221, Lalla Rookhweg, Paramaribo"
+},
+"Boutique in the Hermitage Mall for women’s clothes. New arrivals are shown on the shop’s Facebook page.": {
+"nl": "Boetiek in de Hermitage Mall voor dameskleding. Nieuwe stukken staan op de Facebookpagina van de winkel.",
+"es": "Boutique de ropa de mujer en el Hermitage Mall. Las novedades se publican en la página de Facebook de la tienda.",
+"fr": "Boutique de vêtements pour femmes au Hermitage Mall. Les nouveautés sont annoncées sur sa page Facebook.",
+"pt": "Butique de roupas femininas no Hermitage Mall. As novidades aparecem na página da loja no Facebook.",
+"zh": "Hermitage Mall 内的女装精品店，新品会在其 Facebook 主页发布。"
+},
+"Boutique in the Hermitage Mall for women’s clothes. New arrivals are shown on the shop’s Facebook page": {
+"nl": "Boetiek in de Hermitage Mall voor dameskleding. Nieuwe stukken staan op de Facebookpagina van de winkel",
+"es": "Boutique de ropa de mujer en el Hermitage Mall. Las novedades se publican en la página de Facebook de la tienda",
+"fr": "Boutique de vêtements pour femmes au Hermitage Mall. Les nouveautés sont annoncées sur sa page Facebook",
+"pt": "Butique de roupas femininas no Hermitage Mall. As novidades aparecem na página da loja no Facebook",
+"zh": "Hermitage Mall 内的女装精品店，新品会在其 Facebook 主页发布"
+},
+"Boutique in the Hermitage Mall for women’s clothes. New arrivals are shown on the shop’s Facebook page. Hermitage Mall, Unit 99, Lalla Rookhweg, Paramaribo": {
+"nl": "Boetiek in de Hermitage Mall voor dameskleding. Nieuwe stukken staan op de Facebookpagina van de winkel. Hermitage Mall, Unit 99, Lalla Rookhweg, Paramaribo",
+"es": "Boutique de ropa de mujer en el Hermitage Mall. Las novedades se publican en la página de Facebook de la tienda. Hermitage Mall, Unit 99, Lalla Rookhweg…",
+"fr": "Boutique de vêtements pour femmes au Hermitage Mall. Les nouveautés sont annoncées sur sa page Facebook. Hermitage Mall, Unit 99, Lalla Rookhweg, Paramaribo",
+"pt": "Butique de roupas femininas no Hermitage Mall. As novidades aparecem na página da loja no Facebook. Hermitage Mall, Unit 99, Lalla Rookhweg, Paramaribo",
+"zh": "Hermitage Mall 内的女装精品店，新品会在其 Facebook 主页发布。Hermitage Mall, Unit 99, Lalla Rookhweg, Paramaribo"
+},
+"Fashion jewellery and accessories: earrings, necklaces, hair clips and bags.": {
+"nl": "Modesieraden en accessoires: oorbellen, kettingen, haarspelden en tassen.",
+"es": "Bisutería y accesorios: pendientes, collares, pasadores y bolsos.",
+"fr": "Bijoux fantaisie et accessoires : boucles d’oreilles, colliers, barrettes et sacs.",
+"pt": "Bijuterias e acessórios: brincos, colares, presilhas e bolsas.",
+"zh": "时尚首饰和配饰：耳环、项链、发夹和包。"
+},
+"Fashion jewellery and accessories: earrings, necklaces, hair clips and bags": {
+"nl": "Modesieraden en accessoires: oorbellen, kettingen, haarspelden en tassen",
+"es": "Bisutería y accesorios: pendientes, collares, pasadores y bolsos",
+"fr": "Bijoux fantaisie et accessoires : boucles d’oreilles, colliers, barrettes et sacs",
+"pt": "Bijuterias e acessórios: brincos, colares, presilhas e bolsas",
+"zh": "时尚首饰和配饰：耳环、项链、发夹和包"
+},
+"Fashion jewellery and accessories: earrings, necklaces, hair clips and bags. Hermitage Mall, Unit 56, Lalla Rookhweg, Paramaribo": {
+"nl": "Modesieraden en accessoires: oorbellen, kettingen, haarspelden en tassen. Hermitage Mall, Unit 56, Lalla Rookhweg, Paramaribo",
+"es": "Bisutería y accesorios: pendientes, collares, pasadores y bolsos. Hermitage Mall, Unit 56, Lalla Rookhweg, Paramaribo",
+"fr": "Bijoux fantaisie et accessoires : boucles d’oreilles, colliers, barrettes et sacs. Hermitage Mall, Unit 56, Lalla Rookhweg, Paramaribo",
+"pt": "Bijuterias e acessórios: brincos, colares, presilhas e bolsas. Hermitage Mall, Unit 56, Lalla Rookhweg, Paramaribo",
+"zh": "时尚首饰和配饰：耳环、项链、发夹和包。Hermitage Mall, Unit 56, Lalla Rookhweg, Paramaribo"
+},
+"Jewellery and watches from Chee’s, the jeweller on Heiligenweg. The collection mixes imported pieces with jewellery from Suriname.": {
+"nl": "Sieraden en horloges van Chee’s, de juwelier aan de Heiligenweg. De collectie combineert geïmporteerde stukken met sieraden uit Suriname.",
+"es": "Joyas y relojes de Chee’s, la joyería de Heiligenweg. La colección combina piezas importadas con joyas de Surinam.",
+"fr": "Bijoux et montres de Chee’s, le bijoutier de la Heiligenweg. La collection associe pièces importées et bijoux du Suriname.",
+"pt": "Joias e relógios da Chee’s, a joalheria da Heiligenweg. A coleção mistura peças importadas e joias do Suriname.",
+"zh": "Heiligenweg 老字号 Chee’s 珠宝行的分店，出售首饰和手表，既有进口款也有苏里南首饰。"
+},
+"Jewellery and watches from Chee’s, the jeweller on Heiligenweg. The collection mixes imported pieces with jewellery from Suriname": {
+"nl": "Sieraden en horloges van Chee’s, de juwelier aan de Heiligenweg. De collectie combineert geïmporteerde stukken met sieraden uit Suriname",
+"es": "Joyas y relojes de Chee’s, la joyería de Heiligenweg. La colección combina piezas importadas con joyas de Surinam",
+"fr": "Bijoux et montres de Chee’s, le bijoutier de la Heiligenweg. La collection associe pièces importées et bijoux du Suriname",
+"pt": "Joias e relógios da Chee’s, a joalheria da Heiligenweg. A coleção mistura peças importadas e joias do Suriname",
+"zh": "Heiligenweg 老字号 Chee’s 珠宝行的分店，出售首饰和手表，既有进口款也有苏里南首饰"
+},
+"Jewellery and watches from Chee’s, the jeweller on Heiligenweg. The collection mixes imported pieces with…": {
+"nl": "Sieraden en horloges van Chee’s, de juwelier aan de Heiligenweg. De collectie combineert geïmporteerde stukken…",
+"es": "Joyas y relojes de Chee’s, la joyería de Heiligenweg. La colección combina piezas importadas con joyas de…",
+"fr": "Bijoux et montres de Chee’s, le bijoutier de la Heiligenweg. La collection associe pièces importées et bijoux…",
+"pt": "Joias e relógios da Chee’s, a joalheria da Heiligenweg. A coleção mistura peças importadas e joias do Suriname.",
+"zh": "Heiligenweg 老字号 Chee’s 珠宝行的分店，出售首饰和手表，既有进口款也有苏里南首饰。"
+},
+"Jewellery from Colombia, next to shoes and bags from Liliana’s and Per Lei. The same shop is in the IMS mall and on Johannes Mungrastraat, in the Choi’s complex.": {
+"nl": "Sieraden uit Colombia, met ook schoenen en tassen van Liliana’s en Per Lei. Dezelfde winkel zit in de IMS-mall en aan de Johannes Mungrastraat, in het Choi’s-complex.",
+"es": "Joyas de Colombia, junto a zapatos y bolsos de Liliana’s y Per Lei. La misma tienda está en el centro comercial IMS y en Johannes Mungrastraat, en el complejo Choi’s.",
+"fr": "Bijoux de Colombie, avec chaussures et sacs de Liliana’s et Per Lei. La même enseigne se trouve au centre commercial IMS et Johannes Mungrastraat, dans le complexe Choi’s.",
+"pt": "Joias da Colômbia, ao lado de sapatos e bolsas Liliana’s e Per Lei. A mesma loja está no shopping IMS e na Johannes Mungrastraat, no complexo Choi’s.",
+"zh": "出售哥伦比亚首饰，以及 Liliana’s 和 Per Lei 的鞋包。IMS 商场和 Johannes Mungrastraat 的 Choi’s 商业楼内也有分店。"
+},
+"Jewellery from Colombia, next to shoes and bags from Liliana’s and Per Lei. The same shop is in the IMS mall and on Johannes Mungrastraat, in the Choi’s complex": {
+"nl": "Sieraden uit Colombia, met ook schoenen en tassen van Liliana’s en Per Lei. Dezelfde winkel zit in de IMS-mall en aan de Johannes Mungrastraat, in het Choi’s-complex",
+"es": "Joyas de Colombia, junto a zapatos y bolsos de Liliana’s y Per Lei. La misma tienda está en el centro comercial IMS y en Johannes Mungrastraat, en el complejo Choi’s",
+"fr": "Bijoux de Colombie, avec chaussures et sacs de Liliana’s et Per Lei. La même enseigne se trouve au centre commercial IMS et Johannes Mungrastraat, dans le complexe Choi’s",
+"pt": "Joias da Colômbia, ao lado de sapatos e bolsas Liliana’s e Per Lei. A mesma loja está no shopping IMS e na Johannes Mungrastraat, no complexo Choi’s",
+"zh": "出售哥伦比亚首饰，以及 Liliana’s 和 Per Lei 的鞋包。IMS 商场和 Johannes Mungrastraat 的 Choi’s 商业楼内也有分店"
+},
+"Jewellery from Colombia, next to shoes and bags from Liliana’s and Per Lei. The same shop is in the IMS mall and on Johannes Mungrastraat, in the Choi’s…": {
+"nl": "Sieraden uit Colombia, met ook schoenen en tassen van Liliana’s en Per Lei. Dezelfde winkel zit in de IMS-mall en aan de Johannes Mungrastraat, in het…",
+"es": "Joyas de Colombia, junto a zapatos y bolsos de Liliana’s y Per Lei. La misma tienda está en el centro comercial IMS y en Johannes Mungrastraat, en el…",
+"fr": "Bijoux de Colombie, avec chaussures et sacs de Liliana’s et Per Lei. La même enseigne se trouve au centre commercial IMS et Johannes Mungrastraat, dans le…",
+"pt": "Joias da Colômbia, ao lado de sapatos e bolsas Liliana’s e Per Lei. A mesma loja está no shopping IMS e na Johannes Mungrastraat, no complexo Choi’s.",
+"zh": "出售哥伦比亚首饰，以及 Liliana’s 和 Per Lei 的鞋包。IMS 商场和 Johannes Mungrastraat 的 Choi’s 商业楼…"
+},
+"Jewellery from Colombia, next to shoes and bags from Liliana’s and Per Lei. The same shop is in the IMS mall…": {
+"nl": "Sieraden uit Colombia, met ook schoenen en tassen van Liliana’s en Per Lei. Dezelfde winkel zit in de IMS-mall…",
+"es": "Joyas de Colombia, junto a zapatos y bolsos de Liliana’s y Per Lei. La misma tienda está en el centro…",
+"fr": "Bijoux de Colombie, avec chaussures et sacs de Liliana’s et Per Lei. La même enseigne se trouve au centre…",
+"pt": "Joias da Colômbia, ao lado de sapatos e bolsas Liliana’s e Per Lei. A mesma loja está no shopping IMS e na…",
+"zh": "出售哥伦比亚首饰，以及 Liliana’s 和 Per Lei 的鞋包。IMS 商场和 Johannes M…"
+},
+"Photo shop for prints, canvas, frames and photo gifts such as tumblers and T-shirts with your own picture. Towels can be embroidered as well.": {
+"nl": "Fotozaak voor afdrukken, canvas, lijsten en fotocadeaus zoals tumblers en T-shirts met je eigen foto. Handdoeken borduren kan ook.",
+"es": "Tienda de fotografía para copias, lienzos, marcos y regalos con foto, como vasos y camisetas con su propia imagen. También bordan toallas.",
+"fr": "Boutique photo pour tirages, toiles, cadres et cadeaux photo, comme des gobelets et des t-shirts avec votre image. On y brode aussi des serviettes.",
+"pt": "Loja de fotografia para impressões, telas, molduras e presentes com foto, como copos e camisetas com a sua imagem. Também bordam toalhas.",
+"zh": "照相馆，提供照片冲印、帆布画、相框以及定制照片礼品，如保温杯和 T 恤，也可在毛巾上刺绣。"
+},
+"Photo shop for prints, canvas, frames and photo gifts such as tumblers and T-shirts with your own picture. Towels can be embroidered as well": {
+"nl": "Fotozaak voor afdrukken, canvas, lijsten en fotocadeaus zoals tumblers en T-shirts met je eigen foto. Handdoeken borduren kan ook",
+"es": "Tienda de fotografía para copias, lienzos, marcos y regalos con foto, como vasos y camisetas con su propia imagen. También bordan toallas",
+"fr": "Boutique photo pour tirages, toiles, cadres et cadeaux photo, comme des gobelets et des t-shirts avec votre image. On y brode aussi des serviettes",
+"pt": "Loja de fotografia para impressões, telas, molduras e presentes com foto, como copos e camisetas com a sua imagem. Também bordam toalhas",
+"zh": "照相馆，提供照片冲印、帆布画、相框以及定制照片礼品，如保温杯和 T 恤，也可在毛巾上刺绣"
+},
+"Photo shop for prints, canvas, frames and photo gifts such as tumblers and T-shirts with your own picture…": {
+"nl": "Fotozaak voor afdrukken, canvas, lijsten en fotocadeaus zoals tumblers en T-shirts met je eigen foto…",
+"es": "Tienda de fotografía para copias, lienzos, marcos y regalos con foto, como vasos y camisetas con su propia…",
+"fr": "Boutique photo pour tirages, toiles, cadres et cadeaux photo, comme des gobelets et des t-shirts avec votre…",
+"pt": "Loja de fotografia para impressões, telas, molduras e presentes com foto, como copos e camisetas com a sua…",
+"zh": "照相馆，提供照片冲印、帆布画、相框以及定制照片礼品，如保温杯和 T 恤，也可在毛巾上刺绣。"
+},
+"Gift shop with jewellery, watches for men, incense and presents for couples, brothers and sisters. Handy when you need something small and personal.": {
+"nl": "Cadeauwinkel met sieraden, herenhorloges, wierook en cadeaus voor stellen, broers en zussen. Handig voor iets kleins en persoonlijks.",
+"es": "Tienda de regalos con joyas, relojes de hombre, incienso y detalles para parejas, hermanos y hermanas. Práctica para algo pequeño y personal.",
+"fr": "Boutique de cadeaux avec bijoux, montres pour hommes, encens et idées pour couples, frères et sœurs. Pratique pour un petit cadeau personnel.",
+"pt": "Loja de presentes com joias, relógios masculinos, incenso e mimos para casais e irmãos. Boa para algo pequeno e pessoal.",
+"zh": "礼品店，有首饰、男士手表、熏香，以及适合情侣和兄弟姐妹的礼物。"
+},
+"Gift shop with jewellery, watches for men, incense and presents for couples, brothers and sisters. Handy when you need something small and personal": {
+"nl": "Cadeauwinkel met sieraden, herenhorloges, wierook en cadeaus voor stellen, broers en zussen. Handig voor iets kleins en persoonlijks",
+"es": "Tienda de regalos con joyas, relojes de hombre, incienso y detalles para parejas, hermanos y hermanas. Práctica para algo pequeño y personal",
+"fr": "Boutique de cadeaux avec bijoux, montres pour hommes, encens et idées pour couples, frères et sœurs. Pratique pour un petit cadeau personnel",
+"pt": "Loja de presentes com joias, relógios masculinos, incenso e mimos para casais e irmãos. Boa para algo pequeno e pessoal",
+"zh": "礼品店，有首饰、男士手表、熏香，以及适合情侣和兄弟姐妹的礼物"
+},
+"Gift shop with jewellery, watches for men, incense and presents for couples, brothers and sisters. Handy when…": {
+"nl": "Cadeauwinkel met sieraden, herenhorloges, wierook en cadeaus voor stellen, broers en zussen. Handig voor iets…",
+"es": "Tienda de regalos con joyas, relojes de hombre, incienso y detalles para parejas, hermanos y hermanas…",
+"fr": "Boutique de cadeaux avec bijoux, montres pour hommes, encens et idées pour couples, frères et sœurs. Pratique…",
+"pt": "Loja de presentes com joias, relógios masculinos, incenso e mimos para casais e irmãos. Boa para algo pequeno…",
+"zh": "礼品店，有首饰、男士手表、熏香，以及适合情侣和兄弟姐妹的礼物。"
+},
+"Arcade and play area in the Hermitage Mall, with games for young and old and bouncy castles for the little ones.": {
+"nl": "Speelhal en speelplek in de Hermitage Mall, met spelletjes voor jong en oud en springkussens voor de kleintjes.",
+"es": "Sala de juegos y zona infantil en el Hermitage Mall, con máquinas para todas las edades e inflables para los más pequeños.",
+"fr": "Salle de jeux et espace enfants au Hermitage Mall, avec des jeux pour tous les âges et des châteaux gonflables pour les petits.",
+"pt": "Fliperama e área infantil no Hermitage Mall, com jogos para todas as idades e pula-pulas para os pequenos.",
+"zh": "Hermitage Mall 内的游戏厅和儿童乐园，有适合各年龄的游戏机，还有小朋友喜欢的充气城堡。"
+},
+"Arcade and play area in the Hermitage Mall, with games for young and old and bouncy castles for the little ones": {
+"nl": "Speelhal en speelplek in de Hermitage Mall, met spelletjes voor jong en oud en springkussens voor de kleintjes",
+"es": "Sala de juegos y zona infantil en el Hermitage Mall, con máquinas para todas las edades e inflables para los más pequeños",
+"fr": "Salle de jeux et espace enfants au Hermitage Mall, avec des jeux pour tous les âges et des châteaux gonflables pour les petits",
+"pt": "Fliperama e área infantil no Hermitage Mall, com jogos para todas as idades e pula-pulas para os pequenos",
+"zh": "Hermitage Mall 内的游戏厅和儿童乐园，有适合各年龄的游戏机，还有小朋友喜欢的充气城堡"
+},
+"Arcade and play area in the Hermitage Mall, with games for young and old and bouncy castles for the little ones. Hermitage Mall, Unit 50-58, Lalla Rookhweg…": {
+"nl": "Speelhal en speelplek in de Hermitage Mall, met spelletjes voor jong en oud en springkussens voor de kleintjes. Hermitage Mall, Unit 50-58, Lalla Rookhweg…",
+"es": "Sala de juegos y zona infantil en el Hermitage Mall, con máquinas para todas las edades e inflables para los más pequeños. Hermitage Mall, Unit 50-58…",
+"fr": "Salle de jeux et espace enfants au Hermitage Mall, avec des jeux pour tous les âges et des châteaux gonflables pour les petits. Hermitage Mall, Unit 50-58…",
+"pt": "Fliperama e área infantil no Hermitage Mall, com jogos para todas as idades e pula-pulas para os pequenos. Hermitage Mall, Unit 50-58, Lalla Rookhweg…",
+"zh": "Hermitage Mall 内的游戏厅和儿童乐园，有适合各年龄的游戏机，还有小朋友喜欢的充气城堡。Hermitage Mall, Unit 50-58, Lalla Rookhweg…"
+},
+"Arcade and play area in the Hermitage Mall, with games for young and old and bouncy castles for the little…": {
+"nl": "Speelhal en speelplek in de Hermitage Mall, met spelletjes voor jong en oud en springkussens voor de kleintjes.",
+"es": "Sala de juegos y zona infantil en el Hermitage Mall, con máquinas para todas las edades e inflables para los…",
+"fr": "Salle de jeux et espace enfants au Hermitage Mall, avec des jeux pour tous les âges et des châteaux gonflables…",
+"pt": "Fliperama e área infantil no Hermitage Mall, com jogos para todas as idades e pula-pulas para os pequenos.",
+"zh": "Hermitage Mall 内的游戏厅和儿童乐园，有适合各年龄的游戏机，还有小朋友喜欢的充气城堡。"
+},
+"Licensed exchange office where you change dollars and euros into SRD without leaving the Hermitage Mall. There is another counter at Molenpad 2. It is on the register of the Central Bank of Suriname.": {
+"nl": "Erkend wisselkantoor waar je dollars en euro’s wisselt zonder de Hermitage Mall te verlaten. Er is nog een kantoor aan het Molenpad 2. Het staat in het register van de Centrale Bank van Suriname.",
+"es": "Casa de cambio autorizada donde cambiar dólares y euros a SRD sin salir del Hermitage Mall. Hay otra oficina en Molenpad 2. Figura en el registro del Banco Central de Surinam.",
+"fr": "Bureau de change agréé pour changer dollars et euros en SRD sans quitter le Hermitage Mall. Un autre guichet se trouve Molenpad 2. Il figure au registre de la Banque centrale du Suriname.",
+"pt": "Casa de câmbio licenciada para trocar dólares e euros por SRD sem sair do Hermitage Mall. Há outro balcão na Molenpad 2. Consta no registro do Banco Central do Suriname.",
+"zh": "持牌兑换所，在 Hermitage Mall 内即可把美元和欧元换成 SRD。Molenpad 2 号另有一处网点。该公司列于苏里南中央银行登记册。"
+},
+"Licensed exchange office where you change dollars and euros into SRD without leaving the Hermitage Mall. There is another counter at Molenpad 2. It is on the register of the Central Bank of Suriname": {
+"nl": "Erkend wisselkantoor waar je dollars en euro’s wisselt zonder de Hermitage Mall te verlaten. Er is nog een kantoor aan het Molenpad 2. Het staat in het register van de Centrale Bank van Suriname",
+"es": "Casa de cambio autorizada donde cambiar dólares y euros a SRD sin salir del Hermitage Mall. Hay otra oficina en Molenpad 2. Figura en el registro del Banco Central de Surinam",
+"fr": "Bureau de change agréé pour changer dollars et euros en SRD sans quitter le Hermitage Mall. Un autre guichet se trouve Molenpad 2. Il figure au registre de la Banque centrale du Suriname",
+"pt": "Casa de câmbio licenciada para trocar dólares e euros por SRD sem sair do Hermitage Mall. Há outro balcão na Molenpad 2. Consta no registro do Banco Central do Suriname",
+"zh": "持牌兑换所，在 Hermitage Mall 内即可把美元和欧元换成 SRD。Molenpad 2 号另有一处网点。该公司列于苏里南中央银行登记册"
+},
+"Licensed exchange office where you change dollars and euros into SRD without leaving the Hermitage Mall. There is another counter at Molenpad 2. It is on…": {
+"nl": "Erkend wisselkantoor waar je dollars en euro’s wisselt zonder de Hermitage Mall te verlaten. Er is nog een kantoor aan het Molenpad 2. Het staat in het…",
+"es": "Casa de cambio autorizada donde cambiar dólares y euros a SRD sin salir del Hermitage Mall. Hay otra oficina en Molenpad 2. Figura en el registro del Banco…",
+"fr": "Bureau de change agréé pour changer dollars et euros en SRD sans quitter le Hermitage Mall. Un autre guichet se trouve Molenpad 2. Il figure au registre de…",
+"pt": "Casa de câmbio licenciada para trocar dólares e euros por SRD sem sair do Hermitage Mall. Há outro balcão na Molenpad 2. Consta no registro do Banco…",
+"zh": "持牌兑换所，在 Hermitage Mall 内即可把美元和欧元换成 SRD。Molenpad 2 号另有一处网点。该公司列于苏里南中央银行登记册。"
+},
+"Licensed exchange office where you change dollars and euros into SRD without leaving the Hermitage Mall…": {
+"nl": "Erkend wisselkantoor waar je dollars en euro’s wisselt zonder de Hermitage Mall te verlaten. Er is nog een…",
+"es": "Casa de cambio autorizada donde cambiar dólares y euros a SRD sin salir del Hermitage Mall. Hay otra oficina…",
+"fr": "Bureau de change agréé pour changer dollars et euros en SRD sans quitter le Hermitage Mall. Un autre guichet…",
+"pt": "Casa de câmbio licenciada para trocar dólares e euros por SRD sem sair do Hermitage Mall. Há outro balcão na…",
+"zh": "持牌兑换所，在 Hermitage Mall 内即可把美元和欧元换成 SRD。Molenpad 2 号另有一…"
+},
+"Payment counter in the Hermitage Mall where you can settle your SWM water bill and EBS electricity bill. Mobile: 710-5978.": {
+"nl": "Betaalpunt in de Hermitage Mall waar je de rekening van de SWM en de EBS kunt betalen. Mobiel: 710-5978.",
+"es": "Ventanilla de pago en el Hermitage Mall donde se pagan las facturas de agua de la SWM y de luz de la EBS. Móvil: 710-5978.",
+"fr": "Guichet de paiement au Hermitage Mall pour régler les factures d’eau de la SWM et d’électricité de l’EBS. Mobile : 710-5978.",
+"pt": "Guichê de pagamento no Hermitage Mall para quitar as contas de água da SWM e de luz da EBS. Celular: 710-5978.",
+"zh": "Hermitage Mall 内的缴费点，可缴纳 SWM 水费和 EBS 电费。手机：710-5978。"
+},
+"Payment counter in the Hermitage Mall where you can settle your SWM water bill and EBS electricity bill. Mobile: 710-5978": {
+"nl": "Betaalpunt in de Hermitage Mall waar je de rekening van de SWM en de EBS kunt betalen. Mobiel: 710-5978",
+"es": "Ventanilla de pago en el Hermitage Mall donde se pagan las facturas de agua de la SWM y de luz de la EBS. Móvil: 710-5978",
+"fr": "Guichet de paiement au Hermitage Mall pour régler les factures d’eau de la SWM et d’électricité de l’EBS. Mobile : 710-5978",
+"pt": "Guichê de pagamento no Hermitage Mall para quitar as contas de água da SWM e de luz da EBS. Celular: 710-5978",
+"zh": "Hermitage Mall 内的缴费点，可缴纳 SWM 水费和 EBS 电费。手机：710-5978"
+},
+"Payment counter in the Hermitage Mall where you can settle your SWM water bill and EBS electricity bill…": {
+"nl": "Betaalpunt in de Hermitage Mall waar je de rekening van de SWM en de EBS kunt betalen. Mobiel: 710-5978.",
+"es": "Ventanilla de pago en el Hermitage Mall donde se pagan las facturas de agua de la SWM y de luz de la EBS…",
+"fr": "Guichet de paiement au Hermitage Mall pour régler les factures d’eau de la SWM et d’électricité de l’EBS…",
+"pt": "Guichê de pagamento no Hermitage Mall para quitar as contas de água da SWM e de luz da EBS. Celular: 710-5978.",
+"zh": "Hermitage Mall 内的缴费点，可缴纳 SWM 水费和 EBS 电费。手机：710-5978。"
+},
+"Company behind SuriSmiles, the savings programme with which you collect points at shops across Suriname through a free app.": {
+"nl": "Bedrijf achter SuriSmiles, het spaarprogramma waarmee je via een gratis app punten spaart bij winkels in Suriname.",
+"es": "Empresa detrás de SuriSmiles, el programa de fidelidad con el que se acumulan puntos en tiendas de Surinam mediante una aplicación gratuita.",
+"fr": "Société à l’origine de SuriSmiles, le programme de fidélité qui permet de cumuler des points dans des magasins du Suriname avec une application gratuite.",
+"pt": "Empresa por trás do SuriSmiles, o programa de fidelidade que permite juntar pontos em lojas do Suriname com um aplicativo gratuito.",
+"zh": "SuriSmiles 积分计划的运营公司，可通过免费应用在苏里南各商店累积积分。"
+},
+"Company behind SuriSmiles, the savings programme with which you collect points at shops across Suriname through a free app": {
+"nl": "Bedrijf achter SuriSmiles, het spaarprogramma waarmee je via een gratis app punten spaart bij winkels in Suriname",
+"es": "Empresa detrás de SuriSmiles, el programa de fidelidad con el que se acumulan puntos en tiendas de Surinam mediante una aplicación gratuita",
+"fr": "Société à l’origine de SuriSmiles, le programme de fidélité qui permet de cumuler des points dans des magasins du Suriname avec une application gratuite",
+"pt": "Empresa por trás do SuriSmiles, o programa de fidelidade que permite juntar pontos em lojas do Suriname com um aplicativo gratuito",
+"zh": "SuriSmiles 积分计划的运营公司，可通过免费应用在苏里南各商店累积积分"
+},
+"Company behind SuriSmiles, the savings programme with which you collect points at shops across Suriname…": {
+"nl": "Bedrijf achter SuriSmiles, het spaarprogramma waarmee je via een gratis app punten spaart bij winkels in…",
+"es": "Empresa detrás de SuriSmiles, el programa de fidelidad con el que se acumulan puntos en tiendas de Surinam…",
+"fr": "Société à l’origine de SuriSmiles, le programme de fidélité qui permet de cumuler des points dans des magasins…",
+"pt": "Empresa por trás do SuriSmiles, o programa de fidelidade que permite juntar pontos em lojas do Suriname com um…",
+"zh": "SuriSmiles 积分计划的运营公司，可通过免费应用在苏里南各商店累积积分。"
+},
+"Jeweller in the Hermitage Mall. Rings, chains and earrings.": {
+"nl": "Juwelier in de Hermitage Mall. Ringen, kettingen en oorbellen.",
+"es": "Joyería en el Hermitage Mall. Anillos, cadenas y pendientes.",
+"fr": "Bijouterie au Hermitage Mall. Bagues, chaînes et boucles d’oreilles.",
+"pt": "Joalheria no Hermitage Mall. Anéis, correntes e brincos.",
+"zh": "Hermitage Mall 内的珠宝店，有戒指、项链和耳环。"
+},
+"Jeweller in the Hermitage Mall. Rings, chains and earrings": {
+"nl": "Juwelier in de Hermitage Mall. Ringen, kettingen en oorbellen",
+"es": "Joyería en el Hermitage Mall. Anillos, cadenas y pendientes",
+"fr": "Bijouterie au Hermitage Mall. Bagues, chaînes et boucles d’oreilles",
+"pt": "Joalheria no Hermitage Mall. Anéis, correntes e brincos",
+"zh": "Hermitage Mall 内的珠宝店，有戒指、项链和耳环"
+},
+"Jeweller in the Hermitage Mall. Rings, chains and earrings. Hermitage Mall, Unit 5, Lalla Rookhweg, Paramaribo": {
+"nl": "Juwelier in de Hermitage Mall. Ringen, kettingen en oorbellen. Hermitage Mall, Unit 5, Lalla Rookhweg, Paramaribo",
+"es": "Joyería en el Hermitage Mall. Anillos, cadenas y pendientes. Hermitage Mall, Unit 5, Lalla Rookhweg, Paramaribo",
+"fr": "Bijouterie au Hermitage Mall. Bagues, chaînes et boucles d’oreilles. Hermitage Mall, Unit 5, Lalla Rookhweg, Paramaribo",
+"pt": "Joalheria no Hermitage Mall. Anéis, correntes e brincos. Hermitage Mall, Unit 5, Lalla Rookhweg, Paramaribo",
+"zh": "Hermitage Mall 内的珠宝店，有戒指、项链和耳环。Hermitage Mall, Unit 5, Lalla Rookhweg, Paramaribo"
+},
+"Money transfer office for sending money abroad and picking up what family sends you. The company is on the Central Bank of Suriname’s list of registered transfer offices and also has a counter in the Hermitage Mall, unit 105.": {
+"nl": "Geldtransactiekantoor om geld naar het buitenland te sturen en op te halen wat familie stuurt. Het bedrijf staat op de lijst van geregistreerde transactiekantoren van de Centrale Bank van Suriname en heeft ook een balie in de Hermitage Mall, unit 105.",
+"es": "Oficina de transferencias para enviar dinero al extranjero y recoger lo que le manda la familia. Figura en la lista de oficinas registradas del Banco Central de Surinam y tiene otra ventanilla en el Hermitage Mall, unidad 105.",
+"fr": "Bureau de transfert pour envoyer de l’argent à l’étranger et retirer celui que la famille vous envoie. L’entreprise figure sur la liste des bureaux enregistrés de la Banque centrale du Suriname et a aussi un guichet au Hermitage Mall, unité 105.",
+"pt": "Agência de remessas para mandar dinheiro ao exterior e receber o que a família envia. Consta na lista de agências registradas do Banco Central do Suriname e também tem um guichê no Hermitage Mall, unidade 105.",
+"zh": "汇款公司，可向国外汇款，也可领取家人汇来的钱。该公司列于苏里南中央银行登记的汇款机构名单，在 Hermitage Mall 105 号也设有柜台。"
+},
+"Money transfer office for sending money abroad and picking up what family sends you. The company is on the Central Bank of Suriname’s list of registered transfer offices and also has a counter in the Hermitage Mall, unit 105": {
+"nl": "Geldtransactiekantoor om geld naar het buitenland te sturen en op te halen wat familie stuurt. Het bedrijf staat op de lijst van geregistreerde transactiekantoren van de Centrale Bank van Suriname en heeft ook een balie in de Hermitage Mall, unit 105",
+"es": "Oficina de transferencias para enviar dinero al extranjero y recoger lo que le manda la familia. Figura en la lista de oficinas registradas del Banco Central de Surinam y tiene otra ventanilla en el Hermitage Mall, unidad 105",
+"fr": "Bureau de transfert pour envoyer de l’argent à l’étranger et retirer celui que la famille vous envoie. L’entreprise figure sur la liste des bureaux enregistrés de la Banque centrale du Suriname et a aussi un guichet au Hermitage Mall, unité 105",
+"pt": "Agência de remessas para mandar dinheiro ao exterior e receber o que a família envia. Consta na lista de agências registradas do Banco Central do Suriname e também tem um guichê no Hermitage Mall, unidade 105",
+"zh": "汇款公司，可向国外汇款，也可领取家人汇来的钱。该公司列于苏里南中央银行登记的汇款机构名单，在 Hermitage Mall 105 号也设有柜台"
+},
+"Money transfer office for sending money abroad and picking up what family sends you. The company is on the Central Bank of Suriname’s list of registered…": {
+"nl": "Geldtransactiekantoor om geld naar het buitenland te sturen en op te halen wat familie stuurt. Het bedrijf staat op de lijst van geregistreerde…",
+"es": "Oficina de transferencias para enviar dinero al extranjero y recoger lo que le manda la familia. Figura en la lista de oficinas registradas del Banco…",
+"fr": "Bureau de transfert pour envoyer de l’argent à l’étranger et retirer celui que la famille vous envoie. L’entreprise figure sur la liste des bureaux…",
+"pt": "Agência de remessas para mandar dinheiro ao exterior e receber o que a família envia. Consta na lista de agências registradas do Banco Central do Suriname…",
+"zh": "汇款公司，可向国外汇款，也可领取家人汇来的钱。该公司列于苏里南中央银行登记的汇款机构名单，在 Hermitage Mall 105 号也设有柜台。"
+},
+"Money transfer office for sending money abroad and picking up what family sends you. The company is on the…": {
+"nl": "Geldtransactiekantoor om geld naar het buitenland te sturen en op te halen wat familie stuurt. Het bedrijf…",
+"es": "Oficina de transferencias para enviar dinero al extranjero y recoger lo que le manda la familia. Figura en la…",
+"fr": "Bureau de transfert pour envoyer de l’argent à l’étranger et retirer celui que la famille vous envoie…",
+"pt": "Agência de remessas para mandar dinheiro ao exterior e receber o que a família envia. Consta na lista de…",
+"zh": "汇款公司，可向国外汇款，也可领取家人汇来的钱。该公司列于苏里南中央银行登记的汇款机构名单，在 Hermita…"
+},
+"Fried chicken by the piece or the bucket, burgers, wraps and fries on the main road in Meerzorg, where Lily’s Oil used to be. The chicken is halal and the kitchen runs until eleven at night.": {
+"nl": "Gefrituurde kip per stuk of per emmer, burgers, wraps en friet aan de hoofdweg in Meerzorg, waar vroeger Lily’s Oil zat. De kip is halal en je kunt er tot elf uur ’s avonds terecht.",
+"es": "Pollo frito por piezas o en cubo, hamburguesas, wraps y papas en la carretera principal de Meerzorg, donde antes estaba Lily’s Oil. El pollo es halal y abre hasta las once de la noche.",
+"fr": "Poulet frit à la pièce ou en seau, burgers, wraps et frites sur la route principale de Meerzorg, à l’ancien emplacement de Lily’s Oil. Le poulet est halal et c’est ouvert jusqu’à 23 h.",
+"pt": "Frango frito por pedaço ou no balde, hambúrgueres, wraps e batata frita na estrada principal de Meerzorg, onde ficava a Lily’s Oil. O frango é halal e fica aberto até as onze da noite.",
+"zh": "Meerzorg 主路上的炸鸡店，炸鸡可单点或按桶购买，还有汉堡、卷饼和薯条，原址为 Lily’s Oil。鸡肉为清真，营业至晚上十一点。"
+},
+"Fried chicken by the piece or the bucket, burgers, wraps and fries on the main road in Meerzorg, where Lily’s Oil used to be. The chicken is halal and the kitchen runs until eleven at night": {
+"nl": "Gefrituurde kip per stuk of per emmer, burgers, wraps en friet aan de hoofdweg in Meerzorg, waar vroeger Lily’s Oil zat. De kip is halal en je kunt er tot elf uur ’s avonds terecht",
+"es": "Pollo frito por piezas o en cubo, hamburguesas, wraps y papas en la carretera principal de Meerzorg, donde antes estaba Lily’s Oil. El pollo es halal y abre hasta las once de la noche",
+"fr": "Poulet frit à la pièce ou en seau, burgers, wraps et frites sur la route principale de Meerzorg, à l’ancien emplacement de Lily’s Oil. Le poulet est halal et c’est ouvert jusqu’à 23 h",
+"pt": "Frango frito por pedaço ou no balde, hambúrgueres, wraps e batata frita na estrada principal de Meerzorg, onde ficava a Lily’s Oil. O frango é halal e fica aberto até as onze da noite",
+"zh": "Meerzorg 主路上的炸鸡店，炸鸡可单点或按桶购买，还有汉堡、卷饼和薯条，原址为 Lily’s Oil。鸡肉为清真，营业至晚上十一点"
+},
+"Fried chicken by the piece or the bucket, burgers, wraps and fries on the main road in Meerzorg, where Lily’s Oil used to be. The chicken is halal and the…": {
+"nl": "Gefrituurde kip per stuk of per emmer, burgers, wraps en friet aan de hoofdweg in Meerzorg, waar vroeger Lily’s Oil zat. De kip is halal en je kunt er tot…",
+"es": "Pollo frito por piezas o en cubo, hamburguesas, wraps y papas en la carretera principal de Meerzorg, donde antes estaba Lily’s Oil. El pollo es halal y…",
+"fr": "Poulet frit à la pièce ou en seau, burgers, wraps et frites sur la route principale de Meerzorg, à l’ancien emplacement de Lily’s Oil. Le poulet est halal…",
+"pt": "Frango frito por pedaço ou no balde, hambúrgueres, wraps e batata frita na estrada principal de Meerzorg, onde ficava a Lily’s Oil. O frango é halal e fica…",
+"zh": "Meerzorg 主路上的炸鸡店，炸鸡可单点或按桶购买，还有汉堡、卷饼和薯条，原址为 Lily’s Oil。鸡肉为清真，营业至晚上十一点。"
+},
+"Fried chicken by the piece or the bucket, burgers, wraps and fries on the main road in Meerzorg, where Lily’s…": {
+"nl": "Gefrituurde kip per stuk of per emmer, burgers, wraps en friet aan de hoofdweg in Meerzorg, waar vroeger…",
+"es": "Pollo frito por piezas o en cubo, hamburguesas, wraps y papas en la carretera principal de Meerzorg, donde…",
+"fr": "Poulet frit à la pièce ou en seau, burgers, wraps et frites sur la route principale de Meerzorg, à l’ancien…",
+"pt": "Frango frito por pedaço ou no balde, hambúrgueres, wraps e batata frita na estrada principal de Meerzorg, onde…",
+"zh": "Meerzorg 主路上的炸鸡店，炸鸡可单点或按桶购买，还有汉堡、卷饼和薯条，原址为 Lily’s Oil…"
+},
+"The Latour branch of Ochama, for fried chicken with fries, family buckets and pizza. Open late every evening, and there is often a deal for two or for the whole family.": {
+"nl": "De vestiging van Ochama in Latour, voor gefrituurde kip met friet, familie-emmers en pizza. Elke avond laat open, en vaak is er een actie voor twee of voor het hele gezin.",
+"es": "La sucursal de Ochama en Latour, con pollo frito y papas, cubos familiares y pizza. Abre hasta tarde todos los días y suele haber ofertas para dos o para toda la familia.",
+"fr": "Le restaurant Ochama de Latour : poulet frit et frites, seaux familiaux et pizza. Ouvert tard tous les soirs, avec souvent une offre pour deux ou pour toute la famille.",
+"pt": "A unidade da Ochama em Latour, com frango frito e batata, baldes para a família e pizza. Abre até tarde todos os dias e quase sempre tem promoção para dois ou para a família toda.",
+"zh": "Ochama 的 Latour 分店，有炸鸡配薯条、家庭桶和比萨。每晚营业到很晚，常有双人或家庭优惠。"
+},
+"The Latour branch of Ochama, for fried chicken with fries, family buckets and pizza. Open late every evening, and there is often a deal for two or for the whole family": {
+"nl": "De vestiging van Ochama in Latour, voor gefrituurde kip met friet, familie-emmers en pizza. Elke avond laat open, en vaak is er een actie voor twee of voor het hele gezin",
+"es": "La sucursal de Ochama en Latour, con pollo frito y papas, cubos familiares y pizza. Abre hasta tarde todos los días y suele haber ofertas para dos o para toda la familia",
+"fr": "Le restaurant Ochama de Latour : poulet frit et frites, seaux familiaux et pizza. Ouvert tard tous les soirs, avec souvent une offre pour deux ou pour toute la famille",
+"pt": "A unidade da Ochama em Latour, com frango frito e batata, baldes para a família e pizza. Abre até tarde todos os dias e quase sempre tem promoção para dois ou para a família toda",
+"zh": "Ochama 的 Latour 分店，有炸鸡配薯条、家庭桶和比萨。每晚营业到很晚，常有双人或家庭优惠"
+},
+"The Latour branch of Ochama, for fried chicken with fries, family buckets and pizza. Open late every evening, and there is often a deal for two or for the…": {
+"nl": "De vestiging van Ochama in Latour, voor gefrituurde kip met friet, familie-emmers en pizza. Elke avond laat open, en vaak is er een actie voor twee of voor…",
+"es": "La sucursal de Ochama en Latour, con pollo frito y papas, cubos familiares y pizza. Abre hasta tarde todos los días y suele haber ofertas para dos o para…",
+"fr": "Le restaurant Ochama de Latour : poulet frit et frites, seaux familiaux et pizza. Ouvert tard tous les soirs, avec souvent une offre pour deux ou pour…",
+"pt": "A unidade da Ochama em Latour, com frango frito e batata, baldes para a família e pizza. Abre até tarde todos os dias e quase sempre tem promoção para dois…",
+"zh": "Ochama 的 Latour 分店，有炸鸡配薯条、家庭桶和比萨。每晚营业到很晚，常有双人或家庭优惠。"
+},
+"The Latour branch of Ochama, for fried chicken with fries, family buckets and pizza. Open late every evening…": {
+"nl": "De vestiging van Ochama in Latour, voor gefrituurde kip met friet, familie-emmers en pizza. Elke avond laat…",
+"es": "La sucursal de Ochama en Latour, con pollo frito y papas, cubos familiares y pizza. Abre hasta tarde todos los…",
+"fr": "Le restaurant Ochama de Latour : poulet frit et frites, seaux familiaux et pizza. Ouvert tard tous les soirs…",
+"pt": "A unidade da Ochama em Latour, com frango frito e batata, baldes para a família e pizza. Abre até tarde todos…",
+"zh": "Ochama 的 Latour 分店，有炸鸡配薯条、家庭桶和比萨。每晚营业到很晚，常有双人或家庭优惠。"
+},
+"Ochama on Johannes Mungrastraat is where the chain started: fried chicken with fries, sushi rolls, hot pot and agar-agar desserts with boba. You can eat inside or on the terrace, or take your order with you.": {
+"nl": "Ochama aan de Johannes Mungrastraat is waar de keten begon: gefrituurde kip met friet, sushirollen, hotpot en agar-agardesserts met boba. Je eet binnen of op het terras, of je neemt je bestelling mee.",
+"es": "Ochama de Johannes Mungrastraat es donde empezó la cadena: pollo frito con papas, rollos de sushi, hot pot y postres de agar-agar con boba. Se come dentro o en la terraza, o se pide para llevar.",
+"fr": "Ochama, Johannes Mungrastraat, est là où la chaîne a commencé : poulet frit et frites, rouleaux de sushi, fondue hot pot et desserts à l’agar-agar avec boba. On mange à l’intérieur ou en terrasse, ou on emporte.",
+"pt": "A Ochama da Johannes Mungrastraat é onde a rede começou: frango frito com batata, rolinhos de sushi, hot pot e sobremesas de ágar-ágar com boba. Dá para comer dentro, na varanda ou levar.",
+"zh": "Johannes Mungrastraat 的 Ochama 是该连锁的首家店：炸鸡配薯条、寿司卷、火锅和琼脂珍珠甜品。可在店内或露台用餐，也可外带。"
+},
+"Ochama on Johannes Mungrastraat is where the chain started: fried chicken with fries, sushi rolls, hot pot and agar-agar desserts with boba. You can eat inside or on the terrace, or take your order with you": {
+"nl": "Ochama aan de Johannes Mungrastraat is waar de keten begon: gefrituurde kip met friet, sushirollen, hotpot en agar-agardesserts met boba. Je eet binnen of op het terras, of je neemt je bestelling mee",
+"es": "Ochama de Johannes Mungrastraat es donde empezó la cadena: pollo frito con papas, rollos de sushi, hot pot y postres de agar-agar con boba. Se come dentro o en la terraza, o se pide para llevar",
+"fr": "Ochama, Johannes Mungrastraat, est là où la chaîne a commencé : poulet frit et frites, rouleaux de sushi, fondue hot pot et desserts à l’agar-agar avec boba. On mange à l’intérieur ou en terrasse, ou on emporte",
+"pt": "A Ochama da Johannes Mungrastraat é onde a rede começou: frango frito com batata, rolinhos de sushi, hot pot e sobremesas de ágar-ágar com boba. Dá para comer dentro, na varanda ou levar",
+"zh": "Johannes Mungrastraat 的 Ochama 是该连锁的首家店：炸鸡配薯条、寿司卷、火锅和琼脂珍珠甜品。可在店内或露台用餐，也可外带"
+},
+"Ochama on Johannes Mungrastraat is where the chain started: fried chicken with fries, sushi rolls, hot pot…": {
+"nl": "Ochama aan de Johannes Mungrastraat is waar de keten begon: gefrituurde kip met friet, sushirollen, hotpot en…",
+"es": "Ochama de Johannes Mungrastraat es donde empezó la cadena: pollo frito con papas, rollos de sushi, hot pot y…",
+"fr": "Ochama, Johannes Mungrastraat, est là où la chaîne a commencé : poulet frit et frites, rouleaux de sushi…",
+"pt": "A Ochama da Johannes Mungrastraat é onde a rede começou: frango frito com batata, rolinhos de sushi, hot pot e…",
+"zh": "Johannes Mungrastraat 的 Ochama 是该连锁的首家店：炸鸡配薯条、寿司卷、火锅和琼…"
+},
+"Pharmacy in unit 25 of the Hermitage Mall, for prescriptions and medicine you can buy without one. Open on weekday evenings until eight. Patients insured with SZF can fill their prescriptions here. WhatsApp: +597 820-0307. The pharmacy used to be called Spectrum Apotheken.": {
+"nl": "Apotheek in unit 25 van de Hermitage Mall, voor recepten en vrij verkrijgbare medicijnen. Doordeweeks open tot acht uur ’s avonds. SZF-verzekerden kunnen hier hun recepten ophalen. WhatsApp: +597 820-0307. De apotheek heette eerder Spectrum Apotheken.",
+"es": "Farmacia en la unidad 25 del Hermitage Mall, para recetas y medicamentos de venta libre. Entre semana abre hasta las ocho de la noche. Los asegurados del SZF pueden retirar aquí sus recetas. WhatsApp: +597 820-0307. Antes se llamaba Spectrum Apotheken.",
+"fr": "Pharmacie à l’unité 25 du Hermitage Mall, pour les ordonnances et les médicaments sans ordonnance. En semaine, elle est ouverte jusqu’à 20 h. Les assurés du SZF peuvent y retirer leurs ordonnances. WhatsApp : +597 820-0307. Elle s’appelait auparavant Spectrum Apotheken.",
+"pt": "Farmácia na unidade 25 do Hermitage Mall, para receitas e medicamentos sem prescrição. Durante a semana fica aberta até as oito da noite. Segurados do SZF podem retirar suas receitas aqui. WhatsApp: +597 820-0307. Antes se chamava Spectrum Apotheken.",
+"zh": "位于 Hermitage Mall 25 号的药房，可凭处方配药，也有非处方药。平日营业至晚上八点。SZF 参保人可在此取药。WhatsApp：+597 820-0307。原名 Spectrum Apotheken。"
+},
+"Pharmacy in unit 25 of the Hermitage Mall, for prescriptions and medicine you can buy without one. Open on weekday evenings until eight. Patients insured with SZF can fill their prescriptions here. WhatsApp: +597 820-0307. The pharmacy used to be called Spectrum Apotheken": {
+"nl": "Apotheek in unit 25 van de Hermitage Mall, voor recepten en vrij verkrijgbare medicijnen. Doordeweeks open tot acht uur ’s avonds. SZF-verzekerden kunnen hier hun recepten ophalen. WhatsApp: +597 820-0307. De apotheek heette eerder Spectrum Apotheken",
+"es": "Farmacia en la unidad 25 del Hermitage Mall, para recetas y medicamentos de venta libre. Entre semana abre hasta las ocho de la noche. Los asegurados del SZF pueden retirar aquí sus recetas. WhatsApp: +597 820-0307. Antes se llamaba Spectrum Apotheken",
+"fr": "Pharmacie à l’unité 25 du Hermitage Mall, pour les ordonnances et les médicaments sans ordonnance. En semaine, elle est ouverte jusqu’à 20 h. Les assurés du SZF peuvent y retirer leurs ordonnances. WhatsApp : +597 820-0307. Elle s’appelait auparavant Spectrum Apotheken",
+"pt": "Farmácia na unidade 25 do Hermitage Mall, para receitas e medicamentos sem prescrição. Durante a semana fica aberta até as oito da noite. Segurados do SZF podem retirar suas receitas aqui. WhatsApp: +597 820-0307. Antes se chamava Spectrum Apotheken",
+"zh": "位于 Hermitage Mall 25 号的药房，可凭处方配药，也有非处方药。平日营业至晚上八点。SZF 参保人可在此取药。WhatsApp：+597 820-0307。原名 Spectrum Apotheken"
+},
+"Pharmacy in unit 25 of the Hermitage Mall, for prescriptions and medicine you can buy without one. Open on weekday evenings until eight. Patients insured…": {
+"nl": "Apotheek in unit 25 van de Hermitage Mall, voor recepten en vrij verkrijgbare medicijnen. Doordeweeks open tot acht uur ’s avonds. SZF-verzekerden kunnen…",
+"es": "Farmacia en la unidad 25 del Hermitage Mall, para recetas y medicamentos de venta libre. Entre semana abre hasta las ocho de la noche. Los asegurados del…",
+"fr": "Pharmacie à l’unité 25 du Hermitage Mall, pour les ordonnances et les médicaments sans ordonnance. En semaine, elle est ouverte jusqu’à 20 h. Les assurés…",
+"pt": "Farmácia na unidade 25 do Hermitage Mall, para receitas e medicamentos sem prescrição. Durante a semana fica aberta até as oito da noite. Segurados do SZF…",
+"zh": "位于 Hermitage Mall 25 号的药房，可凭处方配药，也有非处方药。平日营业至晚上八点。SZF 参保人可在此取药。WhatsApp：+597 8…"
+},
+"Pharmacy in unit 25 of the Hermitage Mall, for prescriptions and medicine you can buy without one. Open on…": {
+"nl": "Apotheek in unit 25 van de Hermitage Mall, voor recepten en vrij verkrijgbare medicijnen. Doordeweeks open tot…",
+"es": "Farmacia en la unidad 25 del Hermitage Mall, para recetas y medicamentos de venta libre. Entre semana abre…",
+"fr": "Pharmacie à l’unité 25 du Hermitage Mall, pour les ordonnances et les médicaments sans ordonnance. En semaine…",
+"pt": "Farmácia na unidade 25 do Hermitage Mall, para receitas e medicamentos sem prescrição. Durante a semana fica…",
+"zh": "位于 Hermitage Mall 25 号的药房，可凭处方配药，也有非处方药。平日营业至晚上八点。SZF …"
+},
+"Pharmacy across from the emergency department (SEH) on Abraham Samsonstraat, with prescription medicine, supplements and personal care. It is open on weekdays and closed at the weekend; the sister pharmacy in the Hermitage Mall is open on Saturdays. Landline: +597 440-997.": {
+"nl": "Apotheek tegenover de spoedeisende hulp (SEH) aan de Abraham Samsonstraat, met receptmedicijnen, supplementen en persoonlijke verzorging. Doordeweeks open, in het weekend gesloten; de zusterapotheek in de Hermitage Mall is op zaterdag wel open. Vaste lijn: +597 440-997.",
+"es": "Farmacia frente a urgencias (SEH), en Abraham Samsonstraat, con medicamentos con receta, suplementos y cuidado personal. Abre entre semana y cierra el fin de semana; la farmacia hermana del Hermitage Mall sí abre los sábados. Teléfono fijo: +597 440-997.",
+"fr": "Pharmacie en face des urgences (SEH), Abraham Samsonstraat, avec médicaments sur ordonnance, compléments et soins. Ouverte en semaine et fermée le week-end ; l’autre pharmacie, au Hermitage Mall, est ouverte le samedi. Téléphone fixe : +597 440-997.",
+"pt": "Farmácia em frente ao pronto-socorro (SEH), na Abraham Samsonstraat, com medicamentos com receita, suplementos e cuidados pessoais. Abre nos dias úteis e fecha no fim de semana; a farmácia irmã no Hermitage Mall abre aos sábados. Telefone fixo: +597 440-997.",
+"zh": "位于 Abraham Samsonstraat、急诊科（SEH）对面的药房，有处方药、保健品和个人护理用品。工作日营业，周末休息；Hermitage Mall 的姊妹药房周六营业。固定电话：+597 440-997。"
+},
+"Pharmacy across from the emergency department (SEH) on Abraham Samsonstraat, with prescription medicine, supplements and personal care. It is open on weekdays and closed at the weekend; the sister pharmacy in the Hermitage Mall is open on Saturdays. Landline: +597 440-997": {
+"nl": "Apotheek tegenover de spoedeisende hulp (SEH) aan de Abraham Samsonstraat, met receptmedicijnen, supplementen en persoonlijke verzorging. Doordeweeks open, in het weekend gesloten; de zusterapotheek in de Hermitage Mall is op zaterdag wel open. Vaste lijn: +597 440-997",
+"es": "Farmacia frente a urgencias (SEH), en Abraham Samsonstraat, con medicamentos con receta, suplementos y cuidado personal. Abre entre semana y cierra el fin de semana; la farmacia hermana del Hermitage Mall sí abre los sábados. Teléfono fijo: +597 440-997",
+"fr": "Pharmacie en face des urgences (SEH), Abraham Samsonstraat, avec médicaments sur ordonnance, compléments et soins. Ouverte en semaine et fermée le week-end ; l’autre pharmacie, au Hermitage Mall, est ouverte le samedi. Téléphone fixe : +597 440-997",
+"pt": "Farmácia em frente ao pronto-socorro (SEH), na Abraham Samsonstraat, com medicamentos com receita, suplementos e cuidados pessoais. Abre nos dias úteis e fecha no fim de semana; a farmácia irmã no Hermitage Mall abre aos sábados. Telefone fixo: +597 440-997",
+"zh": "位于 Abraham Samsonstraat、急诊科（SEH）对面的药房，有处方药、保健品和个人护理用品。工作日营业，周末休息；Hermitage Mall 的姊妹药房周六营业。固定电话：+597 440-997"
+},
+"Pharmacy across from the emergency department (SEH) on Abraham Samsonstraat, with prescription medicine, supplements and personal care. It is open on…": {
+"nl": "Apotheek tegenover de spoedeisende hulp (SEH) aan de Abraham Samsonstraat, met receptmedicijnen, supplementen en persoonlijke verzorging. Doordeweeks open…",
+"es": "Farmacia frente a urgencias (SEH), en Abraham Samsonstraat, con medicamentos con receta, suplementos y cuidado personal. Abre entre semana y cierra el fin…",
+"fr": "Pharmacie en face des urgences (SEH), Abraham Samsonstraat, avec médicaments sur ordonnance, compléments et soins. Ouverte en semaine et fermée le…",
+"pt": "Farmácia em frente ao pronto-socorro (SEH), na Abraham Samsonstraat, com medicamentos com receita, suplementos e cuidados pessoais. Abre nos dias úteis e…",
+"zh": "位于 Abraham Samsonstraat、急诊科（SEH）对面的药房，有处方药、保健品和个人护理用品。工作日营业，周末休息；Hermitage Mal…"
+},
+"Pharmacy across from the emergency department (SEH) on Abraham Samsonstraat, with prescription medicine…": {
+"nl": "Apotheek tegenover de spoedeisende hulp (SEH) aan de Abraham Samsonstraat, met receptmedicijnen, supplementen…",
+"es": "Farmacia frente a urgencias (SEH), en Abraham Samsonstraat, con medicamentos con receta, suplementos y cuidado…",
+"fr": "Pharmacie en face des urgences (SEH), Abraham Samsonstraat, avec médicaments sur ordonnance, compléments et…",
+"pt": "Farmácia em frente ao pronto-socorro (SEH), na Abraham Samsonstraat, com medicamentos com receita, suplementos…",
+"zh": "位于 Abraham Samsonstraat、急诊科（SEH）对面的药房，有处方药、保健品和个人护理用品…"
+},
+"Arrival and money tips": {
+"nl": "Tips voor aankomst en geld",
+"es": "Consejos de llegada y dinero",
+"fr": "Conseils pour l’arrivée et l’argent",
+"pt": "Dicas de chegada e dinheiro",
+"zh": "抵达与用钱贴士"
+},
+"Most visitors pay the Entry Fee online before they fly, and some nationalities need an e-visa.": {
+"nl": "De meeste bezoekers betalen de Entry Fee online voordat ze vliegen, en sommige nationaliteiten hebben een e-visum nodig.",
+"es": "La mayoría de los visitantes paga la tasa de entrada (Entry Fee) en línea antes de volar, y algunas nacionalidades necesitan un e-Visa.",
+"fr": "La plupart des visiteurs paient la taxe d’entrée (Entry Fee) en ligne avant le vol, et certaines nationalités ont besoin d’un e-visa.",
+"pt": "A maioria dos visitantes paga a Taxa de Entrada (Entry Fee) on-line antes do voo, e algumas nacionalidades precisam de e-Visa.",
+"zh": "大多数游客在登机前在线缴纳入境费，部分国籍需办理电子签证。"
 }
 }
