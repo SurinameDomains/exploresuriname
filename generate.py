@@ -516,10 +516,12 @@ _EV_VENUE_ALIAS = {
     "choi s lelydorp": "chois-supermarkt-lelydorp",
     "ondernemershuis paramaribo": "ondernemershuis",
     "marinalex": "marinalex-resort-waterpark",
+    "onafhankelijkheidsplein": "independence-square-paramaribo",
+    "palmentuin": "palmentuin-paramaribo",
 }
 
 # One listing for several branches: an event at one branch must not link to the address of another.
-_EV_VENUE_NOT = {"all-star-suriname"}
+_EV_VENUE_NOT = {"all-star-suriname", "waterkant-paramaribo"}
 
 
 def _ev_norm(s):
@@ -1163,6 +1165,21 @@ def _biz_url(b):
     return f"https://www.google.com/search?q={urllib.parse.quote(b['name'] + ' Suriname')}"
 
 _IMGS = {
+    # Jan 2027: photos of sights (Wikimedia Commons, credited through _SIGHT_CREDIT)
+    'saint-peter-and-paul-cathedral': 'https://exploresuriname.com/images/saint-peter-and-paul-cathedral.webp',
+    'neve-shalom-synagogue': 'https://exploresuriname.com/images/neve-shalom-synagogue.webp',
+    'keizerstraat-mosque': 'https://exploresuriname.com/images/keizerstraat-mosque.webp',
+    'arya-diwaker-temple': 'https://exploresuriname.com/images/arya-diwaker-temple.webp',
+    'independence-square-paramaribo': 'https://exploresuriname.com/images/independence-square-paramaribo.webp',
+    'presidential-palace-paramaribo': 'https://exploresuriname.com/images/presidential-palace-paramaribo.webp',
+    'palmentuin-paramaribo': 'https://exploresuriname.com/images/palmentuin-paramaribo.webp',
+    'waterkant-paramaribo': 'https://exploresuriname.com/images/waterkant-paramaribo.webp',
+    'marienburg-sugar-factory': 'https://exploresuriname.com/images/marienburg-sugar-factory.webp',
+    'surinaamsch-rumhuis': 'https://exploresuriname.com/images/surinaamsch-rumhuis.webp',
+    'jules-wijdenbosch-bridge': 'https://exploresuriname.com/images/jules-wijdenbosch-bridge.webp',
+    'goslar-shipwreck': 'https://exploresuriname.com/images/goslar-shipwreck.webp',
+    'brokopondo-reservoir': 'https://exploresuriname.com/images/brokopondo-reservoir.webp',
+    'stichting-lodgeholders-boven-suriname': 'https://exploresuriname.com/images/stichting-upper-suriname-lodgeholders.webp',
     # Dec 2026: logos and photos from the firms' own websites
     'apotheek-sibilo': 'https://exploresuriname.com/images/apotheek-sibilo.webp',
     'cardy-adventures-bike-rental': 'https://exploresuriname.com/images/cardy-adventures-bike-rental.webp',
@@ -4274,6 +4291,19 @@ _RESORT_SUBCAT = {
 # Second review pass (8 Oct 2026): every low/medium-confidence pick re-checked
 # against the full description and, where unclear, the company's own site.
 _RESORT_SUBCAT.update({   # 31 Dec 2026
+    "saint-peter-and-paul-cathedral": "museums-heritage",
+    "neve-shalom-synagogue": "museums-heritage",
+    "keizerstraat-mosque": "museums-heritage",
+    "arya-diwaker-temple": "museums-heritage",
+    "independence-square-paramaribo": "museums-heritage",
+    "presidential-palace-paramaribo": "museums-heritage",
+    "palmentuin-paramaribo": "nature-parks",
+    "waterkant-paramaribo": "museums-heritage",
+    "marienburg-sugar-factory": "museums-heritage",
+    "surinaamsch-rumhuis": "museums-heritage",
+    "jules-wijdenbosch-bridge": "museums-heritage",
+    "goslar-shipwreck": "museums-heritage",
+    "brokopondo-reservoir": "nature-parks",
     "shaniks-and-u": "food-specialty",
     "shana-suriname": "fashion-clothing",
     "all-star-suriname": "fashion-clothing",
@@ -5505,7 +5535,7 @@ HOTELS = [b for slug in ["afobaka-resort", "akira-overwater-resort", "kodouffi-t
 
 SIGHTSEEING = [b for slug in ["cola-kreek-recreatiepark","fort-zeelandia","golf-club-paramaribo","het-koto-museum","joden-savanne","museum-bakkie","paramaribo-zoo","peperpot-nature-park","plantage-frederiksdorp","r-k-bisdom-paramaribo","readytex-art-gallery","stichting-surinaams-museum","tbl-cinemas","theater-thalia"] for b in [_make_biz(slug)] if b]
 
-ADVENTURES_BIZ = [b for slug in ["clevia-park", "folo-nature-tours", "free-city-walk-paramaribo", "huub-explorer-tours", "jenny-tours", "messias-tours", "mondowa-tours", "no-span-eco-tours", "okido-tours-travel", "pineapple-tours", "recreatie-oord-carolina-kreek", "royal-tours-suriname-guyana", "sendang-redjo", "suran-adventures-tours-travel", "unlimited-suriname-tours", "wayfinders-exclusive-n-v", "cardy-adventures-bike-rental", "danceclub-tequila", "fred-eco-tours", "golden-eye-suriname", "het-geologisch-museum", "jungle-xperience-suriname", "lalla-rookh-museum", "luxury-sky-resort", "mi-gudu-river-cruiser", "mj-lounge-club", "neotropical-butterfly-park", "next-club-suriname", "night-club-diamond", "owru-cul-sport-complex", "saamaka-marron-museum", "stichting-openlucht-museum-fort-nieuw-amsterdam", "stichting-zwembad-parima", "stinasu-stichting-natuurbehoud-suriname", "suriname-wildlife-sanctuary", "telesur-telecommunicatie-museum", "tropa-de-elite-paintball-field", "zin-resort", "vigys-camp", "access-suriname-travel", "all-suriname-tours", "bamboo-adventure-tours", "budget-tours-suriname", "flora-fauna-tours", "green-tours-n-travel", "kirans-dolfijnen-tours", "orange-travel-nv", "places2go-suriname", "travel-the-guianas", "unlock-nature-tours", "waterproof-tours-suriname", "zwembad-energy", "bio-with-wirjo-tours-suriname", "black-eagle-tours", "carolina-tours", "chuck-e-cheese", "does-travel-cadushi-tours", "greentour", "tourbox-suriname", "impressive-suriname-travel-nv", "airboat-tours-suriname", "asomena-travel-tours", "blue-frog-travel", "boni-tours", "discover-suriname-tours", "mantje-bigi-pan-tours", "mets-travel-tours", "myrysji-tours-suriname", "pristine-rainforest-tours", "purity-tours-services", "suforyou-suriname", "suriname-tuk-tuk-tours", "tilburg-tours-rentals-suriname", "villa-zapakara", "ingipipa-park", "jungle-camp-suriname", "inside-suriname-tours", "suriname-langu-tours", "urgill-eco-tours", "ava-tours-suriname", "family-fun-center-hermitage"] for b in [_make_biz(slug)] if b]
+ADVENTURES_BIZ = [b for slug in ["clevia-park", "folo-nature-tours", "free-city-walk-paramaribo", "huub-explorer-tours", "jenny-tours", "messias-tours", "mondowa-tours", "no-span-eco-tours", "okido-tours-travel", "pineapple-tours", "recreatie-oord-carolina-kreek", "royal-tours-suriname-guyana", "sendang-redjo", "suran-adventures-tours-travel", "unlimited-suriname-tours", "wayfinders-exclusive-n-v", "cardy-adventures-bike-rental", "danceclub-tequila", "fred-eco-tours", "golden-eye-suriname", "het-geologisch-museum", "jungle-xperience-suriname", "lalla-rookh-museum", "luxury-sky-resort", "mi-gudu-river-cruiser", "mj-lounge-club", "neotropical-butterfly-park", "next-club-suriname", "night-club-diamond", "owru-cul-sport-complex", "saamaka-marron-museum", "stichting-openlucht-museum-fort-nieuw-amsterdam", "stichting-zwembad-parima", "stinasu-stichting-natuurbehoud-suriname", "suriname-wildlife-sanctuary", "telesur-telecommunicatie-museum", "tropa-de-elite-paintball-field", "zin-resort", "vigys-camp", "access-suriname-travel", "all-suriname-tours", "bamboo-adventure-tours", "budget-tours-suriname", "flora-fauna-tours", "green-tours-n-travel", "kirans-dolfijnen-tours", "orange-travel-nv", "places2go-suriname", "travel-the-guianas", "unlock-nature-tours", "waterproof-tours-suriname", "zwembad-energy", "bio-with-wirjo-tours-suriname", "black-eagle-tours", "carolina-tours", "chuck-e-cheese", "does-travel-cadushi-tours", "greentour", "tourbox-suriname", "impressive-suriname-travel-nv", "airboat-tours-suriname", "asomena-travel-tours", "blue-frog-travel", "boni-tours", "discover-suriname-tours", "mantje-bigi-pan-tours", "mets-travel-tours", "myrysji-tours-suriname", "pristine-rainforest-tours", "purity-tours-services", "suforyou-suriname", "suriname-tuk-tuk-tours", "tilburg-tours-rentals-suriname", "villa-zapakara", "ingipipa-park", "jungle-camp-suriname", "inside-suriname-tours", "suriname-langu-tours", "urgill-eco-tours", "ava-tours-suriname", "family-fun-center-hermitage", "saint-peter-and-paul-cathedral", "neve-shalom-synagogue", "keizerstraat-mosque", "arya-diwaker-temple", "independence-square-paramaribo", "presidential-palace-paramaribo", "palmentuin-paramaribo", "waterkant-paramaribo", "marienburg-sugar-factory", "surinaamsch-rumhuis", "jules-wijdenbosch-bridge", "goslar-shipwreck", "brokopondo-reservoir"] for b in [_make_biz(slug)] if b]
 
 SHOPPING = [b for slug in ["talula", "blue-dress-boutique", "john-ziel-paints-n-v", "amada-shopping", "ashley-furniture-homestore", "bed-bath-more-bbm", "best-mart", "beyrouth-bazaar", "boekhandel-kasco", "boekhandel-vaco", "building-depot", "chees-jewelry-watches", "chm-centrum", "chm-commewijne", "chm-kernkampweg", "chm-nickerie", "chm-wanica", "chm-wilhelminastraat", "chois-supermarkt", "chois-supermarkt-lelydorp", "chois-supermarkt-north", "combe-markt", "computer-hardware-services", "computronics-north", "computronics-south", "crocs-ims", "da-drogisterij-coppename", "da-drogisterij-hermitage", "da-drogisterij-ims-mall", "da-drogisterij-lelydorp", "da-drogisterij-wilhelmina", "de-keurslager-interfarm", "deto-handelmaatschappij", "farmers-world", "digital-world-hermitage-mall", "digital-world-ims", "digital-world-maretraite-mall", "divergent-body-jewelry", "dj-liquor-store", "dojo-couture-hermitage-mall", "fish-finder-fishing-and-outdoors", "from-kay-with-love", "flex-phones", "footcandy-hermitage-mall", "from-me-to-me", "furniture-city-kwatta", "furniture-city-north", "galaxy", "gao-ming-trading-north", "gao-ming-trading-south", "golderom-healthy-organic-store", "h-garden", "hermitage-mall", "holiday-home-decor", "honeycare", "hurricane-steel", "hurricane-steel-ringweg", "international-mall-of-suriname", "janelles-shoes-and-bags", "kaki-supermarkt", "kirpalani", "kirpalani-domineestraat", "kirpalani-maagdenstraat", "kirpalani-super-store", "ladybug-nursery-and-garden-center", "lilis", "lins-super-market", "lucky-store", "mimi-market", "miniso-gompertstraat", "miniso-hermitage-mall", "mon-plaisir-nursery", "morevans-outlet", "office-world-hermitage-mall", "office-world-lelydorp", "optiek-all-vision", "optiek-all-vision-albina", "optiek-all-vision-lelydorp", "optiek-all-vision-nickerie", "optiek-marisa", "optiek-ninon", "optiek-ninon-hermitage-mall", "optiek-ninon-ims", "optiek-ninon-lelydorp", "optiek-ninon-meerzorg", "optiek-ninon-nickerie", "papillon-crafts", "randoe-meubelen", "readytex-souvenirs-and-crafts", "rogom-farm-nv", "red-century-party-shop-commewijne", "red-century-party-shop-kwatta", "red-century-party-shop-lelydorp", "red-century-party-shop-north", "red-century-party-shop-zorg-en-hoop", "ring-ring-imports", "rossignol-2go-kwattaweg", "rossignol-2go-thurkowstraat", "rossignol-coppename", "rossignol-geyersvlijt", "rossignol-linda", "rossignol-waaldijkstraat", "sanousch-books", "sash-fashion-hermitage-mall", "shlx-collection", "shoebizz-ims", "slagerij-abbas", "slagerij-asruf", "slagerij-stolk", "sleepstore-suriname", "sleeqe", "smoothieskin", "soengngie-mega-store", "soengngie-oriental-market", "sranan-fowru", "sranan-fowru-boni", "sranan-fowru-flu", "sranan-fowru-leiding", "sranan-fowru-lelydorp", "sranan-fowru-meursweg", "sranan-fowru-tabiki-fowru", "sranan-fowru-tourtonne", "sranan-fowru-zinnia", "steps-hermitage-mall", "store4u", "suraniyat", "sweetheart-hermitage-mall", "sweetheart-ims", "switi-momenti-candles-crafts", "talking-prints-concept-store", "the-old-attic", "the-perfume-spot", "the-uma-store", "the-warehouse-shop", "topslager-stolk", "toys-n-more", "tulip-supermarket", "unlocked-candles", "vcm-slagerij-centrum", "vcm-slagerij-johannes-mungrastraat", "vcm-slagerij-verl-gemenelandsweg", "vifa-trading", "vincent-supermarket", "woodwonders-suriname", "yokohama-trading", "zeepfabriek-joab", "ket-mien", "kasan-snacks", "dojo-couture-centrum", "dojo-couture-ims", "steps-domineestraat", "steps-noord", "steps-wanica", "honeycare-north", "tomahawk-outdoor-adventures", "tomahawk-outdoor-adventures-hermitage-mall", "tomahawk-outdoor-adventures-ims", "tomahawk-outdoor-adventures-lelydorp", "cute-as-a-button", "dresscode", "eterno", "everything-sr", "flex-luxuries", "itrendzz", "pandie", "mn-international-centrum", "mn-international-kwatta", "new-choice-lalla-rookhweg", "new-choice-nickerie", "new-choice-ringweg", "wow-plus", "chique-eyewear-fashion", "instyle-optics", "galaxyliving", "grounded-botanical-studio", "kasimex-indira-ghandiweg", "kasimex-makro", "brahma-centrum", "brahma-noord", "brahma-zuid", "alis-drugstore", "maze", "max-n-co", "jjs-place-zuid", "babel-food-resort", "calvin-klein", "carline-centrum", "hugo-boss-ims", "jazmine-cosmetics", "kwatta-carfix", "leguana-park", "luni-gifts", "mn-car-center", "optiek-eyeplus", "optiek-ligeon", "revasur-zorgwinkel", "rudan-trading-co", "skechers-hermitage", "stanleys-optics", "stedin-speciaal-slagerij", "us-polo-assn-suriname", "warsha-n-v", "mobile-king", "sam-tronix-anamoestraat", "sam-tronix-wanica", "glow-and-gadget", "point-plaza-centrum", "point-plaza-noord", "point-plaza-tammenga", "optica-johannes-mungrastraat", "optica-wilhelminastraat", "optica-lalla-rookhweg", "optica-verlengde-gemenelandsweg", "19-trading", "82-trading", "a-bouwmaterialen", "abs-carhouse", "adex-nv", "akash-bouwmarkt", "aks-car-center", "amazone-international-nv", "an-shun-international-nv", "anil-store", "ans-car-imports", "apex-bold", "araxs-impex-nv", "archer", "ardac-international", "autoradar-suriname", "b-singh-trading", "bdt-import-and-export-nv", "bhaggoes-car-palace", "bhondoekhan-s-nv", "bn-car-center", "bn-trading", "brvehicles-nv", "car-choice", "carbiz", "carib-computers", "carifruits-nv", "cars4you", "cheungs-center", "chm-automotive", "cirkel-group-nv", "cm-japan-car-sales", "combe-car-center-parts", "community-services-nv", "compagroup-nv", "computers-repairs", "crystal-bouwmaterialen", "curvy-sense", "da-vinci-enterprises-nv", "da-zhong-trading", "datais-car-center", "datsun-suriname-nv", "de-eenheid-nv", "de-melkcentrale-n-v", "de-molen-suriname", "demesty-clothing", "demure-nv", "dian-tong-bouwmaterial", "ditra-international-nv", "djimo-nv", "drie-ankra", "edso-home-finishing", "elan-trading-nv", "empire-motors-nv", "ercon-trading-nv", "ewalds-modehuis", "exonotch-nv", "ez-motors", "fernandes-bottling-company-nv", "firma-r-ramai", "foton-suriname", "game-planet-xl", "golden-exotic-cars-nv", "gom-food-industries-nv", "hammer-nail-trading", "handelmij-r-nanhoe-nv", "hem-suriname-nv", "highway-automotive-parts", "hong-wei-bouwmaterialen", "hummys-import-ace-cars-sales", "hybris-group-nv", "innovative-driven-nv", "interdeco", "ir-building-materials", "jaggernath-group-of-companies", "jai-building-civil-works-nv", "japan-motors", "jennifer-bouwmaterialen-nv", "jf-tjoe-a-long-nv", "kersten-motors-nv", "kokos-auto-parts-service", "landbouw-cooperatie-kwatta-en-omstreken", "landbouwshop-keshav", "landbouwshop-meerzorg", "laus-bouwmaterialen", "lims-bouwmaterialen-co", "lnr-imports", "luxatic-motors", "manglies-rijstbedrijf", "matesa-tegels", "michi-natural-foods-nv", "mikes-autoparts-accessories-repair", "ming-kee-autoparts-accessories", "monarch-furnishings-and-sofa", "ms-trading", "nakaso-auto-parts-sales", "ni-ke-meubel-en-interieuraccessoires", "nishika-enterprise-nv", "nv-devinas-enterprises", "nv-guimar", "nv-interfood", "nv-ronans-trading", "nv-vsh-foods", "nv-vsh-trading-canon", "nvgraniet", "office-electronics", "office-furniture", "one-autoparts-store", "pcx-computers", "perfect-cars", "platinum-quality-cars-nv", "powerful-automotive", "prodimex-international-inc", "quality-tiles-suriname-nv", "r-durga-sons-nv", "ramasre-cars-parts", "ramcharans-car-center", "ramons-car-center", "rijstpak-nv", "rock-cars", "ronan-s-trading-nv", "royal-tobacco-company-nv", "sahara-nv", "sbt-suriname", "schols-imports", "sds-buildingmaterials", "semc-motors-nv", "sewpal-trading", "sg-trading-bouwmaterialen-home-center", "shifayerd-international-nv", "sioc-nv", "slagerij-joems", "sos-handelmij-nv", "ss-center", "sunrice-nv", "sura-handelmaatschappij-nv", "suri-juice-nv", "surinaamse-brouwerij-nv", "suriname-alcoholic-beverages", "suriname-sea-catch-nv", "susans-houtmarkt", "tcf-nv", "tegeldepot-suriname", "trade-outlet-center", "traverco-truck-tire-service-nv", "uni-stone-more", "united-slijterij", "valconx", "vrv-imports", "winkel-zarah", "xinli-wood-processing", "tulip-supermarket-verlengde-gemenelandsweg", "automotive-art-suriname", "byd-suriname", "carvision-paramaribo", "cemdee-international-nv", "cynsational-glam", "handelmaatschappij-bsewnath-nv", "handelmaatschappij-kuldipsingh", "hsds-lifestyle-noord", "hsds-lifestyle-wanica", "king-panel-suriname", "protrade-international", "smart-connexxionz", "tsw-group", "wanica-technical-center", "brilleman", "eucon", "topsport", "tromoto-nv", "b-malhoe-sons", "biharies-car-center-nv", "bmw-suriname", "creative-q", "fasst-itt-nv", "handmade-by-farrell-nv", "harry-tjin", "hj-motors", "jetzza-international-nv", "lees-trading", "moboco-nv", "philipson-trading", "pristine-car-nv", "rezaam-car-sales", "royal-panel", "sean-trading", "glam-curves", "iamchede", "outdoor-living", "ying-hao-beautyshop", "alidjan-supermarkt-slijterij", "freshly-squeezed-juice", "glambox", "malhoe-flooring", "gemimport", "centrale-markt-paramaribo", "vreedzaam-markt", "craft-market-waterkant", "saoenah-markt", "tourtonne-zondagmarkt", "plantenmarkt-cultuurtuin", "kong-ngie-tong-sang-zondagmarkt", "landbouwmarkt-kwatta", "zondagse-markt-nieuwe-grond", "openbare-markt-lelydorp", "openbare-markt-nickerie", "boerenmarkt-marienburg", "markt-zuid-paramaribo", "highway-markt", "haitiaanse-markt-paramaribo", "wakapasi-palmentuin", "kings-enterprises", "johnnys-auto-parts-center", "benis-group", "hj-retail", "digital-world-saramaccastraat", "optiek-modern", "optiek-vision-centre", "optiek-kwatta", "optiek-seetal", "ratan-optique", "optiek-lieuw-fat", "optiek-apple", "optiek-commewijne", "oogcentrum-saralien", "lorgnet-optometrisch-centrum", "global-paint-suriname", "hatramij", "round-enterprise", "subema", "the-hair-shop-suriname", "rc-hobby-shop-suriname", "sunvic-shopping", "ithaca-suriname", "amour-fort", "power-connections", "bod-suriname", "glow-beauty-suriname", "roelis-lighting-decor", "pool-spa-shop", "auto-quality-suriname", "golden-luxury-cars-suriname", "car-spot-suriname", "joy-supermarket", "bbm-ims", "mango-suriname", "carmen-steffens-suriname", "jack-jones-ims", "skechers-ims", "kidz-suriname", "adore-suriname", "cx-jewelry", "birkenstock-suriname", "swarovski-suriname", "o-boticario-suriname", "art-and-jewels-from-colombia-ims", "mini-market-ims", "baron-liquors", "levis-ims", "shana-suriname", "all-star-suriname", "game-star-suriname", "kick-suriname", "homely-suriname", "don-dion", "mimoci", "sash-kids-boutique", "aldo-suriname", "mline-suriname", "hugo-boss-hermitage-mall", "jack-jones-hermitage-mall", "levis-hermitage-mall", "only-sons-hermitage-mall", "lacoste-suriname", "michael-kors-suriname", "shoebizz-hermitage-mall", "sash-shoes-hermitage-mall", "allure-hermitage-mall", "glitter-de-kay-bijoux", "jewel-box-hermitage-mall", "art-and-jewels-from-colombia-hermitage", "eternity-giftshop", "cactus-jewelry", "shaniks-and-u"] for b in [_make_biz(slug)] if b]
 
@@ -5957,6 +5987,19 @@ _ALSO_SECTION = {"restaurant": "Eat & Drink", "hotel": "Stay", "shopping": "Shop
 
 # Business whose type label does not describe it: (schema.org type, tag above the title).
 _TYPE_FIX = {
+    "saint-peter-and-paul-cathedral": ("CatholicChurch", {"en": "Cathedral", "nl": "Kathedraal", "es": "Catedral", "fr": "Cathédrale", "pt": "Catedral", "zh": "大教堂"}),
+    "neve-shalom-synagogue": ("Synagogue", {"en": "Synagogue", "nl": "Synagoge", "es": "Sinagoga", "fr": "Synagogue", "pt": "Sinagoga", "zh": "犹太会堂"}),
+    "keizerstraat-mosque": ("Mosque", {"en": "Mosque", "nl": "Moskee", "es": "Mezquita", "fr": "Mosquée", "pt": "Mesquita", "zh": "清真寺"}),
+    "arya-diwaker-temple": ("HinduTemple", {"en": "Hindu Temple", "nl": "Hindoetempel", "es": "Templo hindú", "fr": "Temple hindou", "pt": "Templo hindu", "zh": "印度教寺庙"}),
+    "independence-square-paramaribo": ("TouristAttraction", {"en": "City Square", "nl": "Stadsplein", "es": "Plaza", "fr": "Place", "pt": "Praça", "zh": "城市广场"}),
+    "presidential-palace-paramaribo": ("LandmarksOrHistoricalBuildings", {"en": "Historic Building", "nl": "Historisch gebouw", "es": "Edificio histórico", "fr": "Bâtiment historique", "pt": "Prédio histórico", "zh": "历史建筑"}),
+    "palmentuin-paramaribo": ("Park", {"en": "City Park", "nl": "Stadspark", "es": "Parque urbano", "fr": "Parc", "pt": "Parque urbano", "zh": "城市公园"}),
+    "waterkant-paramaribo": ("TouristAttraction", {"en": "Riverside Street", "nl": "Straat aan de rivier", "es": "Calle junto al río", "fr": "Rue au bord du fleuve", "pt": "Rua à beira do rio", "zh": "滨河街道"}),
+    "marienburg-sugar-factory": ("LandmarksOrHistoricalBuildings", {"en": "Historic Site", "nl": "Historische plek", "es": "Sitio histórico", "fr": "Site historique", "pt": "Sítio histórico", "zh": "历史遗址"}),
+    "surinaamsch-rumhuis": ("TouristAttraction", {"en": "Rum Tours & Tasting", "nl": "Rumproeverij & rondleiding", "es": "Cata de ron y visitas", "fr": "Visite et dégustation de rhum", "pt": "Tour e degustação de rum", "zh": "朗姆酒参观与品鉴"}),
+    "jules-wijdenbosch-bridge": ("TouristAttraction", {"en": "Landmark", "nl": "Bezienswaardigheid", "es": "Lugar de interés", "fr": "Site remarquable", "pt": "Ponto turístico", "zh": "地标"}),
+    "goslar-shipwreck": ("TouristAttraction", {"en": "Shipwreck", "nl": "Scheepswrak", "es": "Naufragio", "fr": "Épave", "pt": "Naufrágio", "zh": "沉船"}),
+    "brokopondo-reservoir": ("LakeBodyOfWater", {"en": "Lake", "nl": "Meer", "es": "Lago", "fr": "Lac", "pt": "Lago", "zh": "湖泊"}),
     "4x4-rental": ("Store", {"en": "Rental & Shop", "nl": "Verhuur & winkel", "es": "Alquiler y tienda",
                              "fr": "Location et boutique", "pt": "Aluguel e loja", "zh": "租赁与商店"}),
     "surinaamsche-waterleiding-maatschappij": ("LocalBusiness", {
@@ -5964,8 +6007,8 @@ _TYPE_FIX = {
     "energiebedrijven-suriname-ebs": ("LocalBusiness", {
         "en": "Electricity & Gas Company", "nl": "Energiebedrijf", "es": "Empresa de electricidad y gas",
         "fr": "Compagnie d’électricité et de gaz", "pt": "Companhia de energia e gás", "zh": "电力与燃气公司"}),
-    "r-k-bisdom-paramaribo": ("CatholicChurch", {
-        "en": "Cathedral", "nl": "Kathedraal", "es": "Catedral", "fr": "Cathédrale", "pt": "Catedral", "zh": "大教堂"}),
+    "r-k-bisdom-paramaribo": ("Organization", {
+        "en": "Diocese Office", "nl": "Bisdomskantoor", "es": "Oficina del obispado", "fr": "Bureau de l’évêché", "pt": "Escritório da diocese", "zh": "教区办公室"}),
     "readytex-art-gallery": ("ArtGallery", {
         "en": "Art Gallery", "nl": "Kunstgalerie", "es": "Galería de arte", "fr": "Galerie d’art", "pt": "Galeria de arte", "zh": "艺术画廊"}),
     "plantage-frederiksdorp": ("Resort", {
@@ -15751,7 +15794,9 @@ def build_listing_page(slug, b, brand_short=None):
             else:
                 la_rows.append(_lr("clock", html_lib.escape(hours).replace("; ", "<br>") + _oh_live))
         _cat_label = category or _SEO_TYPE_LABEL.get(_subcat(slug), "")
-        if _cat_label:
+        if slug in _TYPE_FIX:
+            la_rows.append(_lr("tag", _l10n_span(_TYPE_FIX[slug][1])))
+        elif _cat_label:
             la_rows.append(_lr("tag", html_lib.escape(_cat_label)))
         if osm_price:
             la_rows.append(_lr("cash", html_lib.escape(osm_price)))
@@ -16086,7 +16131,7 @@ def build_listing_page(slug, b, brand_short=None):
         '\n      <p class="text-gray-400 text-xs text-center mb-8">'
         '\n        Map data &copy; Google. Click the map to see hours, reviews &amp; street view.'
         '\n      </p>'
-        + ("" if brand_short else _own_box_html(_pfx)) +
+        + ("" if brand_short or (slug in _SIGHT_CREDIT and slug != "surinaamsch-rumhuis") else _own_box_html(_pfx)) +
         '\n    </div>'
 
         '\n  </div>'
@@ -38811,10 +38856,42 @@ def build_markets_page():
     return head + hero + main + "\n" + footer_html() + "\n" + _MAP_TOUCH_JS + _MK_JS + "\n</body>\n</html>"
 
 
+# Sights (2 Jan 2027): public places, not businesses. Photo author, licence and Commons page per slug;
+# the same slugs get no "Is this your business?" box.
+_SIGHT_CREDIT = {
+    "saint-peter-and-paul-cathedral": ("Junie609", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:View_from_above_of_the_Sint_Peter_and_Paul_Cathedral_located_in_Paramaribo,_Suriname.jpg"),
+    "neve-shalom-synagogue": ("GJ Bulte", "CC BY-SA 3.0",
+        "https://commons.wikimedia.org/wiki/File:Synagoge,_Paramaribo_Suriname.jpg"),
+    "keizerstraat-mosque": ("Ymnes", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Moskee_aan_de_Keizerstraat,_1.jpg"),
+    "arya-diwaker-temple": ("Freek L. Bakker", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:P1060656a.jpg"),
+    "independence-square-paramaribo": ("Jashda", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Onafhankelijkheidsplein_3_Paramaribo_pic_2.jpg"),
+    "presidential-palace-paramaribo": ("Michael Ponidjo Libby", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Presidentieel_paleis_Suriname.jpg"),
+    "palmentuin-paramaribo": ("-JvL-", "CC BY 2.0",
+        "https://commons.wikimedia.org/wiki/File:Palmentuin,_Paramaribo_(30394425793).jpg"),
+    "waterkant-paramaribo": ("Bandhoe Ch", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Paramaribo_stad_Waterkant.jpg"),
+    "marienburg-sugar-factory": ("Jamar Wongsopawiro", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Suiker_Fabriek_Plantage_Marienburg.jpg"),
+    "surinaamsch-rumhuis": ("Ymnes", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Surinaamsch_Rumhuis,_2022,_1.jpg"),
+    "jules-wijdenbosch-bridge": ("Santiago Fernandez", "CC BY-SA 4.0",
+        "https://commons.wikimedia.org/wiki/File:Jules_Wijdenbosch_Bridge_5.jpg"),
+    "goslar-shipwreck": ("-JvL-", "CC BY 2.0",
+        "https://commons.wikimedia.org/wiki/File:Goslar_wreck_(31087467421).jpg"),
+    "brokopondo-reservoir": ("Hans Birger Nilsen", "CC BY 2.0",
+        "https://commons.wikimedia.org/wiki/File:Brokopondo_Meer_Viewpiont.jpg"),
+}
+
+
 def _listing_img_credit(slug):
     """Credit line on a listing hero whose photo comes from Wikimedia Commons."""
     k = _MK_PHOTO.get(slug) if slug != "soengngie-oriental-market" else None
-    c = _IMG_CREDIT.get(k) if k else None
+    c = _IMG_CREDIT.get(k) if k else _SIGHT_CREDIT.get(slug)
     if not c:
         return ""
     return ('<a href="' + c[2] + '" target="_blank" rel="noopener nofollow" style="position:absolute;right:10px;'
