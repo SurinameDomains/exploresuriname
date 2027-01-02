@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "fbf7372e5bbd1c0a1e25eba6800df142",
+    "hash": "a1df553185aef34be96112f82da7905d",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,7 +24,7 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "b36416f1bdb2e60c2de470e3b988d681",
+    "hash": "2a4487a9c474db083d019a59c9909ec1",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "747cc40dcacdba6ecab0f4dd7db36b26",
+    "hash": "26a82a73e17c7f5a9576e5ce8c0e0ccc",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "3c0ec5aaa45a6b6202a134a95aba223f",
+    "hash": "6191e0d73619c9a7c2cbe54fbd42340c",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "580b9e9483705ed1c836c5a60cc3e560",
+    "hash": "cb30e1e827cb28514755a37ba2c0c599",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "faec82e29e03c9c3a94267a21236e262",
+    "hash": "dc510216212b0eb14fdf9b0f9c1e0c21",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "36d3a48b74ea78a2e2a779660919a2f8",
+    "hash": "4ccf9580b59ec01153dd09f69f11ba30",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39046,6 +39046,12 @@
   },
   "family-fun-center-hermitage": {
     "hash": "0abb1435f6982c5b13026fe903c77654",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "shaniks-and-u": {
+    "hash": "b6f1688803ba5323692ac36c5059dc20",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
