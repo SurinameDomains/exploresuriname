@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "b9b5bb42d3956c108e49769036aeed49",
+    "hash": "9baec986cb590a7d526d66fea13703ce",
     "date": "2027-01-02",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "5ae738540bcb26b119867ce3ce660b58",
+    "hash": "92a5b5f5e2b0debfe755f2d68fcbf2af",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "47584bc7a84b88e0966a091a69929491",
+    "hash": "4b3d77e1616103dcf9017d9fd77bdde8",
     "date": "2027-01-02",
     "v": 3
   },
   "static:services.html": {
-    "hash": "87b9118bfbe99ee930704bb045dd9fd2",
+    "hash": "52d6535f19046c61bc95bbed4272c885",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "605a6cb254cb072dde57ab0d5c93d1b8",
+    "hash": "c5d8448900a3c4d5dcd3bcd161fc901d",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "4c63927f1a23aff44709adba0a4aa860",
+    "hash": "a11d2b8f3f4a8a89f9065b7c43a79876",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "ef2aafa77a1d0fc0c9b52b334dc9c564",
+    "hash": "d14b195f34c47ded791958f0da5cfeba",
     "date": "2027-01-02",
     "v": 3
   },
@@ -357,7 +357,7 @@
     "v": 3
   },
   "lioness-beauty-effects": {
-    "hash": "3dbcb2fc3d2db5de4a8dba336015a309",
+    "hash": "0d265f371d584999a843edf2612bba5f",
     "date": "2027-01-02",
     "v": 3
   },
@@ -2202,8 +2202,8 @@
     "v": 3
   },
   "curl-babes": {
-    "hash": "87b2747420208e2c6308aa232f292328",
-    "date": "2026-12-31",
+    "hash": "89d1e340bc17aedf9c79b9106db1fb74",
+    "date": "2027-01-02",
     "v": 3
   },
   "cynsational-glam": {
@@ -2292,8 +2292,8 @@
     "v": 3
   },
   "scene-beauty-salon": {
-    "hash": "c7086e45c7897e94ae6eb2bc254d396e",
-    "date": "2026-12-31",
+    "hash": "1ba6b61717bc2803bce1722df5e238f2",
+    "date": "2027-01-02",
     "v": 3
   },
   "hsds-lifestyle-noord": {
@@ -2890,8 +2890,8 @@
     "v": 3
   },
   "blossom-beauty-bar": {
-    "hash": "bbfded8914bcd2215e21dd9490619972",
-    "date": "2026-12-03",
+    "hash": "76ead9267825f42625cb6ec4a91e20e2",
+    "date": "2027-01-02",
     "v": 3
   },
   "brow-bliss-lounge": {
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "faec82e29e03c9c3a94267a21236e262",
+    "hash": "7ebe1f10e6a79fd0357a5e1766d02ea7",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "11fb6e23e8069d650e938ee5d6aa0f81",
+    "hash": "9eecb9b39de4cbc17a941fc1c9f624c5",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34517,7 +34517,7 @@
     "v": 3
   },
   "static:flight-py421": {
-    "hash": "d2f43dbb8b96f4cf9584a2b0ac35a770",
+    "hash": "2a0029250c5d0b37e216f63e9ff3b976",
     "date": "2027-01-02",
     "v": 3
   },
@@ -37625,8 +37625,8 @@
     "first_seen": "2026-12-31"
   },
   "physio-care": {
-    "hash": "35281a3c665f5e3fad08db1f2468fbe1",
-    "date": "2026-12-31",
+    "hash": "36a86dca7278e8a14179a8d3bd54421c",
+    "date": "2027-01-02",
     "v": 3,
     "first_seen": "2026-12-31"
   },
@@ -38055,7 +38055,7 @@
     "first_seen": "2027-01-02"
   },
   "tip-to-toe-beauty-salon": {
-    "hash": "11652833396e121b1bf42dc945132550",
+    "hash": "16203a6fb04cea1afc4563b95beda073",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
@@ -38134,6 +38134,372 @@
   },
   "i-do-wedding-garden": {
     "hash": "39d8d09a7e7946d281563365622442e4",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "blossom-beauty-bar-north": {
+    "hash": "b9969bb776dd52c2af959d8075ef5b5b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "lux-beauty-clinic": {
+    "hash": "0c2acef7e6319e294afcdbec61edf3ea",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "finest-nails": {
+    "hash": "dfdf8d7f279dea0881146cf07185fe76",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "curls-and-cuts": {
+    "hash": "3351e3e02cac2778f9d9429d5b8a29f1",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "waxit-suriname": {
+    "hash": "00a2e778e96f62fba43c27c8d5e8e63c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "studio-queens": {
+    "hash": "605502818591fcc933c49a0b486d0321",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "i-do-nails": {
+    "hash": "b5578877ad296937dac52a37c68011be",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sparkle-waxing-bar": {
+    "hash": "af2265c09fcd13c5edeea206ea1c99ba",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "waxaholic": {
+    "hash": "7f1a3c20089192d50905f8935b3636bd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "hair-n-balance-studio": {
+    "hash": "846859d895046beeb28b1897660c5358",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "la-rocka-piercings": {
+    "hash": "abd29fcbd602daa53289bc73788a43c2",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "p7h-by-poca7hontas": {
+    "hash": "337103a8c6606ccdfe6b80c13770d1e1",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sparkly-polished-by-novi": {
+    "hash": "3a86e62b4a636c8cebcb2556ab179676",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "blushberry": {
+    "hash": "3d0028caacacf3cc8afccc3648585654",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "cassie-sr": {
+    "hash": "a2a1e6da2a8a73818a04b2ff9251ac6b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "s-a-wellcare": {
+    "hash": "eb3531a7ae3532d6c54e6d2c55fc141a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "beauty-by-pascalle": {
+    "hash": "c6bc10357125dc5e5c4674dec0414b37",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "anas-nails-studio": {
+    "hash": "f05208102b3078a9425184959b445fa4",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "lanabeauty": {
+    "hash": "4a42952dbbf735a39b3284d66772bb30",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "dreamynails-sr": {
+    "hash": "06502b54c3135eb19625b77031885c90",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "tmps-hair-care": {
+    "hash": "d5811b96fec0acdac42f91cd8394c2a2",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "divas-lounge-paramaribo": {
+    "hash": "3107931176e6798445ec6611f9612af6",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "theglowingpod": {
+    "hash": "bfc3b80a14f78e8a8d36e6b4b1ab0a2f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "shretanglamhaven": {
+    "hash": "e9ba497fb40b652c411ba9684b857242",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "barber-poli": {
+    "hash": "26c7d93ff58d5656784a2adf9109946d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "wb-healthy-journey": {
+    "hash": "9a369e7d5674a4875102135c6206742b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "marilyns-wax-and-beauty-bar": {
+    "hash": "e4d2d41ed57cf40a86f64a008384a4ad",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "divine-serenity-spa": {
+    "hash": "ebcb837ebe532e64b54b189cc99763c3",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rainha-da-lua-skincare": {
+    "hash": "14395303c45dd114dd36cdc3fbedd05d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "m-a-beauty-lounge": {
+    "hash": "63fcf11fa13818f925a976c2deba0d33",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-nailbox-by-chelsea": {
+    "hash": "ac7427526059eac1c37c07a5dc02594b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-salon-zilverstraat": {
+    "hash": "a8ac459bbb36f09a6bad01bd9b68b900",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "clearglow-aesthetics": {
+    "hash": "72cc93a43a55c258ea94deddb9a74dfe",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "pear-beauty-clinic": {
+    "hash": "41c5b26c8e3d36f0a8a4535303eac236",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "melanies-studio": {
+    "hash": "e81c1ad5bb05c026dbeb97f89dd1821c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "elite-feet": {
+    "hash": "01a0b49ddaa3abefe19067a3e307e684",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "masiah-beauty-lounge": {
+    "hash": "78a7147d6e1bf015eed2b6186f99c1bd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "nailashed-sr": {
+    "hash": "726e60430f725e73842557cf274b194a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "polish-by-lisa": {
+    "hash": "0f2fd6d0f7af0f7f85299f6c4e0d4f79",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "selene-beauty-studio": {
+    "hash": "cc4998388a265d0ee0aeecf48e28057f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "barbercurse": {
+    "hash": "85f858ab88173011d1f9c6573331bcf7",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "exotic-blends": {
+    "hash": "f306d489221b6c45a1997fedb6197cc7",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "venomcave": {
+    "hash": "d476a0bf6a72780e384c6fd9b41bb229",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "beautify-by-nalany": {
+    "hash": "bc22f61494a0ef0b58f9197fb5f1a0eb",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "petite-artistic-touch": {
+    "hash": "cd52fdd50934152938fce15cb9c0b779",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "confident-beauty-by-far": {
+    "hash": "aae7c9318892d39dc54c4a7dad4409fd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kyla-studio": {
+    "hash": "43e15c1ccb657ff9c3f8fda42bdfe2a0",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "voque-beauty": {
+    "hash": "5bf5544fad684c41bd11917a65b2178e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "blended-to-perfection": {
+    "hash": "3d92aaf5048537810c3259b1bedbfd97",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "beauty-by-jill": {
+    "hash": "dec21f6c4352790cfd32724ec717c769",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "blink-away": {
+    "hash": "10118c35d4c15fba29988c558d856227",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "cf-beauty-salon": {
+    "hash": "f769f6f032b2ce13f22857abba6183a2",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "azteca-doubles": {
+    "hash": "21e2a7c671f09fe0b64563aee94a0239",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "jamrock-jamaican-yaad-food": {
+    "hash": "40c006881f2e36b5921f739b7c40b5aa",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "asoka-indian-catering": {
+    "hash": "5f2d9e7bcd53c82666207d42e5937e13",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "eetcafe-paramaribo": {
+    "hash": "26f046838f7bae4012d8ddf99ac86bff",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "couple-of-cakes-cafe": {
+    "hash": "332e0f96f1067fe96f3961aa3913ffd5",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kitkat-cakes-suriname": {
+    "hash": "0e82e691b84c3a9c544e553c8cb86bcd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "golden-luxury-cars-suriname": {
+    "hash": "5d4566f79903462c4e7bdf3c3b794877",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "car-spot-suriname": {
+    "hash": "0c574ec68ad71610aa664bd6c8f148db",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "joy-supermarket": {
+    "hash": "69ecf1867ea7899b79d592b912e71aa0",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
