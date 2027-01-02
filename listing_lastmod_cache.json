@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "ec72d7b76df4c379df42e46c86fd8094",
+    "hash": "7f3f9cec0f94bcb924399624cb19a9d0",
     "date": "2027-01-02",
     "v": 3
   },
@@ -29,7 +29,7 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "56e594e5a5b02cddfa1788e6182bd003",
+    "hash": "100119a6f84855a5510182568ab2eda9",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "0310cdc6c7b171ed3ec3ba3c9703ad43",
+    "hash": "e54df2cbaad321225cb03df9501e4d94",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "69b0cf38e7e209a5579e29f9169fe5ca",
+    "hash": "7c1007e2fa364fc5da35cd5d2c3fe4d8",
     "date": "2027-01-02",
     "v": 3
   },
@@ -59,12 +59,12 @@
     "v": 3
   },
   "static:daily-notices.html": {
-    "hash": "3e7c1d98bb666c492ccafbb6a47086ab",
-    "date": "2026-12-31",
+    "hash": "5d257afd11baec55d790700afe16c518",
+    "date": "2027-01-02",
     "v": 3
   },
   "static:news.html": {
-    "hash": "cedc88f9c630c4f9952e10de8fa14998",
+    "hash": "c1fd1f9df649d532de8910e24cf91c9e",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "9eecb9b39de4cbc17a941fc1c9f624c5",
+    "hash": "5539fe9489af6bd7ecffd302018ee3f0",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34492,7 +34492,7 @@
     "v": 3
   },
   "static:flight-kl713": {
-    "hash": "e742524aca1b8ac555ec9a53f3b614c2",
+    "hash": "aa3389065e2673b7b7ecc64a24f7f99c",
     "date": "2027-01-02",
     "v": 3
   },
@@ -38536,6 +38536,198 @@
   },
   "eight-tails-dog-and-cat-clinic": {
     "hash": "3f8504fe57479f3e1f834955c77d57a3",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sj-photography": {
+    "hash": "fce87d42b9789f0d93b6b5576c73d4ba",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "krish-photography": {
+    "hash": "14b0cc1da47c2bbb0acd5e9b071425c3",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rafael-jantz-photography": {
+    "hash": "1c999fab040e08f58599be4a200b618d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "top-photography-su": {
+    "hash": "733a66de66c963a2ed0c8cdd9984b556",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "ep-photography": {
+    "hash": "47fc4b28eb3c84b17c85f90535a5e1c3",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "symbiosis-catering-services": {
+    "hash": "0f624c166b3f88d91b68fb49587e02db",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "royalty-verhuur-suriname": {
+    "hash": "9a30725bf8939e6e111ab74c068c57ec",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "shine-head-car-cleaning": {
+    "hash": "0ae2dc035e8025e4092b9447ede89662",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "onderhoud-nv-cleaning-service": {
+    "hash": "8301905c75e384751e3a343819b4d693",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-van-t-hogerhuysstraat": {
+    "hash": "ac33799cba47971916dd175502f3d78c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-coesewijnestraat": {
+    "hash": "40492d972c6a8cbadf2d8e89f09d5cc9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-gemenelandsweg": {
+    "hash": "532da980bdb255915a460ca3a194cea2",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-kasabaholoweg": {
+    "hash": "e87897e2d553aa2ce629f3f36c5a946a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-latourweg": {
+    "hash": "8a94cdf8510afa87e10d05498dc3c415",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-mahonylaan": {
+    "hash": "f7372ff58d42a822bf49f1d5bf434a41",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-jozef-israelstraat": {
+    "hash": "911cdca11f3133f00faa8f6f0efe617c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-kwattaweg": {
+    "hash": "6b73d7819b5d3708c55206220615f8ad",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-johannes-mungrastraat": {
+    "hash": "5bc3b3e9854eff554b154f181abc91f7",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-derde-rijweg": {
+    "hash": "87bf9b8fb22f5e9d24ca0e1c796f1277",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-domburg": {
+    "hash": "8cded5ccef00c165dfd35023704274c7",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-highway": {
+    "hash": "b67c72714324666c6434e474d76ffc31",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-indira-gandhiweg": {
+    "hash": "0a8fcfce04de2f7e4c0be6cde4c95721",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-lelydorp": {
+    "hash": "a76bc164f10eef9f8ddb7861cd153549",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-nieuw-weergevondenweg": {
+    "hash": "aef4791a48662b04828325702f49b7e9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-dijkveld": {
+    "hash": "ccdd5fa04b14d93a459f8fa927e9c9eb",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-magenta": {
+    "hash": "79214cc1a3222ab4b30ade70fd138630",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-meerzorg": {
+    "hash": "c0344bfd07f47f42ccab578fbfe9385c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-nickerie-panday": {
+    "hash": "20ac178755478e5f9485e7e2db399760",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-nickerie-waterloostraat": {
+    "hash": "9f430ebc8add4fcbd63d4b879a276adb",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-nickerie-samlal": {
+    "hash": "c382d95e32f28bcd572ddeb749a823cd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-wayamboweg": {
+    "hash": "8da096cc0e1f89efdd82d5633511825b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "gow2-coronie": {
+    "hash": "45d0c76c492545da6f77d8f0a1ddfad0",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
