@@ -1,6 +1,6 @@
 {
   "static:index.html": {
-    "hash": "4ebb1eb1ed4bf18e71d1af72ac8ea537",
+    "hash": "4ac96df43ff861dd70c942a0c18ebcd8",
     "date": "2027-01-02",
     "v": 3
   },
@@ -29,7 +29,7 @@
     "v": 3
   },
   "static:services.html": {
-    "hash": "876be9fbf3173689b4e0119913d11462",
+    "hash": "c66cdfa146249bfc537073433ad8b0f8",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "42d5575fecf7a2a3595d7562ffce897a",
+    "hash": "57133c3b4e5bdb697e70c38dc3e6b3e0",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "6191e0d73619c9a7c2cbe54fbd42340c",
+    "hash": "65bf5e0bab12af86430b5fdb97f581ae",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "c380530bfed658f6ee5c74f2fb1f8147",
+    "hash": "d31a2ff199741a9c1289c39523eaa5a8",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3748,7 +3748,7 @@
     "date": "2026-06-12"
   },
   "static:events.html": {
-    "hash": "4259c9642af238138147e85a41213c5e",
+    "hash": "2069367f9bfcb822ab6222ba472b230b",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "1b3d821afc0364b8c115f920195f8459",
+    "hash": "b2847c358c3817df9436f2e2da9705a5",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "67efa7ba12c628c6f28b93327b2a3832",
+    "hash": "d4245f3b3bd6de8ac5ddeae38dcb7880",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34047,7 +34047,7 @@
     "v": 3
   },
   "static:events-this-weekend": {
-    "hash": "f4c8cf29920a81fc9a454d384e2a2c2b",
+    "hash": "55717b6fdfe71fe2cf7a42ee1c4c95ff",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34602,7 +34602,7 @@
     "v": 3
   },
   "static:flight-8w629": {
-    "hash": "15211942d7c592fef873c55b786762fb",
+    "hash": "03ae27ac74e024dc4a5754adf8eee625",
     "date": "2027-01-02",
     "v": 3
   },
@@ -35541,8 +35541,8 @@
     "v": 3
   },
   "static:events-march": {
-    "hash": "10f7d2c743fb18464f59964e00db6c61",
-    "date": "2027-01-01",
+    "hash": "d2eddc3ca236e5f71ae8da762e15e562",
+    "date": "2027-01-02",
     "v": 3
   },
   "static:event-far-away-20261226": {
@@ -35963,7 +35963,7 @@
     "date": "2026-12-10"
   },
   "static:events-january": {
-    "hash": "71b422694e9fff24f4388bbda2cf8571",
+    "hash": "61681094f8dcfd12aa8f52a527190e42",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39130,6 +39130,17 @@
   },
   "waterkant-paramaribo": {
     "hash": "f36fd35b17fd205b45dbfdbfc604b1d9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "static:event-soul-night-broki": {
+    "hash": "ff239beb2b4ce04c0e93bb943d790f5a",
+    "date": "2027-01-02",
+    "v": 3
+  },
+  "momentum-lease-rental-n-v": {
+    "hash": "5971e341c977b681c92834addf8898b8",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
