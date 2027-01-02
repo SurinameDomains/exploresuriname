@@ -21316,10 +21316,33 @@ _MATCH_LEAGUES = [
     ("soccer",     "ita.1",                 "Serie A",           "sea", "#0F766E", "foot"),
     ("soccer",     "ger.1",                 "Bundesliga",        "bun", "#DC2626", "foot"),
     ("soccer",     "fra.1",                 "Ligue 1",           "li1", "#1E40AF", "foot"),
+    ("soccer",     "ned.cup",               "KNVB Beker",        "knvb","#EA580C", "foot"),
+    ("soccer",     "eng.fa",                "FA Cup",            "fac", "#B91C1C", "foot"),
+    ("soccer",     "eng.league_cup",        "EFL Cup",           "efl", "#15803D", "foot"),
+    ("soccer",     "esp.copa_del_rey",      "Copa del Rey",      "cdr", "#A16207", "foot"),
+    ("soccer",     "ger.dfb_pokal",         "DFB-Pokal",         "dfb", "#166534", "foot"),
+    ("soccer",     "ita.coppa_italia",      "Coppa Italia",      "cit", "#0E7490", "foot"),
+    ("soccer",     "fra.coupe_de_france",   "Coupe de France",   "cdf", "#1D4ED8", "foot"),
     ("soccer",     "conmebol.libertadores", "Copa Libertadores", "lib", "#047857", "foot"),
     ("soccer",     "conmebol.sudamericana", "Copa Sudamericana", "sud", "#65A30D", "foot"),
     ("soccer",     "concacaf.champions",    "Concacaf Champions Cup", "ccup", "#1E3A8A", "foot"),
     ("soccer",     "concacaf.gold",         "Gold Cup",          "gc",  "#0891B2", "foot"),
+    ("soccer",     "fifa.wwc",              "Women's World Cup", "wwc", "#BE185D", "foot"),
+    ("soccer",     "uefa.euro",             "Euro",              "euro","#1D4ED8", "foot"),
+    ("soccer",     "uefa.euroq",            "Euro qualifying",   "eq",  "#1E40AF", "foot"),
+    ("soccer",     "uefa.nations",          "UEFA Nations League", "unl", "#4338CA", "foot"),
+    ("soccer",     "fifa.worldq.uefa",      "World Cup qualifying, Europe", "wqe", "#B45309", "foot"),
+    ("soccer",     "fifa.worldq.conmebol",  "World Cup qualifying, South America", "wqs", "#CA8A04", "foot"),
+    ("soccer",     "conmebol.america",      "Copa Am\u00e9rica", "cam", "#0369A1", "foot"),
+    ("soccer",     "caf.nations",           "Africa Cup of Nations", "afc", "#15803D", "foot"),
+    ("soccer",     "afc.asian.cup",         "AFC Asian Cup",     "asc", "#9D174D", "foot"),
+    ("soccer",     "uefa.super_cup",        "UEFA Super Cup",    "usc", "#1E3A8A", "foot"),
+    ("soccer",     "ned.supercup",          "Johan Cruijff Schaal", "jcs", "#C2410C", "foot"),
+    ("soccer",     "esp.super_cup",         "Supercopa de Espa\u00f1a", "ssc", "#BE123C", "foot"),
+    ("soccer",     "eng.2",                 "EFL Championship",  "chm", "#6D28D9", "foot"),
+    ("soccer",     "por.1",                 "Liga Portugal",     "por", "#166534", "foot"),
+    ("soccer",     "bra.1",                 "Brasileir\u00e3o",  "bra", "#65A30D", "foot"),
+    ("soccer",     "ksa.1",                 "Saudi Pro League",  "ksa", "#047857", "foot"),
     ("soccer",     "concacaf.leagues.cup",  "Leagues Cup",       "lgc", "#7E22CE", "foot"),
     ("soccer",     "usa.1",                 "MLS",               "mls", "#991B1B", "foot"),
     ("basketball", "nba",                   "NBA",               "nba", "#D97706", "bball"),
@@ -21329,6 +21352,17 @@ _MATCH_LEAGUES = [
     ("tennis",     "atp",                   "ATP Tennis",        "atp", "#166534", "tennis"),
     ("tennis",     "wta",                   "WTA Tennis",        "wta", "#9D174D", "tennis"),
 ]
+
+# Feeds that are quiet for most of the year, or that only fill out the day: asked
+# every 3 hours, and every 10 minutes around a game. The rest is asked every build.
+_SLOW_FEEDS = {"wc", "gc", "wwc", "euro", "eq", "unl", "wqe", "wqs", "cam", "afc", "asc", "usc", "jcs", "ssc",
+               "knvb", "fac", "efl", "cdr", "dfb", "cit", "cdf", "lib", "sud", "ccup", "lgc", "nbasl",
+               "chm", "por", "bra", "ksa"}
+# The leagues whose clubs people follow: each club's latest result stays on the page,
+# also when a winter or international break makes it older than the usual window.
+_BIG_SIX = {"ere", "epl", "lal", "sea", "bun", "li1"}
+# On the page only, a shorter window and folded; the app's list stays as it was.
+_EXTRA_FOOT = {"chm", "por", "bra", "ksa"}
 
 # Suriname first. "natio" aggregates every senior men's international from the
 # ESPN feeds in _NATIO_SCANS plus any Suriname games lifted out of the
@@ -21414,7 +21448,7 @@ _ESPN_LG_NAMES = {
 
 # Full-coverage feeds we already render as their own chips; Suriname games are
 # lifted out of them into the Natio chip so they never appear twice.
-_NATIO_LIFT = {"natio": ("wc", "gc"), "natiow": (), "natioy": ()}
+_NATIO_LIFT = {"natio": ("wc", "gc"), "natiow": ("wwc",), "natioy": ()}
 _EXTRA_LEAGUES = {  # key: (label, colour, sport-group) - chips render before _MATCH_LEAGUES
     "natio":  ("Natio Suriname",        "#16A34A", "foot"),
     "natiow": ("Natio Women",           "#BE185D", "foot"),
@@ -21768,8 +21802,9 @@ def fetch_sml_table(cache, events=None, fifa_table=None):
     try:
         for c in _sml_api("/league/champions").get("data") or []:
             if c.get("champion"):
-                honours.append({"s": c.get("season", "") or "", "c": c["champion"],
-                                "r": c.get("runner_up") or "", "t": c.get("top_scorer_name") or "",
+                _nm = lambda x: _SML_IMT if _sml_norm(x) == "intermoengotapoe" else (x or "")
+                honours.append({"s": c.get("season", "") or "", "c": _nm(c["champion"]),
+                                "r": _nm(c.get("runner_up")), "t": c.get("top_scorer_name") or "",
                                 "tg": c.get("top_scorer_goals")})
     except Exception as exc:
         print(f"  ! SML champions failed ({exc})")
@@ -21856,6 +21891,10 @@ def fetch_sml_table(cache, events=None, fifa_table=None):
         for r_ in rows:
             r_["gd"] = r_["gf"] - r_["ga"]
         src = "computed" if rows else ""
+    # Points the federation took away: the official total is lower than 3-1-0 gives
+    # (2026/27: Robinhood, Leo Victor and Inter Wanica 3 each).
+    for r_ in rows:
+        r_["ded"] = max(0, 3 * r_.get("w", 0) + r_.get("d", 0) - r_.get("pts", 0))
     played = sum(r.get("p", 0) for r in rows) // 2
     out = {"season": season, "rows": rows, "honours": honours, "played": played, "src": src}
     if not rows and not honours:
@@ -21891,12 +21930,36 @@ def _carib_rounds(evs):
             rounds[-1].append(k)
     first = len(groups) or (len(rounds[0]) if rounds else 0)
     names = {1: "Final", 2: "Semi-final", 4: "Quarter-final", 8: "Round of 16"}
+
+    def _winner(k):
+        """The club through on aggregate, or None (level, or not played yet)."""
+        goals = {}
+        for e in ties[k]:
+            if e.get("sx") != "post":
+                return None
+            for s_ in ("h", "a"):
+                t = e.get(s_) or {}
+                try:
+                    goals[t.get("n")] = goals.get(t.get("n"), 0) + int(t.get("s"))
+                except (TypeError, ValueError):
+                    return None
+        a_ = sorted(goals, key=goals.get, reverse=True)
+        return a_[0] if len(a_) == 2 and goals[a_[0]] != goals[a_[1]] else None
     for i, rnd in enumerate(rounds):
         size = first >> i
         nm = names.get(size)
-        if not nm or len(rnd) > size:
+        third = None
+        if size == 1 and len(rnd) == 2 and i:
+            # Final plus third-place tie in the same week (2026: both on 1 and 5
+            # December): the semi-final winners meet in the final.
+            won = {w for w in (_winner(k) for k in rounds[i - 1]) if w}
+            fin = [k for k in rnd if k & won]
+            if len(fin) == 1:
+                third = next(k for k in rnd if k is not fin[0])
+        if not nm or (len(rnd) > size and third is None):
             return   # not the format this rule expects: leave the games unlabelled
         for k in rnd:
+            nm = "Third place" if k is third else names[size]
             legs = ties[k]
             if len(legs) == 1:
                 legs[0]["g"] = nm
@@ -22365,7 +22428,8 @@ def fetch_fifa_sml(cache):
                                   "pos": int(r.get("Position") or 0), "p": int(r.get("Played") or 0),
                                   "w": int(r.get("Won") or 0), "d": int(r.get("Drawn") or 0),
                                   "l": int(r.get("Lost") or 0), "gf": gf, "ga": ga, "gd": gf - ga,
-                                  "pts": int(r.get("Points") or 0)})
+                                  "pts": int(r.get("Points") or 0),
+                                  "q": r.get("QualificationStatus") or ""})
                 table = [r for r in table if r["n"]]
                 table.sort(key=lambda r: (r["pos"] or 99, -r["pts"], -r["gd"]))
                 # A table from a season that is long over is not "the" table.
@@ -22446,10 +22510,37 @@ def fetch_fifa_natio(cache):
         return cache.get("fifa_natio", {})
 
 
+# A Natio tie that is known before it has dates: shown in the spotlight card and
+# the FAQ until a feed carries the fixture itself or "until" has passed.
+# Source: concacaf.com, "Gold Cup and Nations League Take Center Stage in 2027"
+# (Dec 2026): seven home-and-away series in March, the higher-ranked side
+# (Suriname) at home in the second leg, schedule "at a later date".
+_NATIO_TIE = {
+    "until": "2027-03-28",
+    "spot": {
+        "en": "Next for Natio: Trinidad and Tobago in the Gold Cup Prelims in March 2027, first away, then at home. "
+              "Concacaf has not set the dates yet.",
+        "nl": "Volgende voor Natio: Trinidad en Tobago in de voorronde van de Gold Cup in maart 2027, eerst uit, dan thuis. "
+              "Concacaf heeft de data nog niet vastgesteld.",
+        "es": "Lo próximo de Natio: Trinidad y Tobago en los Gold Cup Prelims en marzo de 2027, primero fuera y luego en casa. "
+              "Concacaf aún no ha fijado las fechas.",
+        "zh": "苏里南国家队的下一个对手：特立尼达和多巴哥，2027年3月金杯赛预选附加赛，先客后主。Concacaf 尚未公布比赛日期。",
+        "fr": "Prochain adversaire de Natio\u00a0: Trinité-et-Tobago, aux Gold Cup Prelims en mars 2027, d\u2019abord à l\u2019extérieur puis à "
+              "domicile. La Concacaf n\u2019a pas encore fixé les dates.",
+        "pt": "Próximo adversário da Natio: Trinidad e Tobago, nos Gold Cup Prelims em março de 2027, primeiro fora e depois em casa. "
+              "A Concacaf ainda não definiu as datas."},
+    "faq": "Against Trinidad and Tobago in the Gold Cup Prelims in March 2027: two games, first away, then at home. "
+           "The winner goes to the Gold Cup. Concacaf has not set the dates yet. ",
+}
+
+
 def _sml_api(path, timeout=15):
     req = urllib.request.Request("https://sml.sr/api/v1" + path, headers={"User-Agent": _BOX_UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+_SML_IMT = "Inter Moengotapoe"
 
 
 def _sml_norm(n):
@@ -22528,13 +22619,63 @@ def fetch_flashscore_sml(cache, need=True):
         return old.get("ms") or []
 
 
-def _sml_overlay(evs, fifa_ms, vids, fs_get=None):
+_FS_SML_FIX = "https://www.flashscore.com/football/suriname/sml/fixtures/"
+
+
+def fetch_flashscore_sml_fixtures(cache):
+    """Kickoffs of the coming SML games from Flashscore's fixtures page, the
+    referee when sml.sr and FIFA give a different date or time for a game. Asked
+    only then, at most every 3 hours (1 hour after a failure); cached under
+    'fs_sml_fix'. Returns [{d, hn, an}]; never raises."""
+    old = cache.get("fs_sml_fix") or {}
+    stamp = int(datetime.now(timezone.utc).timestamp())
+    if stamp < int(old.get("next") or 0):
+        return old.get("ms") or []
+    try:
+        req = urllib.request.Request(_FS_SML_FIX, headers={"User-Agent": _FS_UA, "Accept": "text/html",
+                                                           "Accept-Language": "en"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            page = r.read().decode("utf-8", "replace")
+        ms, seen = [], set()
+        for feed in re.findall(r"data:\s*`([^`]*)`", page):
+            comp = ""
+            for blk in feed.split("~"):
+                f = dict(x.split("\u00f7", 1) for x in blk.split("\u00ac") if "\u00f7" in x)
+                if f.get("ZA"):
+                    comp = f["ZA"]
+                if (not f.get("AA") or f["AA"] in seen or "SML" not in comp.upper()
+                        or not f.get("AE") or not f.get("AF") or not (f.get("AD") or "").isdigit()):
+                    continue
+                seen.add(f["AA"])
+                ms.append({"d": datetime.fromtimestamp(int(f["AD"]), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                           "hn": f["AE"], "an": f["AF"]})
+        if not ms:
+            raise ValueError("no SML games in the Flashscore fixtures page")
+        cache["fs_sml_fix"] = {"next": stamp + 3 * 3600, "ms": ms}
+        print(f"  matches: Flashscore SML fixtures: {len(ms)} games")
+        return ms
+    except Exception as exc:
+        print(f"  ! Flashscore SML fixtures failed ({exc}); using cached copy")
+        cache["fs_sml_fix"] = dict(old, next=stamp + 3600)
+        return old.get("ms") or []
+
+
+def _sml_overlay(evs, fifa_ms, vids, fs_get=None, fix_get=None, moved=None):
     """Lay FIFA's SML results over the league's fixture list (sml.sr keeps the
     badges, venues and matchday labels; FIFA has the scores). Same two clubs
     within three days = the same game. FIFA games sml.sr does not list (play-offs)
     are added. A game played more than three hours ago with no result anywhere
-    is marked 'pend' rather than hidden or shown as upcoming."""
+    is marked 'pend' rather than hidden or shown as upcoming.
+
+    Moved games: sml.sr leaves a postponed game on its old date (matchweek 13 of
+    2026/27 went from 2-3 to 4-5 January in the league's own poster and at FIFA,
+    while the sml.sr list kept the old days). When FIFA has another kickoff for
+    a game that is still to be played, fix_get() (Flashscore's fixture list)
+    decides: FIFA's time is used only when Flashscore has the same one. The
+    decision is kept in `moved` ({FIFA ref: [sml.sr time, FIFA time]}), because
+    Flashscore drops a game from its fixture list at kickoff."""
     now = datetime.now(timezone.utc)
+    moved = moved if isinstance(moved, dict) else {}
 
     def _ts(s):
         try:
@@ -22578,6 +22719,21 @@ def _sml_overlay(evs, fifa_ms, vids, fs_get=None):
             _s = f["ref"].split("/")[1]
             _ss[_s] = _ss.get(_s, 0) + 1
     cur_season = max(_ss, key=_ss.get) if _ss else None
+    # A game moved by more than three days: the same home and away side, both
+    # lists left with one game nobody matched, at most 45 days apart.
+    for n_, (f, b) in enumerate(pairs):
+        ft = _ts(f["d"])
+        if b is not None or ft is None or f["ref"].split("/")[1] != cur_season or "regular" not in f["stage"].lower():
+            continue
+        fk = (_sml_norm(f["hn"]), _sml_norm(f["an"]))
+        cand = [(abs((_ts(e.get("d", "")) - ft).total_seconds()), i) for i, e in enumerate(evs)
+                if i not in used and _ts(e.get("d", "")) is not None
+                and (_sml_norm((e.get("h") or {}).get("n")), _sml_norm((e.get("a") or {}).get("n"))) == fk]
+        cand = [c for c in sorted(cand) if c[0] <= 45 * 86400]
+        if cand:
+            used.add(cand[0][1])
+            pairs[n_] = (f, cand[0][1])
+    _own = {i: evs[i].get("d", "") for _f, i in pairs if i is not None}   # sml.sr's own kickoffs
     for f, best in pairs:
         ft = _ts(f["d"])
         fk = (_sml_norm(f["hn"]), _sml_norm(f["an"]))
@@ -22601,6 +22757,36 @@ def _sml_overlay(evs, fifa_ms, vids, fs_get=None):
                 e["d"] = f["d"]   # rescheduled games keep the date they were played
             if f["hp"] is not None and f["ap"] is not None:
                 e["g"] = ((e.get("g") or "") + f" · {f['hp']}-{f['ap']} pens").lstrip(" ·")
+        elif f["sx"] == "post" and ft is not None and best in _own:
+            et = _ts(e.get("d", ""))
+            if et is not None and abs((ft - et).total_seconds()) > 12 * 3600:
+                e["d"] = f["d"]   # sml.sr has the result but kept the old date
+    # Kickoffs sml.sr and FIFA disagree about.
+    _dis = []
+    for f, best in pairs:
+        if best is None or best not in _own or f["sx"] != "pre":
+            continue
+        ft, et = _ts(f["d"]), _ts(_own[best])
+        if ft is None or et is None or abs((ft - et).total_seconds()) < 600 or ft < now - timedelta(days=10):
+            continue
+        _dis.append((f, best, ft))
+    if _dis:
+        _fx = None
+        for f, best, ft in _dis:
+            pair = [_own[best], f["d"]]
+            if moved.get(f["ref"]) != pair and fix_get:
+                if _fx is None:
+                    _fx = fix_get() or []
+                fk = (_sml_norm(f["hn"]), _sml_norm(f["an"]))
+                if any((_sml_norm(x.get("hn")), _sml_norm(x.get("an"))) == fk and _ts(x.get("d")) is not None
+                       and abs((_ts(x["d"]) - ft).total_seconds()) < 600 for x in _fx):
+                    moved[f["ref"]] = pair
+                    print(f"  matches: SML game moved: {f['hn']} - {f['an']} {pair[0]} -> {pair[1]}")
+            if moved.get(f["ref"]) == pair:
+                evs[best]["d"] = f["d"]
+    _refs = {f["ref"] for f, _b in pairs}
+    for k_ in [k for k in moved if k not in _refs]:
+        del moved[k_]
     # FIFA late with a result: take the final score from Flashscore (same two
     # clubs within 36 hours, finished there). FIFA's own result wins once it
     # arrives, because this only fills games that are still open.
@@ -22625,6 +22811,11 @@ def _sml_overlay(evs, fifa_ms, vids, fs_get=None):
                 e["h"]["s"], e["a"]["s"] = str(best["hs"]), str(best["as"])
                 e["sx"], e["st"], e["src"] = "post", "FT", "fs"
     for e in evs:
+        # One spelling per stadium, and the club's own name (sml.sr: "Intermoengo Tapoe").
+        e["v"] = (e.get("v") or "").replace("Dr. Ir. ", "")
+        for s in ("h", "a"):
+            if _sml_norm((e.get(s) or {}).get("n")) == "intermoengotapoe":
+                e[s]["n"] = _SML_IMT
         et = _ts(e.get("d", ""))
         if e.get("sx") == "pre" and et is not None and et < now - timedelta(hours=3):
             e["sx"] = "pend"
@@ -22632,6 +22823,39 @@ def _sml_overlay(evs, fifa_ms, vids, fs_get=None):
             e["lk"] = "hl|" + vids[str(e["mid"])]
     evs.sort(key=lambda e: e.get("d", ""))
     return evs
+
+
+def _tennis_slam(e, code):
+    """Quarter-finals and semi-finals of a Grand Slam singles draw, once both
+    players are known (the other tournaments give their final only)."""
+    want = "womens-singles" if code == "wta" else "mens-singles"
+    out = []
+    if not e.get("major"):
+        return out
+    for gr in e.get("groupings") or []:
+        if (gr.get("grouping") or {}).get("slug") != want:
+            continue
+        for c in gr.get("competitions") or []:
+            rd = ((c.get("round") or {}).get("displayName") or "").lower()
+            if not rd.startswith(("quarterfinal", "semifinal")):
+                continue
+            stt = (c.get("status") or {}).get("type") or {}
+            sx, sd = stt.get("state", "pre"), stt.get("shortDetail") or ""
+            cps = (c.get("competitors") or [])[:2]
+            names = [((x.get("athlete") or {}).get("displayName") or "TBD") for x in cps]
+            d = c.get("date") or ""
+            if len(cps) < 2 or "TBD" in names or not d:
+                continue
+            sides = [{"n": n, "l": (((x.get("athlete") or {}).get("flag") or {}).get("href")) or "",
+                      "s": str(sum(1 for ls in x.get("linescores") or [] if ls.get("winner"))) if sx != "pre" else ""}
+                     for n, x in zip(names, cps)]
+            out.append({"d": d, "h": sides[0], "a": sides[1],
+                        "win": ("h" if cps[0].get("winner") else ("a" if cps[1].get("winner") else "")) if sx == "post" else "",
+                        "v": (e.get("venue") or {}).get("fullName", "") or "", "g": e.get("name", ""),
+                        "gx": "Quarter-final" if rd.startswith("quarter") else "Semi-final",
+                        "st": ("RET" if "Retired" in sd else "FT") if sx == "post" else "", "sx": sx,
+                        "tbc": sx == "pre" and ("TBD" in sd or d[11:16] in ("04:00", "05:00"))})
+    return out
 
 
 def _tennis_final(e, code):
@@ -22708,6 +22932,20 @@ _LBL_FIXED = {
                          "fr": "Tour qualificatif", "pt": "Fase de qualificação"},
     "League Phase": {"nl": "Competitiefase", "es": "Fase liga", "zh": "联赛阶段", "fr": "Phase de ligue", "pt": "Fase de liga"},
     "Group Stage": {"nl": "Groepsfase", "es": "Fase de grupos", "zh": "小组赛", "fr": "Phase de groupes", "pt": "Fase de grupos"},
+    "Friendlies": {"nl": "Vriendschappelijk", "es": "Amistoso", "zh": "友谊赛", "fr": "Match amical", "pt": "Amistoso"},
+    "Friendlies Women": {"nl": "Vriendschappelijk, vrouwen", "es": "Amistoso femenino", "zh": "女足友谊赛",
+                         "fr": "Match amical féminin", "pt": "Amistoso feminino"},
+    "Hybrid Friendlies Women": {"nl": "Vriendschappelijk, vrouwen", "es": "Amistoso femenino", "zh": "女足友谊赛",
+                                "fr": "Match amical féminin", "pt": "Amistoso feminino"},
+    "Third place": {"nl": "Troostfinale", "es": "Tercer puesto", "zh": "三四名决赛", "fr": "Match pour la 3e place",
+                    "pt": "Disputa do 3º lugar"},
+    "Knockout Round Playoffs": {"nl": "Tussenronde", "es": "Playoffs", "zh": "淘汰赛附加赛", "fr": "Barrages", "pt": "Playoffs"},
+    "Knockout Phase Playoffs": {"nl": "Tussenronde", "es": "Playoffs", "zh": "淘汰赛附加赛", "fr": "Barrages", "pt": "Playoffs"},
+    "First Round": {"nl": "Eerste ronde", "es": "Primera ronda", "zh": "第一轮", "fr": "Premier tour", "pt": "Primeira fase"},
+    "Second Round": {"nl": "Tweede ronde", "es": "Segunda ronda", "zh": "第二轮", "fr": "Deuxième tour", "pt": "Segunda fase"},
+    "Third Round": {"nl": "Derde ronde", "es": "Tercera ronda", "zh": "第三轮", "fr": "Troisième tour", "pt": "Terceira fase"},
+    "Fourth Round": {"nl": "Vierde ronde", "es": "Cuarta ronda", "zh": "第四轮", "fr": "Quatrième tour", "pt": "Quarta fase"},
+    "Fifth Round": {"nl": "Vijfde ronde", "es": "Quinta ronda", "zh": "第五轮", "fr": "Cinquième tour", "pt": "Quinta fase"},
     "1st leg": {"nl": "heenwedstrijd", "es": "ida", "zh": "首回合", "fr": "match aller", "pt": "jogo de ida"},
     "2nd leg": {"nl": "terugwedstrijd", "es": "vuelta", "zh": "次回合", "fr": "match retour", "pt": "jogo de volta"},
 }
@@ -22718,10 +22956,13 @@ _LBL_ROUND = {
                 "pt": "Quartas de final"},
     "16": {"nl": "Achtste finale", "es": "Octavos de final", "zh": "16强", "fr": "Huitième de finale",
            "pt": "Oitavas de final"},
+    "64": {"nl": "Ronde van 64", "es": "Treintaidosavos de final", "zh": "64强", "fr": "Trente-deuxième de finale",
+           "pt": "Fase de 64"},
     "32": {"nl": "Zestiende finale", "es": "Dieciseisavos de final", "zh": "32强", "fr": "Seizième de finale",
            "pt": "Dezesseis-avos de final"},
 }
 _LBL_RX = [
+    (re.compile(r"^Round (\d)$"), {"nl": "Ronde {0}", "es": "Ronda {0}", "zh": "第{0}轮", "fr": "Tour {0}", "pt": "Fase {0}"}),
     (re.compile(r"^Matchweek (\d+)$"), {"nl": "Speelronde {0}", "es": "Jornada {0}", "zh": "第{0}轮",
                                          "fr": "Journée {0}", "pt": "Rodada {0}"}),
     (re.compile(r"^Group ([A-Z]{1,2}\d?)$"), {"nl": "Groep {0}", "es": "Grupo {0}", "zh": "{0}组",
@@ -22729,7 +22970,7 @@ _LBL_RX = [
     (re.compile(r"^Agg\. (\d+-\d+)$"), {"nl": "Totaal {0}", "es": "Global {0}", "zh": "总比分 {0}",
                                        "fr": "Cumul {0}", "pt": "Agregado {0}"}),
 ]
-_LBL_RD = re.compile(r"^(.+? [-\u2013] )?(Finals?|Semi-?finals?|Quarter-?finals?|Round of (16|32))$", re.I)
+_LBL_RD = re.compile(r"^(.+? [-\u2013] )?(Finals?|Semi-?finals?|Quarter-?finals?|Round of (16|32|64))$", re.I)
 
 
 def _lbl_l10n(g):
@@ -22903,6 +23144,39 @@ _FOLLOW_SCANS = {  # chip: (ESPN team name, lower case, feeds)
 }
 
 
+# ESPN files a postponed or cancelled game under "post": without this it read
+# "FT 0-0" (on 2 January 2027 the whole Asian Cup, moved to December, stood like that).
+_OFF_NAMES = {"STATUS_POSTPONED": "Postponed", "STATUS_CANCELED": "Cancelled", "STATUS_CANCELLED": "Cancelled",
+              "STATUS_ABANDONED": "Abandoned"}
+_OFF_L10N = {
+    "Postponed": {"nl": "Uitgesteld", "es": "Aplazado", "zh": "延期", "fr": "Reporté", "pt": "Adiado"},
+    "Cancelled": {"nl": "Afgelast", "es": "Cancelado", "zh": "取消", "fr": "Annulé", "pt": "Cancelado"},
+    "Abandoned": {"nl": "Gestaakt", "es": "Suspendido", "zh": "中断", "fr": "Interrompu", "pt": "Interrompido"},
+}
+
+
+def _espn_flags(c, ev):
+    """Two things ESPN says about a fixture that its state does not: it is off
+    (sx "off", no score), or its time is a placeholder (timeValid false: a whole
+    La Liga round parked on one evening until the league sets the kickoffs)."""
+    off = _OFF_NAMES.get(((c.get("status") or {}).get("type") or {}).get("name") or "")
+    if off:
+        ev["sx"], ev["st"] = "off", off
+        for s in ("h", "a"):
+            if ev.get(s):
+                ev[s]["s"] = ""
+    elif ev.get("sx") == "pre" and c.get("timeValid") is False:
+        ev["tbc"], ev["dtb"] = True, 1
+    return ev
+
+
+def _drop_called_off(evs):
+    """A tournament that is called off or moved as a whole leaves the page; a
+    single postponed game stays, marked."""
+    n = sum(1 for e in evs if e.get("sx") == "off")
+    return [] if n >= 8 and n * 2 > len(evs) else evs
+
+
 def _espn_soccer_row(e, code):
     """ESPN soccer scoreboard event -> page row (same shape as the league rows)."""
     comps = e.get("competitions", [])
@@ -22925,7 +23199,7 @@ def _espn_soccer_row(e, code):
     k = _espn_keyev(c)
     if k:
         ev["k"] = k
-    return ev
+    return _espn_flags(c, ev)
 
 
 def fetch_follow_teams(cache, now):
@@ -22969,6 +23243,88 @@ def fetch_follow_teams(cache, now):
     return out
 
 
+_FS_KNVB = "https://www.flashscore.com/football/netherlands/knvb-beker/fixtures/"
+# Flashscore club name -> (ESPN name, ESPN badge id): one name per club on the page,
+# so "My teams" finds the cup games too.
+_KNVB_CLUBS = {
+    "Den Haag": ("ADO Den Haag", 2726), "AZ Alkmaar": ("AZ Alkmaar", 140), "Ajax": ("Ajax", 139),
+    "Excelsior": ("Excelsior", 2566), "Groningen": ("FC Groningen", 145), "Twente": ("FC Twente", 152),
+    "Utrecht": ("FC Utrecht", 153), "Feyenoord": ("Feyenoord", 142), "Sittard": ("Fortuna", 143),
+    "G.A. Eagles": ("Go Ahead Eagles", 3706), "Heerenveen": ("Heerenveen", 146), "Nijmegen": ("NEC", 147),
+    "Zwolle": ("PEC Zwolle", 2565), "PSV": ("PSV", 148), "Cambuur": ("Cambuur", 3736),
+    "Sparta Rotterdam": ("Sparta", 151), "Telstar": ("Telstar", 3735), "Willem II": ("Willem II", 156),
+    "Almere City": ("Almere City", 5291), "De Graafschap": ("De Graafschap", 144), "Den Bosch": ("FC Den Bosch", 271),
+    "Dordrecht": ("Dordrecht", 4426), "Eindhoven FC": ("FC Eindhoven", 3732), "FC Emmen": ("Emmen", 3707),
+    "FC Volendam": ("FC Volendam", 2727), "Helmond": ("Helmond Sport", 3775), "Heracles": ("Heracles", 3708),
+    "Maastricht": ("Maastricht", 3730), "NAC Breda": ("NAC Breda", 141), "Waalwijk": ("RKC Waalwijk", 155),
+    "Roda": ("Roda JC", 149), "Oss": ("TOP Oss", 3728), "Venlo": ("VVV Venlo", 3731), "Vitesse": ("Vitesse", 154),
+}
+_KNVB_ROUNDS = {"1/16-finals": "Round of 32", "1/8-finals": "Round of 16", "quarter-finals": "Quarter-finals",
+                "semi-finals": "Semi-finals", "final": "Final"}
+
+
+def _knvb_fill(cache, espn_evs):
+    """KNVB Beker games ESPN does not list yet (it puts a round up only shortly
+    before it is played: on 2 January 2027 it had none of the last 16, Ajax -
+    Feyenoord of 13 January included), from Flashscore's page of the cup. An ESPN
+    game with one of the two clubs within two days always wins: it has live
+    scores and a match sheet. Asked every 3 hours, every 20 minutes while a played
+    game has no result; cached under 'fs_knvb'. Never raises."""
+    old = cache.get("fs_knvb") or {}
+    now = int(datetime.now(timezone.utc).timestamp())
+    ms = old.get("ms") or []
+    due = any(m["sx"] == "pre" and m["ts"] + 110 * 60 < now < m["ts"] + 36 * 3600 for m in ms)
+    if now >= int(old.get("at") or 0) + (20 * 60 if due else 3 * 3600):
+        try:
+            req = urllib.request.Request(_FS_KNVB, headers={"User-Agent": _FS_UA, "Accept": "text/html", "Accept-Language": "en"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                page = r.read().decode("utf-8", "replace")
+            got, seen, comp = [], set(), ""
+            for feed in re.findall(r"data:\s*`([^`]*)`", page):
+                for blk in feed.split("~"):
+                    f = dict(x.split("\u00f7", 1) for x in blk.split("\u00ac") if "\u00f7" in x)
+                    if f.get("ZA"):
+                        comp = f["ZA"]
+                    rnd = _KNVB_ROUNDS.get((f.get("ER") or "").strip().lower())
+                    if (not f.get("AA") or f["AA"] in seen or "KNVB BEKER" not in comp.upper() or not rnd
+                            or not f.get("AE") or not f.get("AF") or not (f.get("AD") or "").isdigit()):
+                        continue
+                    seen.add(f["AA"])
+                    post = f.get("AB") == "3" and f.get("AC") in ("3", "10", "11") and (f.get("AG") or "").isdigit() and (f.get("AH") or "").isdigit()
+                    if f.get("AB") == "3" and not post:
+                        continue   # cancelled, postponed or awarded
+                    got.append({"ts": int(f["AD"]), "h": f["AE"], "a": f["AF"], "g": rnd, "sx": "post" if post else "pre",
+                                "hs": f.get("AG") if post else "", "as": f.get("AH") if post else "",
+                                "st": {"10": "AET", "11": "FT-Pens"}.get(f.get("AC"), "FT") if post else "",
+                                "win": {"1": "h", "2": "a"}.get(f.get("AS"), "") if post else ""})
+            if not got:
+                raise ValueError("no KNVB Beker games on the page")
+            ms = got
+            cache["fs_knvb"] = {"at": now, "ms": ms}
+            print(f"  matches: KNVB Beker (Flashscore): {len(ms)} games")
+        except Exception as exc:
+            print(f"  ! KNVB Beker (Flashscore) failed ({exc}); using cached copy")
+            cache["fs_knvb"] = dict(old, at=now - 2 * 3600, ms=ms)   # again in an hour
+
+    def _club(n):
+        nm, i = _KNVB_CLUBS.get(n, (n, 0))
+        return {"n": nm, "l": f"https://a.espncdn.com/i/teamlogos/soccer/500/{i}.png" if i else "", "s": ""}
+    have = []
+    for e in espn_evs:
+        dt = _match_dt(e.get("d", ""))
+        if dt is not None:
+            have.append((int(dt.timestamp()), {(e.get("h") or {}).get("n"), (e.get("a") or {}).get("n")}))
+    out = []
+    for m in ms:
+        h, a = _club(m["h"]), _club(m["a"])
+        if any(abs(ts - m["ts"]) < 2 * 86400 and {h["n"], a["n"]} & nn for ts, nn in have):
+            continue
+        h["s"], a["s"] = m["hs"], m["as"]
+        out.append({"d": datetime.fromtimestamp(m["ts"], timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "h": h, "a": a, "v": "", "g": m["g"], "st": m["st"], "sx": m["sx"], "win": m["win"]})
+    return out
+
+
 def fetch_matches_data():
     """Fixtures, tip-offs and fight cards for the sports Suriname follows, via
     the free ESPN scoreboard API. Fetched at build time (the site rebuilds
@@ -22986,12 +23342,25 @@ def fetch_matches_data():
     d0 = (now - timedelta(days=1)).strftime("%Y%m%d")
     out = {}
     for sport, code, label, key, _col, group in _MATCH_LEAGUES:
+        # Football: nine days back, so last weekend's results stay on the page
+        # ("My teams" promises each club's last result; one day back lost it by Tuesday).
+        d0 = (now - timedelta(days=25 if key in _BIG_SIX else (9 if sport == "soccer" else 1))).strftime("%Y%m%d")
         d1 = (now + timedelta(days=65 if group in ("fight", "race", "tennis") else 35)).strftime("%Y%m%d")
+        if key in _SLOW_FEEDS:
+            _c = cache.get(key) or {}
+            _age = now.timestamp() - float(_c.get("at") or 0)
+            _hot = any(t and -5400 < t.timestamp() - now.timestamp() < 900 or
+                       (t and e_.get("sx") != "post" and 0 < now.timestamp() - t.timestamp() < 36 * 3600)
+                       for e_ in _c.get("events") or [] for t in (_match_dt(e_.get("d", "")),))
+            if 0 <= _age < (600 if _hot else 3 * 3600):
+                out[key] = _c
+                continue
         try:
             evs = []
             for e in _espn_events(sport, code, d0, d1, 150):
                 if group == "tennis":
                     # One row per tournament: its singles final (_tennis_final).
+                    evs.extend(_tennis_slam(e, code))
                     _fin = _tennis_final(e, code)
                     if _fin:
                         evs.append(_fin)
@@ -23023,9 +23392,19 @@ def fetch_matches_data():
                     # per card with the card name (main event is in the name).
                     sts = [c.get("status", {}).get("type", {}).get("state", "pre") for c in comps]
                     sx = "in" if "in" in sts else ("post" if all(s == "post" for s in sts) else "pre")
-                    evs.append({"d": e.get("date", ""), "t": e.get("name", ""),
-                                "v": comps[0].get("venue", {}).get("fullName", ""),
-                                "g": "", "st": "", "sx": sx})
+                    _row = {"d": e.get("date", ""), "t": e.get("name", ""),
+                            "v": comps[0].get("venue", {}).get("fullName", ""),
+                            "g": "", "st": "", "sx": sx}
+                    # The card's own time is its first (preliminary) fight; the fights
+                    # people wait for start hours later.
+                    _seg = sorted({c.get("date") for c in comps if c.get("date")})
+                    _mt = _match_dt(_seg[-1]) if group == "fight" and len(_seg) > 1 else None
+                    if _mt is not None:
+                        _hm = _mt.strftime("%H:%M")
+                        _row["gx"] = "Main card " + _hm
+                        _row["gxl"] = {"nl": "Hoofdprogramma " + _hm, "es": "Cartelera estelar " + _hm, "zh": "主赛 " + _hm,
+                                       "fr": "Carte principale " + _hm, "pt": "Card principal " + _hm}
+                    evs.append(_row)
                     continue
                 c = comps[0]
                 home = away = None
@@ -23037,17 +23416,20 @@ def fetch_matches_data():
                         away = o
                 st = c.get("status", {}).get("type", {})
                 note = (c.get("altGameNote") or "")
+                if sport == "soccer" and ", " in note:
+                    note = note.split(", ", 1)[1]   # the competition is the group header: keep the round
                 _ev = {"d": e.get("date", ""), "h": home, "a": away,
                        "v": c.get("venue", {}).get("fullName", ""),
-                       "g": note.replace("FIFA World Cup, ", "").replace("FIFA World Cup", ""),
+                       "g": note.replace("FIFA World Cup", ""),
                        "st": st.get("shortDetail", ""), "sx": st.get("state", "pre"),
                        "id": str(e.get("id", "")), "lc": code, "sp": sport}
                 if sport == "soccer":
                     _k = _espn_keyev(c)
                     if _k:
                         _ev["k"] = _k
-                evs.append(_ev)
-            out[key] = {"label": label, "events": evs}
+                evs.append(_espn_flags(c, _ev))
+            evs = _drop_called_off(evs)
+            out[key] = {"label": label, "events": evs, "at": int(now.timestamp())}
             cache[key] = out[key]
             print(f"  matches: {label}: {len(evs)} fixtures")
         except Exception as exc:
@@ -23106,7 +23488,7 @@ def fetch_matches_data():
             _k = _espn_keyev(c)
             if _k:
                 _ev["k"] = _k
-            found.append(_ev)
+            found.append(_espn_flags(c, _ev))
         return found
 
     _concacaf = fetch_concacaf_natio(cache)
@@ -23162,14 +23544,27 @@ def fetch_matches_data():
     # section, never the build (the whole site rebuilds from this run).
     try:
         out.update(fetch_follow_teams(cache, now))
+        _own = {e.get("id") for c in _FOLLOW_SCANS for e in (out.get(c) or {}).get("events") or []} - {None, ""}
+        for _k in ("euro", "eq", "unl", "wqe", "wqs", "cam"):
+            if out.get(_k):
+                out[_k] = dict(out[_k], events=[e for e in out[_k].get("events") or [] if e.get("id") not in _own])
     except Exception as exc:
         print(f"  ! Oranje/Brazil failed ({exc})")
+    try:
+        _kb = out.get("knvb") or {"label": "KNVB Beker", "events": []}
+        _ke = list(_kb.get("events") or [])
+        out["knvb"] = {"label": "KNVB Beker",   # a new dict: the cached ESPN copy stays ESPN only
+                       "events": sorted(_ke + _knvb_fill(cache, _ke), key=lambda e: e.get("d", ""))}
+    except Exception as exc:
+        print(f"  ! KNVB Beker fill failed ({exc})")
     out["sml"] = json.loads(json.dumps(fetch_sml(cache)))   # copy: the overlay must not leak into the cache
     _fsml = {}
     try:
         _fsml = fetch_fifa_sml(cache)
         _sml_overlay(out["sml"]["events"], _fsml.get("matches"), fetch_sml_videos(cache),
-                     fs_get=lambda need: fetch_flashscore_sml(cache, need))
+                     fs_get=lambda need: fetch_flashscore_sml(cache, need),
+                     fix_get=lambda: fetch_flashscore_sml_fixtures(cache),
+                     moved=cache.setdefault("sml_moved", {}))
     except Exception as exc:
         print(f"  ! SML results overlay failed ({exc})")
     out["carib"] = fetch_caribbean(cache)
@@ -23238,9 +23633,43 @@ _TABLE_LEAGUES = [
     ("sea", "soccer", "ita.1", "Serie A"),
     ("bun", "soccer", "ger.1", "Bundesliga"),
     ("li1", "soccer", "fra.1", "Ligue 1"),
+    ("cl", "soccer", "uefa.champions", "Champions League"),
+    ("uel", "soccer", "uefa.europa", "Europa League"),
+    ("uecl", "soccer", "uefa.europa.conf", "Conference League"),
     ("mls", "soccer", "usa.1", "MLS"),
     ("nba", "basketball", "nba", "NBA"),
 ]
+
+
+# ESPN's zone names under the league tables, in the five other languages.
+# "Champions League" and "Europa League" are names and stay.
+_ZONE_L10N = {
+    "Champions League qualifying": {"nl": "Voorronde Champions League", "es": "Previa de la Champions League", "zh": "欧冠资格赛",
+                                    "fr": "Qualifications Ligue des champions", "pt": "Qualificatórias da Champions League"},
+    "Europa League qualifying": {"nl": "Voorronde Europa League", "es": "Previa de la Europa League", "zh": "欧联资格赛",
+                                 "fr": "Qualifications Ligue Europa", "pt": "Qualificatórias da Europa League"},
+    "Conference League qualifying": {"nl": "Voorronde Conference League", "es": "Previa de la Conference League", "zh": "欧协联资格赛",
+                                     "fr": "Qualifications Ligue Conférence", "pt": "Qualificatórias da Conference League"},
+    "Relegation playoffs": {"nl": "Nacompetitie", "es": "Promoción de descenso", "zh": "降级附加赛",
+                            "fr": "Barrages de relégation", "pt": "Playoff de rebaixamento"},
+    "Relegation playoff": {"nl": "Nacompetitie", "es": "Promoción de descenso", "zh": "降级附加赛",
+                           "fr": "Barrage de relégation", "pt": "Playoff de rebaixamento"},
+    "Relegation": {"nl": "Degradatie", "es": "Descenso", "zh": "降级", "fr": "Relégation", "pt": "Rebaixamento"},
+    "Relegated": {"nl": "Gedegradeerd", "es": "Descendido", "zh": "已降级", "fr": "Relégué", "pt": "Rebaixado"},
+    "Qualifies for round of 16": {"nl": "Achtste finale", "es": "Octavos de final", "zh": "晋级16强",
+                                  "fr": "Huitièmes de finale", "pt": "Oitavas de final"},
+    "Knockout phase playoffs - seeded": {"nl": "Tussenronde (geplaatst)", "es": "Playoffs (cabeza de serie)", "zh": "淘汰赛附加赛（种子队）",
+                                         "fr": "Barrages (tête de série)", "pt": "Playoffs (cabeça de chave)"},
+    "Knockout phase playoffs - unseeded": {"nl": "Tussenronde (ongeplaatst)", "es": "Playoffs (no cabeza de serie)", "zh": "淘汰赛附加赛（非种子队）",
+                                           "fr": "Barrages (non tête de série)", "pt": "Playoffs (não cabeça de chave)"},
+    "Eliminated": {"nl": "Uitgeschakeld", "es": "Eliminado", "zh": "已淘汰", "fr": "Éliminé", "pt": "Eliminado"},
+    "Qualifies for MLS Cup Playoffs - Round One Best-of-3 series": {
+        "nl": "MLS-play-offs, eerste ronde", "es": "Playoffs de la MLS, primera ronda", "zh": "MLS季后赛首轮",
+        "fr": "Play-offs MLS, premier tour", "pt": "Playoffs da MLS, primeira rodada"},
+    "Qualifies for MLS Cup Playoffs - Wild Card Matches": {
+        "nl": "MLS-play-offs, wildcardduel", "es": "Playoffs de la MLS, partido de comodín", "zh": "MLS季后赛外卡赛",
+        "fr": "Play-offs MLS, match de wild card", "pt": "Playoffs da MLS, jogo de wild card"},
+}
 
 
 def _standings_rows(entries, sport):
@@ -23629,6 +24058,7 @@ function gtag2(n,p){try{if(W.gtag)W.gtag('event',n,p||{});}catch(e){}}
 /* ---------- favourites ---------- */
 function favs(){try{return JSON.parse(localStorage.getItem('mt-fav')||'[]');}catch(e){return [];}}
 function setFavs(a){try{localStorage.setItem('mt-fav',JSON.stringify(a));}catch(e){}}
+(function(){var a=favs(),i=a.indexOf('intermoengo tapoe|foot');if(i>-1){a[i]='inter moengotapoe|foot';setFavs(a);}})();   /* club renamed 2 Jan 2027 */
 function fkey(n,grp){return String(n||'').trim().toLowerCase()+'|'+(grp||'foot');}
 function isFav(k){return favs().indexOf(k)>-1;}
 function toggleFav(k){var a=favs(),i=a.indexOf(k);if(i>-1)a.splice(i,1);else a.push(k);setFavs(a);gtag2('mt_follow',{team:k,on:i<0});paintFavs();return i<0;}
@@ -23733,7 +24163,7 @@ function paintFavs(){
       var h=r.getAttribute('data-h'),a=r.getAttribute('data-a'),ts=+r.getAttribute('data-ts'),sx=r.getAttribute('data-sx');
       var sc=$$('.mr-s',r).map(function(x){return x.textContent;});
       var mid;
-      if(sx==='pre'){mid=esc(h)+' – '+esc(a)+'<em>'+fmtD(ts,{weekday:'short',month:'short'})+' · '+fmtT(ts)+'</em>';}
+      if(sx==='pre'){var tb=r.hasAttribute('data-tbc');mid=esc(h)+' – '+esc(a)+'<em>'+(r.hasAttribute('data-dtb')?'':fmtD(ts,{weekday:'short',month:'short'})+' · ')+(tb?esc(T.tbc):fmtT(ts))+'</em>';}
       else{
         var meH=rfk(r)[0]===k,my=+sc[meH?0:1],op=+sc[meH?1:0];
         var res=sx==='in'?'':(my>op?'W':(my<op?'L':'D'));
@@ -23760,7 +24190,12 @@ function klist(ks,side){var o=[],by={};ks.forEach(function(x){if(x[3]!==side)ret
 function updRow(r,ev){
   var c=(ev.competitions||[])[0];if(!c)return;
   var sx=((c.status||{}).type||{}).state||'pre',sd=((c.status||{}).type||{}).shortDetail||'';
-  var prev=r.getAttribute('data-sx'),home,away;
+  var prev=r.getAttribute('data-sx'),home,away,off=({STATUS_POSTPONED:'Postponed',STATUS_CANCELED:'Cancelled',STATUS_CANCELLED:'Cancelled',STATUS_ABANDONED:'Abandoned'})[((c.status||{}).type||{}).name];
+  if(off){
+    r.setAttribute('data-sx','off');r.classList.remove('live','ft','pend');r.classList.add('pz');
+    $('.mr-st',r).innerHTML='<b translate="no">'+esc(((W.MT2_OFF||{})[off]||{})[LANG]||off)+'</b>';
+    $$('.mr-s',r).forEach(function(x){x.textContent='';});return;
+  }
   (c.competitors||[]).forEach(function(t){if(t.homeAway==='home')home=t;else away=t;});
   if(!home||!away)return;
   var sc=$$('.mr-s',r),old=sc.map(function(x){return x.textContent;}).join('-');
@@ -23894,6 +24329,7 @@ function favBtn(name,grp){var k=fkey(name,grp),on=isFav(k);return '<button type=
 function teamBlock(n,l,grp){return '<div class="ms-t">'+(l?'<img src="'+esc(l)+'" alt="">':'<span class="sp-ph">'+esc((n||'?').charAt(0))+'</span>')+'<b translate="no">'+esc(n)+'</b>'+favBtn(n,grp)+'</div>';}
 function statusTxt(b){
   if(b.sx==='pend')return T.pend;
+  if(b.sx==='off')return b.st;
   if(b.sx==='pre')return b.tbc?T.tbc:(fmtD(b.ts,{weekday:'short',month:'short'})+' · '+fmtT(b.ts)+' '+T.sr);
   if(b.sx==='in')return b.st||T.live;
   return T.ft;
@@ -23901,7 +24337,7 @@ function statusTxt(b){
 function header(b,live){
   var lgline='<p class="ms-lg">'+esc(b.lg)+(b.g&&b.g!==b.lg?' · '+esc(b.g):'')+'</p>';
   if(b.t)return '<div class="ms-hd" style="--c1:'+esc(b.col||'#1B4332')+'"><button type="button" class="ms-x" aria-label="'+esc(T.close)+'">×</button>'+lgline+'<h2 id="ms-ttl" class="ms-ttl" translate="no">'+esc(b.t)+'</h2><div class="ms-sc"><small'+(b.sx==='in'?' class="lv"':'')+'>'+esc(statusTxt(b))+'</small></div></div>';
-  var mid=(b.sx==='pre'||b.sx==='pend')?'<b>'+(b.tbc?'–':fmtT(b.ts))+'</b><small>'+esc(b.sx==='pend'?T.pend:(b.tbc?T.tbc:fmtD(b.ts,{weekday:'short',month:'short'})))+'</small>'
+  var mid=b.sx==='off'?'<b>–</b><small>'+esc(b.st)+'</small>':(b.sx==='pre'||b.sx==='pend')?'<b>'+(b.tbc?'–':fmtT(b.ts))+'</b><small>'+esc(b.sx==='pend'?T.pend:(b.tbc?T.tbc:fmtD(b.ts,{weekday:'short',month:'short'})))+'</small>'
     :'<b>'+esc(b.hs)+' - '+esc(b.as)+'</b><small'+(b.sx==='in'?' class="lv"':'')+'>'+esc(b.sx==='in'?(b.st||T.live):T.ft)+'</small>';
   return '<div class="ms-hd" style="--c1:'+esc(b.c1||b.col||'#1B4332')+';--c2:'+esc(b.c2||'#2D6A4F')+'"><button type="button" class="ms-x" aria-label="'+esc(T.close)+'">×</button>'+lgline
     +'<h2 id="ms-ttl" class="sr-only">'+esc(b.h)+' – '+esc(b.a)+'</h2><div class="ms-vs">'+teamBlock(b.h,b.hl,b.grp)+'<div class="ms-sc">'+mid+'</div>'+teamBlock(b.a,b.al,b.grp)+'</div></div>';
@@ -24018,7 +24454,8 @@ function renderSheet(b,sum){
     var hc=((((sum.header||{}).competitions)||[])[0]||{}).competitors||[];
     hc.forEach(function(c){var t=c.team||{};if(c.homeAway==='home'){b.c1='#'+(t.color||'1B4332');if(!b.hl)b.hl=logo(((t.logos||[])[0]||{}).href,96);}else{b.c2='#'+(t.color||'2D6A4F');if(!b.al)b.al=logo(((t.logos||[])[0]||{}).href,96);}if(c.score!=null&&b.sx!=='pre'){if(c.homeAway==='home')b.hs=c.score;else b.as=c.score;}});
     var stt=((((sum.header||{}).competitions||[])[0]||{}).status||{}).type||{};
-    if(stt.state){b.sx=stt.state;if(stt.state==='in')b.st=stt.shortDetail||b.st;}
+    if(/POSTPONED|CANCEL|ABANDONED/.test(stt.name||'')){b.sx='off';b.st=((W.MT2_OFF||{})[stt.description]||{})[LANG]||b.st||stt.description||'';}
+    else if(stt.state){b.sx=stt.state;if(stt.state==='in')b.st=stt.shortDetail||b.st;}
     if(b.hl)b.hl=b.hl.replace(/&w=\d+&h=\d+/,'&w=96&h=96');if(b.al)b.al=b.al.replace(/&w=\d+&h=\d+/,'&w=96&h=96');
     if(soc){
       if(b.sx!=='pre')tabs.push(['sum',T.summary,tlTab(sum)]);
@@ -24120,6 +24557,15 @@ def build_matches_page(matches):
     esc = html_lib.escape
 
     # ── Flatten, parse, filter, sort ─────────────────────────────────────────
+    _latest = {}   # (league, club) -> kickoff of its latest finished game
+    for key in _BIG_SIX:
+        for e in ((matches or {}).get(key) or {}).get("events") or []:
+            dt = _match_dt(e.get("d", "")) if e.get("sx") == "post" else None
+            if dt is not None:
+                for s_ in ("h", "a"):
+                    k_ = (key, (e.get(s_) or {}).get("n"))
+                    if k_ not in _latest or dt > _latest[k_]:
+                        _latest[k_] = dt
     rows = []
     for key, blob in (matches or {}).items():
         if not isinstance(blob, dict) or "events" not in blob:
@@ -24131,22 +24577,24 @@ def build_matches_page(matches):
                 continue
             # Three weekends ahead for the big feeds (a 36-day window put 800+
             # rows and 12k DOM nodes on the page, mostly NBA nobody scrolls to).
-            horizon = 66 if grp in ("fight", "race", "tennis") else 21
+            horizon = 66 if grp in ("fight", "race", "tennis") else (10 if key == "nba" else (8 if key in _EXTRA_FOOT else 21))
             if key in ("natio", "natiow", "natioy", "sml", "carib", "svb", "oranje", "brazil"):
-                horizon = 75
+                horizon = 120 if key == "natio" else 75
             if key == "sr":
                 horizon = 300
             # Results stay findable under "View earlier results": the whole SML
             # season and Caribbean Cup campaign, a month of Oranje and Brazil,
             # the days of a cricket Test.
             lookback = {"natio": 400, "natiow": 400, "natioy": 400, "sml": 200, "carib": 150,
-                        "oranje": 30, "brazil": 30, "cric": 5}.get(key, 1)
+                        "oranje": 30, "brazil": 30, "cric": 5}.get(key, (2 if key in _EXTRA_FOOT else 8) if grp == "foot" else 1)
             if dt.date() < today - timedelta(days=lookback) or dt.date() > today + timedelta(days=horizon):
-                continue
+                if not (key in _BIG_SIX and e.get("sx") == "post" and dt in
+                        (_latest.get((key, (e.get("h") or {}).get("n"))), _latest.get((key, (e.get("a") or {}).get("n"))))):
+                    continue
             # A fixture still 'scheduled' more than a day after kickoff is a stale
             # placeholder (ESPN 'TBD' rows, SML games the league never closed):
             # showing it as upcoming would be wrong, showing a score would be a guess.
-            if e.get("sx", "pre") == "pre" and dt.date() < today - timedelta(days=0) and (now - dt) > timedelta(hours=30):
+            if e.get("sx", "pre") in ("pre", "off") and dt.date() < today - timedelta(days=0) and (now - dt) > timedelta(hours=30):
                 continue
             rows.append((dt, key, label, col, e))
     rows.sort(key=lambda r: r[0])
@@ -24168,6 +24616,8 @@ def build_matches_page(matches):
                 stc = '<b>TBC</b>'
             else:
                 stc = '<b>' + dt.strftime("%H:%M") + '</b><small>SR</small>'
+        elif sx == "off":
+            stc = ('<b data-l10n="' + esc(json.dumps(_OFF_L10N.get(st_raw, {}), ensure_ascii=False)) + '">' + esc(st_raw) + '</b>')
         elif sx == "in" and e.get("pz"):
             _pz = _PAUSE_L10N.get(e["pz"], {})
             stc = ('<b' + ((' data-l10n="' + esc(json.dumps(_pz, ensure_ascii=False)) + '"') if _pz else '')
@@ -24180,7 +24630,7 @@ def build_matches_page(matches):
             if st_raw in ("AET", "FT-Pens", "Final/OT", "Final/2OT", "Pens"):
                 _ft = {"Final/OT": "OT", "Final/2OT": "2OT", "FT-Pens": "Pens"}.get(st_raw, st_raw)
             stc = '<b>' + ("ENDED" if title else _ft) + '</b>'
-        cls = ("mr" + (" live" if sx == "in" and not e.get("pz") else "") + (" pz" if sx == "in" and e.get("pz") else "")
+        cls = ("mr" + (" live" if sx == "in" and not e.get("pz") else "") + (" pz" if sx == "off" or (sx == "in" and e.get("pz")) else "")
                + (" ft" if sx == "post" else "")
                + (" pend" if sx == "pend" else "") + (" natio" if is_natio else ""))
         attrs = f' data-lg="{key}" data-grp="{grp}" data-ts="{int(dt.timestamp())}" data-sx="{sx}"'
@@ -24191,7 +24641,7 @@ def build_matches_page(matches):
         if e.get("g"):
             attrs += f' data-g="{esc(e["g"])}"'
         if e.get("tbc"):
-            attrs += ' data-tbc="1"'
+            attrs += ' data-tbc="1"' + (' data-dtb="1"' if e.get("dtb") else '')
         if sx == "in" and e.get("pz"):
             attrs += ' data-pause="1"'
         if e.get("fifa"):
@@ -24219,13 +24669,13 @@ def build_matches_page(matches):
                 lg = _espn_logo(t.get("l", ""), 40)
                 img = (f'<img src="{esc(lg)}" alt="" width="20" height="20" loading="lazy" decoding="async">'
                        if lg else '<i class="mr-nl" aria-hidden="true"></i>')
-                sc = esc(t.get("s", "") or "0") if sx not in ("pre", "pend") else ""
+                sc = esc(t.get("s", "") or "0") if sx not in ("pre", "pend", "off") else ""
                 wcls = " w" if win == side else (" l" if win and win != side else "")
                 return (f'<div class="mr-tm{wcls}" translate="no">{img}<span>{esc(t.get("n", ""))}</span>'
                         f'<b class="mr-s">{sc}</b></div>')
             body = _side(h, "h") + _side(a, "a")
             ks = e.get("k") or []
-            if ks and sx != "pre":
+            if ks and sx not in ("pre", "off"):
                 def _klist(side):
                     order, by = [], {}
                     for mi, kd, nm, sd in ks:
@@ -24251,11 +24701,18 @@ def build_matches_page(matches):
             _l10 = (' data-l10n="' + esc(json.dumps(_gl, ensure_ascii=False)) + '"') if _gl else ''
             meta.append('<span class="mr-g" translate="no"' + _l10 + '>' + esc(e["g"]) + '</span>')
         if e.get("gx"):
-            meta.append('<span>' + esc(e["gx"]) + '</span>')
+            _gx = e.get("gxl") or _lbl_l10n(e["gx"])
+            meta.append('<span' + ((' data-l10n="' + esc(json.dumps(_gx, ensure_ascii=False)) + '"') if _gx else '')
+                        + '>' + esc(e["gx"]) + '</span>')
         _vv = e.get("v") or ""
         if (not title and _vv and (key == "sml" or (key in ("carib", "natio", "natiow", "natioy")
                                                     and re.search(r"paramaribo|suriname", _vv, re.I)))):
             meta.append('<span translate="no">' + esc(_vv.split(",")[0].replace("Dr. Ir. ", "")) + '</span>')
+        if e.get("dtb") and sx == "pre":
+            meta.append('<span translate="no" data-l10n="' + esc(json.dumps({
+                "nl": "Dag en tijd nog niet vastgesteld", "es": "Día y hora por confirmar", "zh": "日期和时间待定",
+                "fr": "Jour et heure à confirmer", "pt": "Dia e horário a confirmar"}, ensure_ascii=False))
+                + '">Day and time not set yet</span>')
         if sx == "pend":
             meta.append('<span class="pn">Result pending</span>')
         tag = '<em class="mr-nt">Natio</em>' if (is_natio and key not in ("natio", "natiow", "natioy")) else ''
@@ -24269,11 +24726,12 @@ def build_matches_page(matches):
     # (the pinned-leagues pattern of Flashscore and SofaScore). NBA and MLS fold
     # into one line when a day has more than three: 172 NBA rows used to bury
     # the SML games of the same evening.
-    _PRIO = ["natio", "natiow", "natioy", "sml", "carib", "sr", "svb", "oranje", "brazil", "wc", "gc",
-             "cl", "ere", "uel", "uecl", "epl", "lal", "bun", "sea", "li1", "lib", "sud", "ccup",
-             "f1", "ufc", "glory", "boxing", "cric", "atp", "wta", "lgc", "mls", "nba", "nbasl"]
+    _PRIO = ["natio", "natiow", "natioy", "sml", "carib", "sr", "svb", "oranje", "brazil", "wc", "wwc", "euro", "cam", "gc", "eq", "wqe", "wqs", "unl",
+             "afc", "asc", "usc", "jcs", "ssc",
+             "cl", "ere", "knvb", "uel", "uecl", "epl", "lal", "bun", "sea", "li1", "efl", "cdr", "dfb", "cit", "fac", "cdf", "lib", "sud", "ccup",
+             "f1", "ufc", "glory", "boxing", "cric", "atp", "wta", "lgc", "chm", "por", "bra", "ksa", "mls", "nba", "nbasl"]
     _prio = {k: i for i, k in enumerate(_PRIO)}
-    _FOLD = {"nba", "nbasl", "mls"}
+    _FOLD = {"nba", "nbasl", "mls", "fac", "cdf", "eq", "unl", "wqe", "wqs", "afc", "asc"} | _EXTRA_FOOT
     _chev = ('<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
              'stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>')
     _by_day = {}
@@ -24417,7 +24875,12 @@ def build_matches_page(matches):
     if not spot and _nat_last:
         spot = '<section class="sp" data-sec="spot"><p class="sp-k">Natio</p>'
     if spot and not _nat_next:
-        spot += '<p class="sp-last sp-tba">The next senior Natio match has not been announced yet.</p>'
+        if today.isoformat() <= _NATIO_TIE["until"]:
+            _nt = _NATIO_TIE["spot"]
+            spot += ('<p class="sp-last sp-tba" translate="no" data-l10n="'
+                     + esc(json.dumps({k: v for k, v in _nt.items() if k != "en"}, ensure_ascii=False)) + '">' + esc(_nt["en"]) + '</p>')
+        else:
+            spot += '<p class="sp-last sp-tba">The next senior Natio match has not been announced yet.</p>'
     if spot:
         if _nat_last:
             dt, k, lb, _c, e = _nat_last[-1]
@@ -24437,7 +24900,7 @@ def build_matches_page(matches):
             n = (e.get(side) or {}).get("n")
             if n:
                 _names.setdefault(_norm_fav(n, g), n)
-    _POP = ["Suriname|foot", "Robinhood|foot", "SV Transvaal|foot", "Intermoengo Tapoe|foot", "SV Leo Victor|foot",
+    _POP = ["Suriname|foot", "Robinhood|foot", "SV Transvaal|foot", "Inter Moengotapoe|foot", "SV Leo Victor|foot",
             "Netherlands|foot", "Brazil|foot", "Ajax|foot", "Feyenoord|foot", "PSV|foot", "Real Madrid|foot", "Barcelona|foot", "Liverpool|foot",
             "Man United|foot", "Arsenal|foot", "Lakers|bball", "Warriors|bball"]
     pop = [(p.lower(), _names[p.lower()]) for p in _POP if p.lower() in _names][:10]
@@ -24466,13 +24929,39 @@ def build_matches_page(matches):
                              if _tbl.get("src") == "fifa+"
                              else '<span>Computed from finished SML results (3 points a win).</span>')) + '</p>'
                     '<div class="tb-wrap"><table class="tb">' + _th([("#", "n"), ("Club", "c"), ("P", "n"), ("W", "n hs"), ("D", "n hs"), ("L", "n hs"), ("GD", "n"), ("Pts", "n b")]) + '<tbody>')
+        # FIFA marks who goes on: 1-2 semi-finals, 3-6 the round before it.
+        _q6 = [str(r.get("q") or "").lower() for r in _trows[:6]]
+        _top6 = (len(_q6) == 6 and all("semi" in q for q in _q6[:2]) and all("play-off" in q for q in _q6[2:]))
         for i, r in enumerate(_trows, 1):
+            _zs = ''
+            if _top6 and i <= 6:
+                _zs = ' style="box-shadow:inset 3px 0 0 ' + ('#2D6A4F' if i <= 2 else '#E7AE4D') + '"'
+            _st = '<sup>*</sup>' if r.get("ded") else ''
             _b = (f'<img src="{esc(r.get("b", ""))}" alt="" width="20" height="20" loading="lazy">' if r.get("b") else '')
             gd = r.get("gd", 0)
-            sml_card += (f'<tr data-fk="{esc(_norm_fav(r.get("n"), "foot"))}"><td class="n">{i}</td><td class="c"><span>{_b}<span translate="no">{esc(r.get("n", ""))}</span></span></td>'
+            sml_card += (f'<tr data-fk="{esc(_norm_fav(r.get("n"), "foot"))}"><td class="n"{_zs}>{i}</td><td class="c"><span>{_b}<span translate="no">{esc(r.get("n", ""))}</span></span></td>'
                          f'<td class="n">{r.get("p", 0)}</td><td class="n hs">{r.get("w", 0)}</td><td class="n hs">{r.get("d", 0)}</td>'
-                         f'<td class="n hs">{r.get("l", 0)}</td><td class="n">{("+" + str(gd)) if gd > 0 else gd}</td><td class="n b">{r.get("pts", 0)}</td></tr>')
+                         f'<td class="n hs">{r.get("l", 0)}</td><td class="n">{("+" + str(gd)) if gd > 0 else gd}</td><td class="n b">{r.get("pts", 0)}{_st}</td></tr>')
         sml_card += '</tbody></table></div>'
+        _ded = [(r.get("n", ""), r["ded"]) for r in _trows if r.get("ded")]
+        if _ded:
+            _dl_ = ", ".join(f"{n} {d}" for n, d in _ded)
+            _dt_ = {"nl": "* Punten in mindering gebracht door de bond: {0}.",
+                    "es": "* Puntos descontados por la federación: {0}.",
+                    "zh": "* 足协扣分：{0}。",
+                    "fr": "* Points retirés par la fédération\u00a0: {0}.",
+                    "pt": "* Pontos retirados pela federação: {0}."}
+            sml_card += ('<p class="tb-src" style="color:var(--ink-soft)" translate="no" data-l10n="'
+                         + esc(json.dumps({k: v.format(_dl_) for k, v in _dt_.items()}, ensure_ascii=False)) + '">'
+                         + esc("* Points deducted by the federation: " + _dl_ + ".") + '</p>')
+        if _top6:
+            sml_card += ('<p class="tb-src" style="color:var(--ink-soft)" translate="no" data-l10n="' + esc(json.dumps({
+                "nl": "De beste zes gaan naar de kampioensronde; de eerste twee gaan direct naar de halve finales.",
+                "es": "Los seis primeros pasan a la fase por el título; los dos primeros van directamente a semifinales.",
+                "zh": "前六名进入争冠阶段，前两名直接进入半决赛。",
+                "fr": "Les six premiers jouent le tour pour le titre\u00a0; les deux premiers vont directement en demi-finales.",
+                "pt": "Os seis primeiros avançam à fase do título; os dois primeiros vão direto às semifinais."},
+                ensure_ascii=False)) + '">The top six go on to the championship round; the top two go straight to the semi-finals.</p>')
     if _hon:
         sml_card += ('<h3 class="tb-h3 serif">Past champions</h3><div class="tb-wrap"><table class="tb">'
                      + _th([("Season", "c"), ("Champion", "c"), ("Runner-up", "c hs"), ("Top scorer", "c")]) + '<tbody>')
@@ -24534,8 +25023,12 @@ def build_matches_page(matches):
                              f'<td class="n">{esc(r["gd"])}</td><td class="n b">{esc(r["pts"])}</td></tr>')
                 card += '</tbody></table></div>'
                 if zones:
+                    def _zt(d):
+                        z = _ZONE_L10N.get(d)
+                        return ('<span' + ((' data-l10n="' + esc(json.dumps(z, ensure_ascii=False)) + '"') if z else '')
+                                + '>' + esc(d) + '</span>')
                     card += '<p class="tb-zones" translate="no">' + "".join(
-                        f'<span><i style="background:{esc(c)}"></i>{esc(d)}</span>' for c, d in zones.items() if d) + '</p>'
+                        f'<span><i style="background:{esc(c)}"></i>{_zt(d)}</span>' for c, d in zones.items() if d) + '</p>'
             else:
                 card += '<div class="tb-wrap"><table class="tb">' + _th([("#", "n"), ("Team", "c"), ("W", "n"), ("L", "n"), ("Pct", "n hs"), ("GB", "n"), ("Strk", "n hs")]) + '<tbody>'
                 for r in g["rows"]:
@@ -24612,14 +25105,15 @@ def build_matches_page(matches):
          "Festival included), the full Suriname Major League season with results, the official table and "
          "past champions, the Concacaf Caribbean Cup and local running events. Oranje and Brazil. World "
          "football: the Champions League, Europa League, Conference League, Eredivisie, Premier League, La "
-         "Liga, Serie A, Bundesliga, Ligue 1, Copa Libertadores, Copa Sudamericana, Concacaf competitions "
-         "and MLS. Basketball: every NBA game. Cricket: India and West Indies internationals, the IPL and "
+         "Liga, Serie A, Bundesliga, Ligue 1 and the national cups of those countries, the big national-team "
+         "tournaments and their qualifiers, the Championship, the leagues of Portugal, Brazil and Saudi Arabia, Copa "
+         "Libertadores, Copa Sudamericana, Concacaf competitions and MLS. Basketball: every NBA game. Cricket: India and West Indies internationals, the IPL and "
          "the CPL. Fight nights: UFC, Glory and the big boxing cards. Plus Formula 1 qualifying and races, "
-         "and the ATP and WTA finals."),
+         "the ATP and WTA finals and the last eight of the Grand Slams."),
         ("Are there league tables?",
          "Yes, under Tables: the Suriname Major League (the official table from FIFA's match centre) with "
          "its roll of champions, Natio's group tables, plus the Eredivisie, Premier League, La Liga, Serie "
-         "A, Bundesliga, Ligue 1, MLS and the NBA conferences. Each match also shows the table of its "
+         "A, Bundesliga, Ligue 1, Champions League, Europa League, Conference League, MLS and the NBA conferences. Each match also shows the table of its "
          "competition."),
         ("Where can I find Eerste Divisie, Tweede Divisie, women's or youth league fixtures?",
          "The Surinaamse Voetbal Bond publishes those competitions as bulletins on svb.sr, not as a live "
@@ -24632,6 +25126,7 @@ def build_matches_page(matches):
          "the league's highlight video when there is one. FIFA does not publish goal scorers for the SML, so "
          "SML matches show the final score only."),
         ("When does Natio play next?",
+         (_NATIO_TIE["faq"] if (not _nat_next and today.isoformat() <= _NATIO_TIE["until"]) else "") +
          "Every confirmed Natio fixture appears here automatically with a green Natio tag, and the next one "
          "gets the spotlight card at the top with a countdown in Suriname time."),
         ("Why the Eredivisie?",
@@ -24679,7 +25174,8 @@ def build_matches_page(matches):
     _lgmap = {k: [v[0], v[1]] for k, v in lg_meta.items()}
     i18n_js = ('<script>window.MT2_I18N=' + json.dumps(_MT2_I18N, ensure_ascii=False, separators=(",", ":"))
                + ';window.MT2_LG=' + json.dumps(_lgmap, ensure_ascii=False, separators=(",", ":"))
-               + ';window.MT2_PZ=' + json.dumps(_PAUSE_L10N, ensure_ascii=False, separators=(",", ":")) + ';</script>')
+               + ';window.MT2_PZ=' + json.dumps(_PAUSE_L10N, ensure_ascii=False, separators=(",", ":"))
+               + ';window.MT2_OFF=' + json.dumps(_OFF_L10N, ensure_ascii=False, separators=(",", ":")) + ';</script>')
 
     main = ('<main class="mt2 max-w-3xl mx-auto px-5 py-6 pb-24">'
             + '<p class="mt-intro">All times are Suriname time (UTC-3). Live scores update every minute. '
@@ -24704,9 +25200,15 @@ def build_matches_page(matches):
 def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now, svb=None):
     """Fills _APP_SCORES (written as data/app_scores.json) from what matches.html shows."""
     out, used = [], set()
+    # The app keeps followed clubs by name: it goes on getting sml.sr's spelling.
+    _an = lambda n: "Intermoengo Tapoe" if n == _SML_IMT else n
+    _ded = [f"{_an(r.get('n', ''))} \u2212{r['ded']}" for r in (sml_tbl.get("rows") or []) if r.get("ded")]
     for dt, key, label, col, e in rows:
+        if key in _EXTRA_FOOT or e.get("sx") == "off":
+            continue   # the app would read a called-off game as played
         # the app keeps a shorter look back than the page (except Natio and SML)
-        if key not in ("natio", "natiow", "natioy", "sml", "carib") and dt < now - timedelta(days=3):
+        if key not in ("natio", "natiow", "natioy", "sml", "carib") and dt < now - timedelta(
+                days=25 if key in _BIG_SIX else 8 if lg_meta.get(key, ("", "", "foot"))[2] == "foot" else 3):
             continue
         h, a = e.get("h") or {}, e.get("a") or {}
         r = {"ts": int(dt.timestamp()), "k": key, "sx": e.get("sx", "pre")}
@@ -24714,8 +25216,8 @@ def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now, svb
             if e.get(f):
                 r[f] = e[f]
         if not e.get("t"):
-            r["h"] = {"n": h.get("n", ""), "l": _espn_logo(h.get("l", ""), 60), "s": h.get("s", "")}
-            r["a"] = {"n": a.get("n", ""), "l": _espn_logo(a.get("l", ""), 60), "s": a.get("s", "")}
+            r["h"] = {"n": _an(h.get("n", "")), "l": _espn_logo(h.get("l", ""), 60), "s": h.get("s", "")}
+            r["a"] = {"n": _an(a.get("n", "")), "l": _espn_logo(a.get("l", ""), 60), "s": a.get("s", "")}
         if e.get("k"):
             r["ks"] = e["k"]
         out.append(r)
@@ -24725,8 +25227,9 @@ def _app_score_feed(rows, lg_meta, prio, sml_tbl, natio_groups, tables, now, svb
         "leagues": {k: list(lg_meta.get(k, (k, "#374151", "foot"))) for k in used},
         "prio": [k for k in prio],
         "rows": out,
-        "sml_table": {"season": sml_tbl.get("season", ""), "src": sml_tbl.get("src", ""),
-                      "rows": [{f: r.get(f) for f in ("n", "b", "p", "w", "d", "l", "gd", "pts")} for r in (sml_tbl.get("rows") or [])],
+        "sml_table": {"season": sml_tbl.get("season", "") + ((" \u00b7 " + ", ".join(_ded) + " pts") if _ded else ""), "src": sml_tbl.get("src", ""),
+                      "rows": [dict({f: r.get(f) for f in ("n", "b", "p", "w", "d", "l", "gd", "pts")}, n=_an(r.get("n")))
+                               for r in (sml_tbl.get("rows") or [])],
                       "honours": [{f: h.get(f) for f in ("s", "c", "r", "t", "tg") if h.get(f)} for h in (sml_tbl.get("honours") or [])]},
         "svb": [{f: n.get(f, "") for f in ("c", "t", "d", "u")} for n in (svb or []) if n.get("u")],
         "natio_groups": [{"title": " \u00b7 ".join(x for x in (g.get("comp"), g.get("season"), " ".join(y for y in (g.get("round"), g.get("group")) if y)) if x),
