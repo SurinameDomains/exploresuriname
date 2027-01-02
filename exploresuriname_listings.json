@@ -2,14 +2,15 @@
   {
     "slug": "101-real-estate",
     "name": "101 Real Estate",
-    "description": "101 Real Estate is a Surinamese real estate agency offering property sales, rentals and property management services across Paramaribo and surrounding districts.",
+    "description": "101 Real Estate is a real estate agency at Mr. Eduard J. Brumastraat 141 in Paramaribo. It handles the sale, rental and management of property in Paramaribo and the surrounding districts.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "",
-    "website": "",
+    "address": "Mr. Eduard J. Brumastraat 141, Paramaribo",
+    "phone": "+597 826-9010",
+    "website": "https://101real.estate",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/101restate/"
   },
   {
     "slug": "101-suites",
@@ -1833,7 +1834,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Duisburglaan 91-92, Paramaribo",
-    "phone": "+597 811-2009",
+    "phone": "+597 811-2220",
     "website": "",
     "email": "cityofpara@gmail.com",
     "main_image": "https://exploresuriname.com/images/beton-bedrijf-nathoo.webp",
@@ -1907,7 +1908,9 @@
     "phone": "+597 815-7161",
     "website": "https://bigtex.sr/",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/BigTexParbo/",
+    "hours": "We-Th 16:30-23:00; Fr 11:30-24:00; Sa 16:30-24:00; Su 16:30-22:00"
   },
   {
     "slug": "biharies-car-center-nv",
@@ -2887,7 +2890,7 @@
     "category": "",
     "location": "Para",
     "address": "Sir Winston Churchillweg 213, Paranam, Para",
-    "phone": "+597 895-2904",
+    "phone": "+597 828-0918",
     "website": "",
     "email": "",
     "main_image": "https://caribobeachresort.com/wp-content/uploads/2024/06/Caribo-Beach-Resort-in-Suriname.jpg",
@@ -3151,7 +3154,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Leysweg 119, Paramaribo",
-    "phone": "+597 761-6665",
+    "phone": "+597 749-9458",
     "website": "https://www.celerypayroll.com/",
     "email": "",
     "main_image": "https://exploresuriname.com/images/celery-online-payroll-hrm.webp",
@@ -5861,7 +5864,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Wilhelminastraat 64-68, Paramaribo",
-    "phone": "+597 766-1944",
+    "phone": "+597 759-6061",
     "website": "",
     "email": "",
     "main_image": "",
@@ -7519,7 +7522,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Gemenelandsweg 45, Paramaribo",
-    "phone": "+597 520-655",
+    "phone": "+597 426-655",
     "website": "",
     "email": "",
     "main_image": "",
@@ -7532,8 +7535,8 @@
     "description": "Habco Delight North is the Aidastraat branch of the Habco Fisheries takeaway in northern Paramaribo. Same fish-led menu: kibbeling, fried and salted fish, heri heri, crab pastries, fish sticks and fish burgers, plus fresh fish and shrimp to take home.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Aidastraat, Paramaribo",
-    "phone": "+597 520-655",
+    "address": "Aidastraat 21, Paramaribo",
+    "phone": "+597 426-655",
     "website": "",
     "email": "",
     "main_image": "",
@@ -7555,14 +7558,15 @@
   {
     "slug": "hairfreak-barbershop",
     "name": "Hairfreak Barbershop",
-    "description": "A barbershop in Paramaribo specialising in fresh fades and men's cuts.",
+    "description": "Hairfreak Barbershop is a barbershop in Paramaribo for fades and other men's cuts. The barber also teaches one-on-one barber classes. Call or send a WhatsApp message for an appointment.",
     "category": "",
     "location": "Paramaribo",
     "address": "Paramaribo",
-    "phone": "",
+    "phone": "+597 868-7017",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100063502511592"
   },
   {
     "slug": "hairstudio-32",
@@ -8381,7 +8385,8 @@
     "phone": "+597 439-933",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100067032160756"
   },
   {
     "slug": "hotel-en-restaurant-concorde",
@@ -10528,14 +10533,15 @@
   {
     "slug": "kwatta-carfix",
     "name": "Kwatta Carfix",
-    "description": "A tyre dealer at Kwatta in Paramaribo, trading as the banden supermarket.",
+    "description": "Kwatta Carfix is a tyre dealer and repair shop at Kwattaweg 343 in Paramaribo. New tyres come in regularly; call to ask whether your size is in stock.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Kwatta, Paramaribo",
-    "phone": "",
+    "address": "Kwattaweg 343, Paramaribo",
+    "phone": "+597 855-6649",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100057447549482"
   },
   {
     "slug": "kwatta-general-contractors-nv",
@@ -10979,11 +10985,12 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Malebatrumstraat 1-5 (HH Cabell building), Paramaribo",
-    "phone": "",
+    "phone": "+597 887-3810",
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.82851,-55.15834"
+    "geo": "5.82851,-55.15834",
+    "facebook": "https://www.facebook.com/profile.php?id=61558759170514"
   },
   {
     "slug": "luxury-resort-surinat",
@@ -11151,7 +11158,8 @@
     "phone": "+597 861-3111",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100090551682366"
   },
   {
     "slug": "marowijne-resort",
@@ -11953,17 +11961,14 @@
   {
     "slug": "momo-korean-fried-chicken",
     "name": "MoMo Korean Fried Chicken",
-    "description": "MoMo Korean Fried Chicken is a restaurant in Paramaribo serving Korean-style fried chicken with its own sauces. It has a location on Zinniastraat and a second branch, MoMo Nieuwweer, at Nieuw Weergevondenweg 229.",
+    "description": "MoMo Korean Fried Chicken is a restaurant on Zinniastraat in Paramaribo serving Korean-style fried chicken with its own sauces.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
+    "address": "Zinniastraat, Paramaribo",
     "phone": "",
     "website": "",
     "email": "",
-    "main_image": "",
-    "facebook": "https://www.facebook.com/p/MoMo-Nieuwweer-61572485549316/",
-    "hours": "Mo-Su 10:00-22:00",
-    "geo": "5.79139,-55.21477"
+    "main_image": ""
   },
   {
     "slug": "mon-plaisir-nursery",
@@ -12139,14 +12144,16 @@
   {
     "slug": "my-bakery",
     "name": "My Bakery",
-    "description": "My Bakery is a bakery at Gompertstraat 66 in the north of Paramaribo that makes cakes and other sweet treats to order. Orders can be placed by phone, WhatsApp or email.",
+    "description": "My Bakery is a wholesale bakery that makes cakes and other sweet treats. Its cakes are sold in supermarkets such as New Life Market at Gompertstraat 66, Hong Pu on Kernkampweg and Jia Jia Market on Kwattaweg. For orders and questions, call or send a WhatsApp message.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Gompertstraat 66, Paramaribo",
+    "address": "Oost-Westverbinding 115",
     "phone": "+597 744-5458",
     "website": "",
     "email": "mybakerynoord@gmail.com",
-    "main_image": "https://exploresuriname.com/images/my-bakery.webp"
+    "main_image": "https://exploresuriname.com/images/my-bakery.webp",
+    "facebook": "https://www.facebook.com/profile.php?id=100064446142081",
+    "hours": "Mo-Sa 09:00-18:00; Su 09:00-16:00"
   },
   {
     "slug": "myrysji-tours-suriname",
@@ -13103,11 +13110,13 @@
     "description": "Numa Café is a modern café in Paramaribo with speciality coffees, fresh juices, healthy snacks and light lunches.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
+    "address": "H.D. Benjaminstraat 44, Paramaribo",
     "phone": "+597 844-4922",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61570443672225",
+    "hours": "Mo-Fr 11:00-18:00; Sa 11:00-17:00"
   },
   {
     "slug": "nv-amps-engineering",
@@ -13383,7 +13392,7 @@
     "description": "A day resort on Sumatraweg in Lelydorp with cabanas, apartments, a pool, and a bar and restaurant. It is open from mid-morning until late evening and draws mainly family groups.",
     "category": "",
     "location": "Wanica",
-    "address": "Sumatraweg 195, Lelydorp",
+    "address": "Sumatraweg 197, Lelydorp",
     "phone": "+597 818-0606",
     "website": "",
     "email": "octopusresortsur@gmail.com",
@@ -14082,7 +14091,9 @@
     "website": "",
     "main_image": "",
     "email": "panpofcafesu@gmail.com",
-    "geo": "5.82925,-55.14778"
+    "geo": "5.82925,-55.14778",
+    "facebook": "https://www.facebook.com/pannekoekenpoffertjescafesuriname/",
+    "hours": "Mo 16:00-22:00; Tu-Th,Su 10:00-22:00; Fr-Sa 10:00-23:00"
   },
   {
     "slug": "papillon-crafts",
@@ -16533,7 +16544,7 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Johannes Mungrastraat 23, Paramaribo",
-    "phone": "+597 456-649",
+    "phone": "+597 433-347",
     "website": "",
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/Saras-Brunch-Cafe.webp",
@@ -17740,7 +17751,7 @@
     "description": "Stedin Speciaalslagerij is a specialist butcher at Franchepanestraat 114 in Paramaribo, supplying meat products since 1947. It makes its own halal beef and chicken products, including fresh, marinated and roasted meats and cold cuts, and also sells imported salmon and lamb and supplies supermarkets and the hospitality sector.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Franchepanestraat, Paramaribo",
+    "address": "Franchepanestraat 114, Paramaribo",
     "phone": "+597 431-161",
     "website": "https://stedin.biz/",
     "email": "",
@@ -17877,7 +17888,7 @@
     "address": "Wilhelminastraat, Nieuw Amsterdam, Commewijne",
     "phone": "",
     "website": "",
-    "email": "",
+    "email": "sofnanieuw@gmail.com",
     "main_image": "",
     "facebook": "https://www.facebook.com/sofnainnieuwamsterdam/",
     "geo": "5.88810,-55.09168"
@@ -18708,7 +18719,7 @@
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/sweetsandbrewsbynass/",
-    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-15:00",
+    "hours": "Mo-Sa 08:00-15:00",
     "geo": "5.83383,-55.14352"
   },
   {
@@ -19284,7 +19295,9 @@
     "phone": "+597 843-3213",
     "website": "",
     "email": "alyshabhoelai411@gmail.com",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100088519298950",
+    "hours": "Mo-Sa 09:00-19:00"
   },
   {
     "slug": "the-laundry-spot",
@@ -19318,14 +19331,15 @@
   {
     "slug": "the-nail-house",
     "name": "The Nail House",
-    "description": "The Nail House is a nail salon in Paramaribo for manicures, pedicures, gel and acrylic nails, dip powder and nail art. The salon does nails only.",
+    "description": "The Nail House is a nail salon at Verlengde Gemenelandsweg 125A (unit 4) in Paramaribo for manicures, pedicures, gel and acrylic nails, dip powder and nail art. The salon does nails only.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Paramaribo",
-    "phone": "",
+    "address": "Verlengde Gemenelandsweg 125A (unit 4), Paramaribo",
+    "phone": "+597 856-6670",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61566151589891"
   },
   {
     "slug": "the-old-attic",
@@ -20085,10 +20099,11 @@
     "category": "",
     "location": "Paramaribo",
     "address": "Van Idsingastraat 73, Paramaribo",
-    "phone": "",
+    "phone": "+597 755-0099",
     "website": "",
-    "email": "",
-    "main_image": ""
+    "email": "trizzlesbeautyspot@gmail.com",
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61591593444600"
   },
   {
     "slug": "tromoto-nv",
@@ -20104,19 +20119,6 @@
     "facebook": "https://www.facebook.com/tromotonv/",
     "hours": "Mo-Fr 07:30-16:00; Sa 07:30-13:00",
     "geo": "5.83794,-55.16671"
-  },
-  {
-    "slug": "tropa-de-elite-paintball-field",
-    "name": "Tropa de Elite Paintball",
-    "description": "A paintball venue in Suriname, run alongside the Tropa de Elite paintball team. One of the few places in the country set up for the sport.",
-    "category": "",
-    "location": "Paramaribo",
-    "address": "",
-    "phone": "",
-    "website": "",
-    "email": "",
-    "main_image": "",
-    "facebook": "https://www.facebook.com/TropaDeElitePaintballTeamSuriname/"
   },
   {
     "slug": "tropical-breeze-apartments",
@@ -20635,7 +20637,7 @@
     "description": "A private resort at Republiek in Para, on the bank of the Coropina creek and roughly ten minutes from Zanderij airport. The whole complex is hired as one: a house with four bedrooms, a large kitchen, hot and cold water and wifi throughout.",
     "category": "",
     "location": "Para",
-    "address": "Republiek, Para",
+    "address": "Julius Cairoweg, Republiek, Para",
     "phone": "+597 873-4383",
     "website": "",
     "email": "",
@@ -22139,7 +22141,8 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.81924,-55.20270"
+    "geo": "5.81924,-55.20270",
+    "facebook": "https://www.facebook.com/connectionapotheek/"
   },
   {
     "slug": "apotheek-dessa",
@@ -22177,7 +22180,9 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.82796,-55.16127"
+    "geo": "5.82796,-55.16127",
+    "facebook": "https://www.facebook.com/profile.php?id=61556825080965",
+    "hours": "Mo-Fr 07:00-18:30; Sa 07:00-13:00"
   },
   {
     "slug": "apotheek-farmsur",
@@ -22216,7 +22221,8 @@
     "phone": "+597 474-590",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/profile.php?id=100069483678652"
   },
   {
     "slug": "apotheek-jong-a-liem",
@@ -22241,7 +22247,9 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.75099,-55.21092"
+    "geo": "5.75099,-55.21092",
+    "facebook": "https://www.facebook.com/profile.php?id=100037075555797",
+    "hours": "Mo-Fr 07:00-20:00; Sa 08:00-18:00; Su 09:00-15:00"
   },
   {
     "slug": "apotheek-laurence",
@@ -22280,7 +22288,8 @@
     "phone": "+597 482-428",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/apotheekligeon/"
   },
   {
     "slug": "apotheek-polanen",
@@ -22293,7 +22302,8 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.82649,-55.16279"
+    "geo": "5.82649,-55.16279",
+    "facebook": "https://www.facebook.com/profile.php?id=100040565726182"
   },
   {
     "slug": "apotheek-seetal",
@@ -22306,7 +22316,9 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.73460,-55.21290"
+    "geo": "5.73460,-55.21290",
+    "facebook": "https://www.facebook.com/apotheekseetal/",
+    "hours": "Mo-Fr 08:00-19:00"
   },
   {
     "slug": "apotheek-soma-wanica",
@@ -22361,14 +22373,16 @@
   {
     "slug": "apotheek-tjong-akiet",
     "name": "Apotheek Tjong Akiet",
-    "description": "Apotheek Tjong Akiet is a pharmacy in Wanica, at Highway 91. Patients insured with SZF, the state health fund, can fill their prescriptions here.",
+    "description": "Apotheek Tjong Akiet is a pharmacy in Wanica, at Martin Luther Kingweg 91. Patients insured with SZF, the state health fund, can fill their prescriptions here.",
     "category": "",
     "location": "Wanica",
-    "address": "Highway 91, Wanica",
+    "address": "Martin Luther Kingweg 91, Wanica",
     "phone": "+597 487-001",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/ApotheekTjongAkiet/",
+    "hours": "Mo-Fr 08:00-19:00; Sa 08:00-13:00"
   },
   {
     "slug": "apotheek-wong",
@@ -22393,7 +22407,9 @@
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.84936,-55.13994"
+    "geo": "5.84936,-55.13994",
+    "facebook": "https://www.facebook.com/profile.php?id=100076281570282",
+    "hours": "Mo-Fr 07:30-18:00; Sa 08:00-13:00"
   },
   {
     "slug": "city-pharmacy",
@@ -22417,20 +22433,24 @@
     "phone": "+597 861-5280",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/shammahapotheeknv/",
+    "hours": "Mo-Fr 07:30-19:00; Sa 08:00-14:00"
   },
   {
     "slug": "apotheek-de-bereider",
     "name": "Apotheek De Bereider",
-    "description": "Apotheek De Bereider is a pharmacy in Paramaribo, at Leysweg 119. Patients insured with SZF, the state health fund, can fill their prescriptions here.",
+    "description": "Apotheek De Bereider is a pharmacy in Paramaribo, at Leysweg 121. Patients insured with SZF, the state health fund, can fill their prescriptions here.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Leysweg 119, Paramaribo",
+    "address": "Leysweg 121, Paramaribo",
     "phone": "+597 847-9300",
     "website": "",
     "email": "",
     "main_image": "",
-    "geo": "5.80981,-55.21493"
+    "geo": "5.80981,-55.21493",
+    "facebook": "https://www.facebook.com/profile.php?id=61557635985018",
+    "hours": "Mo-Fr 08:00-20:00"
   },
   {
     "slug": "physio-care",
@@ -22504,7 +22524,8 @@
     "phone": "+597 876-0227",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "facebook": "https://www.facebook.com/healthybalanceclinic/"
   },
   {
     "slug": "motions-fysiotherapiepraktijk",
@@ -22665,5 +22686,20 @@
     "main_image": "",
     "facebook": "https://www.facebook.com/DigitalWorldSuriname/",
     "hours": "Mo-Fr 08:00-16:00; Sa 08:00-14:00"
+  },
+  {
+    "slug": "coco-desserts",
+    "name": "Coco Desserts",
+    "description": "Coco Desserts is a dessert shop at Johannes Mungrastraat 63 in Paramaribo, next to the Tianyou AquaFun water park. It serves egg waffles, snow ice, bubble tea, ice cream and other chilled desserts, every day from 10:00 to 22:00.",
+    "category": "",
+    "location": "Paramaribo",
+    "address": "Johannes Mungrastraat 63, Paramaribo",
+    "phone": "+597 818-9499",
+    "website": "",
+    "email": "",
+    "main_image": "",
+    "hours": "Mo-Su 10:00-22:00",
+    "geo": "5.83214,-55.19825",
+    "facebook": "https://www.facebook.com/p/Coco-Desserts-61572485549316/"
   }
 ]

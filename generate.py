@@ -773,13 +773,73 @@ def _ev_extra(cs):
     return out
 
 
+_EVX_ALIAS = {
+    # Spelling variants of one act or organiser on the flyers (2 Jan 2027): variant -> (page key, name shown there).
+    # Only pairs that are certainly the same. The variant's page, if it ever existed, forwards to the shared one.
+    "artist:aptijd": ("artist:aptijt", "Aptijt"),
+    "artist:avion-boys": ("artist:avionboyz", "Avionboyz"),
+    "artist:avion-boyz": ("artist:avionboyz", "Avionboyz"),
+    "artist:booster-and-tmb": ("artist:booster-and-the-message-band", "Booster & The Message Band"),
+    "artist:carlos-aron": ("artist:carlos-aaron", "Carlos Aaron"),
+    "artist:cojunto-pomos": ("artist:conjunto-pomos", "Conjunto Pomos"),
+    "artist:coronaband": ("artist:corona-band", "Corona Band"),
+    "artist:damaru-and-tlm": ("artist:damaru-and-the-love-messengers", "Damaru & The Love Messengers"),
+    "artist:dennis-sewerath-misser": ("artist:dennis-sewberath-misser", "Dennis Sewberath Misser"),
+    "artist:dj-crazyneedle": ("artist:dj-crazy-needle", "DJ Crazy Needle"),
+    "artist:dj-gian-dani": ("artist:gian-dani", "Gian Dani"),
+    "artist:dj-gini-grey": ("artist:gini-grey", "Gini Grey"),
+    "artist:jerry-jay": ("artist:dj-jerry-jay", "DJ Jerry Jay"),
+    "artist:jerryjay": ("artist:dj-jerry-jay", "DJ Jerry Jay"),
+    "artist:dj-jerry-jay-on-fire": ("artist:dj-jerry-jay", "DJ Jerry Jay"),
+    "artist:dj-phelix-ace": ("artist:phelix-ace", "Phelix Ace"),
+    "artist:eduwaiti-band": ("artist:eduwaiti", "Eduwaiti"),
+    "artist:ff-anders": ("artist:effe-anders", "Effe Anders"),
+    "artist:gowtu-money": ("artist:gowtu-moni", "Gowtu Moni"),
+    "artist:gowtu-monie": ("artist:gowtu-moni", "Gowtu Moni"),
+    "artist:hot-fire": ("artist:hotfire", "Hotfire"),
+    "artist:kankantri": ("artist:kankantrie", "Kankantrie"),
+    "artist:kasimex-houseband": ("artist:kasimex", "Kasimex"),
+    "artist:konsensie": ("artist:konsensi", "Konsensi"),
+    "artist:kries-ramkhelawan": ("artist:kriesh-ramkhelawan", "Kriesh Ramkhelawan"),
+    "artist:larouge": ("artist:la-rouge", "La Rouge"),
+    "artist:lilvybz": ("artist:lil-vybz", "Lil Vybz"),
+    "artist:mc-danni-minino": ("artist:mc-dani-minino", "MC Dani Minino"),
+    "artist:mc-vuurre": ("artist:mc-vuure", "MC Vuure"),
+    "artist:melodie-travellers": ("artist:melody-travellers", "The Melody Travellers"),
+    "artist:melody-travelers": ("artist:melody-travellers", "The Melody Travellers"),
+    "artist:naks-kaseko": ("artist:naks-kaseko-loco", "NAKS Kaseko Loco"),
+    "artist:naks-kaseko-loko": ("artist:naks-kaseko-loco", "NAKS Kaseko Loco"),
+    "artist:naks-kaseko-loko-ft-carlos-aaron": ("artist:naks-kaseko-loco", "NAKS Kaseko Loco"),
+    "artist:naks-kaseko-loko-met-carlos-aaron": ("artist:naks-kaseko-loco", "NAKS Kaseko Loco"),
+    "artist:newstars": ("artist:new-stars", "The New Stars"),
+    "artist:og-sensation-met-enver": ("artist:og-sensation", "OG Sensation"),
+    "artist:prin6-dannie": ("artist:prin6-danie", "Prin6 Danie"),
+    "artist:qemar-and-squadz": ("artist:oemar-and-squadz", "Oemar & Squadz"),
+    "artist:royalz-musicband": ("artist:royalz", "Royalz"),
+    "artist:s-and-b-band": ("artist:s-and-b-music-band", "S&B Music Band"),
+    "artist:sabana-tuwa": ("artist:sabana-toewa", "Sabana Toewa"),
+    "artist:sangrafoe": ("artist:sangrafu", "Sangrafu"),
+    "artist:season-band": ("artist:seasonband", "Seasonband"),
+    "artist:tnb-the-new-boys": ("artist:tnb", "TNB"),
+    "artist:tranga-rugie-and-tml": ("artist:tranga-rugie-and-the-music-lovers", "Tranga Rugie & The Music Lovers"),
+    "artist:wi-sani": ("artist:wisani", "Wisani"),
+    "artist:xessionz-live-music-band": ("artist:xessionz", "Xessionz"),
+    "artist:young-finalstep": ("artist:young-final-step", "Young Final Step"),
+    "org:buitensocieteit-het-park": ("org:het-park", "Het Park"),
+    "org:d-venue-suriname": ("org:d-venue", "D'Venue"),
+    "org:lien-and-wim-cafe-restaurant": ("org:lien-and-wim", "Lien & Wim"),
+    "org:lien-and-wim-restaurant": ("org:lien-and-wim", "Lien & Wim"),
+}
+
+
 def _evx_pkey(kind, name):
     """Registry key + page slug for a line-up name or organiser ("" for junk)."""
     # "Lien & Wim", "Lien and Wim" and "Lien en Wim" are one organiser.
     n = re.sub(r"(^| )(and|en)( |$)", r"\1and\3", _ev_norm(name))
     if len(n) < 2 or n in _EVX_JUNK:
         return ""
-    return kind + ":" + n.replace(" ", "-")[:60].strip("-")
+    k = kind + ":" + n.replace(" ", "-")[:60].strip("-")
+    return _EVX_ALIAS[k][0] if k in _EVX_ALIAS else k
 
 
 def _evx_people_merge(rows, save):
@@ -794,6 +854,14 @@ def _evx_people_merge(rows, save):
     except Exception:
         reg = {}
     before = json.dumps(reg, sort_keys=True, ensure_ascii=False)
+    for _old, (_new, _nm) in _EVX_ALIAS.items():      # earlier events of a variant move to the shared page
+        _p0 = reg.pop(_old, None)
+        if isinstance(_p0, dict) and isinstance(_p0.get("e"), dict):
+            _p1 = reg.get(_new)
+            if not (isinstance(_p1, dict) and isinstance(_p1.get("e"), dict)):
+                _p1 = reg[_new] = {"k": _new.split(":", 1)[0], "n": _nm, "e": {}}
+            for _i, _v in _p0["e"].items():
+                _p1["e"].setdefault(_i, _v)
     for eid, ev, st, en in rows:
         x = ev.get("x") or {}
         names = [("artist", a) for a in x.get("lineup", [])]
@@ -812,6 +880,9 @@ def _evx_people_merge(rows, save):
             if len(p["e"]) > 60:
                 for old in sorted(p["e"], key=lambda i: str(p["e"][i][1]))[:len(p["e"]) - 60]:
                     del p["e"][old]
+    for _new, _nm in _EVX_ALIAS.values():
+        if isinstance(reg.get(_new), dict):
+            reg[_new]["n"] = _nm
     if save and json.dumps(reg, sort_keys=True, ensure_ascii=False) != before:
         try:
             os.makedirs(os.path.dirname(_EVX_PEOPLE_FILE), exist_ok=True)
@@ -4198,6 +4269,7 @@ _RESORT_SUBCAT = {
 # Second review pass (8 Oct 2026): every low/medium-confidence pick re-checked
 # against the full description and, where unclear, the company's own site.
 _RESORT_SUBCAT.update({   # 31 Dec 2026
+    "coco-desserts": "bakeries-sweets",
     "digital-world-saramaccastraat": "electronics",
     "hj-retail": "building-materials",
     "hj-exchange": "banking",
@@ -5203,7 +5275,7 @@ def _make_biz(slug):
             "image": _biz_img(slug) or _fdet.get("photo_url", ""),
             "subcat": _subcat(slug)}
 
-RESTAURANTS = [b for slug in ["a-la-john", "ochama-amazing", "ochama-hermitage-mall", "aaras-cafe", "ac-bar-restaurant", "ace-restaurant-lounge", "ayo-river-lounge", "baka-foto-restaurant", "bar-qle", "bar-zuid", "bella-italia", "big-tex", "bingo-pizza-coppename", "bingo-pizza-kwatta", "bistro-brwni", "bistro-don-julio", "bistro-lequatorze", "bloom-wellness-cafe", "blue-grand-cafe", "bori-tori", "boss-burgers", "burger-king-centrum", "burger-king-latour", "cafe-amsterdam", "chi-min", "cinnagirl", "coffee-mama", "cookie-closet", "cupcake-fantasy", "cy-coffee", "d-mighty-view-lounge", "de-gadri", "de-spot", "de-verdieping", "dlish", "dolce-bella-cafe", "eethuis-liv", "el-patron-latin-grill", "elev8te", "elines-pizza", "etembe-rainforest-restaurant", "ettores-pizza-kitchen", "flavor-restaurant", "frygri", "garden-of-eden", "georgies-bar-chill", "goe-thai-noodle-bar", "goldenwings", "habco-delight", "habco-delight-north", "hard-rock-cafe-suriname", "holy-moly", "jadore-cafe-grill", "jage-caffe", "jage-caffe-2", "joey-ds", "joosje-roti-shop", "julias-food", "karans-indian-food", "kfc-ims", "kfc-kwatta", "kfc-lallarookh", "kfc-latour", "kfc-lelydorp", "kfc-meerzorg", "kfc-waterkant", "kfc-wilhelminastraat", "kong-nam-snack", "krioro", "kushiyaki-the-next-episode", "kwan-tai-restaurant", "kwan-tai-restaurant-2", "kyu-pho-grill", "lamour-restaurant", "las-tias", "lees-korean-grill", "leiding-1-restaurant", "lucky-twins-restaurant", "maharaja-palace", "matcha-loft", "mcdonalds-centrum", "mcdonalds-hermitage-mall", "mezze-suriname", "mickis-palace-noord", "mickis-palace-zuid", "mighty-racks", "mingle-paramaribo", "mingle-sushi", "moka-coffeebar", "moments-restaurant", "muntjes-take-out-juniors-place", "murphys-irish-pub", "naskip", "naskip-2", "naskip-3", "naskip-4", "naskip-5", "naskip-commewijne", "new-suriname-dream-cafe", "norrii-zushii", "numa-cafe", "oasis-restaurant", "ogi-teppanyaki-sushi-bar", "okopipi-tropical-grill", "olive-multi-cuisine-restaurant", "overdoughsed-suriname", "padre-nostro-italian-restaurant", "pane-e-vino", "pannekoek-en-poffertjes-cafe", "passie-food-and-wines", "petisco-restaurant", "petit-bouchon", "pizza-hut-leysweg", "pizza-hut-south", "pizza-hut-wilhelminastraat", "pizza-mafia", "popeyes-centrum", "popeyes-lelydorp", "popeyes-tbl", "popeyes-wilhelminastraat", "raja-ji", "restaurant-lhermitage", "restaurant-sarinah", "restoran-bibit", "ricos-a-gladiator-foodtruck", "ritas-roti-shop", "rolines-de-waag", "roopram-roti-shop", "roopram-roti-lachmonstraat", "roopram-roti-saturnusstraat", "jairoop-roti-restaurant", "suda-roti-restaurant", "roopram-roti-watermolenstraat", "roopram-roti-indira-gandhiweg", "roopram-roti-waaldijkstraat", "roopram-roti-highway", "sakura", "samba-cafe", "saras-brunch-cafe", "sizzler-midnight-grill", "sizzlers-signature", "souposo", "south-america-hot-pot", "spice-quest", "squeezy-hot-pot-restaurant", "subway", "subway-2", "subway-3", "sugar", "sushi-ya", "sweet-tooth-pastries", "sweetie-coffee", "tapauku-terras", "tastelicious", "tasty-fresh-food-coffee-bar", "the-bakery-house", "the-coffee-box", "the-coffee-box-north", "the-coffee-hobbyist", "the-maillard-cafe", "the-old-garage", "the-sweetest-thing", "three-little-beans", "tipsy-bar-lounge", "tirzahs-patisserie", "tori-oso", "tout-tout-petit", "twins-pizza-burgers", "u-s-bakery", "uitkijk-riverlounge-cafe", "viva-mexico", "warung-resa-centrum", "warung-soepy-ann", "wollys", "wollys-2", "wollys-3", "zeg-ijsje", "zus-zo-cafe", "guru-rotishop", "shlx-cafe", "alegria", "lobby", "ciranos", "sun-ice", "x-avenue", "hes-ds", "hes-ds-2", "hes-ds-3", "hes-ds-ringweg", "hes-ds-wolframstraat", "bbq-bar-hermitage", "beelys-pastry", "chicking", "crazy-churros", "dough-re-mi", "elements-restaurant-lounge", "krispy", "livorno-snacks-broodjes-winkel", "momo-korean-fried-chicken", "raytjes-kukru", "rustique-grill", "sundae-bliss", "sweets-brews-by-nass", "tian-you-paranam", "tulip-cafeteria", "warung-blauwtjie", "warung-oetomo", "fast-fresh-centrum", "fast-fresh-beekhuizen", "fast-fresh-dijkveld", "locacion-lounge-bar", "meat-at-midnight", "dim-sum-cuisine", "warung-mbah-paidjah", "op-smaak-food-services", "anthonys-corner", "candys-bar-restaurant", "jamz-lounge", "mirosso", "my-bakery", "t-vat-sidewalk-cafe", "the-ramada-rooftop-lounge-bar", "brasa-suriname", "pot-cova", "andjiros", "combe-bazaar", "fernandes-bakkery-nv", "wan-bon-biri", "wing-hung-cake-shop", "amits-sport-cafe", "hollandia-bakkerij-north", "hollandia-bakkerij-south", "coco-cafe", "de-pier-torarica"] for b in [_make_biz(slug)] if b]
+RESTAURANTS = [b for slug in ["a-la-john", "ochama-amazing", "ochama-hermitage-mall", "aaras-cafe", "ac-bar-restaurant", "ace-restaurant-lounge", "ayo-river-lounge", "baka-foto-restaurant", "bar-qle", "bar-zuid", "bella-italia", "big-tex", "bingo-pizza-coppename", "bingo-pizza-kwatta", "bistro-brwni", "bistro-don-julio", "bistro-lequatorze", "bloom-wellness-cafe", "blue-grand-cafe", "bori-tori", "boss-burgers", "burger-king-centrum", "burger-king-latour", "cafe-amsterdam", "chi-min", "cinnagirl", "coffee-mama", "cookie-closet", "cupcake-fantasy", "cy-coffee", "d-mighty-view-lounge", "de-gadri", "de-spot", "de-verdieping", "dlish", "dolce-bella-cafe", "eethuis-liv", "el-patron-latin-grill", "elev8te", "elines-pizza", "etembe-rainforest-restaurant", "ettores-pizza-kitchen", "flavor-restaurant", "frygri", "garden-of-eden", "georgies-bar-chill", "goe-thai-noodle-bar", "goldenwings", "habco-delight", "habco-delight-north", "hard-rock-cafe-suriname", "holy-moly", "jadore-cafe-grill", "jage-caffe", "jage-caffe-2", "joey-ds", "joosje-roti-shop", "julias-food", "karans-indian-food", "kfc-ims", "kfc-kwatta", "kfc-lallarookh", "kfc-latour", "kfc-lelydorp", "kfc-meerzorg", "kfc-waterkant", "kfc-wilhelminastraat", "kong-nam-snack", "krioro", "kushiyaki-the-next-episode", "kwan-tai-restaurant", "kwan-tai-restaurant-2", "kyu-pho-grill", "lamour-restaurant", "las-tias", "lees-korean-grill", "leiding-1-restaurant", "lucky-twins-restaurant", "maharaja-palace", "matcha-loft", "mcdonalds-centrum", "mcdonalds-hermitage-mall", "mezze-suriname", "mickis-palace-noord", "mickis-palace-zuid", "mighty-racks", "mingle-paramaribo", "mingle-sushi", "moka-coffeebar", "moments-restaurant", "muntjes-take-out-juniors-place", "murphys-irish-pub", "naskip", "naskip-2", "naskip-3", "naskip-4", "naskip-5", "naskip-commewijne", "new-suriname-dream-cafe", "norrii-zushii", "numa-cafe", "oasis-restaurant", "ogi-teppanyaki-sushi-bar", "okopipi-tropical-grill", "olive-multi-cuisine-restaurant", "overdoughsed-suriname", "padre-nostro-italian-restaurant", "pane-e-vino", "pannekoek-en-poffertjes-cafe", "passie-food-and-wines", "petisco-restaurant", "petit-bouchon", "pizza-hut-leysweg", "pizza-hut-south", "pizza-hut-wilhelminastraat", "pizza-mafia", "popeyes-centrum", "popeyes-lelydorp", "popeyes-tbl", "popeyes-wilhelminastraat", "raja-ji", "restaurant-lhermitage", "restaurant-sarinah", "restoran-bibit", "ricos-a-gladiator-foodtruck", "ritas-roti-shop", "rolines-de-waag", "roopram-roti-shop", "roopram-roti-lachmonstraat", "roopram-roti-saturnusstraat", "jairoop-roti-restaurant", "suda-roti-restaurant", "roopram-roti-watermolenstraat", "roopram-roti-indira-gandhiweg", "roopram-roti-waaldijkstraat", "roopram-roti-highway", "sakura", "samba-cafe", "saras-brunch-cafe", "sizzler-midnight-grill", "sizzlers-signature", "souposo", "south-america-hot-pot", "spice-quest", "squeezy-hot-pot-restaurant", "subway", "subway-2", "subway-3", "sugar", "sushi-ya", "sweet-tooth-pastries", "sweetie-coffee", "tapauku-terras", "tastelicious", "tasty-fresh-food-coffee-bar", "the-bakery-house", "the-coffee-box", "the-coffee-box-north", "the-coffee-hobbyist", "the-maillard-cafe", "the-old-garage", "the-sweetest-thing", "three-little-beans", "tipsy-bar-lounge", "tirzahs-patisserie", "tori-oso", "tout-tout-petit", "twins-pizza-burgers", "u-s-bakery", "uitkijk-riverlounge-cafe", "viva-mexico", "warung-resa-centrum", "warung-soepy-ann", "wollys", "wollys-2", "wollys-3", "zeg-ijsje", "zus-zo-cafe", "guru-rotishop", "shlx-cafe", "alegria", "lobby", "ciranos", "sun-ice", "x-avenue", "hes-ds", "hes-ds-2", "hes-ds-3", "hes-ds-ringweg", "hes-ds-wolframstraat", "bbq-bar-hermitage", "beelys-pastry", "chicking", "crazy-churros", "dough-re-mi", "elements-restaurant-lounge", "krispy", "livorno-snacks-broodjes-winkel", "momo-korean-fried-chicken", "raytjes-kukru", "rustique-grill", "sundae-bliss", "sweets-brews-by-nass", "tian-you-paranam", "tulip-cafeteria", "warung-blauwtjie", "warung-oetomo", "fast-fresh-centrum", "fast-fresh-beekhuizen", "fast-fresh-dijkveld", "locacion-lounge-bar", "meat-at-midnight", "dim-sum-cuisine", "warung-mbah-paidjah", "op-smaak-food-services", "anthonys-corner", "candys-bar-restaurant", "jamz-lounge", "mirosso", "my-bakery", "t-vat-sidewalk-cafe", "the-ramada-rooftop-lounge-bar", "brasa-suriname", "pot-cova", "andjiros", "combe-bazaar", "fernandes-bakkery-nv", "wan-bon-biri", "wing-hung-cake-shop", "amits-sport-cafe", "hollandia-bakkerij-north", "hollandia-bakkerij-south", "coco-cafe", "de-pier-torarica", "coco-desserts"] for b in [_make_biz(slug)] if b]
 
 HOTELS = [b for slug in ["afobaka-resort", "akira-overwater-resort", "kodouffi-tapawatra-resort", "tio-boto-eco-resort", "bronbella-villa-residence", "courtyard-by-marriott", "eco-resort-miano", "eco-torarica", "holland-lodge", "hotel-palacio", "hotel-peperpot", "houttuyn-wellness-river-resort", "jacana-amazon-wellness-resort", "oxygen-resort", "royal-brasil-hotel", "royal-breeze-hotel-paramaribo", "royal-torarica", "taman-indah-resort", "the-golden-truly-hotel", "tiny-house-tropical-appartment", "torarica-resort", "villa-famiri", "waterland-suites", "zeelandia-suites", "anaula-nature-resort", "atlantis-hotel-casino", "danpaati-river-lodge", "greenheart-boutique-hotel", "guesthouse-albergoalberga", "guesthouse-albina", "hotel-north-resort", "kabalebo-nature-resort", "kimboto", "marina-resort-waterland", "overbridge-river-resort", "radisson-hotel", "ramada-paramaribo-princess", "residence-inn-nickerie", "residence-inn-paramaribo", "savannah-casino-hotel", "tropicana-hotel-casino-suriname", "tucan-resort-and-spa", "villas-paramaribo", "alafasi-botopasi-lodge", "alkebuland-resort", "amazonica-bungalows", "anjuli-nature-resort", "apetina-eco-river-resort", "awarradam-jungle-lodge", "bakaaboto-nature-resort", "biharies-resort", "blanche-marie-nature-resort", "braumuller-nature-resort", "capella-nature-eco-resort", "caribo-beach-resort", "carmelitas-nature-resort", "casa-blanca-hotel", "chotelal-sons-resort", "colonial-resort-n-v", "da-kaboera-resort", "elegance-hotel-casino", "fallawatra-green-resort", "gess-hotel", "golden-west-hotel-casino", "green-village-resort", "guesthouse-amice", "gunsi-eco-resort-tei-wei", "harbour-resort-domburg", "hotel-botopassie", "hotel-cactus", "hotel-de-luifel", "hotel-en-restaurant-concorde", "hotel-paramuru", "hotel-perola", "hotel-tyche", "jadah-lauren-resort", "jungle-lodge-palumeu", "jungle-resort-pingpe-suriname", "kana-r-resort", "kekemba-resort-paramaribo", "kimberlys-vip-resort", "koina-resort", "luxury-resort-surinat", "maretraite-hotel", "marinalex-resort-waterpark", "marowijne-resort", "melilew-boutique-hotel", "menimi-eco-resort", "millies-resort", "mtc-resort", "new-babunhol-river-resort", "nirvana-business-hotel", "octopus-resort-suriname", "owos-resort", "pension-asia-inn", "q-inn-boutique-hotel-paramaribo", "queens-hotel", "recreatieoord-tropic-resort", "royal-inn-suriname-hotel-casino", "savoie-hotel-apartments", "shiritjo-lodge-tours", "silver-moon-resort", "spanhoek-boutique-hotel", "ston-eiland-resort", "sun-smile-hotel-apartments", "suriname-tulip-hotel", "sutopia-resort", "the-ark-hotel", "tran-elite-hotel-apartments", "twenty4-hostel", "urusji-lodge", "victorious-eco-resort", "village-park-33", "yasmin-luxury-resort", "zeedijk-resort-nickerie", "101-suites", "joah-inn-appartementen", "nazubs-suites", "rachels-apartments", "sheva-hotel", "tropical-breeze-apartments", "nr-1-spot", "yogh-hospitality", "tranquil-at-mamba-republiek", "knini-paati", "felisa-apartments", "edesse-suites", "palulu-nature-lodging", "villa-nieuw-amsterdam"] for b in [_make_biz(slug)] if b]
 
@@ -18901,6 +18973,10 @@ def build_events_page():
                 # not in the sitemap any more (noindex since 24 Dec 2026); _EVENT_PEOPLE_PAGES stays empty
             except Exception as _ppe:
                 print(f"  Warning: page for {_k} skipped — {_ppe}")
+        for _old, (_new, _nm) in _EVX_ALIAS.items():   # a variant's own page, where one was published, forwards
+            _of = _evx_people_path(_old) + ".html"
+            if _new in _ppl_link and _old not in _ppl_link and os.path.exists(_of):
+                _EVENT_PAGE_FILES[_of] = _own_page_stub(_ppl_link[_new])
         if _ppl_link:
             print(f"  OK  {len(_ppl_link)} line-up/organiser pages ({len(_EVENT_PEOPLE_PAGES)} indexable)")
     except Exception as _ppl_err:
@@ -31506,7 +31582,7 @@ def build_getting_around_page():
             "Rental companies usually require drivers aged 21 or over (some 25), a credit card for the deposit "
             "and, for longer stays, an International Driving Permit.",
             "Suriname drives on the left. Roads outside the city are unlit, so drive long routes in daylight.",
-            "Fuel prices are capped by the government: in October 2026 petrol cost about SRD 48 and diesel "
+            "Fuel prices are capped by the government: in January 2027 petrol cost about SRD 48 and diesel "
             "about SRD 53 per litre.",
             "A 4x4 helps on unpaved roads such as the climb to Brownsberg, especially in the rainy season.",
         ])
@@ -31540,7 +31616,7 @@ def build_getting_around_page():
         "getting-around-suriname.html", "getaround", "While You&#8217;re Here", "Getting Around",
         "Taxis, minibuses, rental cars, boats and small planes: how to get from A to B in Suriname.",
         body, faq,
-        "Sources: Rio Times (bus fares and fuel, October 2026), ANWB, NederlandWereldwijd, Gum Air, EU Air "
+        "Sources: Rio Times (bus fares, October 2026), GOw2 (fuel prices, January 2027), ANWB, NederlandWereldwijd, Gum Air, EU Air "
         "Safety List and local operators. Checked 26 October 2026. Fares and fuel prices change; ask locally.")
 
 
@@ -38735,6 +38811,8 @@ if __name__ == "__main__":
 
     # ── Legacy listing redirects (renamed slugs keep their old URLs alive) ──
     _LEGACY_LISTING_REDIRECTS = {
+        # Jan 2 2027 - no sign of activity since 2018, no address or phone
+        "tropa-de-elite-paintball-field": "/activities.html",
         # Dec 30 2026 - duplicates merged, branches the chain no longer lists
         "vereniging-oase": "club-oase",  # the same club, listed twice
         "chm-suriname": "chm-centrum",  # the CHM chain itself, its branches are listed
