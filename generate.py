@@ -9817,7 +9817,7 @@ def _hours_of(slug):
 
 
 # OpenStreetMap points that are kilometres away from the address (checked 31 Dec 2026)
-_OSM_PIN_WRONG = {"mets-travel-tours", "perfect-cars", "apotheek-joemmanbaks", "rasonic-travel", "harry-tjin", "powerful-automotive", "travel-the-guianas"}
+_OSM_PIN_WRONG = {"mets-travel-tours", "perfect-cars", "apotheek-joemmanbaks", "rasonic-travel", "bordeaux-hills", "ritas-roti-shop", "health-control-services", "harry-tjin", "powerful-automotive", "travel-the-guianas"}
 
 
 def _geo_of(slug):
@@ -20819,7 +20819,7 @@ def build_visitor_guide_page():
         </p>
       </div>
     </div>
-    <p class="text-gray-400 text-xs mt-5">The Canawaima ferry is occasionally suspended for maintenance, most recently from 22 to 28 August 2026, and is due for drydock, when a replacement vessel should sail. Confirm sailings on +592&#8239;654-1104 or +592&#8239;339-2744, or with your hotel, before travelling.</p>
+    <p class="text-gray-400 text-xs mt-5">The MB Sandaka is sailing this route while the Canawaima waits for its drydock, planned for 17 January 2027. The service is suspended now and then, most recently from 22 to 28 August 2026. Confirm sailings on +592&#8239;654-1104 or +592&#8239;339-2744, or with your hotel, before travelling.</p>
   </div>
 
   <!-- SIM + MONEY -->

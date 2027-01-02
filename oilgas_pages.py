@@ -208,7 +208,7 @@ def _build_hub(ctx, D):
 
     faq = [
         ("Has Suriname started producing offshore oil?",
-         "Not yet. Suriname produces around 17,000 barrels a day from onshore fields in Saramacca "
+         "Not yet. Suriname produces around 17,500 barrels a day from onshore fields in Saramacca "
          "district, which it has done since 1982. The first offshore production, from the GranMorgu "
          "development in Block 58, is targeted for 2028."),
         ("How much oil does Suriname have?",
@@ -280,7 +280,7 @@ def _build_hub(ctx, D):
 
     body += card("At a glance", "The whole picture in one table",
         _table(["", f"Where things stand as of {_asof(meta)}"], [
-            ["Producing today", "Onshore only. Around 17,000 barrels a day of heavy Saramacca Crude from "
+            ["Producing today", "Onshore only. Around 17,500 barrels a day of heavy Saramacca Crude from "
              "Tambaredjo, Tambaredjo North-West and Calcutta, refined at Tout Lui Faut."],
             ["First offshore oil", "Targeted for mid-2028, from GranMorgu in Block 58."],
             ["Flagship project", "GranMorgu. Two fields, Sapakara South and Krabdagu, 150 km offshore, "
@@ -298,15 +298,15 @@ def _build_hub(ctx, D):
     body += card("What is actually happening", "Construction, not drilling headlines",
         '<p class="text-gray-700 text-sm leading-relaxed mb-3">'
         'The exploration phase that produced the headlines is largely over for Block 58. What is happening '
-        'now is heavy industrial construction spread across three continents. The FPSO hull entered dry '
-        'dock in Nantong, China, in April 2026, ahead of topsides integration, and by September about half '
+        'now is heavy industrial construction spread across three continents. The FPSO hull completed '
+        'its dry-dock phase in Nantong, China, in 2026 and topsides integration is next; by September about half '
         'the investment had been spent. Subsea trees are being assembled and '
         'tested in Malaysia. The first subsea equipment, part of the acoustic positioning system used to '
         'place hardware precisely on the seabed, landed at the Dr. Jules Sedney Terminal in Paramaribo at '
         'the end of March 2026.</p>'
         '<p class="text-gray-700 text-sm leading-relaxed">'
-        'Development drilling, up to 32 producer and injector wells by Halliburton, is scheduled to start '
-        'in early 2027. That is the phase Surinamers will actually see: supply boats, helicopters, a bigger '
+        'Development drilling, up to 32 producer and injector wells by Halliburton, is planned to start '
+        'in January 2027. That is the phase Surinamers will actually see: supply boats, helicopters, a bigger '
         'expat presence and a lot more procurement. The '
         + ilink("granmorgu.html", "GranMorgu project page") + ' tracks it in detail.</p>')
 
@@ -525,9 +525,9 @@ def _build_granmorgu(ctx, D):
          "<a href='sranan-tongo-dictionary.html' style='color:var(--forest2)' class='font-semibold'>"
          "Sranan Tongo dictionary</a> has more of the language."),
         ("When will GranMorgu produce first oil?",
-         "The target is mid-2028. As of October 2026 the project is about half complete: the FPSO hull "
-         "is being finished in China, the first subsea production equipment has arrived in Paramaribo, "
-         "and development drilling and offshore installation are scheduled to start in early 2027."),
+         "The target is mid-2028. At the end of 2026 the project was about half complete: the FPSO hull "
+         "had finished its dry-dock phase in China, the first subsea production equipment was in Paramaribo, "
+         "and drilling of the development wells was due to start in January 2027."),
         ("How much oil will GranMorgu produce?",
          "The FPSO is designed for 220,000 barrels a day, with gas processing capacity of 500 million "
          "cubic feet a day. The development holds more than 750 million barrels of oil, and "
@@ -593,7 +593,7 @@ def _build_granmorgu(ctx, D):
     body += card("Who builds what", "The contractor map",
         _table(["Scope", "Company", "Detail"], [
             ["FPSO", "SBM Offshore with Technip Energies",
-             "Fast4Ward-style hull, all-electric drive. Hull entered dry dock at the CMHI yard in Nantong, China, in April 2026; topsides integration follows at COSCO."],
+             "Fast4Ward-style hull, all-electric drive. Hull completed its dry-dock phase at the CMHI yard in Nantong, China, in 2026; topsides integration follows at COSCO."],
             ["Subsea installation", "Saipem", "Approximately US$1.9 billion scope covering flowlines, risers and installation."],
             ["Subsea production systems", "TechnipFMC",
              "Christmas trees and related hardware, assembled and system-integration tested in Malaysia."],
@@ -612,7 +612,8 @@ def _build_granmorgu(ctx, D):
         ["May 2026", "TechnipFMC and TotalEnergies complete stack-up and system integration testing of a production tree in Malaysia. Six Surinamese graduates on the STS programme meet SBM Offshore leadership in Kuala Lumpur."],
         ["July 2026", "Halliburton wins the integrated drilling and completions contract for the GranMorgu wells."],
         ["September 2026", "The first major subsea production equipment arrives in Paramaribo. TotalEnergies says about half of the planned investment, now around US$12 billion, has been spent."],
-        ["Early 2027", "Development drilling and offshore installation scheduled to begin."],
+        ["December 2026", "Staatsolie puts overall progress at about 50%. The FPSO hull has completed its dry-dock phase and the preparations for drilling the production wells are done."],
+        ["January 2027", "Planned start of development drilling, with two rigs from Noble. Subsea installation follows later in 2027."],
         ["2027", "FPSO sail-away, mooring, hook-up and commissioning offshore Suriname."],
         ["Mid-2028", "Target for first oil and ramp-up toward 220,000 barrels a day."],
     ]
@@ -1001,8 +1002,8 @@ def _build_government(ctx, D):
         'contracts that right out to international companies. It is simultaneously an operating business: '
         'onshore fields, the Tout Lui Faut refinery, power generation and a gold royalty stream.</p>'
         '<p class="text-gray-700 text-sm leading-relaxed mb-3">'
-        'Recent scale: in 2025 Staatsolie reported revenue of US$832 million and a pre-tax profit of '
-        'US$445 million, and paid the state about US$400 million in taxes, dividends and royalties. It is '
+        'Recent scale: Staatsolie expects about US$1.0 billion in revenue and about US$400 million in net profit for 2026 (unaudited), '
+        'up from US$832 million and US$297 million in 2025, and puts what it pays the state at about US$520 million. It is '
         'weighing an international bond or a share listing. It raised more than US$2 billion in 2025 to fund its GranMorgu '
         'share, through a US$516 million bond and a US$1.6 billion syndicated loan from 18 lenders.</p>'
         '<p class="text-gray-700 text-sm leading-relaxed">'

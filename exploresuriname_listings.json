@@ -98,7 +98,8 @@
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/profile.php?id=61564315078945",
-    "hours": "Mo-Sa 08:00-18:00"
+    "hours": "Mo-Sa 08:00-18:00",
+    "geo": "5.82789,-55.18818"
   },
   {
     "slug": "a-la-john",
@@ -389,11 +390,11 @@
   {
     "slug": "adex-nv",
     "name": "ADEX N.V.",
-    "description": "ADEX N.V. buys, sells and trades in used vehicles and handles the import and export of goods, based at Kalpoeweg 8A in Uitvlucht, Paramaribo.",
+    "description": "ADEX N.V. buys, sells and trades in used cars and imports goods and cars from abroad for customers, with weekly air and sea freight. The shop on the corner of Kasabaholoweg and Estreliastraat also sells car accessories, household goods and gift sets.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Kalpoeweg 8A, Uitvlucht, Paramaribo",
-    "phone": "+597 538-962",
+    "address": "Kasabaholoweg 27, Paramaribo",
+    "phone": "+597 430-861",
     "website": "http://www.ad-exports.com/",
     "email": "info@ad-exports.com",
     "main_image": "https://exploresuriname.com/images/adex-nv.webp",
@@ -1753,7 +1754,8 @@
     "main_image": "",
     "email": "marketing@bbm.sr",
     "hours": "Mo-Sa 09:00-21:00; Su 16:00-21:00",
-    "facebook": "https://www.facebook.com/bbmsuriname"
+    "facebook": "https://www.facebook.com/bbmsuriname",
+    "geo": "5.81886,-55.20499"
   },
   {
     "slug": "beelys-pastry",
@@ -2045,14 +2047,13 @@
     "description": "Bit Dynamics N.V. is a software development company in Paramaribo founded in January 2012. The firm builds websites, web applications, mobile apps and digital signage solutions, and provides web hosting and technical support. Clients are primarily businesses in Suriname seeking custom digital solutions.",
     "category": "Professional Services",
     "location": "Paramaribo",
-    "address": "Heliconstraat 34, Paramaribo",
+    "address": "Mahonylaan 46, Paramaribo",
     "phone": "+597 890-9030",
     "website": "https://bitdynamics.sr",
     "email": "info@bitdynamics.sr",
     "main_image": "https://bitdynamics.sr/wp-content/uploads/2024/08/hero-banner.webp",
     "facebook": "https://www.facebook.com/bitdynamics/",
-    "hours": "Mo-Fr 08:00-16:30",
-    "geo": "5.84159,-55.14285"
+    "hours": "Mo-Fr 08:00-16:30"
   },
   {
     "slug": "bits-please-technologies",
@@ -2070,7 +2071,7 @@
   {
     "slug": "black-eagle-tours",
     "name": "Black Eagle Tours",
-    "description": "Black Eagle Tours has run tailor-made adventure trips in Suriname since 2008, focused on the rainforest interior and indigenous and Maroon communities.",
+    "description": "Black Eagle Tours has made tailor-made trips through Suriname since 2008, led by local guide Gerrit Sabajo. The tours go into the rainforest and to indigenous and Maroon villages. At its base on Mohamed Rashid Pierkhanweg in Wanica it also rents out an air-conditioned apartment with WiFi, parking and a fruit orchard.",
     "category": "",
     "location": "Wanica",
     "address": "Mohamed Rashid Pierkhanweg 148, Wanica",
@@ -2570,7 +2571,8 @@
     "email": "b_rvehicles@hotmail.com",
     "main_image": "https://exploresuriname.com/images/brvehicles-nv.webp",
     "facebook": "https://www.facebook.com/profile.php?id=100057281146648",
-    "hours": "Mo-Fr 09:00-17:00; Sa 09:00-15:00"
+    "hours": "Mo-Fr 09:00-17:00; Sa 09:00-15:00",
+    "geo": "5.85818,-55.18054"
   },
   {
     "slug": "budget-tours-suriname",
@@ -2876,8 +2878,7 @@
     "email": "",
     "main_image": "https://exploresuriname.com/images/caribbean-chemicals-suriname.webp",
     "facebook": "https://www.facebook.com/CaribbeanChemicalSuriname/",
-    "hours": "Mo-Fr 08:00-15:00",
-    "geo": "5.83918,-55.18185"
+    "hours": "Mo-Fr 08:00-15:00"
   },
   {
     "slug": "caribo-beach-resort",
@@ -3483,7 +3484,8 @@
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2025/01/Cinnagirl.webp",
     "facebook": "https://www.facebook.com/profile.php?id=100064148855696",
-    "hours": "Mo-Fr 07:00-16:00; Sa 09:00-17:00"
+    "hours": "Mo-Fr 07:00-16:00; Sa 09:00-17:00",
+    "geo": "5.83220,-55.19692"
   },
   {
     "slug": "ciranos",
@@ -3511,7 +3513,8 @@
     "website": "https://cirkelgroup.com",
     "email": "hrm@cirkelgroup.com",
     "main_image": "https://exploresuriname.com/images/cirkel-group-nv.webp",
-    "hours": "Mo-Fr 07:30-16:30"
+    "hours": "Mo-Fr 07:30-16:30",
+    "geo": "5.83554,-55.14265"
   },
   {
     "slug": "city-motors",
@@ -3827,7 +3830,8 @@
     "email": "",
     "main_image": "https://computronics.sr/skin/frontend/base/default/images/logo-new01.jpg",
     "facebook": "https://www.facebook.com/ComputronicsNV/",
-    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-13:00"
+    "hours": "Mo-Fr 08:00-16:00; Sa 08:00-13:00",
+    "geo": "5.83958,-55.18499"
   },
   {
     "slug": "computronics-south",
@@ -4258,7 +4262,8 @@
     "email": "",
     "main_image": "https://ims.sr/wp-content/uploads/2024/01/DA_logo.png",
     "facebook": "https://www.facebook.com/dasuriname/",
-    "hours": "Mo-Sa 09:00-20:30; Su 16:00-20:30"
+    "hours": "Mo-Sa 09:00-20:30; Su 16:00-20:30",
+    "geo": "5.83508,-55.14299"
   },
   {
     "slug": "da-kaboera-resort",
@@ -4285,7 +4290,8 @@
     "phone": "+597 440-997",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.83822,-55.18379"
   },
   {
     "slug": "da-vinci-enterprises-nv",
@@ -4725,7 +4731,8 @@
     "phone": "+597 840-8613",
     "website": "",
     "email": "verdieping.sr@gmail.com",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.82817,-55.14804"
   },
   {
     "slug": "de-vrije-school",
@@ -4819,7 +4826,8 @@
     "phone": "+597 487-080",
     "website": "https://dennebos-suriname.com",
     "email": "info@dennebos-suriname.com",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.77307,-55.17436"
   },
   {
     "slug": "dental-hygiene-597",
@@ -5046,7 +5054,8 @@
     "email": "",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Digicel_logo.svg",
     "facebook": "https://www.facebook.com/DigicelSuriname/",
-    "hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00"
+    "hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00",
+    "geo": "5.83644,-55.14225"
   },
   {
     "slug": "digital-world-hermitage-mall",
@@ -5090,7 +5099,8 @@
     "email": "digitalworld@davincigroup.info",
     "main_image": "https://cmsdigitalworld.b-cdn.net/assets/a0b4f195-fab0-4eca-a0f3-bd980e1c3fe4/OG%20Image.png?cache=20240315",
     "facebook": "https://www.facebook.com/DigitalWorldSuriname/",
-    "hours": "Mo-Sa 09:00-21:00; Su 16:00-21:00"
+    "hours": "Mo-Sa 09:00-21:00; Su 16:00-21:00",
+    "geo": "5.84635,-55.13770"
   },
   {
     "slug": "dim-sum-cuisine",
@@ -5687,7 +5697,6 @@
     "email": "info@elgawa.com",
     "main_image": "https://exploresuriname.com/images/elgawa-nv.webp",
     "facebook": "https://www.facebook.com/ElgawaSurniname/",
-    "geo": "5.82855,-55.17688",
     "hours": "Mo-Fr 07:00-16:00"
   },
   {
@@ -5842,7 +5851,8 @@
     "website": "",
     "email": "",
     "main_image": "https://media.evendo.com/locations-resized/RestaurantImages/1920x466/fc5d6a30-bcd7-4eb1-b9d2-b880b803d5a3",
-    "facebook": "https://www.facebook.com/etemberestaurant/"
+    "facebook": "https://www.facebook.com/etemberestaurant/",
+    "geo": "5.82457,-55.15378"
   },
   {
     "slug": "eterno",
@@ -5870,7 +5880,8 @@
     "website": "https://www.marriott.com/en-us/dining/restaurant-bar/pbmcy-courtyard-paramaribo/7158839-ettore-s-pizza-kitchen.mi",
     "email": "",
     "main_image": "https://cache.marriott.com/content/dam/marriott-renditions/PBMCY/pbmcy-restaurant-2683-sq.jpg",
-    "hours": "Mo-Su 17:00-23:00"
+    "hours": "Mo-Su 17:00-23:00",
+    "geo": "5.83290,-55.13519"
   },
   {
     "slug": "eucon",
@@ -5899,7 +5910,8 @@
     "email": "transport@eucon-suriname.com",
     "main_image": "https://exploresuriname.com/images/eucon-nv.webp",
     "facebook": "https://www.facebook.com/euconnv/",
-    "hours": "Mo-Fr 08:00-17:00; Sa 08:00-14:00"
+    "hours": "Mo-Fr 08:00-17:00; Sa 08:00-14:00",
+    "geo": "5.80382,-55.19093"
   },
   {
     "slug": "everything-sr",
@@ -6287,7 +6299,7 @@
   {
     "slug": "fhr-lim-a-po-institute-for-higher-education",
     "name": "FHR Lim a Po Institute For Higher Education",
-    "description": "FHR Lim A Po Institute for Higher Education is a Surinamese private university offering degree programmes in business, law and social sciences.",
+    "description": "FHR Lim A Po Institute for Higher Education is a private institute with accredited bachelor and master programmes. The bachelors cover business, accounting, marketing, human resources and law; the masters include an MBA, business law, public administration, human resources and accounting. Lessons are at Burenstraat 23 and Mr. F.H.R. Lim A Postraat 8-10.",
     "category": "",
     "location": "Paramaribo",
     "address": "Burenstraat 23, Paramaribo",
@@ -6339,7 +6351,8 @@
     "email": "customercare@finabanknv.com",
     "main_image": "https://www.finabanknv.com/media/199735/finabank_1920x450_website_banner.jpg",
     "facebook": "https://www.facebook.com/finabank/",
-    "hours": "Mo-Fr 08:00-15:00"
+    "hours": "Mo-Fr 08:00-15:00",
+    "geo": "5.85238,-55.13294"
   },
   {
     "slug": "finabank-wanica",
@@ -6436,7 +6449,8 @@
     "email": "firstclassgym@hotmail.com",
     "main_image": "",
     "facebook": "https://www.facebook.com/FirstClassGymSuriname/",
-    "geo": "5.81678,-55.20329"
+    "geo": "5.81678,-55.20329",
+    "hours": "Mo-Fr 06:00-22:00; Sa 08:00-20:00"
   },
   {
     "slug": "fish-finder-fishing-and-outdoors",
@@ -6512,11 +6526,11 @@
   {
     "slug": "flex-luxuries",
     "name": "Flex Luxuries",
-    "description": "Flex Luxuries is a shop at Surinamestraat 72 in Paramaribo with fashion items, accessories and gifts, open from Monday to Saturday.",
+    "description": "Flex Luxuries is a shop at Mr. Jagernath Lachmonstraat 55 in Paramaribo with fashion items, accessories and gifts, open from Monday to Saturday.",
     "category": "",
     "location": "Paramaribo",
-    "address": "Surinamestraat 72, Paramaribo",
-    "phone": "+597 431-494",
+    "address": "Mr. Jagernath Lachmonstraat 55, Paramaribo",
+    "phone": "+597 744-8880",
     "website": "",
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/flex-luxuries-01-02c9.webp",
@@ -6551,7 +6565,8 @@
     "email": "info@florafaunatours.com",
     "main_image": "https://exploresuriname.com/images/flora-fauna-tours-logo.webp",
     "facebook": "https://www.facebook.com/ToucanToursSuriname/",
-    "hours": "Mo-Fr 10:00-17:00; Sa 10:00-16:00; PH off"
+    "hours": "Mo-Fr 10:00-17:00; Sa 10:00-16:00; PH off",
+    "geo": "5.82822,-55.14657"
   },
   {
     "slug": "fly-allways",
@@ -6606,7 +6621,8 @@
     "email": "museum@cq-link.sr",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Fort_Zeelandia.jpg/1280px-Fort_Zeelandia.jpg",
     "hours": "Tu-Fr 09:00-14:00; Su 10:00-14:00",
-    "facebook": "https://www.facebook.com/surinaamsmuseum/"
+    "facebook": "https://www.facebook.com/surinaamsmuseum/",
+    "geo": "5.82514,-55.14972"
   },
   {
     "slug": "foton-suriname",
@@ -6647,7 +6663,8 @@
     "website": "http://www.freecitywalkparamaribo.com/",
     "email": "",
     "main_image": "",
-    "facebook": "https://www.facebook.com/FreeCityWalkParamaribo/"
+    "facebook": "https://www.facebook.com/FreeCityWalkParamaribo/",
+    "geo": "5.82885,-55.14683"
   },
   {
     "slug": "free-flow",
@@ -6998,7 +7015,8 @@
     "email": "info@gideonnv.com",
     "main_image": "https://exploresuriname.com/images/gideon-advisory-services-nv.webp",
     "facebook": "https://www.facebook.com/profile.php?id=100063893410215",
-    "hours": "Mo-Fr 07:00-16:00"
+    "hours": "Mo-Fr 07:00-16:00",
+    "geo": "5.83753,-55.14444"
   },
   {
     "slug": "gissat",
@@ -7027,7 +7045,8 @@
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/p/Glam-Curvessr-61569412730875/",
-    "hours": "Mo-Sa 10:00-20:00"
+    "hours": "Mo-Sa 10:00-20:00",
+    "geo": "5.82789,-55.19474"
   },
   {
     "slug": "glambox",
@@ -7114,8 +7133,7 @@
     "email": "goldenexoticcars2021@hotmail.com",
     "main_image": "https://exploresuriname.com/images/golden-exotic-cars-nv.webp",
     "facebook": "https://www.facebook.com/goldenexoticcarsnv/",
-    "hours": "Mo-Fr 08:00-17:30; Sa 08:00-14:00",
-    "geo": "5.83053,-55.16472"
+    "hours": "Mo-Fr 08:00-17:30; Sa 08:00-14:00"
   },
   {
     "slug": "golden-eye-suriname",
@@ -7310,7 +7328,8 @@
     "email": "",
     "main_image": "https://exploresuriname.com/images/great-wall-motor.webp",
     "facebook": "https://www.facebook.com/profile.php?id=61562960776350",
-    "hours": "Mo-Sa 08:00-18:00"
+    "hours": "Mo-Sa 08:00-18:00",
+    "geo": "5.83143,-55.14502"
   },
   {
     "slug": "green-village-resort",
@@ -7615,7 +7634,8 @@
     "email": "clientenservice@hakrinbank.com",
     "main_image": "https://www.hakrinbank.com/app/uploads/2026/01/banner-1.png",
     "facebook": "https://www.facebook.com/hakrinbank/",
-    "hours": "Mo-Fr 07:30-14:00"
+    "hours": "Mo-Fr 07:30-14:00",
+    "geo": "5.79187,-55.18884"
   },
   {
     "slug": "hakrinbank-nickerie",
@@ -7671,7 +7691,8 @@
     "email": "clientenservice@hakrinbank.com",
     "main_image": "https://www.hakrinbank.com/app/uploads/2026/01/banner-1.png",
     "facebook": "https://www.facebook.com/hakrinbank/",
-    "hours": "Mo-Fr 07:30-14:00"
+    "hours": "Mo-Fr 07:30-14:00",
+    "geo": "5.84567,-55.14792"
   },
   {
     "slug": "hammer-nail-trading",
@@ -7918,8 +7939,7 @@
     "email": "info@hcs.sr",
     "main_image": "https://exploresuriname.com/images/health-control-services.webp",
     "facebook": "https://www.facebook.com/p/Health-Control-Services-100068801263157/",
-    "hours": "Mo-Fr 08:00-14:00",
-    "geo": "5.79727,-55.19413"
+    "hours": "Mo-Fr 08:00-14:00"
   },
   {
     "slug": "heavy-construction-academy-suriname-nv",
@@ -8078,7 +8098,8 @@
     "email": "info@hesdsbbq.com",
     "main_image": "https://exploresuriname.com/images/hes-ds-2.webp",
     "facebook": "https://www.facebook.com/HESDSBBQ/",
-    "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00"
+    "hours": "Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00",
+    "geo": "5.78823,-55.18202"
   },
   {
     "slug": "hes-ds-3",
@@ -8120,7 +8141,8 @@
     "email": "info@hesdsbbq.com",
     "main_image": "https://exploresuriname.com/images/hes-ds-2.webp",
     "facebook": "https://www.facebook.com/HESDSBBQ/",
-    "hours": "Mo-Sa 16:00-24:00"
+    "hours": "Mo-Sa 16:00-24:00",
+    "geo": "5.85897,-55.14739"
   },
   {
     "slug": "het-geologisch-museum",
@@ -8220,7 +8242,8 @@
     "email": "hhdecorsu@gmail.com",
     "main_image": "https://exploresuriname.com/images/holiday-home-decor.webp",
     "facebook": "https://www.facebook.com/profile.php?id=61578043891126",
-    "hours": "Mo-Sa 11:00-19:00; Su 16:00-19:00"
+    "hours": "Mo-Sa 11:00-19:00; Su 16:00-19:00",
+    "geo": "5.83220,-55.18796"
   },
   {
     "slug": "holland-lodge",
@@ -8247,7 +8270,8 @@
     "email": "",
     "main_image": "https://www.surinamyp.com/img/sr/h/1683203767-37-hollandia-bakkerij-n-v.jpg",
     "facebook": "https://www.facebook.com/p/Bakkerij-Hollandia-NV-100089504014476/",
-    "hours": "Mo-Fr 07:30-16:00; Sa 07:30-13:00"
+    "hours": "Mo-Fr 07:30-16:00; Sa 07:30-13:00",
+    "geo": "5.83644,-55.14225"
   },
   {
     "slug": "hollandia-bakkerij-south",
@@ -8305,7 +8329,8 @@
     "email": "admin@honeycaresu.com",
     "main_image": "https://www.honeycaresu.com/wp-content/uploads/2024/02/HC_Cat_Thumb2.jpg",
     "facebook": "https://www.facebook.com/Honeycomb.sr/",
-    "hours": "Mo-Sa 08:00-21:00; Su 10:00-19:00"
+    "hours": "Mo-Sa 08:00-21:00; Su 10:00-19:00",
+    "geo": "5.83405,-55.14387"
   },
   {
     "slug": "hong-wei-bouwmaterialen",
@@ -9003,8 +9028,7 @@
     "website": "https://intramarsur.com",
     "email": "intramar@parbo.net",
     "main_image": "https://exploresuriname.com/images/intramar-nv.webp",
-    "facebook": "https://www.facebook.com/intramarsur/",
-    "geo": "5.81678,-55.17232"
+    "facebook": "https://www.facebook.com/intramarsur/"
   },
   {
     "slug": "invictus-brazilian-jiu-jitsu",
@@ -9365,7 +9389,8 @@
     "email": "info@suriname-tour.com",
     "main_image": "",
     "facebook": "https://www.facebook.com/JennyToursSuriname/",
-    "hours": "Mo-Fr 09:00-17:00"
+    "hours": "Mo-Fr 09:00-17:00",
+    "geo": "5.82457,-55.15378"
   },
   {
     "slug": "jetzza-international-nv",
@@ -9451,7 +9476,8 @@
     "website": "https://jobcon.agency",
     "email": "biz@jobcon.agency",
     "main_image": "https://exploresuriname.com/images/jobcon-agency-nv.webp",
-    "facebook": "https://www.facebook.com/profile.php?id=100085643990041"
+    "facebook": "https://www.facebook.com/profile.php?id=100085643990041",
+    "geo": "5.76001,-55.20550"
   },
   {
     "slug": "joden-savanne",
@@ -9530,14 +9556,14 @@
     "description": "Julia's Food is a health-focused café and restaurant in Paramaribo serving fresh salads, grain bowls and smoothies.",
     "category": "Food",
     "location": "Paramaribo",
-    "address": "Verlengde Gemenelandsweg 125, Paramaribo",
-    "phone": "+597 847-0189",
+    "address": "Johannes Mungrastraat, Paramaribo",
+    "phone": "+597 896-8740",
     "website": "",
     "email": "juliasfoodsu@gmail.com",
     "main_image": "",
     "facebook": "https://www.facebook.com/juliasfoodsu/",
     "hours": "Mo 12:00-15:00; Tu-Fr 09:00-15:00; Sa 09:00-14:00",
-    "geo": "5.83211,-55.19482"
+    "geo": "5.83239,-55.18826"
   },
   {
     "slug": "jungle-lodge-palumeu",
@@ -10095,7 +10121,8 @@
     "email": "",
     "main_image": "https://www.surinamyp.com/img/sr/e/1683205990-93-kfc.png",
     "facebook": "https://www.facebook.com/KFC.Suriname/",
-    "hours": "Mo-Th 10:00-23:30; Fr-Sa 10:00-05:30; Su 10:00-23:30"
+    "hours": "Mo-Th 10:00-23:30; Fr-Sa 10:00-05:30; Su 10:00-23:30",
+    "geo": "5.83508,-55.14299"
   },
   {
     "slug": "kgl-tax-legal",
@@ -10237,7 +10264,8 @@
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/kirpalani.nv/",
-    "hours": "Mo-Sa 08:00-20:00; Su 12:00-20:00"
+    "hours": "Mo-Sa 08:00-20:00; Su 12:00-20:00",
+    "geo": "5.81903,-55.17453"
   },
   {
     "slug": "kj-skincare",
@@ -10954,7 +10982,8 @@
     "phone": "",
     "website": "",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.82851,-55.15834"
   },
   {
     "slug": "luxury-resort-surinat",
@@ -11513,7 +11542,8 @@
     "email": "info@midassur.com",
     "main_image": "https://exploresuriname.com/images/midas-aviation-services-suriname-nv.webp",
     "facebook": "https://www.facebook.com/MidasSur/",
-    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-12:30"
+    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-12:30",
+    "geo": "5.81790,-55.18491"
   },
   {
     "slug": "mighty-racks",
@@ -11802,7 +11832,8 @@
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/mninternationalnv/",
-    "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00"
+    "hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00",
+    "geo": "5.83402,-55.16508"
   },
   {
     "slug": "mn-international-kwatta",
@@ -12028,7 +12059,8 @@
     "phone": "+597 401-580",
     "website": "https://www.msc.com/en/local-information/america/suriname",
     "email": "",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.81402,-55.16850"
   },
   {
     "slug": "mtc-resort",
@@ -12229,7 +12261,8 @@
     "main_image": "https://www.naskip.com/wp-content/uploads/2025/02/logo.jpg",
     "thumbnail": "https://www.naskip.com/wp-content/uploads/2025/02/logo.jpg",
     "facebook": "https://www.facebook.com/naskipsuriname/",
-    "hours": "Mo-Th 09:30-02:00; Fr-Sa 09:30-06:00; Su 10:30-02:00"
+    "hours": "Mo-Th 09:30-02:00; Fr-Sa 09:30-06:00; Su 10:30-02:00",
+    "geo": "5.83610,-55.17127"
   },
   {
     "slug": "naskip-5",
@@ -13282,7 +13315,8 @@
     "email": "trading@vshunited.com",
     "main_image": "https://exploresuriname.com/images/nv-vsh-trading-canon.webp",
     "facebook": "https://www.facebook.com/VSHTrading/",
-    "hours": "Mo-Fr 07:30-16:00"
+    "hours": "Mo-Fr 07:30-16:00",
+    "geo": "5.81402,-55.16850"
   },
   {
     "slug": "nvgraniet",
@@ -13485,8 +13519,7 @@
     "website": "https://www.ondernemershuis.sr/",
     "email": "info@ondernemershuis.sr",
     "main_image": "",
-    "facebook": "https://www.facebook.com/OndernemershuisParamaribo/",
-    "geo": "5.82365,-55.16373"
+    "facebook": "https://www.facebook.com/OndernemershuisParamaribo/"
   },
   {
     "slug": "one-autoparts-store",
@@ -13541,7 +13574,8 @@
     "website": "",
     "email": "opsmaakfood@gmail.com",
     "main_image": "",
-    "facebook": "https://www.facebook.com/profile.php?id=61590658316021"
+    "facebook": "https://www.facebook.com/profile.php?id=61590658316021",
+    "geo": "5.82851,-55.15834"
   },
   {
     "slug": "opj-car-sales",
@@ -14478,7 +14512,8 @@
     "email": "",
     "main_image": "",
     "facebook": "https://www.facebook.com/PlanetCasinoSuriname/",
-    "geo": "5.84631,-55.22848"
+    "geo": "5.84631,-55.22848",
+    "hours": "Su-Th 10:00-04:00; Fr-Sa 10:00-06:00"
   },
   {
     "slug": "plantage-frederiksdorp",
@@ -15184,7 +15219,8 @@
     "website": "https://remax.sr/",
     "email": "info@remax.sr",
     "main_image": "https://static-images.remax.com/assets/web/global/v2/homepage/global-hero.jpg",
-    "facebook": "https://www.facebook.com/p/REMAX-Suriname-House-of-Real-Estate-61559560137706/"
+    "facebook": "https://www.facebook.com/p/REMAX-Suriname-House-of-Real-Estate-61559560137706/",
+    "geo": "5.83508,-55.14299"
   },
   {
     "slug": "readytex-art-gallery",
@@ -15509,7 +15545,8 @@
     "email": "email@republicbanksr.com",
     "main_image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Republic_Bank_logo.svg",
     "facebook": "https://www.facebook.com/republicbanksr/",
-    "hours": "Mo-Fr 07:30-14:00"
+    "hours": "Mo-Fr 07:30-14:00",
+    "geo": "5.81421,-55.17943"
   },
   {
     "slug": "residence-inn-nickerie",
@@ -15828,7 +15865,8 @@
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/Rolines-De-Waag-V1.webp",
     "facebook": "https://www.facebook.com/p/Rolines-De-Waag-100076602788159/",
-    "hours": "Mo 08:00-16:00; Tu-Th 08:00-16:00,17:00-22:00; Fr 08:00-16:00,17:00-23:00; Sa 17:00-23:00"
+    "hours": "Mo 08:00-16:00; Tu-Th 08:00-16:00,17:00-22:00; Fr 08:00-16:00,17:00-23:00; Sa 17:00-23:00",
+    "geo": "5.82457,-55.15378"
   },
   {
     "slug": "ronan-s-trading-nv",
@@ -16261,7 +16299,7 @@
   {
     "slug": "rudan-trading-co",
     "name": "Rudan Trading Co.",
-    "description": "Rudan Trading Co. on David Simonsstraat 149 in Rainville, Paramaribo, supplies swimming pool equipment and chemicals as well as industrial kitchenware.",
+    "description": "Rudan Trading Co. on David Simonsstraat supplies hotels, restaurants and households: swimming pool equipment and chemicals, pumps, industrial kitchen equipment and kitchenware, laundry machines, ventilation and cooling, cleaning chemicals and chef clothing. It also builds and maintains pools.",
     "category": "",
     "location": "Paramaribo",
     "address": "David Simonsstraat 149, Rainville, Paramaribo",
@@ -16430,7 +16468,8 @@
     "phone": "+597 456-000",
     "website": "",
     "email": "",
-    "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/SAKURA-v3.webp"
+    "main_image": "https://socialsuriname.com/wp-content/uploads/2024/06/SAKURA-v3.webp",
+    "geo": "5.83290,-55.13519"
   },
   {
     "slug": "sam-tronix-anamoestraat",
@@ -16727,7 +16766,8 @@
     "website": "https://securico.sr",
     "email": "info@securico.sr",
     "main_image": "https://exploresuriname.com/images/securico-bhv-opleidingscentrum.webp",
-    "facebook": "https://www.facebook.com/securico.sr/"
+    "facebook": "https://www.facebook.com/securico.sr/",
+    "geo": "5.83699,-55.19698"
   },
   {
     "slug": "seen-stories",
@@ -16809,7 +16849,8 @@
     "phone": "+597 442-864",
     "website": "",
     "email": "",
-    "main_image": "https://exploresuriname.com/images/sewpal-trading.webp"
+    "main_image": "https://exploresuriname.com/images/sewpal-trading.webp",
+    "geo": "5.84735,-55.18046"
   },
   {
     "slug": "sg-trading-bouwmaterialen-home-center",
@@ -17547,7 +17588,8 @@
     "email": "sales@srananfowru.sr",
     "main_image": "https://srananfowru.sr/wp-content/uploads/2025/06/SF_Hele-Kip.png",
     "facebook": "https://www.facebook.com/SrananFowru/",
-    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-13:00"
+    "hours": "Mo-Fr 08:00-16:30; Sa 08:00-13:00",
+    "geo": "5.83926,-55.18160"
   },
   {
     "slug": "sranan-fowru-leiding",
@@ -18384,7 +18426,8 @@
     "website": "https://surguychamber.org",
     "email": "info@surguychamber.org",
     "main_image": "https://exploresuriname.com/images/suriname-guyana-chamber-of-commerce.webp",
-    "facebook": "https://www.facebook.com/surguychamber/"
+    "facebook": "https://www.facebook.com/surguychamber/",
+    "geo": "5.82692,-55.18395"
   },
   {
     "slug": "suriname-hospitality-and-tourism-training-centre-shttc",
@@ -18809,7 +18852,8 @@
     "email": "info@tblcinemas.com",
     "main_image": "https://www.tblcinemas.com/assets/img/tbl_logo.png",
     "facebook": "https://www.facebook.com/tblcinemas/",
-    "hours": "Mo-Fr 16:00-21:30; Sa-Su 13:00-21:30"
+    "hours": "Mo-Fr 16:00-21:30; Sa-Su 13:00-21:30",
+    "geo": "5.81789,-55.20564"
   },
   {
     "slug": "tcf-nv",
@@ -18981,7 +19025,8 @@
     "email": "",
     "main_image": "https://www.telesur.sr/wp-content/uploads/2025/11/Telesur-Plus-1200-x-1200_17NOV2025-1.jpg",
     "facebook": "https://www.facebook.com/TelesurSR/",
-    "hours": "Mo-Fr 08:00-16:00"
+    "hours": "Mo-Fr 08:00-16:00",
+    "geo": "5.85178,-55.13329"
   },
   {
     "slug": "telesur-tamanredjo",
@@ -19173,7 +19218,8 @@
     "email": "info@thecoffeeboxsu.com",
     "main_image": "https://cdn.prod.website-files.com/66fedd5a9fea532b66621c84/6725132133a6b0240068256a_Logo%20(cinderella).png",
     "facebook": "https://www.facebook.com/thecoffeeboxsu/",
-    "hours": "Mo-Th 08:00-23:00; Fr-Sa 08:00-04:00; Su 09:00-23:00"
+    "hours": "Mo-Th 08:00-23:00; Fr-Sa 08:00-04:00; Su 09:00-23:00",
+    "geo": "5.83405,-55.14387"
   },
   {
     "slug": "the-coffee-hobbyist",
@@ -19284,7 +19330,7 @@
   {
     "slug": "the-old-attic",
     "name": "The Old Attic",
-    "description": "The Old Attic is a gift and collectibles shop in Paramaribo carrying accessories, jewellery, anime merchandise, vintage collectables and novelty items.",
+    "description": "The Old Attic sells gifts and collectibles in Paramaribo: manga and books, jewellery, games, anime merchandise and Asian snacks. It started in 2023 with a single display case. Besides the shop on Pater Weidmannstraat there is a second one in the Shafantur Mall, unit 110, on Verlengde Gemenelandsweg, and you can order through WhatsApp.",
     "category": "Shopping And Souvenirs",
     "location": "Paramaribo",
     "address": "Pater Weidmannstraat 25, Paramaribo",
@@ -19324,7 +19370,7 @@
     "main_image": "",
     "facebook": "https://www.facebook.com/p/The-Perfume-Spot-100063544602223/",
     "hours": "Mo-Sa 09:00-21:00; Su 16:00-21:00",
-    "geo": "5.82306,-55.19353"
+    "geo": "5.81886,-55.20499"
   },
   {
     "slug": "the-ramada-rooftop-lounge-bar",
@@ -20157,7 +20203,8 @@
     "website": "https://www.tuckerenergy.com/",
     "email": "salessuriname@tuckerenergy.com",
     "main_image": "https://exploresuriname.com/images/tucker-energy-services-limited.webp",
-    "facebook": "https://www.facebook.com/tucker-energy-servicessuriname-1210003929103982/"
+    "facebook": "https://www.facebook.com/tucker-energy-servicessuriname-1210003929103982/",
+    "geo": "5.81362,-55.18395"
   },
   {
     "slug": "tulip-cafeteria",
@@ -20411,7 +20458,8 @@
     "website": "",
     "email": "Unlockedcandles@hotmail.com",
     "main_image": "",
-    "facebook": "https://www.facebook.com/p/Unlocked-Candles-100046305526196/"
+    "facebook": "https://www.facebook.com/p/Unlocked-Candles-100046305526196/",
+    "geo": "5.83272,-55.20585"
   },
   {
     "slug": "upgrade-business-support-nv",
@@ -20733,7 +20781,8 @@
     "email": "",
     "main_image": "https://socialsuriname.com/wp-content/uploads/2025/10/Viva-Mexico-v1.webp",
     "facebook": "https://www.facebook.com/profile.php?id=61579703678812",
-    "hours": "Mo-Su 17:00-22:45"
+    "hours": "Mo-Su 17:00-22:45",
+    "geo": "5.82925,-55.14841"
   },
   {
     "slug": "vj-partners",
@@ -20818,7 +20867,8 @@
     "email": "trading@vshunited.com",
     "main_image": "https://exploresuriname.com/images/vsh-trading.webp",
     "facebook": "https://www.facebook.com/VSHTrading/",
-    "hours": "Mo-Fr 07:30-16:00"
+    "hours": "Mo-Fr 07:30-16:00",
+    "geo": "5.81402,-55.16850"
   },
   {
     "slug": "vsh-transport",
@@ -20830,7 +20880,8 @@
     "phone": "+597 402-558",
     "website": "https://vshunited.com/",
     "email": "info@vshunited.com",
-    "main_image": "https://exploresuriname.com/images/vsh-transport.webp"
+    "main_image": "https://exploresuriname.com/images/vsh-transport.webp",
+    "geo": "5.81402,-55.16850"
   },
   {
     "slug": "vsh-united",
@@ -21395,7 +21446,7 @@
   {
     "slug": "zus-zo-cafe",
     "name": "Zus & Zo Cafe",
-    "description": "Zus & Zo is a cafe in Paramaribo serving Caribbean and international fusion cuisine, with vegetarian and vegan options on the menu.",
+    "description": "Zus & Zo on Grote Combeweg is a café-restaurant, guest house and tour desk in one. The kitchen serves Caribbean and international dishes, vegetarian and vegan ones too. There are simple guest rooms, a souvenir shop, workshops, and day trips and longer tours you can book on the spot.",
     "category": "Food",
     "location": "Paramaribo",
     "address": "Grote Combeweg 13a, Paramaribo",
@@ -21488,7 +21539,8 @@
     "phone": "+597 471-500",
     "website": "https://toraricaresort.com/restaurants-en-bars/de-pier",
     "email": "reservations@torarica.com",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.82822,-55.14657"
   },
   {
     "slug": "etb-suriname",
@@ -22557,7 +22609,8 @@
     "phone": "+597 495-020",
     "website": "https://molemann.sr/",
     "email": "paramaribo@molemann.sr",
-    "main_image": ""
+    "main_image": "",
+    "geo": "5.82736,-55.19112"
   },
   {
     "slug": "hj-retail",
