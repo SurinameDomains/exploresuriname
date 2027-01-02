@@ -201,9 +201,14 @@ C("mechanic", "Garages & mechanics", "Garages & monteurs", "Talleres mecánicos"
   "spuitinrichting, body shop, bodyshop, panel beating, uitlaat, remmen, brakes, versnellingsbak, olie verversen, oil change",
   rx=r"\bmechanics?\b|\bgarage\b(?! doors?)|auto ?repair|car repair|(repair|maintenance|servic)\w* (of|for|on) (vehicles|cars|trucks)|(vehicle|car|truck)s? (repair|servic|maintenance)|schadeherstel|spuit(erij|inrichting)|body ?shop|auto ?parts.{0,30}(repair|service)|(car|auto|vehicle) (repair|service) (shop|center|centre|workshop)|\bapk\b|autokeuring",
   scope="VH", neg=r"taxi|car rental|rent a car|autoverhuur|tracking|telematic", r="auto-parts tyres")
+C("gas-station", "Gas stations", "Tankstations", "Gasolineras", "加油站", "Stations-service", "Postos de gasolina",
+  "tankstation, tankstations, tank station, benzinestation, benzinepomp, benzine pomp, benzinepompen, pompstation, pompbediende, benzine, diesel, tanken, "
+  "gas station, gas stations, petrol station, petrol stations, filling station, fuel station, fuel, gasoline, petrol, "
+  "gasolinera, gasolina, station service, essence, posto de gasolina, 加油站, gowtu, go w2, 24 uur tanken",
+  sub="fuel-stations", rx="", scope="V", r="mechanic car-wash")
 C("car-wash", "Car wash & detailing", "Carwash & autopoetsen", "Lavado de autos", "洗车", "Lavage auto", "Lava-jato",
   "car wash, carwash, car washes, karwash, autowas, autowasserij, auto wassen, wasstraat, detailing, car detailing, auto poetsen, "
-  "poetsen, interieur reinigen, interieur reiniging, polijsten, ceramic coating, wax, wrap, car wrap",
+  "poetsen, interieur reinigen, interieur reiniging, polijsten, ceramic coating, auto wax, auto waxen, car wax, car waxing, wrap, car wrap",
   rx=r"car ?wash(es|ing)?\b(?! (product|shampoo|soap))|autowasserij|wasstraat|\bdetailing\b|car interior clean", scope="VH", neg=r"retailer|accessor", r="mechanic")
 C("tyres", "Tyres & wheels", "Banden & velgen", "Llantas", "轮胎", "Pneus & jantes", "Pneus e rodas",
   "banden, band, bande, autobanden, bandenservice, banden service, bandenzaak, banden zaak, bandenwinkel, banden plakken, "
@@ -284,13 +289,13 @@ C("locksmith", "Locksmiths & keys", "Slotenmakers & sleutels", "Cerrajeros", "�
 C("hair", "Hairdressers & barbers", "Kappers & barbershops", "Peluquerías y barberías", "理发店", "Coiffeurs & barbiers", "Cabeleireiros e barbearias",
   "cabeleireiro, cabeleireiros, cabeleireira, peluqueria, peluquero, coiffeur, coiffeurs, kapper, kappers, kapsalon, kapsalons, kappersalon, kapperszaak, thuiskapper, dames kapper, dameskapper, haar, haren, "
   "haar knippen, haar laten knippen, knippen, kapsel, kapsels, haarstylist, haarstyliste, hairstylist, hairstylists, hairstyle, "
-  "hairstyles, hairdresser, hairdressers, hair salon, hair salons, hair, hairstudio, hair studio, curls, krullen, natural hair, "
+  "hairstyles, hairdresser, hairdressers, hair salon, hair salons, hair, hairstudio, hair studio, "
   "dreads, locs, relaxer, weave, weaves, wig, wigs, pruik, pruiken, haarverf, haar verven, highlights, keratine, "
   "extensions, hair extensions, blowout, föhnen",
   rx=r"\bhair|kapper|kapsalon|barber|kapsel|\bcurls?\b|\bweaves?\b|\bwigs?\b|\blocs\b|dreadlock|pruik", scope="V", neg=r"hair removal|haarverwijder|ontharing",
   r="barber braids beauty")
 C("barber", "Barbers", "Barbershops", "Barberías", "男士理发", "Barbiers", "Barbearias",
-  "barbier, barbiers, barber, barbers, barbershop, barbershops, barber shop, barberzaak, herenkapper, heren kapper, "
+  "barbier, barbiers, barberia, barberias, barbearia, barbearias, barber, barbers, barbershop, barbershops, barber shop, barberzaak, herenkapper, heren kapper, "
   "kapper heren, mannenkapper, fade, fades, baard, baard trimmen, beard, line up, lineup",
   rx=r"barber|herenkapper|men'?s (hair|groom|cut)|\bbeard|\bbaard", scope="V", r="hair")
 C("nails", "Nail studios", "Nagelstudio's", "Salones de uñas", "美甲", "Onglerie", "Manicure e unhas",
@@ -310,6 +315,16 @@ C("makeup", "Make-up", "Make-up & visagie", "Maquillaje", "化妆", "Maquillage"
   "make-up, makeup, make up, visagie, visagist, visagiste, mua, make-up artist, makeup artist, bruidsmake-up, bridal makeup, "
   "cosmetica, cosmetics",
   rx=r"make-?up|visagi|\bmua\b|cosmetic", scope="VH", r="beauty lashes")
+C("waxing", "Waxing & hair removal", "Waxen & ontharen", "Depilación", "脱毛", "Épilation", "Depilação",
+  "waxen, waxing, wax, waxsalon, wax salon, waxbar, wax bar, waxstudio, brazilian wax, brazilian waxing, brazilian, bikini wax, bikinilijn, "
+  "harsen, ontharen, ontharing, laser ontharing, laserontharing, hair removal, laser hair removal, depilacion, depilacao, depilar, epilation, "
+  "okselwax, oksels waxen, benen waxen, sugaring",
+  rx=r"\bwax(ing|en|es)?\b|waxsalon|waxstudio|harsen|onthar|hair removal|depila|epilat", scope="V",
+  neg=r"\bcars?\b|\bauto|vehicle|detailing|carwash", r="spa beauty lashes")
+C("curls", "Curly & natural hair", "Krullen & afrohaar", "Rizos y cabello natural", "卷发护理", "Cheveux bouclés & naturels", "Cachos e cabelo natural",
+  "krullen, krul, krullend haar, krullenkapper, krullensalon, curls, curly, curly hair, curly cut, natural hair, natuurlijk haar, afro, afro haar, afrohaar, "
+  "afro hair, kroeshaar, cachos, rizos, wash and go",
+  rx=r"\bcurl|\bkrul|\bafro|natural hair|natuurlijk haar", scope="V", r="hair braids")
 C("braids", "Braids", "Vlechten", "Trenzas", "编发", "Tresses", "Tranças",
   "vlechten, vlechtjes, vlecht, braids, braid, braiding, braider, braidz, knotless, knotless braids, box braids, cornrows, "
   "twists, haar vlechten",
@@ -317,9 +332,9 @@ C("braids", "Braids", "Vlechten", "Trenzas", "编发", "Tresses", "Tranças",
 # An employee "wellness program" (a dance club's, an employer's) is not a spa service: (?! ?program).
 C("spa", "Spa & massage", "Spa & massage", "Spa y masajes", "水疗与按摩", "Spa & massage", "Spa e massagem",
   "massage, massages, masseur, masseuse, massagesalon, spa, spas, dayspa, day spa, wellness, wellnesscentrum, sauna, "
-  "facial, facials, gezichtsbehandeling, huidverzorging, huidtherapeut, skincare, skin care, waxing, harsen, ontharen, "
-  "laser ontharing, body treatment, lichaamsbehandeling, ontspanning",
-  rx=r"massage|\bspas?\b|wellness(?! ?program)|sauna|facial|gezichtsbehandel|skin ?care|huidverzorg|waxing|harsen|ontharing", scope="V",
+  "facial, facials, gezichtsbehandeling, huidverzorging, huidtherapeut, skincare, skin care, "
+  "body treatment, lichaamsbehandeling, ontspanning",
+  rx=r"massage|\bspas?\b|wellness(?! ?program)|sauna|facial|gezichtsbehandel|skin ?care|huidverzorg", scope="V",
   r="beauty", neg=r"\bgym\b|fitness|crossfit|yoga studio|pilates studio|boxing")
 C("beauty", "Beauty salons", "Schoonheidssalons", "Salones de belleza", "美容院", "Instituts de beauté", "Salões de beleza",
   "salao de beleza, salon de belleza, salon de beaute, institut de beaute, estetica, schoonheidssalon, schoonheidssalons, schoonheidsspecialiste, beauty salon, beauty salons, beautysalon, beauty, beauty studio, "
@@ -1019,7 +1034,7 @@ def norm_term(s):
 # Spanish / French / Portuguese visitors search in their own language: the
 # hand-written labels double as search terms (whole label + longer words and
 # their singular). Connectors and words that clash with a place are skipped.
-_LABEL_SKIP = set("""para pour avec sans como comme dans sobre entre servicios services servicos tienda tiendas
+_LABEL_SKIP = set("""barbiers barberias barbearias para pour avec sans como comme dans sobre entre servicios services servicos tienda tiendas
 magasin magasins lojas comida cuisine produits productos produtos articulos artigos articles locales""".split())
 _CJK = re.compile(r"[\u3400-\u9fff]+")
 
