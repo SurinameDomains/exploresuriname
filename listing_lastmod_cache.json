@@ -1,16 +1,16 @@
 {
   "static:index.html": {
-    "hash": "302b3ef5d3edab7be6d2781be5eb8719",
+    "hash": "9af30a8461f8fd7908c05b64d4a8814e",
     "date": "2027-01-02",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "af1f9837408878463fdb5ae733bb98ad",
+    "hash": "e82f2c465c53b9251a117ca98be6ffa7",
     "date": "2027-01-02",
     "v": 3
   },
   "static:hotels.html": {
-    "hash": "b82ffdaad9a0e2bedbe5d8a93ebe4cf6",
+    "hash": "f9f7ca6adde49b4b9eac560697099e8d",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "b3b559289f66f1c18683607a0ee0bcd0",
+    "hash": "bfcd45a8d8e606d5faa69a248a127e12",
     "date": "2027-01-02",
     "v": 3
   },
   "static:services.html": {
-    "hash": "04c6ed50c49f22af2a1c2e1dc2ff8186",
+    "hash": "f220c8893b9ccb6c8ed6ec0e6cb77978",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "9ca7c2b91d57ef57c791cb077c8a0fb7",
+    "hash": "2dc035e15222db4253daf3f9be98f35b",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "d0f33a385c164dd6a5443cb2b7b9f170",
+    "hash": "65bf5e0bab12af86430b5fdb97f581ae",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "75fc8b85c3e71b68818ba74b559cd168",
+    "hash": "016fab9fdc38af81a5a36b0a767cd902",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "bdad541949d91fd38443c482ed976f4a",
+    "hash": "2785a4f5430434c7cb08fa504f9cecfd",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34602,7 +34602,7 @@
     "v": 3
   },
   "static:flight-8w629": {
-    "hash": "58dea0f647817d6b3e3c25ec26df3021",
+    "hash": "8e1a72aebe0436c3d72d0319b05e03e0",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39387,6 +39387,108 @@
   },
   "prof-pet-suriname": {
     "hash": "454c7fbc336397758c0554af5899e647",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "smart-city-nickerie": {
+    "hash": "01d8f52fd239ba16fb75ab5fa337c856",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sitas-supermarkt-nickerie": {
+    "hash": "51fb0b2ea10c625b4ef80de7f4ef72bc",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-curry-boss-lelydorp": {
+    "hash": "d6e7d07b13c966f8c4c0b5b66d80e6c9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "feliz-catering": {
+    "hash": "1697ad48b41f6731c9b65d443e8756e8",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "liang-liang-commewijne": {
+    "hash": "6cdd5a31dec6cdb8d8f40b2c44190db0",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "slagerij-commewijne": {
+    "hash": "dfca76e2806b011d55041a9af932e597",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "foreverstylish-commewijne": {
+    "hash": "86566c8e8c43165d21b1fb56b63fafda",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "you-yi-restaurant": {
+    "hash": "37a93ce5320665c550d686feeaea734e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "phoneplanet-nickerie": {
+    "hash": "9f681e0b905f2ec677ce0fd76f4c5810",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "commewijne-drogisterij": {
+    "hash": "8f1a024ad0a85ea564fcbcdf756b3387",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "intenz-rental": {
+    "hash": "4cf0af0513579559ad61d29ab0a9a1e3",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "alamo-suriname": {
+    "hash": "cee211b1d30c693bc2605477207fe36e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "bundle-of-joy-suriname": {
+    "hash": "9362b03fbd819cd559481a5c3a45e216",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "wanica-slijterij-kwatta": {
+    "hash": "0106aa6d3694eaeeec84f9de044d95fe",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "safco-mobiles-wanica": {
+    "hash": "94809cef66b47659528615fd280f215e",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "kwatta-resort": {
+    "hash": "6c8558e93c42f716661b23ca3d36660c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "nilsprint-nv": {
+    "hash": "daf2eb0376e825d6a77cd9e89d934c5d",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"

@@ -2,11 +2,11 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1798898528
+   "fetched": 1798899383
   },
   "fr24_EAX": {
    "ok": true,
-   "fetched": 1798898528
+   "fetched": 1798899383
   },
   "bw": {
    "ok": true,
@@ -24,7 +24,7 @@
   },
   "fr24_reg": {
    "ok": true,
-   "fetched": 1798897583,
+   "fetched": 1798899383,
    "items": 0,
    "rows": 0
   }
@@ -88,6 +88,6 @@
   "VJT904": 1798822923
  },
  "reg": {
-  "N825KW": 1798897583
+  "N825KW": 1798899383
  }
 }
