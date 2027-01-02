@@ -184,27 +184,21 @@
    "link": "https://gov.sr/bekendmaking/bekendmaking-67/",
    "date": "2026-11-05",
    "tender": false
-  },
-  {
-   "title": "Publicatielijst Basis goederen periode 31 okt- 13 nov 2026",
-   "link": "https://gov.sr/bekendmaking/publicatielijst-basis-goederen-periode-31-okt-13-nov-2026/",
-   "date": "2026-11-02",
-   "tender": false
   }
  ],
  "status": {
   "belastingdienst": {
    "source": "https://belastingdienst.sr/feed/",
    "ok": "2027-01-01T20:50-03:00",
-   "fails": 0,
-   "error": ""
+   "fails": 1,
+   "error": "mismatched tag: line 93, column 2"
   },
   "bekendmakingen": {
    "source": "https://gov.sr/feed/?post_type=bekendmaking",
-   "ok": "2027-01-01T20:50-03:00",
+   "ok": "2027-01-02T03:42-03:00",
    "fails": 0,
    "error": ""
   }
  },
- "updated": "2027-01-01T20:50-03:00"
+ "updated": "2027-01-02T03:42-03:00"
 }
