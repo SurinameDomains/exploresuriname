@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "cc4c99c221bd2bf58fe76ae4c9fe9eda",
+    "hash": "a4063e83d9d136c7ad070e980070b8e5",
     "date": "2027-01-02",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "8fdecb2445cdaa42650556b25c9b9ab0",
+    "hash": "5ae738540bcb26b119867ce3ce660b58",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "b41267041d1cd1347376ee39e0eed68f",
+    "hash": "47584bc7a84b88e0966a091a69929491",
     "date": "2027-01-02",
     "v": 3
   },
   "static:services.html": {
-    "hash": "367f6499197082356468c176a8e0443b",
+    "hash": "87b9118bfbe99ee930704bb045dd9fd2",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "6cb8ff2b1c691c5ec1bc14a7967d2f48",
+    "hash": "ab4a610b2c7fd20bf6cbbb892719e426",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "2deaa5a7602ccf11b77958c468888485",
+    "hash": "94503e490ea0b02f79e2fa2b67daec5f",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "e46eda5e39236ecb5af319a9017467ce",
+    "hash": "1217f24ff1559bff4981c667c30ea58d",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "faec82e29e03c9c3a94267a21236e262",
+    "hash": "f41ee7a083678c29df3efdb132df6c55",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34517,7 +34517,7 @@
     "v": 3
   },
   "static:flight-py421": {
-    "hash": "67a02f448debacf7f5ad96006381ba1e",
+    "hash": "db9b1b6445dc25832cae4369d8d3dd37",
     "date": "2027-01-02",
     "v": 3
   },
@@ -37966,6 +37966,174 @@
   },
   "urgill-eco-tours": {
     "hash": "f2bc0ef67527b966ee6354a828951e16",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "the-hair-shop-suriname": {
+    "hash": "455d08a842999bb98bfe73bd3ce56c55",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rc-hobby-shop-suriname": {
+    "hash": "d540c668fec8a49034a158e139a783b9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sunvic-shopping": {
+    "hash": "c92632a82afe873022b455a969bb3c3b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "ithaca-suriname": {
+    "hash": "f0771f71a933890e4d10a00719f15bbf",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "amour-fort": {
+    "hash": "03d31600cc4618ccefb54a42b79c53f8",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "power-connections": {
+    "hash": "6abaefb39a62fba90a3ec4ab2611359b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "bod-suriname": {
+    "hash": "b871ca390528cd15b1fc9e9e33a3f7a1",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "glow-beauty-suriname": {
+    "hash": "cce6bc1c98d4ccbf16c603b991b0b52f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "roelis-lighting-decor": {
+    "hash": "5410c502502602f4eafd2f7c77acf098",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "pool-spa-shop": {
+    "hash": "c671ae4a7a8f2229ef46b1ecac99e652",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "auto-quality-suriname": {
+    "hash": "33c7f426858ecc00a64431ec91871524",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "tres-bon-sweets": {
+    "hash": "821c43c94c9156228dced13580e35ab6",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "nuance-dental-studio": {
+    "hash": "437755001efe62e19403b9cd5d243ea6",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "manoumar": {
+    "hash": "40a2c912cecac22608f2e1f1bd861d91",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "tip-to-toe-beauty-salon": {
+    "hash": "11652833396e121b1bf42dc945132550",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "beauty-salon-wanita": {
+    "hash": "bdbb3e191a008df2823f6450d2f54628",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rianne-nails": {
+    "hash": "cb55a15fbef8e21a96d29f76ba7079e4",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "doggy-was-en-trimsalon": {
+    "hash": "23f4a6a7408f5b04082747c5008cf744",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "camosky-detailing": {
+    "hash": "75457e49b4a1624565685b65fd9b2c93",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "drive-parts-suriname": {
+    "hash": "952c6a4d8653eb1fb8e6e973f4f4635d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "88-car-rental-suriname": {
+    "hash": "f2050553f118bf0f048c5182a021eb2b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "j-dion-car-rental": {
+    "hash": "d703d058665163f35b60c8699241504c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "toshi-car-rental": {
+    "hash": "7bbd21419f779d92d2b9d200474bc085",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "ramps-logistics-suriname": {
+    "hash": "4ace9ae8997eb5f5501b7d54e179e52c",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "zeker-vastgoed": {
+    "hash": "b5ebd02d84eb0618450e7bd29d70fc3b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "jayden-kapper-school": {
+    "hash": "f87c9f9a1526db9937ca9fa5e62d7e7d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "tdf-music-training-academy": {
+    "hash": "c1cfebe64b828b9052aadeadc2bf0e9b",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "i-do-wedding-garden": {
+    "hash": "39d8d09a7e7946d281563365622442e4",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
