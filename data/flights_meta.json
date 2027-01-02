@@ -2,15 +2,15 @@
  "sources": {
   "fr24_PBM": {
    "ok": true,
-   "fetched": 1798896711
+   "fetched": 1798897583
   },
   "fr24_EAX": {
    "ok": true,
-   "fetched": 1798896711
+   "fetched": 1798897583
   },
   "bw": {
    "ok": true,
-   "fetched": 1798896711
+   "fetched": 1798897583
   },
   "afkl": {
    "ok": true,
@@ -21,6 +21,12 @@
   "fr24_hist": {
    "ok": true,
    "fetched": 1798895784
+  },
+  "fr24_reg": {
+   "ok": true,
+   "fetched": 1798897583,
+   "items": 0,
+   "rows": 0
   }
  },
  "fl_hist": {
@@ -80,5 +86,8 @@
   "VJA507": 1798009303,
   "8W1": 1798714004,
   "VJT904": 1798822923
+ },
+ "reg": {
+  "N825KW": 1798897583
  }
 }
