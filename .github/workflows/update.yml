@@ -66,5 +66,10 @@ jobs:
           git add manifest.webmanifest sw.js offline.html icons/ || true
           git add 34e092d0-1f92-4a82-9ecf-b442b53d80a0.txt || true
           git diff --staged --quiet || git commit -m "Auto-update $(TZ='America/Paramaribo' date '+%Y-%m-%d %H:%M') SR"
-          git pull --rebase origin main
-          git push
+          # another workflow may push to main in the same seconds: try again instead of failing the build
+          for n in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((n * 4))
+          done
+          exit 1
