@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28",
+  "updated": "2027-01-02",
   "note": "Reference data for the Explore Suriname oil & gas section. Every figure below is sourced from operator, government or trade-press statements. Update the 'updated' field whenever rows change.",
   "sources": [
    {
@@ -50,6 +50,14 @@
    {
     "label": "Government of Suriname: final draft of the Local Content Act (Dec 2026)",
     "url": "https://gov.sr/local-content-board-overhandigt-finaal-concept-local-content-wet-aan-president-simons/"
+   },
+   {
+    "label": "Staatsolie: 2026 in review (30 Dec 2026)",
+    "url": "https://www.staatsolie.com/en/news-media/news/staatsolie-continues-to-contribute-to-suriname/"
+   },
+   {
+    "label": "PETRONAS: oil discovery at Kiskadee-1 (4 Dec 2026)",
+    "url": "https://www.bnamericas.com/en/news/petronas-kiskadee-1-oil-discovery-marks-ninth-successful-well-in-suriname"
    }
   ]
  },
@@ -80,9 +88,9 @@
    "s": "Staatsolie"
   },
   {
-   "v": "~17,000",
-   "l": "Barrels per day produced onshore today",
-   "s": "Offshore Magazine, Jun 2026"
+   "v": "~17,500",
+   "l": "Barrels per day produced onshore in 2026, a record",
+   "s": "Staatsolie, Dec 2026"
   },
   {
    "v": "60-70%",
@@ -110,7 +118,7 @@
    "operator": "PETRONAS (80%)",
    "partners": "Staatsolie 20%",
    "status": "Development",
-   "note": "4,749 km2. The Sloanea gas field is being developed as the KrakaWi project: investment decision taken on 26 November 2026, four wells, a floating facility for about 1.5 million tonnes of LNG a year, first gas in mid-2030. The Roystonea and Fusaea oil finds and the more recent Caiman-1 and SAC-1 finds are under evaluation."
+   "note": "4,749 km2. The Sloanea gas field is being developed as the KrakaWi project: investment decision taken on 26 November 2026, four wells, a floating facility for about 1.5 million tonnes of LNG a year, first gas in mid-2030. The Roystonea and Fusaea finds and the newer ones, Caiman-1 and Kiskadee-1 (oil) and SAC-1 (gas), are under evaluation."
   },
   {
    "block": "Block 53",
@@ -246,9 +254,9 @@
   {
    "name": "Roystonea-1 / -2",
    "block": "52",
-   "year": "2024-2026",
+   "year": "2023-2026",
    "operator": "PETRONAS",
-   "result": "Hydrocarbons; appraisal ongoing."
+   "result": "Oil; the Roystonea-2 appraisal well confirmed it in 2026."
   },
   {
    "name": "Korikori-1",
@@ -267,9 +275,16 @@
   {
    "name": "Caiman-1",
    "block": "52",
+   "year": "2025",
+   "operator": "PETRONAS",
+   "result": "Oil discovery in about 90 m of water, announced in June 2026."
+  },
+  {
+   "name": "SAC-1",
+   "block": "52",
    "year": "2026",
    "operator": "PETRONAS",
-   "result": "Oil discovery in about 90 m of water, announced July 2026."
+   "result": "Gas in 610 m of water, 8 km east of Sloanea-1."
   },
   {
    "name": "Araku Deep-1",
@@ -277,6 +292,13 @@
    "year": "2025-2026",
    "operator": "Shell",
    "result": "High-impact deep test drilled around the turn of the year."
+  },
+  {
+   "name": "Kiskadee-1",
+   "block": "52",
+   "year": "2026",
+   "operator": "PETRONAS",
+   "result": "Oil, southeast of Roystonea-2. Announced on 3 December 2026."
   }
  ],
  "players": [
@@ -476,6 +498,12 @@
   },
   {
    "y": "Dec 2026",
+   "t": "More oil in Block 52",
+   "d": "PETRONAS and Staatsolie report oil at Kiskadee-1, in the west of Block 52. It is PETRONAS's ninth successful well in Suriname.",
+   "k": "past"
+  },
+  {
+   "y": "Dec 2026",
    "t": "Local content act drafted",
    "d": "The Local Content Board hands President Simons the final draft of a Local Content Act, with 64 articles. The government aims to send it to parliament in the first quarter of 2027.",
    "k": "past"
@@ -489,7 +517,7 @@
   {
    "y": "Early 2027",
    "t": "Development drilling starts",
-   "d": "Halliburton is contracted to drill up to 32 producer and injector wells for GranMorgu, alongside offshore installation.",
+   "d": "TotalEnergies plans to start in January with two rigs from Noble. Up to 32 producer and injector wells are planned, with Halliburton as contractor.",
    "k": "future"
   },
   {
