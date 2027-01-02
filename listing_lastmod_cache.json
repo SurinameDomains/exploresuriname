@@ -1,11 +1,11 @@
 {
   "static:index.html": {
-    "hash": "ef0122efb02fb920def89610ecbfcea8",
+    "hash": "512a0000798c71a37f61f80dae809df8",
     "date": "2027-01-02",
     "v": 3
   },
   "static:restaurants.html": {
-    "hash": "e82f2c465c53b9251a117ca98be6ffa7",
+    "hash": "3828563b2afa8970f95f328e955e41f5",
     "date": "2027-01-02",
     "v": 3
   },
@@ -15,7 +15,7 @@
     "v": 3
   },
   "static:activities.html": {
-    "hash": "8258245c29e562c8d039e60e2d06c751",
+    "hash": "ceef677425ede451efdb52edcf557d98",
     "date": "2027-01-02",
     "v": 3
   },
@@ -24,12 +24,12 @@
     "date": "2026-08-02"
   },
   "static:shopping.html": {
-    "hash": "bfcd45a8d8e606d5faa69a248a127e12",
+    "hash": "860f5a39d607f9e27dd5702383599685",
     "date": "2027-01-02",
     "v": 3
   },
   "static:services.html": {
-    "hash": "f220c8893b9ccb6c8ed6ec0e6cb77978",
+    "hash": "899fdb7ee38269547a1b294314ea98c9",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39,12 +39,12 @@
     "v": 3
   },
   "static:flights.html": {
-    "hash": "dc68af044219839d394accd12755d6c5",
+    "hash": "22c6751e729aaeb4107494ae05295683",
     "date": "2027-01-02",
     "v": 3
   },
   "static:conditions.html": {
-    "hash": "65bf5e0bab12af86430b5fdb97f581ae",
+    "hash": "6191e0d73619c9a7c2cbe54fbd42340c",
     "date": "2027-01-02",
     "v": 3
   },
@@ -64,7 +64,7 @@
     "v": 3
   },
   "static:news.html": {
-    "hash": "9088bd1382c80f2340d7e2ef75418bbc",
+    "hash": "f1e2b4f85316db16364b903526d27dc1",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3777,7 +3777,7 @@
     "v": 3
   },
   "static:matches.html": {
-    "hash": "915e78186345b57cdf33e73a41952eca",
+    "hash": "2791c257e68186ba51d58a3e961b6cfc",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3806,7 +3806,7 @@
     "v": 3
   },
   "static:atms.html": {
-    "hash": "c505a41f906be3e08db69b4e0e310a6a",
+    "hash": "2891d57b8526d3a2536e24a7092f8c6f",
     "date": "2027-01-02",
     "v": 3
   },
@@ -3816,7 +3816,7 @@
     "v": 3
   },
   "static:oil-and-gas.html": {
-    "hash": "776224796a884eb63ce4cd61f0d9fdbe",
+    "hash": "31f8d20ff746e7ba396cd5b2d9a589bf",
     "date": "2027-01-02",
     "v": 3
   },
@@ -34467,7 +34467,7 @@
     "v": 3
   },
   "static:flight-g37473": {
-    "hash": "9143863946f7c58b2ea567d1fa7b1a63",
+    "hash": "bec3136eebc75c689f605fd73a3f89a4",
     "date": "2027-01-02",
     "v": 3
   },
@@ -39033,7 +39033,7 @@
     "first_seen": "2027-01-02"
   },
   "ochama-meerzorg": {
-    "hash": "5638e260271b3dbcff21664766f4a499",
+    "hash": "523fadccfa838a7e670a65279a272130",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
@@ -39489,6 +39489,132 @@
   },
   "nilsprint-nv": {
     "hash": "daf2eb0376e825d6a77cd9e89d934c5d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-alvijun": {
+    "hash": "576f0e1286d9025053ec2a5832e5d903",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-texas": {
+    "hash": "f3a38c7071cd3a468c167828296d7d64",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-pawiro-h": {
+    "hash": "8f840ad7e2bdf8d83dc07b7690f006bc",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "djaios-rijschool-gym": {
+    "hash": "7b38089b6e1567c7a25a7a17bf46477a",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-succes-dewradj": {
+    "hash": "02ef5c53da23005c89be57e3382d59d7",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-gyr": {
+    "hash": "48bab794b5605f7a10e71db8fcc3cfad",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-sawirjo": {
+    "hash": "619f406a8a82dccd8b0adbb06f0022b1",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-iwan": {
+    "hash": "ce3d79ec0fb544b52bff78bdf2cbf1e9",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "rijschool-isaya": {
+    "hash": "500ac36988caca89d71400536905b2b4",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "caliente-meerzorg": {
+    "hash": "bedf886ca3547b31fbcff4337a3877dd",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "buis-meerzorg": {
+    "hash": "62f6db60595581f2e4c5358ca8843bc4",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "fitclub-commewijne": {
+    "hash": "89a70ccda44c72e6787c1c5b1dfd3c00",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "sister-collection-commewijne": {
+    "hash": "6627c9e6c6420550b3f9d1c2f600918f",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "zs-nailzone": {
+    "hash": "1b0e3d004429cb6209f05d2d15a7c391",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "tamanredjo-copy-more": {
+    "hash": "d8cab07565f5ff54063551d86fbe63af",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "mediavision-nv": {
+    "hash": "b2ba3aad6ef7bd76b50d9c5922d13392",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "deep-prints": {
+    "hash": "dcb386a2c6bb32cc03bee66f0e5dff73",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "bridge-medical-group-commewijne": {
+    "hash": "8e86e26752d27ffc30905f321053728d",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "infinity-barber-suriname": {
+    "hash": "56a18a2d7e2f95cb95c1c03f81d2aa80",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "soundhouse-suriname": {
+    "hash": "a4ae3ed88e37b7a1d2c82e0f5efd28a1",
+    "date": "2027-01-02",
+    "v": 3,
+    "first_seen": "2027-01-02"
+  },
+  "verhalenmuseum-noord-commewijne": {
+    "hash": "359e83e762898a6834d836a7660586b5",
     "date": "2027-01-02",
     "v": 3,
     "first_seen": "2027-01-02"
