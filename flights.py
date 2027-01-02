@@ -62,6 +62,7 @@ HISTORY_DAYS = 200
 FL_HIST_PER_BUILD = 3          # FR24 flight/list calls per build
 TTL_BUSY_S = 13 * 60           # a flight within -1h..+3h: refresh every build
 TTL_QUIET_S = 55 * 60
+TTL_AIR_S = 28 * 60               # something is on its way here
 TTL_ERROR_S = 25 * 60
 ON_TIME_MIN = 15               # industry standard: within 15 minutes
 
@@ -76,12 +77,12 @@ AIRLINES = {
     "CM": {"name": "Copa Airlines", "site": "https://www.copaair.com/", "listing": "copa-airlines",
            "phone": "+597 880-0909"},
     "PY": {"name": "Surinam Airways", "site": "https://www.flyslm.com/", "listing": "surinam-airways",
-           "phone": "+597 432700"},
+           "phone": "+597 465700"},
     "BW": {"name": "Caribbean Airlines", "site": "https://www.caribbean-airlines.com/",
            "listing": "caribbean-airlines", "phone": "+597 520034"},
     "G3": {"name": "GOL", "site": "https://www.voegol.com.br/", "phone": "+55 11 5504-4410"},
     "8W": {"name": "Fly Allways", "site": "https://flyallways.com/", "listing": "fly-allways",
-           "phone": "+597 430370"},
+           "phone": "+597 455645"},
     "M6": {"name": "Amerijet", "site": "https://www.amerijet.com/", "cargo": True},
     "W8": {"name": "Cargojet", "site": "https://www.cargojet.com/", "cargo": True},
     "5Y": {"name": "Atlas Air", "cargo": True},
@@ -137,10 +138,25 @@ DRIVE = {
     "EAX": [("pmb", "Paramaribo centre", 15), ("lely", "Lelydorp", 30),
             ("meer", "Meerzorg / Commewijne", 25), ("here", "At the airport", 0)],
 }
-# Check-in times published by Johan Adolf Pengel Airport (japi-airport.com,
-# "Check-In Times"): Amsterdam flights open 5h and close 2h before departure,
-# all regional flights open 3h and close 2h before. Hours.
-CHECKIN = {"AMS": (5, 2), "_": (3, 2)}
+# Desk hours per flight on japi-airport.com ("Check-In Times", 2 Jan 2027): Amsterdam
+# closes about 2h before departure, regional flights open about 3h and close about 1h
+# before (Surinam Airways publishes the same 1h). Third value: when we say to be there.
+CHECKIN = {"AMS": (5, 2, 2.5), "_": (3, 1, 2.5)}
+
+# Flight numbers that go on after (or start before) the airport Flightradar24 lists:
+# (number, direction) -> city. flyslm.com timetable + tracked flights, 2 Jan 2027.
+THROUGH = {("PY421", "D"): "Miami", ("PY422", "A"): "Miami", ("PY431", "D"): "Curaçao",
+           ("PY431", "A"): "Aruba", ("DO649", "A"): "Santo Domingo"}
+# One stop on the same flight number: city -> (stop, numbers)
+ONE_STOP = {"Miami": ("Georgetown", ("PY421", "PY422")), "Curaçao": ("Aruba", ("PY431",))}
+# AF-KLM's own flights: its timetable is right. For partners (Copa) it repeats an old
+# timetable, so only the aircraft and a cancellation are taken from it.
+AFKL_OWN = {"KL", "AF"}
+# Time zone per airport, for the local time at the other end when a source gives none.
+TZ = {"AMS": "Europe/Amsterdam", "PTY": "America/Panama", "POS": "America/Port_of_Spain", "GEO": "America/Guyana",
+      "OGL": "America/Guyana", "CUR": "America/Curacao", "AUA": "America/Aruba", "MIA": "America/New_York",
+      "BEL": "America/Belem", "SDQ": "America/Santo_Domingo", "SCU": "America/Havana", "HAV": "America/Havana",
+      "CAY": "America/Cayenne", "BGI": "America/Barbados"}
 
 # ── small helpers ─────────────────────────────────────────────────────────────
 
@@ -242,6 +258,20 @@ def aircraft_short(text):
                 model = "A" + model
         return f"{brand} {model}".strip()
     return t[:28]
+
+
+def tz_offset(iata, ts):
+    """UTC offset in seconds at an airport, or None."""
+    try:
+        from zoneinfo import ZoneInfo
+        return int(datetime.fromtimestamp(ts, ZoneInfo(TZ[iata])).utcoffset().total_seconds())
+    except Exception:
+        return None
+
+
+def is_copy(fn):
+    """World Ticket (W1) numbers only resell Gum Air / Trans Guyana seats."""
+    return bool(re.match(r"^W1\d", fn or ""))
 
 
 def fn_norm(s):
@@ -354,8 +384,12 @@ def parse_fr24(item, our_iata, now=None):
     ai = _g(al, "code", "iata") or ""
     aicao = _g(al, "code", "icao") or ""
     if not ai and not aicao:
-        m = re.match(r"^([A-Z0-9]{2})\d", fn)
-        ai = m.group(1) if m else ""
+        m = re.match(r"^([A-Z]{3})\d", fn)
+        if m and m.group(1) in AIRLINES_ICAO:
+            aicao = m.group(1)
+        else:
+            m = re.match(r"^([A-Z0-9]{2})\d", fn)
+            ai = m.group(1) if m else ""
     if is_private(ai or aicao, fn, al.get("name") or "") or aicao in PRIVATE_ICAO:
         return None
     info = airline_info(ai, aicao, al.get("name") or "")
@@ -457,6 +491,29 @@ def repair_history(hist):
                 for x in ("rg", "ac"):
                     if r.get(x) and not f[k2].get(x):
                         f[k2][x] = r[x]
+    n += repair_partner_times(f)
+    names = {}
+    for r in f.values():
+        if r.get("al") and r.get("ai"):
+            names[r["fn"]] = (r["al"], r["ai"])
+    for r in f.values():
+        if not r.get("al"):
+            m = re.match(r"^([A-Z]{3})\d", r["fn"])
+            nm = names.get(r["fn"]) or ((AIRLINES_ICAO[m.group(1)]["name"], m.group(1)) if m and m.group(1) in AIRLINES_ICAO else None)
+            if nm:
+                r["al"], r["ai"] = nm
+                n += 1
+        if r.get("via") and r.get("on") in r["via"]:
+            r["via"] = [v for v in r["via"] if v != r["on"]]
+            if not r["via"]:
+                r.pop("via")
+                r.pop("vfirst", None)
+            n += 1
+        if r.get("a") and r.get("st") in ("landed", "departed"):
+            dl = int(round((r["a"] - r["s"]) / 60))
+            if r.get("dl") != dl:
+                r["dl"] = dl
+                n += 1
     if any(r["fn"] in CALLSIGN_OF for r in f.values()):
         keep = [r for r in f.values() if (r.get("ai") or "") == "KL"]
         rest = {k: r for k, r in f.items() if (r.get("ai") or "") != "KL"}
@@ -465,6 +522,36 @@ def repair_history(hist):
             rest.setdefault(rec_key(r), r)
         hist["f"] = rest
         n += max(1, before - len(rest))
+    return n
+
+
+def repair_partner_times(f):
+    """Copa rows stored with AF-KLM's old timetable (CM319 at 16:57 all autumn): take the
+    scheduled time of the nearest day that came from Flightradar24, and when that is far
+    from the real take-off, the neighbour on the other side if it fits better."""
+    n = 0
+    good = [dict(x) for x in f.values() if x.get("src") == "fr24" and x["fn"][:2] == "CM"]
+    for r in [x for x in f.values() if x.get("src") == "airline" and (x.get("ai") or x["fn"][:2]) == "CM"]:
+        sib = [x for x in good if x["fn"] == r["fn"] and x["d"] == r["d"] and x["ap"] == r["ap"]
+               and abs(x["s"] - r["s"]) <= 9 * 86400]
+        if not sib:
+            continue
+        sib.sort(key=lambda x: (abs(x["s"] - r["s"]), x["s"]))
+
+        def moved(x):
+            days = round((r["s"] - x["s"]) / 86400)
+            return {k: (x[k] + days * 86400 if x.get(k) else None) for k in ("s", "sd", "sa")}
+        best = moved(sib[0])
+        if r.get("a") and abs(r["a"] - best["s"]) > 1200:
+            best = min((moved(x) for x in sib), key=lambda m: abs(r["a"] - m["s"]))
+        for k, v in best.items():
+            if v:
+                r[k] = v
+        r.pop("e", None)
+        r["src"] = "fr24"
+        if r.get("a"):
+            r["st"], r["dl"] = classify(r["d"], r["s"], None, r["a"], "", "")
+        n += 1
     return n
 
 
@@ -488,9 +575,25 @@ def one_end_fix(o):
     # its times and status words are about Schiphol too; only a cancellation counts
     o["e"] = o["a"] = None
     if o.get("ast") and o["ast"] != "CANCELLED":
+        o["sst"] = o["ast"]                        # Schiphol's word: see one_end_state()
         o["ast"] = ""
     o["one"] = 1
     return True
+
+
+def one_end_state(o, r, now):
+    """What Schiphol's status word proves about a Surinam Airways Amsterdam flight.
+    From Amsterdam: IN_FLIGHT = it has left. To Amsterdam: ARRIVED = it has landed there,
+    so it has departed here. No times: it only replaces a status we don't know."""
+    w = o.get("sst") or ""
+    if r.get("a") or r.get("st") in ("landed", "departed", "cancelled", "diverted"):
+        return
+    if r["d"] == "A" and w in ("IN_FLIGHT", "DEPARTED", "ARRIVED") and (r.get("sd") or 0) <= now <= r["s"] + 4 * 3600:
+        if r.get("st") in (None, "", "scheduled", "unknown"):
+            r["st"] = "enroute"
+    elif r["d"] == "D" and w in ("IN_FLIGHT", "ARRIVED") and r["s"] <= now:
+        r["st"], r["dl"] = "departed", None
+        r.pop("e", None)
 
 
 def rec_key(r):
@@ -544,6 +647,11 @@ def merge_board(recs):
     final.sort(key=lambda r: r["s"])
     for r in final:
         r.pop("known", None)
+        if r.get("via"):                           # never "via" its own other end
+            r["via"] = [v for v in dict.fromkeys(r["via"]) if v != r.get("on")]
+            if not r["via"]:
+                r.pop("via")
+                r.pop("vfirst", None)
     return final
 
 
@@ -562,7 +670,9 @@ def fetch_board(ap, cache, now=None, log=print):
     fetched = cache.get("fetched", 0) or 0
     if recs is not None:
         busy = any(-3600 <= ((r.get("a") or r.get("e") or r["s"]) - now) <= 3 * 3600 for r in recs)
-        ttl = TTL_BUSY_S if busy else TTL_QUIET_S
+        airborne = any(r["d"] == "A" and not r.get("a") and r.get("st") in ("enroute", "delayed")
+                       and (r.get("sd") or now) <= now <= (r.get("e") or r["s"]) + 3600 for r in recs)
+        ttl = TTL_BUSY_S if busy else (TTL_AIR_S if airborne else TTL_QUIET_S)
         if not cache.get("ok", True):
             ttl = TTL_ERROR_S
         if now - (cache.get("tried") or fetched) < ttl:
@@ -615,6 +725,74 @@ def fetch_fr24_flight_list(fn):
            f"?query={urllib.parse.quote(fn)}&fetchBy=flight&page=1&limit=40")
     data = _http_json(url, headers={"Referer": "https://www.flightradar24.com/"})
     return _g(data, "result", "response", "data") or []
+
+
+def fetch_fr24_reg(reg):
+    url = ("https://api.flightradar24.com/common/v1/flight/list.json"
+           f"?query={urllib.parse.quote(reg)}&fetchBy=reg&page=1&limit=40")
+    data = _http_json(url, headers={"Referer": "https://www.flightradar24.com/"})
+    return _g(data, "result", "response", "data") or []
+
+
+REG_BUSY_S = 24 * 60
+REG_IDLE_S = 20 * 3600
+
+
+def reg_due(meta, hist, now):
+    """Registration to ask about now, or "". Surinam Airways flies Amsterdam with a hired
+    aircraft that Flightradar24 tracks under its registration, not under PY993 / PY994."""
+    rows = [r for r in (hist.get("f") or {}).values()
+            if r["fn"] in ("PY993", "PY994") and now - 21 * 86400 < r["s"] < now + 12 * 3600 and r.get("st") != "cancelled"]
+    reg = next((r["rg"] for r in sorted(rows, key=lambda r: -r["s"]) if r.get("rg")), "")
+    if not reg:
+        return ""
+    last = (meta.get("reg") or {}).get(reg) or 0
+    open_ = any(not (r.get("a") and r.get("ao")) and (r.get("sd") or r["s"]) <= now <= (r.get("sa") or r["s"]) + 4 * 3600 for r in rows)
+    return reg if now - last >= (REG_BUSY_S if open_ else REG_IDLE_S) else ""
+
+
+def reg_apply(items, hist, now):
+    """Real take-off / landing times from the aircraft's own flight list -> history rows."""
+    n = 0
+    f = hist.get("f") or {}
+    for it in items:
+        fl = it.get("flight", it) if isinstance(it, dict) else None
+        if not isinstance(fl, dict):
+            continue
+        o, d = _g(fl, "airport", "origin", "code", "iata"), _g(fl, "airport", "destination", "code", "iata")
+        if (o, d) not in (("AMS", "PBM"), ("PBM", "AMS")):
+            continue
+        t = fl.get("time") or {}
+        off, on = _num(_g(t, "real", "departure")), _num(_g(t, "real", "arrival"))
+        eta = _num(_g(t, "other", "eta")) or _num(_g(t, "estimated", "arrival"))
+        if not off:
+            continue
+        side = "A" if d == "PBM" else "D"
+        cand = [r for r in f.values() if r["fn"] in ("PY993", "PY994") and r["d"] == side and r["ap"] == "PBM"
+                and r.get("st") != "cancelled" and -2 * 3600 <= off - (r.get("sd") or r["s"]) <= 10 * 3600]
+        if not cand:
+            continue
+        r = min(cand, key=lambda x: abs(off - (x.get("sd") or x["s"])))
+        if side == "A" and not on and now > r["s"] + 5 * 3600:
+            continue                               # never seen to land: keep what we have
+        before = dict(r)
+        if side == "A":
+            r["ao"] = off
+            if on:
+                r["a"] = on
+                r.pop("e", None)
+            elif eta and now < eta + 3600:
+                r["e"] = eta
+            r["st"], r["dl"] = classify("A", r["s"], r.get("e"), r.get("a"), "", "", not on, None, now)
+        else:
+            r["a"] = off
+            r.pop("e", None)
+            if on:
+                r["ao"] = on
+            r["st"], r["dl"] = classify("D", r["s"], None, off, "", "", False, None, now)
+        r["src"] = "fr24"
+        n += r != before
+    return n
 
 
 # ── Caribbean Airlines (airline ops feed) ─────────────────────────────────────
@@ -708,7 +886,7 @@ def _reg_fmt(r):
     r = (r or "").strip().upper()
     if "-" in r or len(r) < 4:
         return r
-    if r[:2] in ("PH", "HP", "PZ", "9Y", "8R", "PR", "PP", "PT", "PS", "HK", "YV", "TG", "HI", "VP", "F-", "EI"):
+    if r[:2] in ("EC", "PH", "HP", "PZ", "9Y", "8R", "PR", "PP", "PT", "PS", "HK", "YV", "TG", "HI", "VP", "F-", "EI"):
         return r[:2] + "-" + r[2:]
     if r[0] in ("N",):
         return r
@@ -805,6 +983,16 @@ def afkl_apply(boards, afkl, now):
                         r[k] = o[k]
                 if o.get("ast") == "CANCELLED":
                     r["st"], r["dl"] = "cancelled", None
+                one_end_state(o, r, now)
+                o["_used"] = 1
+                n += 1
+                continue
+            if o["fn"][:2] not in AFKL_OWN and not o["fn"].startswith("PY"):
+                for k in ("ac", "rg", "gate"):     # a partner's flight: its times here are an old timetable
+                    if o.get(k) and not r.get(k):
+                        r[k] = o[k]
+                if o.get("ast") == "CANCELLED" and not r.get("a"):
+                    r["st"], r["dl"] = "cancelled", None
                 o["_used"] = 1
                 n += 1
                 continue
@@ -839,6 +1027,8 @@ def afkl_apply(boards, afkl, now):
     pbm = boards.setdefault("PBM", [])
     for o in legs:
         used = o.pop("_used", None)
+        if o["fn"][:2] not in AFKL_OWN and not o["fn"].startswith("PY"):
+            continue
         if used or not (now - 12 * 3600 <= o["s"] <= now + 48 * 3600):
             continue
         twin = next((r for r in pbm if r["d"] == o["d"] and r.get("oi") == o["oi"]
@@ -856,6 +1046,7 @@ def afkl_apply(boards, afkl, now):
             if o.get(k):
                 r[k] = o[k]
         r["st"], r["dl"] = _afkl_state(o, now)
+        one_end_state(o, r, now)
         pbm.append(r)
         n += 1
     for iata in list(boards):
@@ -925,7 +1116,15 @@ def afkl_refresh(afkl, boards, hist, now, key, log=print):
     for o in afkl["legs"].values():
         k = _sr(o["s"]).strftime("%Y-%m-%d") + "|" + o["fn"] + "|" + o["d"] + "|" + o["ap"]
         base = f.get(k)
+        if base and o.get("one") and o.get("ast") != "CANCELLED":
+            rr = dict(base)
+            one_end_state(o, rr, now)
+            if rr.get("st") == "departed" and rr != base:
+                upd.append(rr)
+            continue
         if not base or not o.get("a") and o.get("ast") != "CANCELLED":
+            continue
+        if o["fn"][:2] not in AFKL_OWN and not o["fn"].startswith("PY"):
             continue
         rr = dict(base)
         rr.update({x: o[x] for x in ("s", "a", "ac", "rg", "why", "sd", "sa") if o.get(x)})
@@ -960,7 +1159,16 @@ def history_update(hist, recs, now=None):
                     new[x] = old.get(x)
                 if old.get("e") and not new.get("e"):
                     new["e"] = old["e"]
-            for x in ("ac", "rg", "cs", "via", "occ"):
+            elif old.get("st") in ("departed", "landed", "cancelled", "diverted") and not new.get("a") \
+                    and new.get("st") in (None, "scheduled", "unknown", "delayed", "enroute") and r["s"] < now - 3600:
+                new["st"] = old["st"]
+                new.pop("dl", None)
+            elif old.get("ao") and not new.get("a") and r["d"] == "A" and not new.get("e") \
+                    and old.get("st") in ("enroute", "delayed") and now < r["s"] + 5 * 3600:
+                for x in ("st", "dl", "e"):        # in the air: known from the aircraft itself
+                    if old.get(x) is not None:
+                        new[x] = old[x]
+            for x in ("ac", "rg", "cs", "via", "occ", "ao", "al", "ai"):
                 if not new.get(x) and old.get(x):
                     new[x] = old[x]
         if new != old:
@@ -1017,6 +1225,12 @@ def schedule_pattern(hist_list, now=None, weeks=4):
                 c[t] = c.get(t, 0) + 1
                 seen[t] = r["s"]
         bywd[d] = max(c, key=lambda t: (c[t], seen[t]))
+        nxt = [r["s"] for r in hist_list if now < r["s"] <= now + 9 * 86400 and r.get("st") != "cancelled"
+               and _sr(r["s"]).weekday() == d]
+        if nxt:                                    # the coming timetable counts more than the past weeks
+            bywd[d] = _sr(min(nxt)).strftime("%H:%M")
+    if len(set(bywd.values())) == 1:
+        typical = next(iter(bywd.values()))
     acs = {}
     for r in rows:
         if r.get("ac"):
@@ -1029,6 +1243,58 @@ def schedule_pattern(hist_list, now=None, weeks=4):
     return {"wd": wd, "time": typical, "bywd": bywd, "ac": (max(acs.items(), key=lambda kv: kv[1])[0] if acs else ""),
             "dur": (dur[len(dur) // 2] if dur else None), "per_week": per_week, "seen": len(rows),
             "since": min(r["s"] for r in rows)}
+
+
+def complete_boards(boards, hist, now):
+    """Finish the boards from history (the caches are already saved):
+    - outcomes history knows better (Surinam Airways Amsterdam flights),
+    - flights for the next 48 h that Flightradar24's airport page does not list yet, and for
+      every number its next flight within 8 days (nx = 1: flight page only),
+    - onward cities and the local time at the other end."""
+    f = hist.get("f") or {}
+    for iata, recs in boards.items():
+        recs[:] = [r for r in recs if not is_copy(r["fn"])]
+        for r in recs:
+            h = f.get(rec_key(r))
+            if h and r["fn"] in ("PY993", "PY994") and r.get("st") != "cancelled":
+                for k in ("a", "ao", "e", "st", "dl"):
+                    if h.get(k) is not None:
+                        r[k] = h[k]
+                    elif k in ("e", "dl") and h.get("a"):
+                        r.pop(k, None)
+        have = {(r["fn"], r["d"], _sr(r["s"]).date()) for r in recs}
+        future = {(r["fn"], r["d"]) for r in recs if r["s"] > now}
+        copies = {x for r in f.values() for x in (r.get("cs") or [])}
+        add = []
+        for h in sorted((v for v in f.values() if v["ap"] == iata and now < v["s"] <= now + 8 * 86400), key=lambda v: v["s"]):
+            if h.get("st") == "cancelled" or h.get("cg") or is_copy(h["fn"]) or h["fn"] in copies:
+                continue
+            if (h["fn"], h["d"], _sr(h["s"]).date()) in have:
+                continue
+            soon = h["s"] <= now + 48 * 3600
+            if not soon and (h["fn"], h["d"]) in future:
+                continue
+            if any(r["d"] == h["d"] and r.get("oi") == h.get("oi") and abs(r["s"] - h["s"]) <= 20 * 60 for r in recs + add):
+                continue
+            x = {k: v for k, v in h.items() if k not in ("e", "a", "ao", "dl", "why", "rg")}
+            x["st"] = "scheduled"
+            if not soon:
+                x["nx"] = 1
+            add.append(x)
+            have.add((h["fn"], h["d"], _sr(h["s"]).date()))
+            future.add((h["fn"], h["d"]))
+        recs.extend(add)
+        recs.sort(key=lambda r: r["s"])
+        for r in recs:
+            th = THROUGH.get((r["fn"], r["d"]))
+            if th and th != r.get("on") and not r.get("via"):
+                r["via"] = [th]
+                if r["d"] == "A":
+                    r["vfirst"] = 1
+            if r.get("oz") is None:
+                oz = tz_offset(r.get("oi"), r["s"])
+                if oz is not None:
+                    r["oz"] = oz
 
 
 def group_history(hist):
@@ -1132,6 +1398,12 @@ def collect(log=print, now=None, network=True):
                         rr = parse_fr24({"flight": it}, ap["iata"], now)
                         if rr and rr["fn"] == k:
                             got.append(rr)
+                # upcoming days Flightradar24 no longer lists for this number: gone
+                if len(got) >= 2:
+                    top, keep = max(x["s"] for x in got), {rec_key(x) for x in got}
+                    for kk in [kk for kk, v in hist["f"].items() if v["fn"] == k and now + 6 * 3600 < v["s"] <= top
+                               and kk not in keep and v.get("src") != "airline"]:
+                        del hist["f"][kk]
                 history_update(hist, got, now)
                 last[k] = now
                 meta["sources"]["fr24_hist"] = {"ok": True, "fetched": now}
@@ -1141,6 +1413,18 @@ def collect(log=print, now=None, network=True):
                 meta["sources"]["fr24_hist"] = {"ok": False, "fetched": now, "err": str(e)[:120]}
                 log(f"  flights history {k}: {e}")
             time.sleep(1.5)
+
+        reg = reg_due(meta, hist, now)
+        if reg:
+            meta.setdefault("reg", {})[reg] = now
+            try:
+                items = fetch_fr24_reg(reg)
+                k = reg_apply(items, hist, now)
+                meta["sources"]["fr24_reg"] = {"ok": True, "fetched": now, "items": len(items), "rows": k}
+                log(f"  flights {reg}: {len(items)} legs, {k} rows updated")
+            except Exception as e:
+                meta["sources"]["fr24_reg"] = {"ok": False, "fetched": now, "err": str(e)[:120]}
+                log(f"  flights {reg}: {e}")
 
     try:
         fixed = repair_history(hist)
@@ -1157,6 +1441,10 @@ def collect(log=print, now=None, network=True):
     except Exception as e:
         log(f"  !! flights history write: {e}")
 
+    try:
+        complete_boards(boards, hist, now)
+    except Exception as e:                           # never fatal
+        log(f"  !! flights board completion: {e}")
     groups = group_history(hist)
     out = {"boards": boards, "ok": oks, "fetched": fetched, "hist": hist, "groups": groups,
            "now": now, "meta": meta}
@@ -1170,10 +1458,15 @@ def collect(log=print, now=None, network=True):
 _LIVE_KEYS = ("fn", "al", "ai", "d", "ap", "oi", "on", "oz", "s", "sd", "sa", "e", "a", "st", "dl", "ac", "rg", "cg", "cs", "via", "vfirst", "dv", "gate", "src", "why", "brd", "chk", "ao", "belt")
 
 
-def live_rows(boards, now, back_h=12, ahead_h=48):
+def live_rows(boards, now, back_h=12, ahead_h=48, later=False):
+    """Board rows for the next 48 h; later=True: each number's next flight after that."""
     rows = []
     for iata, recs in boards.items():
         for r in recs:
+            if bool(r.get("nx")) != later:
+                continue
+            if later:
+                ahead_h = 9 * 24
             t = r.get("a") or r.get("e") or r["s"]
             if now - back_h * 3600 <= t <= now + ahead_h * 3600 or now - back_h * 3600 <= r["s"] <= now + ahead_h * 3600:
                 x = {k: r[k] for k in _LIVE_KEYS if r.get(k) not in (None, "", [])}
@@ -1191,7 +1484,7 @@ def write_live(c):
                                     "as_of": c["fetched"].get(a["iata"]) or None} for a in AIRPORTS},
            "stale_after_min": 75,
            "pages": sorted(PAGE_SLUGS),
-           "flights": live_rows(c["boards"], now)}
+           "flights": live_rows(c["boards"], now), "next": live_rows(c["boards"], now, later=True)}
     _save(LIVE_PATH, out)
 
 
@@ -1209,7 +1502,7 @@ def legacy_lists(c, iata="PBM"):
              "delayed": "Delayed", "enroute": "En route", "scheduled": "Scheduled", "unknown": "Scheduled"}
     arr, dep = [], []
     for r in c["boards"].get(iata, []):
-        if r.get("cg"):
+        if r.get("cg") or r.get("nx"):
             continue
         t = r.get("a") or r.get("e") or r["s"]
         if t < now - 6 * 3600:

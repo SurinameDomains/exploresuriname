@@ -17,6 +17,7 @@ words written by the browser come from FL_I18N.
 import html
 import json
 import re
+import unicodedata
 from datetime import datetime, timedelta
 
 import flights as F
@@ -80,6 +81,19 @@ L10N = {
                    "zh": "近几周 {fn}（{route}）在{days}执飞，通常为苏里南时间 {t}。航班时刻可能调整，出行前请向 {al} 确认。",
                    "fr": "Ces dernières semaines, le vol {fn} {route} a opéré le {days}, généralement à {t} heure du Suriname. Les horaires changent : vérifiez auprès de {al} avant de partir.",
                    "pt": "Nas últimas semanas, o {fn} {route} voou {days}, geralmente às {t} no horário do Suriname. Horários mudam, então confirme com a {al} antes de viajar."},
+    "faq_days_a7": {"en": "{fn} {route} has flown every day in recent weeks, usually at {t} Suriname time. Schedules change, so check with {al} before you travel.",
+                   "nl": "{fn} {route} vloog de afgelopen weken elke dag, meestal om {t} Surinaamse tijd. Schema's veranderen, dus controleer het bij {al} voordat u reist.",
+                   "es": "El {fn} {route} ha volado todos los días en las últimas semanas, normalmente a las {t} hora de Surinam. Los horarios cambian: confírmelo con {al} antes de viajar.",
+                   "zh": "近几周 {fn}（{route}）每天执飞，通常为苏里南时间 {t}。航班时刻可能调整，出行前请向 {al} 确认。",
+                   "fr": "Ces dernières semaines, le vol {fn} {route} a opéré tous les jours, généralement à {t} heure du Suriname. Les horaires changent : vérifiez auprès de {al} avant de partir.",
+                   "pt": "Nas últimas semanas, o {fn} {route} voou todos os dias, geralmente às {t} no horário do Suriname. Horários mudam, então confirme com a {al} antes de viajar."},
+    "one_stop": {"en": "With one stop on the same flight: {list}.", "nl": "Met één tussenstop op dezelfde vlucht: {list}.",
+                 "es": "Con una escala en el mismo vuelo: {list}.", "zh": "同一航班经停一次可达：{list}。",
+                 "fr": "Avec une escale sur le même vol : {list}.", "pt": "Com uma escala no mesmo voo: {list}."},
+    "one_via": {"en": "{a} via {b} ({f})", "nl": "{a} via {b} ({f})", "es": "{a} vía {b} ({f})", "zh": "{a}，经 {b}（{f}）",
+                "fr": "{a} via {b} ({f})", "pt": "{a} via {b} ({f})"},
+    "goes_on": {"en": "Continues to {c}", "nl": "Vliegt door naar {c}", "es": "Continúa a {c}", "zh": "继续飞往 {c}", "fr": "Continue vers {c}", "pt": "Continua para {c}"},
+    "comes_from": {"en": "Also from {c}", "nl": "Ook uit {c}", "es": "También desde {c}", "zh": "也来自 {c}", "fr": "Également de {c}", "pt": "Também de {c}"},
     "faq_ot_q": {"en": "Is {fn} usually on time?", "nl": "Is {fn} meestal op tijd?",
                  "es": "¿El {fn} suele ser puntual?", "zh": "{fn} 通常准点吗？",
                  "fr": "Le vol {fn} est-il généralement à l’heure ?", "pt": "O {fn} costuma ser pontual?"},
@@ -130,7 +144,8 @@ def _join(items, lang):
 
 def _l(key, lang, **kw):
     t = L10N[key].get(lang) or L10N[key]["en"]
-    return t.format(**kw)
+    s = t.format(**kw)
+    return re.sub(r"\ba (?=[AE])", "an ", s) if key == "faq_ac_a" and lang == "en" else s
 
 
 def _l10n_attr(key_fn):
@@ -389,6 +404,7 @@ def _row_html(r, now):
         pill += " +" + str(r["dl"]) + " min"
     cs = (" · " + ", ".join(r["cs"])) if r.get("cs") else ""
     q = " ".join([r["fn"], r.get("al") or "", r.get("on") or "", r.get("oi") or ""] + (r.get("cs") or []) + (r.get("via") or [])).lower()
+    q = "".join(ch for ch in unicodedata.normalize("NFD", q) if not unicodedata.combining(ch))
     city = esc(r.get("on") or r.get("oi") or "")
     via = ""
     if r.get("via"):
@@ -413,7 +429,7 @@ def _board_html(boards, now):
     """Initial board: every airport + direction, grouped by day; JS re-renders."""
     out = []
     for iata in ("PBM", "EAX"):
-        rows = [r for r in boards.get(iata, []) if (r.get("a") or r.get("e") or r["s"]) >= now - 12 * 3600]
+        rows = [r for r in boards.get(iata, []) if not r.get("nx") and (r.get("a") or r.get("e") or r["s"]) >= now - 12 * 3600]
         for d in ("A", "D"):
             sel = [r for r in rows if r["d"] == d]
             sel.sort(key=lambda r: r.get("a") or r.get("e") or r["s"])
@@ -446,6 +462,8 @@ def _airline_stats(groups, now, days=30):
         for r in L:
             if not (now - days * 86400 <= r["s"] <= now - 1800):
                 continue
+            if F.is_copy(fn):
+                continue
             key = (ap, r.get("al") or F.airline_info(r.get("ai") or fn[:2]).get("name") or fn[:2])
             a = agg.setdefault(key, {"n": 0, "ok": 0, "dl": 0, "canc": 0})
             if r.get("st") == "cancelled":
@@ -460,9 +478,9 @@ def _airline_stats(groups, now, days=30):
 def _destinations(groups, boards, now):
     dest = {}
     for (fn, d, ap), L in groups.items():
-        if any(r.get("cg") for r in L) or ap != "PBM":
+        if any(r.get("cg") for r in L) or ap != "PBM" or F.is_copy(fn):
             continue
-        recent = [r for r in L if now - 28 * 86400 <= r["s"] <= now + 3 * 86400]
+        recent = [r for r in L if now - 28 * 86400 < r["s"] <= now + 3 * 86400]
         # a route = a flight number seen on at least three days; one-off charters are not routes
         if len({F._sr(r["s"]).date() for r in recent}) < 3:
             continue
@@ -474,12 +492,14 @@ def _destinations(groups, boards, now):
         x["fns"].add(fn)
         x["first"] = min(x["first"], min(r["s"] for r in recent))
         if d == "D":
-            x["dep_n"] += len([r for r in recent if r["s"] <= now + 86400 and r.get("st") != "cancelled"])
+            x["dep_n"] += len([r for r in recent if r["s"] <= now and r.get("st") != "cancelled"])
         for r in recent:
             if r.get("sa") and r.get("sd") and 600 < r["sa"] - r["sd"] < 20 * 3600:
                 x["durs"].append(r["sa"] - r["sd"])
     out = []
     for k, x in dest.items():
+        if not x["dep_n"] and x["city"] in F.ONE_STOP:
+            continue                               # only the way back is direct (Curaçao)
         span = max(1, min(28, (now - x["first"]) / 86400))
         x["per_week"] = round(x["dep_n"] * 7 / span) if span >= 7 else None
         x["dur"] = sorted(x["durs"])[len(x["durs"]) // 2] if x["durs"] else None
@@ -490,16 +510,19 @@ def _destinations(groups, boards, now):
 
 
 def _flight_page_set(groups, boards, now):
-    """Flight numbers that deserve a page: passenger, seen on >= 2 distinct days
-    in the last 28 days (history incl. the current board)."""
-    days = {}
+    """Flight numbers that deserve a page: passenger, not a resold number, seen on
+    >= 3 distinct days in the last 28 days (history incl. the current board) and
+    seen to fly at least once."""
+    days, flew = {}, set()
     for (fn, d, ap), L in groups.items():
-        if any(r.get("cg") for r in L):
+        if any(r.get("cg") for r in L) or F.is_copy(fn):
             continue
+        if fn in ("PY993", "PY994") or any(r.get("a") and r["s"] > now - 60 * 86400 for r in L):
+            flew.add(fn)
         for r in L:
             if now - 28 * 86400 <= r["s"] <= now + 3 * 86400:
                 days.setdefault(fn, set()).add(F._sr(r["s"]).date())
-    return {fn for fn, ds in days.items() if len(ds) >= 2}
+    return {fn for fn, ds in days.items() if len(ds) >= 3 and fn in flew}
 
 
 # ── JS i18n ───────────────────────────────────────────────────────────────────
@@ -663,6 +686,17 @@ for _lg, (_a, _c) in _VIA_I18N.items():
     FL_I18N[_lg].update({'alsoFrom': _a, 'cont': _c})
 
 
+_P27_I18N = {
+    'en': ('+1 day', '-1 day', 'Departure {t} (Suriname time). The first 3 hours are for check-in.'),
+    'nl': ('+1 dag', '-1 dag', 'Vertrek {t} (Surinaamse tijd). De eerste 3 uur zijn voor het inchecken.'),
+    'es': ('+1 día', '-1 día', 'Salida {t} (hora de Surinam). Las primeras 3 horas son para la facturación.'),
+    'zh': ('次日', '前一日', '起飞 {t}（苏里南时间）。前 3 小时用于办理值机。'),
+    'fr': ('+1 jour', '-1 jour', 'Départ {t} (heure du Suriname). Les 3 premières heures sont pour l’enregistrement.'),
+    'pt': ('+1 dia', '-1 dia', 'Partida {t} (horário do Suriname). As primeiras 3 horas são para o check-in.')}
+for _lg, (_a, _b, _c) in _P27_I18N.items():
+    FL_I18N[_lg].update({'dayP': _a, 'dayM': _b, 'calD': _c})
+
+
 FL_JS = r"""<script>
 (function(){
 'use strict';
@@ -678,6 +712,8 @@ function now(){return Math.floor(Date.now()/1000);}
 function pad(n){return(n<10?'0':'')+n;}
 function hm(ts){if(!ts)return'';var d=new Date((ts-10800)*1000);return pad(d.getUTCHours())+':'+pad(d.getUTCMinutes());}
 function hmz(ts,oz){if(oz==null)return hm(ts);var d=new Date((ts+oz)*1000);return pad(d.getUTCHours())+':'+pad(d.getUTCMinutes());}
+function dPlus(ts,oz,base){if(oz==null||!ts||!base)return'';var d=Math.floor((ts+oz)/86400)-Math.floor((base-10800)/86400);return d?' <small>'+esc(tr(d>0?'dayP':'dayM'))+'</small>':'';}
+function norm(s){s=String(s||'').toLowerCase();return s.normalize?s.normalize('NFD').replace(/[\u0300-\u036f]/g,''):s;}
 function srDay(ts){return Math.floor((ts-10800)/86400);}
 function lsGet(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
@@ -722,9 +758,9 @@ function detHtml(r,n){var me=r.ap, oth=r.oi;
   if(r.a)g+=fact('act',esc(hm(r.a)));
   if(r.sd&&r.sa&&r.sa>r.sd)g+=fact('dur',esc(dur(r.sa-r.sd)));
   if(r.belt&&r.d==='A')g+=fact('belt',esc(r.belt));
-  if(r.ao)g+=fact(r.d==='A'?'tookoff':'landedAt2',esc(oth+' '+hmz(r.ao,r.oz))+' <small>'+esc(r.oz!=null?tr('local'):'SR')+'</small>');
-  else if(r.d==='A'&&r.sd)g+=fact('dep',esc(oth+' '+hmz(r.sd,r.oz))+' <small>'+esc(r.oz!=null?tr('local'):'SR')+'</small>');
-  else if(r.d==='D'&&r.sa)g+=fact('arr',esc(oth+' '+hmz(r.sa,r.oz))+' <small>'+esc(r.oz!=null?tr('local'):'SR')+'</small>');
+  if(r.ao)g+=fact(r.d==='A'?'tookoff':'landedAt2',esc(oth+' '+hmz(r.ao,r.oz))+dPlus(r.ao,r.oz,r.s)+' <small>'+esc(r.oz!=null?tr('local'):'SR')+'</small>');
+  else if(r.d==='A'&&r.sd)g+=fact('dep',esc(oth+' '+hmz(r.sd,r.oz))+dPlus(r.sd,r.oz,r.s)+' <small>'+esc(r.oz!=null?tr('local'):'SR')+'</small>');
+  else if(r.d==='D'&&r.sa)g+=fact('arr',esc(oth+' '+hmz(r.sa,r.oz))+dPlus(r.sa,r.oz,r.s)+' <small>'+esc(r.oz!=null?tr('local'):'SR')+'</small>');
   g+=fact('aircraft',esc(r.ac||''));g+=fact('reg',esc(r.rg||''));
   if(r.gate)g+=fact('gate',esc(r.gate));
   if(r.d==='D'&&r.chk&&!isFinal(r))g+=fact('checkin',esc(tr('cs_'+r.chk.toLowerCase().replace(/\s+/g,''))));
@@ -756,7 +792,7 @@ function pickupRes(r,n,from){var cur=from||lsGet('fl-from-'+r.ap,(driveList(r.ap
   if(dm>0&&outB>n){s+='<br><span>'+esc(leave<=n?tr('pkLeaveNow'):tr('pkLeave'))+'</span>'+(leave<=n?'':' <b translate="no">'+hm(leave)+'</b>');}
   return s;}
 function checkinHtml(r,n){if(r.st==='cancelled'||r.st==='departed'||r.ap!=='PBM')return'';
-  var ci=(CFG.checkin||{})[r.oi]||(CFG.checkin||{})._||[3,2],open=r.s-ci[0]*3600,close=r.s-ci[1]*3600,be=close-1800;
+  var ci=(CFG.checkin||{})[r.oi]||(CFG.checkin||{})._||[3,2],open=r.s-ci[0]*3600,close=r.s-ci[1]*3600,be=r.s-(ci[2]||2.5)*3600;
   if(close<n)return'';
   return '<div class="pk" data-ci="1"><h4>'+esc(tr('ciH'))+'</h4><p class="res"><span>'+esc(tr('ciWin'))+'</span> <b translate="no">'+hm(open)+'–'+hm(close)+'</b> · <span>'+esc(tr('ciBe'))+'</span> <b translate="no">'+hm(be)+'</b></p>'+
    '<label>'+esc(tr('pkFrom'))+' '+placeSel(r.ap,'ci-from')+'</label><p class="res ci-leave">'+ciLeave(r,n,be)+'</p><p class="note">'+esc(tr('ciNote'))+'</p></div>';}
@@ -764,14 +800,14 @@ function ciLeave(r,n,be,from){var cur=from||lsGet('fl-from-'+r.ap,(driveList(r.a
   return '<span>'+esc(lv<=n?tr('pkLeaveNow'):tr('pkLeave'))+'</span>'+(lv<=n?'':' <b translate="no">'+hm(lv)+'</b>');}
 function gcal(ts){var d=new Date(ts*1000);return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())+'T'+pad(d.getUTCHours())+pad(d.getUTCMinutes())+'00Z';}
 function calUrl(r){var t=r.d==='A'?(r.e||r.s):r.s;var title=r.fn+' '+route(r);
-  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(title)+'&dates='+gcal(t-(r.d==='D'?3*3600:0))+'/'+gcal(t+(r.d==='A'?3600:0))+'&details='+encodeURIComponent(tr('seeLive')+': '+location.origin+pageUrl(r));}
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(title)+'&dates='+gcal(t-(r.d==='D'?3*3600:0))+'/'+gcal(t+(r.d==='A'?3600:0))+'&details='+encodeURIComponent((r.d==='D'?tr('calD',{t:hm(r.s)})+'\n':'')+tr('seeLive')+': '+location.origin+pageUrl(r));}
 function shareText(r,n){var st=shown(r,n),s=pillTxt(r,n);if(st==='landed')s=tr('landedAt',{t:hm(r.a||r.e||r.s)});else if(st==='departed')s=tr('departedAt',{t:hm(r.a||r.e||r.s)});else if(st!=='cancelled')s+=' · '+hm(tval(r))+' SR';
   return tr('shareText',{fn:r.fn,route:route(r),status:s});}
 
 /* ── data helpers ── */
 var SITES=CFG.sites||{};
 function rows(){var L=(DATA.flights||[]);L.forEach(function(r){if(!r.site&&SITES[r.ai])r.site=SITES[r.ai];});return L;}
-function byKey(k){var L=rows();for(var i=0;i<L.length;i++)if(L[i].k===k)return L[i];return null;}
+function byKey(k){var L=rows().concat(DATA.next||[]);for(var i=0;i<L.length;i++)if(L[i].k===k)return L[i];return null;}
 
 /* ── live line ── */
 function liveLine(){var el=D.getElementById('fl-live');if(!el)return;var n=now(),ap=CFG.mode==='flight'?(CFG.ap||'PBM'):state.ap;var a=(DATA.airports||{})[ap]||{};
@@ -784,9 +820,9 @@ var state={ap:'PBM',d:'A',q:'',cg:false,earlier:false,open:null};
 function initState(){var u=new URLSearchParams(location.search);var ap=(u.get('ap')||lsGet('fl-ap','PBM')+'').toUpperCase(),d=(u.get('d')||lsGet('fl-d','A')+'').toUpperCase();
   state.ap=(ap==='EAX'?'EAX':'PBM');state.d=(d==='D'||d==='DEP'?'D':'A');state.cg=!!lsGet('fl-cg',false);
   var h=/#f=([^&]+)/.exec(location.hash);if(h){var k=decodeURIComponent(h[1]),r=byKey(k);if(r){state.ap=r.ap;state.d=r.d;state.open=k;state.earlier=true;}}}
-function filtered(){var n=now(),q=state.q.trim().toLowerCase();
-  return rows().filter(function(r){if(r.ap!==state.ap||r.d!==state.d)return false;if(r.cg&&!state.cg&&!isTracked(r.k))return false;
-    if(q){var hay=(r.fn+' '+(r.al||'')+' '+(r.on||'')+' '+(r.oi||'')+' '+(r.cs||[]).join(' ')+' '+(r.via||[]).join(' ')).toLowerCase();if(hay.indexOf(q)<0)return false;}
+function filtered(){var n=now(),q=norm(state.q.trim());
+  return (q?rows().concat(DATA.next||[]):rows()).filter(function(r){if(r.ap!==state.ap||r.d!==state.d)return false;if(r.cg&&!state.cg&&!isTracked(r.k))return false;
+    if(q){var hay=(r.fn+' '+(r.al||'')+' '+(r.on||'')+' '+(r.oi||'')+' '+(r.cs||[]).join(' ')+' '+(r.via||[]).join(' '));hay=norm(hay);if(hay.indexOf(q)<0&&hay.replace(/\s+/g,'').indexOf(q.replace(/\s+/g,''))<0)return false;}
     return tval(r)>=n-12*3600;}).sort(function(a,b){return tval(a)-tval(b);});}
 function renderBoard(){var box=D.getElementById('fl-board');if(!box)return;var n=now(),L=filtered();
   var early=L.filter(function(r){var sh=shown(r,n);return (isFinal(r)||sh==='unknown')&&tval(r)<n-1800&&r.k!==state.open;});
@@ -815,8 +851,8 @@ function openRow(k){var r=byKey(k);if(!r)return;if(CFG.mode==='flight'){var el=D
   state.ap=r.ap;state.d=r.d;state.open=k;state.earlier=true;renderAll();var li=D.querySelector('li[data-k="'+CSS.escape(k)+'"]');if(li)li.scrollIntoView({behavior:'smooth',block:'center'});}
 
 /* ── FLIGHT PAGE ── */
-function legsFor(){var fn=CFG.fn,n=now();var L=rows().filter(function(r){return r.fn===fn;});var out={};
-  L.forEach(function(r){var key=r.d+r.ap;var cur=out[key];var score=function(x){var t=tval(x);return (isFinal(x)&&t<n-3*3600)?1e9+Math.abs(t-n):Math.abs(t-n);};if(!cur||score(r)<score(cur))out[key]=r;});
+function legsFor(){var fn=CFG.fn,n=now();var L=rows().concat(DATA.next||[]).filter(function(r){return r.fn===fn;});var out={};
+  L.forEach(function(r){var key=r.d+r.ap;var cur=out[key];var score=function(x){var t=tval(x);return ((isFinal(x)||shown(x,n)==='unknown')&&t<n-3*3600)?1e9+Math.abs(t-n):Math.abs(t-n);};if(!cur||score(r)<score(cur))out[key]=r;});
   return Object.keys(out).map(function(k){return out[k];}).sort(function(a,b){return a.s-b.s;});}
 function renderFlight(){var box=D.getElementById('fp-status');if(!box)return;var n=now(),L=legsFor();if(!L.length)return;
   var h='';L.forEach(function(r){var t=tval(r),st=shown(r,n);
@@ -848,7 +884,7 @@ D.addEventListener('click',function(e){var t=e.target.closest('[data-act],[data-
 D.addEventListener('change',function(e){var s=e.target;if(!s.matches('.pk-from,.ci-from'))return;var host=s.closest('[data-k]'),r=host?byKey(host.getAttribute('data-k')):null;if(!r)return;
   lsSet('fl-from-'+r.ap,s.value);var n=now();
   if(s.classList.contains('pk-from')){s.closest('.pk').querySelector('.res').innerHTML=pickupRes(r,n,s.value);}
-  else{var ci=(CFG.checkin||{})[r.oi]||(CFG.checkin||{})._||[3,2];s.closest('.pk').querySelector('.ci-leave').innerHTML=ciLeave(r,n,r.s-ci[1]*3600-1800,s.value);}});
+  else{var ci=(CFG.checkin||{})[r.oi]||(CFG.checkin||{})._||[3,2];s.closest('.pk').querySelector('.ci-leave').innerHTML=ciLeave(r,n,r.s-(ci[2]||2.5)*3600,s.value);}});
 var qi=D.getElementById('fl-q');if(qi)qi.addEventListener('input',function(){state.q=qi.value;renderBoard();});
 var cgi=D.getElementById('fl-cg');if(cgi){cgi.checked=state.cg;cgi.addEventListener('change',function(){state.cg=cgi.checked;lsSet('fl-cg',state.cg);renderBoard();});}
 
@@ -940,7 +976,8 @@ def _live_payload(c):
     now = c["now"]
     return {"built": now, "airports": {a["iata"]: {"ok": c["ok"].get(a["iata"], False),
                                                    "as_of": c["fetched"].get(a["iata"]) or None} for a in F.AIRPORTS},
-            "stale_after_min": 75, "pages": sorted(F.PAGE_SLUGS), "flights": F.live_rows(c["boards"], now)}
+            "stale_after_min": 75, "pages": sorted(F.PAGE_SLUGS), "flights": F.live_rows(c["boards"], now),
+            "next": F.live_rows(c["boards"], now, later=True)}
 
 
 def _hero(kicker, h1, sub, back_href="./", back_txt="Back to Home"):
@@ -1000,7 +1037,7 @@ def build_board(ctx, c):
          "Check Google Maps for live traffic before you go."),
         ("When does check-in open at Johan Adolf Pengel airport?",
          "According to the airport, check-in for flights to Amsterdam opens five hours and closes two hours before departure. "
-         "For all regional flights it opens three hours and closes two hours before departure. Your airline has the final word."),
+         "For regional flights it opens about three hours and closes one hour before departure. Your airline has the final word."),
         ("What is the main airport in Suriname?",
          "Johan Adolf Pengel International Airport (PBM), also called Zanderij, about 45 km south of Paramaribo. Eduard Alexander "
          "Gummels Airport (EAX), a private airport in the north of Paramaribo, handles short regional flights to Guyana. "
@@ -1077,9 +1114,16 @@ def build_board(ctx, c):
         dc.append(f'<div class="fl-dc"><h3 translate="no">{esc(x["city"])}<small>{esc(x["iata"])}</small></h3>'
                   f'<p translate="no">{esc(", ".join(sorted(x["airlines"])))}</p>'
                   + (f'<p>{" &#183; ".join(meta)}</p>' if meta else '') + f'<p>{links}</p></div>')
+    # same flight number, one stop on the way (only while it flies)
+    lately = {fn for (fn, d, ap), L in groups.items() if any(now - 14 * 86400 < r["s"] <= now + 86400 for r in L)}
+    stops = [(a, b, [x for x in fs if x in lately]) for a, (b, fs) in F.ONE_STOP.items()]
+    stops = [x for x in stops if x[2]]
+    def _one(lg):
+        return _l("one_stop", lg, list=("；" if lg == "zh" else ", ").join(_l("one_via", lg, a=a, b=b, f="/".join(fs)) for a, b, fs in stops))
+    one = f'<p class="fl-src" translate="no" data-l10n="{_l10n_attr(_one)}">{esc(_one("en"))}</p>' if stops else ""
     dest_html = ('<section class="fl-card fl-sec" id="destinations" data-sec="dest"><h2 class="fl-h2">Where you can fly direct</h2>'
                  '<p class="fl-h2s">Passenger routes from Johan Adolf Pengel seen in the last four weeks.</p>'
-                 f'<div class="fl-dest">{"".join(dc)}</div></section>') if dc else ""
+                 f'<div class="fl-dest">{"".join(dc)}</div>{one}</section>') if dc else ""
 
     # airport guide (facts from japi-airport.com and the site's own pages)
     phones = []
@@ -1090,7 +1134,8 @@ def build_board(ctx, c):
     guide = ('<section class="fl-card fl-sec" id="airport-guide" data-sec="guide"><h2 class="fl-h2">Airport guide</h2>'
              '<p class="fl-h2s">The practical bits for flying in and out of Suriname.</p><div class="fl-guide">'
              '<div><h3>Check-in at PBM</h3><p>Flights to Amsterdam: check-in opens 5 hours and closes 2 hours before departure. '
-             'All regional flights: opens 3 hours and closes 2 hours before departure. Source: Johan Adolf Pengel Airport.</p></div>'
+             'Regional flights: opens about 3 hours and closes 1 hour before departure. Aim to be there 2.5 hours before. '
+             '<a href="https://japi-airport.com/check-in-times/" target="_blank" rel="noopener">Desk hours per flight on the airport&#8217;s website</a>.</p></div>'
              '<div><h3>Getting to the airport</h3><p>Johan Adolf Pengel is about 45 km south of Paramaribo, usually a 45 to 60 minute drive. '
              'Ride-hailing apps do not operate at the airport: book a taxi or shuttle, or rent a car. '
              '<a href="/services?sub=travel-transport">Taxis, shuttles and transport</a>.</p></div>'
@@ -1098,9 +1143,9 @@ def build_board(ctx, c):
              '<a href="/suriname-entry-requirements">Entry requirements</a> &#183; <a href="/visitor-guide">Arrival and money tips</a> &#183; <a href="/currency">Exchange rates</a> &#183; '
              '<a href="/atms">ATMs</a>.</p></div>'
              '<div><h3>Parking at PBM</h3><p>The airport offers overnight Park &amp; Fly in covered garage boxes and a secured area. '
-             'Reserve through Commercial Affairs, NV Luchthavenbeheer: <span translate="no">+597 325113</span>.</p></div>'
+             'Reserve with the airport: <span translate="no">+597 850-3599</span>, <span translate="no">courtesy@japi-airport.com</span>.</p></div>'
              '<div><h3>Airline phone numbers</h3><ul>' + "".join(phones) + '</ul>'
-             '<p>As listed by the airport. For bookings and rebooking, contact the airline.</p></div>'
+             '<p>For bookings and rebooking, contact the airline.</p></div>'
              '<div><h3 translate="no">Eduard Alexander Gummels (EAX)</h3><p>A private airport in the north of Paramaribo, international since March 2025, for short hops to '
              'Georgetown (Ogle) with Gum Air and Trans Guyana Airways. Domestic flights to the interior mostly leave '
              'from Zorg en Hoop airport, which this board does not cover.</p></div>'
@@ -1141,8 +1186,16 @@ def build_flight_page(ctx, c, fn):
     for k in keys:
         L = groups[k]
         last = [r for r in L if r["s"] <= now + 3 * 86400][-1] if any(r["s"] <= now + 3 * 86400 for r in L) else L[-1]
-        legs.append({"key": k, "d": k[1], "ap": k[2], "on": last.get("on") or last.get("oi") or "", "oi": last.get("oi") or "",
-                     "al": last.get("al") or "", "ai": last.get("ai") or "", "hist": L,
+        seen = {}
+        for x in L:
+            if now - 28 * 86400 < x["s"] and (x.get("on") or x.get("oi")):
+                nm = x.get("on") or x["oi"]
+                seen[nm] = seen.get(nm, 0) + 1
+        main_on = last.get("on") or last.get("oi") or ""
+        multi = sorted((nm for nm, c_ in seen.items() if c_ >= 3), key=lambda nm: -seen[nm])
+        on = " / ".join(multi) if len(multi) > 1 else (multi[0] if multi else main_on)
+        legs.append({"key": k, "d": k[1], "ap": k[2], "on": on, "multi": len(multi) > 1, "oi": last.get("oi") or "",
+                     "al": next((x["al"] for x in reversed(L) if x.get("al")), ""), "ai": next((x["ai"] for x in reversed(L) if x.get("ai")), ""), "hist": L,
                      "pat": F.schedule_pattern(L, now), "stats": F.flight_stats(L, now)})
     al = next((l["al"] for l in legs if l["al"]), fn[:2])
     ai = next((l["ai"] for l in legs if l["ai"]), "")
@@ -1171,7 +1224,7 @@ def build_flight_page(ctx, c, fn):
         faq.append((q_en, a_en, q_l, a_l))
     add("faq_live_q", "faq_live_a", fn=fn, al=al)
     if pat.get("wd"):
-        add("faq_days_q", "faq_days_a", fn=fn, route=route_en, days=_days_text(pat["wd"], "en"), t=_times_text(pat, "en"), al=al)
+        add("faq_days_q", "faq_days_a7" if len(pat["wd"]) == 7 else "faq_days_a", fn=fn, route=route_en, days=_days_text(pat["wd"], "en"), t=_times_text(pat, "en"), al=al)
     if st.get("n", 0) >= 5:
         add("faq_ot_q", "faq_ot_a", fn=fn, d=st["days"], p=st["ontime"], n=st["n"], avg=st["avg"])
     if pat.get("dur"):
@@ -1193,6 +1246,9 @@ def build_flight_page(ctx, c, fn):
             '<p class="k">Flight status</p>'
             f'<h1 translate="no" data-l10n="{h1_l}">{esc(fn)} {esc(route_en)}</h1>'
             f'<p class="sub" translate="no">{esc(al)}' + (f' &#183; {esc(", ".join(sorted({x for l in legs for x in (l["hist"][-1].get("cs") or [])})))}' if any(l["hist"][-1].get("cs") for l in legs) else '') + '</p>'
+            + "".join(f'<p class="sub" translate="no" data-l10n="{_l10n_attr(lambda lg, k_=k_, c_=c_: _l(k_, lg, c=c_))}">{esc(_l(k_, "en", c=c_))}</p>'
+                      for l in legs for k_, c_ in [("goes_on" if l["d"] == "D" else "comes_from", F.THROUGH.get((fn, l["d"])))] if c_)
+            + ''
             '<p class="fl-live" id="fl-live"><span class="dot" aria-hidden="true"></span><b>Live</b></p></div></header>')
 
     # status cards: server snapshot (JS replaces with live data)
@@ -1201,7 +1257,7 @@ def build_flight_page(ctx, c, fn):
         L = [r for r in c["boards"].get(l["ap"], []) if r["fn"] == fn and r["d"] == l["d"]]
         if not L:
             continue
-        r = min(L, key=lambda x: abs((x.get("a") or x.get("e") or x["s"]) - now) + (10 ** 9 if x.get("st") in ("landed", "departed") and (x.get("a") or x["s"]) < now - 3 * 3600 else 0))
+        r = min(L, key=lambda x: abs((x.get("a") or x.get("e") or x["s"]) - now) + (10 ** 9 if (x.get("st") in ("landed", "departed", "cancelled") or _shown_state(x, now) == "unknown") and (x.get("a") or x["s"]) < now - 3 * 3600 else 0))
         stt = _shown_state(r, now)
         t = r.get("a") or r.get("e") or r["s"]
         stat_html += (f'<div class="fl-card fp-status"><div class="row"><span class="when"><span translate="no" data-l10n="{_l10n_attr(lambda lg: WD[lg][F._sr(r["s"]).weekday()] + " " + _short_date(F._sr(r["s"]), lg))}">'
@@ -1225,8 +1281,13 @@ def build_flight_page(ctx, c, fn):
         other_t = hist_last.get("sa") if l["d"] == "D" else hist_last.get("sd")
         if other_t:
             oz = hist_last.get("oz")
-            ot = F._sr(other_t + (oz + 10800 if oz is not None else 0)).strftime("%H:%M")
-            kv.append(f'<dt>{"Arrives" if l["d"] == "D" else "Departs"} <span translate="no">{esc(l["oi"])}</span></dt><dd><span translate="no">{ot}</span> <small>' + ("local time" if oz is not None else "SR") + '</small></dd>')
+            if oz is None:
+                oz = F.tz_offset(l["oi"], other_t)
+            _od = F._sr(other_t + (oz + 10800 if oz is not None else 0))
+            ot = _od.strftime("%H:%M")
+            _dd = (_od.date() - F._sr(hist_last["s"]).date()).days
+            kv.append(f'<dt>{"Arrives" if l["d"] == "D" else "Departs"} <span translate="no">{esc(l["oi"])}</span></dt><dd><span translate="no">{ot}</span> <small>' + ("local time" if oz is not None else "SR") + '</small>'
+                      + (f' <small translate="no" data-l10n="{_l10n_attr(lambda lg: FL_I18N[lg]["dayP" if _dd > 0 else "dayM"])}">{"+1 day" if _dd > 0 else "-1 day"}</small>' if _dd else '') + '</dd>')
         if p.get("dur"):
             kv.append(f'<dt>Flight time</dt><dd>{_dur_span(p["dur"])}</dd>')
         if p.get("ac"):
@@ -1255,6 +1316,7 @@ def build_flight_page(ctx, c, fn):
 
     # recent flights table
     recent_rows = []
+    show_rt = len(legs) > 1 or any(l["multi"] for l in legs)
     allpast = sorted([r for l in legs for r in l["hist"] if r["s"] <= now - 1800], key=lambda r: -r["s"])[:14]
     for r in allpast:
         stt = r.get("st") or "unknown"
@@ -1265,11 +1327,11 @@ def build_flight_page(ctx, c, fn):
         _dt = F._sr(r["s"])
         recent_rows.append(f'<tr><td style="white-space:nowrap"><span class="wdx" translate="no" data-l10n="{_l10n_attr(lambda lg, _dt=_dt: WD[lg][_dt.weekday()])}">{WD["en"][_dt.weekday()]}</span> '
                            f'<span translate="no" data-l10n="{_l10n_attr(lambda lg, _dt=_dt: _short_date(_dt, lg))}">{_short_date(_dt, "en")}</span></td>'
-                           + (f'<td class="hs" translate="no" style="white-space:nowrap">{r["ap"]} {"&#8592;" if r["d"] == "A" else "&#8594;"} {esc(r.get("oi") or "")}</td>' if len(legs) > 1 else '') +
+                           + (f'<td class="hs" translate="no" style="white-space:nowrap">{r["ap"]} {"&#8592;" if r["d"] == "A" else "&#8594;"} {esc(r.get("oi") or "")}</td>' if show_rt else '') +
                            f'<td class="num" translate="no">{_hm(r["s"])}</td><td class="num" translate="no">{_hm(r.get("a")) or "&#8211;"}</td>'
                            f'<td class="num"><span class="pill p-{stt}">{STATE_EN.get(stt, "No update")}</span>' + (f'<span class="fr-sub" translate="no">{dl_txt}</span>' if dl_txt else '') + '</td></tr>')
     recent = ('<section class="fl-card fl-sec" id="recent"><h2 class="fl-h2">Recent flights</h2>'
-              + ('<table class="fl-tbl"><thead><tr><th>Date</th>' + ('<th class="hs">Route</th>' if len(legs) > 1 else '') + '<th class="num">Scheduled</th><th class="num">Actual</th><th class="num">Status</th></tr></thead><tbody>'
+              + ('<table class="fl-tbl"><thead><tr><th>Date</th>' + ('<th class="hs">Route</th>' if show_rt else '') + '<th class="num">Scheduled</th><th class="num">Actual</th><th class="num">Status</th></tr></thead><tbody>'
                  + "".join(recent_rows) + '</tbody></table><p class="fl-src">Departures by take-off time, arrivals by landing time. On time means within 15 minutes of schedule.</p>'
                  if recent_rows else '<p class="fl-h2s">No completed flights recorded yet.</p>') + '</section>')
 
